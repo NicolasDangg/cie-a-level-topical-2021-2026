@@ -45,7 +45,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 CACHE = Path(__file__).resolve().parent / ".cache" / "extract"
 SUBJECTS = ("9702", "9618", "9990")
-PROMPT_VERSION = "q-extract-4"
+PROMPT_VERSION = "q-extract-5"
 PILOTS = {
     "1": {
         "9702": {"topics": ["9702-topic-12-motion-in-a-circle"]},
@@ -106,7 +106,14 @@ Text format (nothing else is interpreted):
 - *italic* for variables and quantity symbols (*L*, *ω*, *T*). Use × for multiplication, never *.
 - `backticks` for short inline code or expressions printed in a code font.
 - ```fenced blocks``` for pseudocode or program listings, keeping indentation.
-- $...$ TeX only when Unicode can't show it (fractions, powers of expressions).
+- $...$ TeX only when Unicode can't show it (fractions, powers of expressions, nuclides).
+- An equation printed on a line of its own (a decay or reaction equation, an equation
+  to show or prove, a relationship given to use) is its own paragraph: ONE $...$ holding
+  the whole equation, closing punctuation after it. The app shows it framed, like a figure.
+- Nuclides always in TeX so the numbers stack: ${}^{238}_{94}\\mathrm{Pu}$, ${}^{0}_{-1}\\beta$,
+  ${}^{1}_{0}\\mathrm{n}$, inline too. A gap inside such an equation is [[blank]] inside the
+  TeX where it is printed, e.g. ${}^{[[blank]]}_{[[blank]]}\\mathrm{U}$ for a missing
+  nucleon number and proton number.
 - Unicode for units and symbols: m s⁻², rad s⁻¹, ω, π, Ω, °, ×10⁻³.
 - Put [[fig:f1]] on its own paragraph exactly where the figure appears.
 - [[blank]] marks each gap the student fills in INSIDE a sentence or a line of code,

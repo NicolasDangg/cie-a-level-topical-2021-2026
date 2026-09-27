@@ -46,7 +46,7 @@ export function PracticeQuestion({ question: q, answers, onAnswer, active, onAct
 
   const gapInput =
     (partId: string, label: string): BlankRenderer =>
-    (index, { code, line }) => {
+    (index, { code, line, math }) => {
       const value = answers[partId]?.blanks?.[index] ?? ''
       if (readOnly) {
         return (
@@ -67,8 +67,8 @@ export function PracticeQuestion({ question: q, answers, onAnswer, active, onAct
           }}
           spellCheck={!code}
           autoComplete="off"
-          className={`gap-input ${code ? 'font-mono' : ''} ${line ? 'gap-input-line' : ''}`}
-          size={line ? 36 : code ? 14 : 12}
+          className={`gap-input ${code ? 'font-mono' : ''} ${line ? 'gap-input-line' : ''} ${math ? 'gap-input-math' : ''}`}
+          size={line ? 36 : code ? 14 : math ? 3 : 12}
         />
       )
     }
@@ -87,13 +87,13 @@ export function PracticeQuestion({ question: q, answers, onAnswer, active, onAct
             className={`-mx-3 flex scroll-mt-6 flex-col gap-3 rounded-md px-3 py-2.5 transition-colors ${on ? 'bg-accent-tint shadow-[inset_2px_0_0_var(--color-accent)]' : ''}`}
           >
             {part.lead && <RichText text={part.lead} figures={q.figures} figure={renderFigure} />}
-            <div className={part.label ? 'grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-2' : 'grid'}>
+            <div className={part.label ? 'grid grid-cols-[4.25rem_minmax(0,1fr)] gap-x-2' : 'grid'}>
               {part.label && (
                 <button
                   type="button"
                   onClick={() => onActivate(part.partId)}
                   aria-current={on ? 'step' : undefined}
-                  className={`h-fit pt-0.5 text-left font-mono text-sm font-medium ${on ? 'text-accent' : 'text-ink'}`}
+                  className={`h-fit whitespace-nowrap pt-0.5 text-left font-mono text-sm font-medium ${on ? 'text-accent' : 'text-ink'}`}
                 >
                   {part.label}
                 </button>

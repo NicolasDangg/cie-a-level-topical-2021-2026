@@ -212,6 +212,18 @@
   .gap-input-line {
     min-width: min(24em, 70%);
   }
+  /* A gap inside a displayed equation, e.g. a nuclide's nucleon number. */
+  .gap-input-math {
+    min-width: 2.2em;
+    padding: 0 0.15em;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    line-height: 1.2;
+  }
+  .equation-frame .katex-display {
+    margin: 0;
+  }
   .gap-answer {
     display: inline-block;
     min-width: 3em;

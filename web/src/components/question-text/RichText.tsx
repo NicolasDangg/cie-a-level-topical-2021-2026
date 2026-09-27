@@ -1,18 +1,23 @@
 import 'katex/dist/katex.min.css'
 import katex from 'katex'
-import { Fragment, type ReactNode } from 'react'
+import { Fragment, useId, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
 import type { ExtractedFigure } from '../../content/types'
 import { FigureCrop } from './FigureCrop'
 
 // Renders the extracted-question text format (see python files/question_schema.py):
 // paragraphs, line breaks, *italic*, `code`, $TeX$, ``` code blocks ```,
 // [[fig:ID]] figure placements, and [[blank]] gaps the student fills in.
+// A paragraph that is only $TeX$ is a displayed equation, framed like a figure;
+// its gaps can sit anywhere in the TeX, even in a nuclide's mass or proton number.
 // Nothing else is interpreted; text stays text.
 
 const CODE_BLOCK = /```[a-z]*\n?([\s\S]*?)```/g
 const FIGURE = /^\[\[fig:([A-Za-z0-9_-]+)\]\]$/
 const INLINE = /(\[\[blank\]\]|\$[^$\n]+\$|`[^`\n]+`|\*[^*\n]+\*)/g
 const BLANK = '[[blank]]'
+/** A paragraph that is one TeX expression, maybe with closing punctuation. */
+const DISPLAY = /^\$([^$]+)\$\s*([.,;:]?)$/
 
 /** A gap to fill in. `line`: a whole line left for the student. */
 export function Blank({ line = false }: { line?: boolean }) {
@@ -24,7 +29,7 @@ export function Blank({ line = false }: { line?: boolean }) {
 }
 
 /** How to show the n-th gap (counted through the whole text, in order). */
-export type BlankRenderer = (index: number, where: { code: boolean; line: boolean }) => ReactNode
+export type BlankRenderer = (index: number, where: { code: boolean; line: boolean; math?: boolean }) => ReactNode
 
 const drawnBlank: BlankRenderer = (_i, { line }) => <Blank line={line} />
 
@@ -92,7 +97,11 @@ export function RichText({ text, figures = [], blank = drawnBlank, figure: rende
       if (!trimmed) continue
       const key = `p${n++}`
       const fig = FIGURE.exec(trimmed)
-      if (fig) {
+      const display = DISPLAY.exec(trimmed)
+      if (display) {
+        const gapIndices = Array.from({ length: display[1].split(BLANK).length - 1 }, nextGap)
+        blocks.push(<Equation key={key} tex={display[1]} gaps={gapIndices} blank={blank} />)
+      } else if (fig) {
         const figure = figures.find((f) => f.id === fig[1])
         blocks.push(
           figure ? (
@@ -123,4 +132,38 @@ export function RichText({ text, figures = [], blank = drawnBlank, figure: rende
   }
   paragraphs(text.slice(last))
   return <div className="flex flex-col gap-3">{blocks}</div>
+}
+
+/**
+ * A displayed equation in a frame of its own. Gaps become placeholders in the
+ * TeX (so they sit where printed, super- and subscripts included), then the
+ * real inputs are portalled into them.
+ */
+function Equation({ tex, gaps, blank }: { tex: string; gaps: number[]; blank: BlankRenderer }) {
+  const id = useId().replace(/[^A-Za-z0-9-]/g, '')
+  const ref = useRef<HTMLDivElement>(null)
+  const [targets, setTargets] = useState<(Element | null)[]>([])
+  const html = useMemo(() => {
+    let i = 0
+    const source = tex.split(BLANK).reduce((acc, piece) => `${acc}\\htmlId{${id}-gap-${i++}}{\\boxed{\\phantom{00}}}${piece}`)
+    return katex.renderToString(source, {
+      displayMode: true,
+      throwOnError: false,
+      output: 'htmlAndMathml',
+      trust: (context) => context.command === '\\htmlId',
+      strict: false,
+    })
+  }, [tex, id])
+  const count = gaps.length
+  useLayoutEffect(() => {
+    const found = Array.from({ length: count }, (_, i) => ref.current?.querySelector(`#${CSS.escape(`${id}-gap-${i}`)}`) ?? null)
+    for (const el of found) el?.replaceChildren()
+    setTargets(found)
+  }, [html, count, id])
+  return (
+    <figure className="equation-frame m-0 flex justify-center overflow-x-auto rounded-lg border border-rule bg-surface px-5 py-3">
+      <div ref={ref} className="min-w-0" dangerouslySetInnerHTML={{ __html: html }} />
+      {targets.map((el, i) => (el ? createPortal(blank(gaps[i], { code: false, line: false, math: true }), el, `${id}-${i}`) : null))}
+    </figure>
+  )
 }
