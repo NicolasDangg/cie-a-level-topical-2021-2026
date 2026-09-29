@@ -9,7 +9,9 @@ problems as JSON). Standard library only.
 Text fields use a small format, and nothing else is interpreted:
   - paragraphs separated by a blank line; a single newline is a line break
   - *italic* for variables, `code` for inline code
-  - $...$ for TeX (fractions, powers of expressions)
+  - $...$ for TeX (fractions, powers of expressions, nuclides like ${}^{238}_{94}\mathrm{Pu}$);
+    a paragraph that is one $...$ is a displayed equation, shown framed, and may
+    hold [[blank]] gaps inside the TeX
   - ``` fenced blocks ``` for pseudocode and program code, indentation kept
   - [[fig:ID]] on its own paragraph places a figure
   - [[blank]] is a gap the student fills in, inside a sentence or code line

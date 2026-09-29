@@ -2,7 +2,7 @@
   "schema": "topicalpaper-question/v1",
   "id": "9702-2024-mj-41-q07",
   "subject": "9702",
-  "status": "draft",
+  "status": "reviewed",
   "extracted_with": {
     "model": "openai/gpt-6-luna",
     "prompt": "q-extract-4",
@@ -28,7 +28,7 @@
     {
       "partId": "b-i",
       "label": "(b)(i)",
-      "lead": "Fig. 7.2 shows the variation of *V*ₒᵤₜ with time *t*.",
+      "lead": "Fig. 7.2 shows the variation of *V*ₒᵤₜ with time *t*.\n\n[[fig:f2]]",
       "text": "The load resistor *R* has a resistance of 370 Ω.\n\nShow that the maximum power dissipated in *R* is 0.22 W.",
       "marks": 2,
       "kind": "written",
@@ -120,8 +120,6 @@
     }
   ],
   "notes": [],
-  "problems": [
-    "figure f2: placed 0 times in the text, expected once"
-  ],
+  "problems": [],
   "warnings": []
 }

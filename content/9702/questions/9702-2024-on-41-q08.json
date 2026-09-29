@@ -2,7 +2,7 @@
   "schema": "topicalpaper-question/v1",
   "id": "9702-2024-on-41-q08",
   "subject": "9702",
-  "status": "draft",
+  "status": "reviewed",
   "extracted_with": {
     "model": "openai/gpt-6-luna",
     "prompt": "q-extract-4",
@@ -76,8 +76,8 @@
       "box": [
         0.07,
         0.3121,
-        0.9918,
-        0.81
+        0.9353,
+        0.6784
       ]
     }
   ],

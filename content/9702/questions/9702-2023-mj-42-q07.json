@@ -2,7 +2,7 @@
   "schema": "topicalpaper-question/v1",
   "id": "9702-2023-mj-42-q07",
   "subject": "9702",
-  "status": "draft",
+  "status": "reviewed",
   "extracted_with": {
     "model": "openai/gpt-6-luna",
     "prompt": "q-extract-4",
@@ -49,7 +49,7 @@
       "partId": "b-i",
       "label": "(b)(i)",
       "lead": "*V*ᵢₙ has amplitude *V*₀ and period *T*. Fig. 7.2 shows the variation with time *t* of *V*ᵢₙ.\n\n[[fig:f2]]",
-      "text": "On Fig. 7.3, sketch the variation of *V*ₒᵤₜ with *t* between *t* = 0 and *t* = 2.0*T*.",
+      "text": "On Fig. 7.3, sketch the variation of *V*ₒᵤₜ with *t* between *t* = 0 and *t* = 2.0*T*.\n\n[[fig:f3]]",
       "marks": 3,
       "kind": "diagram",
       "slots": null,
@@ -59,7 +59,7 @@
       "partId": "b-ii",
       "label": "(b)(ii)",
       "lead": null,
-      "text": "The power dissipated in the resistor is *P*.\n\nOn Fig. 7.4, sketch the variation of *P* with *t* between *t* = 0 and *t* = 2.0*T*.\n\n[[fig:f3]]",
+      "text": "The power dissipated in the resistor is *P*.\n\nOn Fig. 7.4, sketch the variation of *P* with *t* between *t* = 0 and *t* = 2.0*T*.\n\n[[fig:f4]]",
       "marks": 2,
       "kind": "diagram",
       "slots": null,
@@ -143,8 +143,6 @@
     }
   ],
   "notes": [],
-  "problems": [
-    "figure f4: placed 0 times in the text, expected once"
-  ],
+  "problems": [],
   "warnings": []
 }
