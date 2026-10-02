@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/assemble-site.mjs",
+    "build": "tsc -b && vite build && npm run build:owner && node scripts/assemble-site.mjs && node scripts/check-public.mjs",
     "build:app": "tsc -b && vite build",
     "typecheck": "tsc -b",
     "lint": "oxlint",
@@ -14,7 +14,11 @@
     "serve:site": "node scripts/serve-site.mjs",
     "check:site": "node scripts/check-site.mjs",
     "check:review": "node scripts/check-review.mjs",
-    "check:practice": "node scripts/check-practice.mjs"
+    "check:practice": "node scripts/check-practice.mjs",
+    "build:owner": "OWNER_BUILD=login vite build -c vite.owner.config.ts && OWNER_BUILD=app vite build -c vite.owner.config.ts",
+    "check:public": "node scripts/check-public.mjs",
+    "check:owner-logic": "node --test ../server/test/*.test.mjs",
+    "check:owner": "node scripts/check-owner.mjs"
   },
   "dependencies": {
     "@fontsource/geist-mono": "^5.3.0",

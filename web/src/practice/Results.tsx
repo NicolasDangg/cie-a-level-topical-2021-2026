@@ -13,7 +13,7 @@ import { drawingTarget } from './parts'
 import { BadSet, setStoreKey, useSetData } from './SetPage'
 
 // After a set: each part's answer beside the official mark scheme, marked by
-// the student. Phase 5 replaces self-marking with automatic marking.
+// the student.
 export default function Results() {
   const [params] = useSearchParams()
   const spec = useMemo(() => readSetSpec(params), [params])
@@ -93,7 +93,7 @@ function ResultsView({ spec, topic, questions }: { spec: SetSpec; topic: TopicFi
             </div>
           </div>
           <p className="mt-6 rounded-md border border-rule bg-paper px-4 py-3 text-sm">
-            Mark yourself: compare each answer with the official mark scheme beside it and choose the marks you earned. Automatic marking comes later.
+            Mark yourself: compare each answer with the official mark scheme beside it and choose the marks you earned.
           </p>
 
           <div className="mt-6 flex flex-col gap-6">
