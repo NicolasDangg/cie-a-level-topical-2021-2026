@@ -51,6 +51,49 @@ material reaches `web/site/`.
 - Cookie-authenticated POSTs need a same-origin `Origin` header, JSON bodies
   and a size cap.
 
+## Rubrics (one per question)
+
+Stored in `server/rubrics/{subject}/{questionId}.json`, bundled into the
+owner function only. Format and rules: `server/rubrics/rubric.mjs`.
+
+1. **Prepare drafts** with Luna from the trusted question and the official
+   scheme text plus scheme images (spends OpenRouter credit):
+
+   ```sh
+   node server/tools/prepare-rubrics.mjs --subject 9702 \
+     --topic 9702-topic-13-gravitational-fields --limit 20
+   ```
+
+   `--dry-run` prints the requests without sending anything. An approved
+   rubric whose question, scheme and prompt version are unchanged is kept;
+   otherwise a new draft (version + 1) replaces it and any approval is
+   dropped.
+2. **Review each draft** against the official scheme image, at a terminal:
+
+   ```sh
+   node server/tools/review-rubric.mjs --subject 9702 --list
+   node server/tools/review-rubric.mjs --subject 9702 --id 9702-2021-on-41-q02
+   ```
+
+   Fix anything wrong by editing the JSON, then review again. Approval needs
+   an interactive terminal and the question id typed in full; it stores
+   hashes of the rubric and its sources. Any later edit to the rubric, the
+   extracted question or the scheme text makes it unusable until reviewed
+   again. `--revoke` withdraws an approval.
+3. Only approved, current rubrics are used for live marking; a missing,
+   draft, invalid or stale rubric makes the part `needs_review` with a
+   structured error code, never a mark.
+
+What reviewers should look at: the scheme text comes from PDF extraction
+(powers and minus signs are often lost: `1024` for 10²⁴), so every numeric
+value and tolerance needs checking against the image; `requires` and
+`impliedBy` encode M/A dependencies and compensatory C marks; groups encode
+"max N" lists; flags list everything Luna was unsure about.
+
+Graph sketches and every other drawn answer are `manual` (self-marked
+against the official scheme) whatever the draft says; level-marked parts keep
+their levels and stay unmarked by AI until evaluated against owner labels.
+
 ## Checks
 
 ```sh
