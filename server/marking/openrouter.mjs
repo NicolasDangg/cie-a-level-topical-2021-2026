@@ -13,7 +13,9 @@
 // Models come from an allowlist; the browser never names one.
 
 export const MODELS = {
-  judge: ['typesafe/jev-1.13'],
+  // The dated snapshot (seen responding on 2026-10-02) pins the judge; the
+  // undated alias may move to a newer snapshot without notice.
+  judge: ['typesafe/jev-1.13', 'typesafe/jev-1.13-20260917'],
   reasoner: ['openai/gpt-6-luna'],
 }
 
