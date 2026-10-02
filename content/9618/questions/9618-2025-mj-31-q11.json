@@ -1,0 +1,86 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-31-q11",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-31-q11-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-31-q11-p02.png"
+  ],
+  "marks_total": 8,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "A medical centre uses objects of the class `Appointment` to record treatments given and medication prescribed during each doctor’s appointment. Some of the attributes required in the class are listed in the table.\n\n[[fig:f1]]\n\nPatients are identified by a unique 8-digit number, beginning with the patient’s year of birth, for example, 20108989. Doctors are identified by their name, for example, A N Other.\n\nComplete the class diagram for `Appointment`, to include:\n• attribute and data type for the identification of the patient\n• attribute and data type for the identification of the doctor\n• methods to assign date seen, treatments given and medications prescribed\n• method to return the date seen and the attributes for the patient and the doctor.\n\n[[fig:f2]]",
+      "marks": 5,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Identify the object-oriented programming (OOP) feature whose function includes restricting external access to the data.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Describe what is meant by the OOP feature inheritance.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table listing the attributes DateSeen, Treatments and Medications, their data types, and descriptions.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-31-q11-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.2042,
+        0.0761,
+        0.7969,
+        0.1987
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A class diagram for Appointment with existing attributes and methods, and dotted blank lines for the student to complete.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-31-q11-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0622,
+        0.3966,
+        0.939,
+        0.9623
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

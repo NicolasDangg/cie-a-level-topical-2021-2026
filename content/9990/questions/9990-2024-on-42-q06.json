@@ -1,0 +1,52 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2024-on-42-q06",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2024-on-42-q06-p01.png"
+  ],
+  "marks_total": 8,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Explain what is meant by a clinical interview.\nDo not refer to observing patients’ behaviour in your answer.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Suggest how observing the pain behaviour of a patient can help assess their level of pain during a clinical interview.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Explain two weaknesses of using a clinical interview to measure pain.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

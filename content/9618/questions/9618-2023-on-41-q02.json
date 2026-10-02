@@ -1,0 +1,125 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q02-p04.png"
+  ],
+  "marks_total": 29,
+  "stem": "A linear queue is implemented using the 1D array, `Queue`. The index of the first element in the array is 0.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare:\n\n• `Queue` — a global array with space to store 50 IDs of type string\n• `HeadPointer` — a global variable to point to the first element in the queue, initialised to −1\n• `TailPointer` — a global variable to point to the next available space in the queue, initialised to 0\n\nSave your program as `Question2_N23`.\n\nCopy and paste the program code into part 2(a)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The procedure `Enqueue()` takes a string parameter.\n\nIf the queue is full, the procedure outputs a suitable message. If the queue is not full, the procedure inserts the parameter into the queue and updates the relevant pointer(s).\n\nWrite program code for `Enqueue()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(ii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The function `Dequeue()` checks if the queue is empty.\n\nIf the queue is empty, the function outputs a suitable message and returns the string \"Empty\".\nIf the queue is not empty, the function returns the first element in the queue and updates the relevant pointer(s).\n\nWrite program code for `Dequeue()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(iii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "A shop sells computer games. Each game has a unique identifier (ID) of string data type.\n\nThe text file `QueueData.txt` contains a list of game IDs.\n\nThe procedure `ReadData()` reads the data from the text file and inserts each item of data into the array `Queue`.\n\nWrite program code for the procedure `ReadData()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "Some game IDs appear in the text file more than once.\n\nThe program needs to total the number of times each game ID appears in the text file.\n\nThe record structure `RecordData` has the following fields:\n\n• `ID` — a string to store the game ID\n• `Total` — an integer to store the total number of times that game ID appears in the text file.",
+      "text": "Write program code to declare the record structure `RecordData`.\n\nIf you are writing in Python, include attribute declarations as comments.\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "The global 1D array `Records` stores up to 50 items of type `RecordData`.\n\nThe global variable `NumberRecords` stores the number of records currently in the array `Records` and is initialised to 0.\n\nWrite program code to declare `Records` and `NumberRecords`.\n\nIf you are writing in Python, include attribute declarations as comments.\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "The pseudocode algorithm for the procedure `TotalData()`:\n\n• uses `Dequeue()` to remove an ID from the queue\n• checks whether a `RecordData` with the returned ID exists in `Records`\n• increments the total for that ID in the record if the ID already exists\n• creates a new record and stores it in `Records` if the ID does not exist.\n\n```text\nPROCEDURE TotalData()\n    DECLARE DataAccessed : STRING\n    DECLARE Flag : BOOLEAN\n    DataAccessed ← Dequeue()\n    Flag ← FALSE\n    IF NumberRecords = 0 THEN\n        Records[NumberRecords].ID ← DataAccessed\n        Records[NumberRecords].Total ← 1\n        Flag ← TRUE\n        NumberRecords ← NumberRecords + 1\n    ELSE\n        FOR X ← 0 TO NumberRecords − 1\n            IF Records[X].ID = DataAccessed THEN\n                Records[X].Total ← Records[X].Total + 1\n                Flag ← TRUE\n            ENDIF\n        NEXT X\n    ENDIF\n    IF Flag = FALSE THEN\n        Records[NumberRecords].ID ← DataAccessed\n        Records[NumberRecords].Total ← 1\n        NumberRecords ← NumberRecords + 1\n    ENDIF\nENDPROCEDURE\n```\n\nWrite program code for the procedure `TotalData()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(iii) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The procedure `OutputRecords()` outputs the ID and total of each record in `Records` in the format:\n\nID  1234   Total  4\n\nWrite program code for `OutputRecords()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(d) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The main program needs to:\n\n• call `ReadData()`\n• call `TotalData()` for each element in the queue\n• call `OutputRecords()`.",
+      "text": "Write program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(e)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 2(e)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

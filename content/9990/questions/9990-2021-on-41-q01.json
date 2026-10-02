@@ -1,0 +1,62 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2021-on-41-q01",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2021-on-41-q01-p01.png"
+  ],
+  "marks_total": 15,
+  "stem": "A woman was treated by Glover (2011) for kleptomania. She had a 14-year history of daily compulsive shoplifting and was treated with covert sensitisation. At a 19-month follow-up she was free of stealing behaviour apart from one lapse, and there were corresponding improvements in her self-esteem and socialisation.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Explain what is meant by ‘covert sensitisation’.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Outline how the aversive stimulus was used in the study by Glover (2011) to treat the woman’s kleptomania.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Give two differences between covert sensitisation and imaginal desensitisation.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the advantages and disadvantages of using covert sensitisation to treat impulse control disorders. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

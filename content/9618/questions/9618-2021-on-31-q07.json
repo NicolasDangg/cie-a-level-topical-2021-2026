@@ -1,0 +1,106 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-on-31-q07",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2021-on-31-q07-p01.png",
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2021-on-31-q07-p02.png"
+  ],
+  "marks_total": 10,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write the Boolean expression that corresponds to the given truth table as a sum-of-products.\n\n[[fig:f1]]",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Complete the Karnaugh map (K-map) for the given truth table.\n\n[[fig:f2]]",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Draw loop(s) around appropriate group(s) of 1s in the K-map to produce an optimal sum-of-products.",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Write the Boolean expression from your answer to part b(ii) as a simplified sum-of-products.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iv",
+      "label": "(b)(iv)",
+      "lead": null,
+      "text": "Write the simplified Boolean expression for your answer to part b(iii).",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A truth table with inputs A, B, C and D and output Z.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2021-on-31-q07-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.2148,
+        0.0314,
+        0.7864,
+        0.591
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "An empty four-by-four Karnaugh map labelled with AB column values and CD row values.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2021-on-31-q07-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.288,
+        0.061,
+        0.7183,
+        0.341
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2021-mj-42-q01",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2021-mj-42-q01-p01.png"
+  ],
+  "marks_total": 15,
+  "stem": "Three comments about electro-convulsive therapy (ECT):\n\n‘It was the best thing that my wife could have had at that time; a good decision by the doctors after drugs had failed.’\n‘It was a positive experience; worked well for my schizophrenia.’\n‘I was able to go home after five months of inpatient stay as a result of ECT, after years of unsuccessful psychological treatment.’",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Outline the procedure of electro-convulsive therapy (ECT).",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Outline one biochemical treatment for schizophrenia.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Give one advantage of this biochemical treatment for schizophrenia.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Outline two psychological treatments for schizophrenia.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the strengths and weaknesses of ECT as a treatment for schizophrenia. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-32-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-32-q02-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Numbers are stored in a computer using binary floating-point representation with:\n\n• 12 bits for the mantissa\n• 4 bits for the exponent\n• two’s complement form for both the mantissa and the exponent.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Calculate the normalised binary floating-point representation of +124.4375 in this system.\nShow your working.\n\n[[fig:f1]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Calculate the denary value of the following normalised binary floating-point number.\nShow your working.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Blank boxes labelled Mantissa and Exponent for entering the floating-point representation.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-32-q02-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.115,
+        0.167,
+        0.8862,
+        0.224
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "Boxes labelled Mantissa and Exponent containing the given binary floating-point number.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-32-q02-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.115,
+        0.522,
+        0.8862,
+        0.5833
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-32-q04",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q04-p01.png",
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q04-p02.png"
+  ],
+  "marks_total": 10,
+  "stem": "A program to manage regular flight details at an airport requires some user-defined data types.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write pseudocode statements to declare the enumerated data type `Aircraft` to hold data about the types of aircraft used for a flight.\n\nThese types of aircraft are: C300, C350, D242, E757, X380.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write pseudocode statements to declare the composite data type `Flight` to hold data about flights to a specific destination. These include:\n\n• flight number, which could be any combination of letters and numbers\n• destination\n• date of departure\n• type of aircraft used.\n\nUse the enumerated data type you created in part (a).",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Write the pseudocode statement to set up a variable for one record of the composite data type `Flight`.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Write pseudocode to store the details of the following flight in the variable you set up in part (c)(i).\n\n[[fig:f1]]\n\nUse the field names you created in part (b).",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-column table with headings Field and Data, listing the flight number XA782, destination Cambridge, date of departure 12/12/2022, and type of aircraft used C350.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q04-p02.png",
+      "source_size": [
+        852,
+        611
+      ],
+      "box": [
+        0.257,
+        0.144,
+        0.7441,
+        0.4501
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

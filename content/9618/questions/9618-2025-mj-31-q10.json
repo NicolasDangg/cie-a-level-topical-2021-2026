@@ -1,0 +1,42 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-31-q10",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-18-artificial-intelligence/assets/9618-2025-mj-31-q10-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe the purpose of a graph when used in an Artificial Intelligence (AI) system.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Explain the use of artificial neural networks in Deep Learning.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

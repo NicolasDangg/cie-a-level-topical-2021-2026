@@ -1,0 +1,78 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-33-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q01-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Real numbers are stored in a computer system using floating-point representation with:\n\n• 10 bits for the mantissa\n• 6 bits for the exponent\n• two’s complement form for both the mantissa and the exponent.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Calculate the denary value of the given normalised floating-point number.\n\nShow your working.\n\n[[fig:f1]]",
+      "marks": 3,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Calculate the normalised floating-point representation of −102.75 in this system.\n\nShow your working.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A labelled mantissa and exponent bit pattern, with mantissa 0100111100 and exponent 001001.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q01-p01.png",
+      "source_size": [
+        852,
+        1232
+      ],
+      "box": [
+        0.0962,
+        0.187,
+        0.8662,
+        0.2565
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "Empty labelled mantissa and exponent bit boxes for the floating-point representation.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q01-p01.png",
+      "source_size": [
+        852,
+        1232
+      ],
+      "box": [
+        0.0962,
+        0.586,
+        0.8662,
+        0.6583
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

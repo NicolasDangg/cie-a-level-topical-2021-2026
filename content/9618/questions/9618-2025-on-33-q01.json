@@ -1,0 +1,69 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-33-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2025-on-33-q01-p01.png"
+  ],
+  "marks_total": 8,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": "An enumerated data type, `Spectrum`, is required to hold the names of colours.",
+      "text": "Write the pseudocode statement for the type declaration of `Spectrum` to hold the names of the colours available:\n\nRed, Orange, Yellow, Green, Blue, Indigo, Violet.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Identify two characteristics of the list of values given in an enumerated data type declaration.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "`ColourData` is a composite data type to store definitions of colours.\n\nWrite pseudocode statements to declare `ColourData` to hold the following fields:\n\n[[fig:f1]]\n\nUse the most appropriate data type in each case, including the enumerated data type `Spectrum` from part a(i).",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table with the columns Field and Example data, listing ColourCode as XYZ12345, Colour as Red, Wavelength as 650, Frequency as 4.62, and PrimaryColour as Yes.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2025-on-33-q01-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.3052,
+        0.476,
+        0.696,
+        0.6466
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

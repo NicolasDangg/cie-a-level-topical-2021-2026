@@ -1,0 +1,125 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q01-p04.png"
+  ],
+  "marks_total": 27,
+  "stem": "A program needs to take integer numbers as input, sort the numbers and then search for a specific number.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The integer numbers will be stored in the global 1D array, `DataStored`, with space for up to 20 integers.\n\nThe global variable `NumberItems` stores the quantity of items the array contains.\n\nWrite program code to declare `DataStored` and `NumberItems`.\n\nSave your program as **Question1_J24**.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `Initialise()`:\n\n• prompts the user to input the quantity of numbers the user would like to enter\n• reads the input and validates it is between 1 and 20 (inclusive)\n• prompts the user to input each number and stores each number in `DataStored`.\n\nWrite program code for `Initialise()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The main program stores 0 in `NumberItems`, calls `Initialise()` and then outputs the contents of `DataStored`.",
+      "text": "Write program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(c)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Test your program by inputting the following data in the order given:\n\n30\n5\n3\n9\n4\n1\n2\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 1(c)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The procedure `BubbleSort()` uses a bubble sort to sort the data in `DataStored` into ascending numerical order.",
+      "text": "Write program code for `BubbleSort()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Write program code to amend the main program to call `BubbleSort()` and then output the contents of `DataStored`.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program by inputting the following data in the order given:\n\n5\n3\n9\n4\n1\n2\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 1(d)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The function `BinarySearch()`:\n\n• takes the integer parameter `DataToFind` to search for in the array\n• performs an iterative binary search on the array `DataStored`\n• returns the index where `DataToFind` is found in `DataStored`. If `DataToFind` is not found, the function returns −1.",
+      "text": "Write program code for the iterative function `BinarySearch()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(e)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Write program code to amend the main program to:\n\n• take a number as input from the user\n• call `BinarySearch()` with the number input\n• output the value returned from the function call as its parameter.\n\nSave your program.\n\nCopy and paste the program code into part 1(e)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-iii",
+      "label": "(e)(iii)",
+      "lead": null,
+      "text": "Test your program twice with the following inputs:\n\nTest 1: 5    1    6    2    8    10    2\nTest 2: 5    1    6    2    8    10    7\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 1(e)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

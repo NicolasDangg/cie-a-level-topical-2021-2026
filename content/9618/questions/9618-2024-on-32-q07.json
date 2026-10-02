@@ -1,0 +1,149 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-32-q07",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2024-on-32-q07-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2024-on-32-q07-p02.png"
+  ],
+  "marks_total": 9,
+  "stem": "Several syntax diagrams are shown.\n\n[[fig:f1]]\n\n[[fig:f2]]\n\n[[fig:f3]]\n\n[[fig:f4]]\n\n[[fig:f5]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State why each number is invalid for the given syntax diagrams.\n\n21\n\n123",
+      "marks": 2,
+      "kind": "written",
+      "slots": [
+        "Reason",
+        "Reason"
+      ],
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Complete the Backus-Naur Form (BNF) for the given syntax diagrams.\n\n<symbol> ::= \n<number> ::=",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "A new syntax rule, code, is required. It must begin with a letter, followed by one or two numbers, and end with a symbol.",
+      "text": "Draw a syntax diagram for code.",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Write the BNF for code.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A syntax diagram for an odd number, with alternatives 1, 3, 5, 7 and 9.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2024-on-32-q07-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0505,
+        0.0393,
+        0.4577,
+        0.3053
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A syntax diagram for an even number, with alternatives 0, 2, 4, 6 and 8.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2024-on-32-q07-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.5434,
+        0.0393,
+        0.9495,
+        0.3053
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A syntax diagram for a symbol, with alternatives %, £, #, @ and $.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2024-on-32-q07-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0505,
+        0.3317,
+        0.4577,
+        0.5978
+      ]
+    },
+    {
+      "id": "f4",
+      "caption": null,
+      "alt": "A syntax diagram for a letter, with alternatives A, B, C, D and E.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2024-on-32-q07-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.5434,
+        0.3317,
+        0.9495,
+        0.5978
+      ]
+    },
+    {
+      "id": "f5",
+      "caption": null,
+      "alt": "A syntax diagram for a number that starts with an odd digit and then branches to an odd or even digit.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2024-on-32-q07-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0751,
+        0.6835,
+        0.5692,
+        0.801
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [
+    "part a: duplicate slot labels"
+  ],
+  "warnings": []
+}

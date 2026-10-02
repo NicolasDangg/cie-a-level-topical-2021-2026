@@ -1,0 +1,76 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-31-q06",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-on-31-q06-p01.png",
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-on-31-q06-p02.png"
+  ],
+  "marks_total": 6,
+  "stem": "This diagram represents a logic circuit.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Complete the truth table for the given logic circuit.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Simplify the given Boolean expression using Boolean algebra.\nShow your working.\n\n$Y = \\overline{A}\\cdot\\overline{B}\\cdot\\overline{C}\\cdot\\overline{D} + \\overline{A}\\cdot\\overline{B}\\cdot C\\cdot\\overline{D} + \\overline{A}\\cdot B\\cdot\\overline{C}\\cdot\\overline{D} + \\overline{A}\\cdot B\\cdot C\\cdot\\overline{D}$",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A logic circuit with a three-input NAND gate feeding an AND gate and an XOR gate, with inputs A, B, C and D and output Z.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-on-31-q06-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1279,
+        0.0346,
+        0.869,
+        0.1876
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A blank truth table with columns A, B, C, D, Working space and Z, containing all 16 input combinations.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-on-31-q06-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0962,
+        0.2351,
+        0.9941,
+        0.7754
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

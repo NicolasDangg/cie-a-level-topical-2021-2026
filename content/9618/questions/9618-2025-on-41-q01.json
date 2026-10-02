@@ -1,0 +1,93 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q01-p02.png"
+  ],
+  "marks_total": 20,
+  "stem": "A program stores integers in a stack. The stack is represented as a 1D array of 30 elements with the identifier `Stack`\n\nThe global pointer `TopOfStack` stores the index of the last element inserted into the stack. `TopOfStack` is initialised to −1",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare `Stack`, initialise each element in the array with a null value and declare and initialise `TopOfStack`\n\nSave your program as **Question1_N25**.\n\nCopy and paste the program code into part **1(a)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `Push()` takes an integer parameter. If the stack is full, the function returns `FALSE`. If the stack is not full, the parameter is inserted into the stack, the pointer is updated and the function returns `TRUE`\n\nWrite the program code for `Push()`\n\nSave your program.\n\nCopy and paste the program code into part **1(b)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Pop()` returns the next integer in the stack and updates the pointer as appropriate. If there is no data in the stack, the function returns the value −999\n\nWrite program code for `Pop()`\n\nSave your program.\n\nCopy and paste the program code into part **1(c)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The main program generates 40 random integers between 0 and 1000 (inclusive) and attempts to insert each one into the stack using the appropriate function. If the return value from the function call indicates the stack is full, no more integers are generated and \"Stack full\" is output.\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part **1(d)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The procedure `FindValues()`:\n\n• pops each integer from the stack until the stack is empty\n• finds and outputs the largest number that was in the stack in an appropriate message\n• finds and outputs the smallest number that was in the stack in an appropriate message.\n\nWrite program code for `FindValues()`\n\nSave your program.\n\nCopy and paste the program code into part **1(e)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-i",
+      "label": "(f)(i)",
+      "lead": null,
+      "text": "Extend the main program to call `FindValues()`\n\nSave your program.\n\nCopy and paste the program code into part **1(f)(i)** in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-ii",
+      "label": "(f)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part **1(f)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

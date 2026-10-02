@@ -1,0 +1,59 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-32-q08",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-mj-32-q08-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe the use of pipelining in Reduced Instruction Set Computers (RISC).",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The processing of instructions is divided into five stages:\n\n• instruction fetch (IF)\n• instruction decode (ID)\n• operand fetch (OF)\n• instruction execute (IE)\n• write back result (WB)\n\nEach stage is carried out using a different register when pipelining is used.\n\nComplete the table to show how a program consisting of six instructions would be completed using pipelining.\n\n[[fig:f1]]",
+      "marks": 4,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A blank table for six instructions across clock cycles 1 to 12, with rows for the processor stages IF, ID, OF, IE and WB.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-mj-32-q08-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1092,
+        0.409,
+        0.939,
+        0.619
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

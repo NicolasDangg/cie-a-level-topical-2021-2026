@@ -1,0 +1,52 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-31-q08",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-31-q08-p01.png"
+  ],
+  "marks_total": 8,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "A pseudocode algorithm finds a customer account record in a random file and outputs it. The records are stored using the user-defined data type `TAccount`.\n\n```text\nTYPE TAccount\n\n    DECLARE AccountNumber : INTEGER\n\n    DECLARE LastName : STRING\n\n    DECLARE FirstName : STRING\n\n    DECLARE Address : STRING\n\n    DECLARE ContactNumber : STRING\n\nENDTYPE\n```\n\nComplete the file handling pseudocode.\n\nThe function `Hash()` takes the customer account number as a parameter, calculates and returns the hash value.\n\n```text\nDECLARE Customer : TAccount\n\nDECLARE Location : INTEGER\n\nDECLARE AccountFile : STRING\n\n[[blank]] ← \"AccountRecords.dat\"\n\n[[blank]] AccountFile [[blank]]\n\nOUTPUT \"Please enter an account number\"\n\nINPUT Customer.AccountNumber\n\nLocation ← Hash([[blank]])\n\nSEEK [[blank]], Location\n\n[[blank]] AccountFile, [[blank]]\n\nOUTPUT Customer          // output customer record\n\nCLOSEFILE AccountFile\n```",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Define the term exception handling.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "State two possible causes of an exception.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

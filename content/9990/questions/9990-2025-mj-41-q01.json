@@ -1,0 +1,62 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2025-mj-41-q01",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2025-mj-41-q01-p01.png"
+  ],
+  "marks_total": 10,
+  "stem": "The key study by Chapman and DeLapp (2013) on blood/injection/injury phobia used the subjective unit of discomfort scale (SUDS) to assess the change in the anxiety levels of the patient ‘T’.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Identify two situations included in the SUDS hierarchy used with ‘T’, other than ‘getting a phlebotomy’.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Give the results for one situation of the SUDS hierarchy identified in part (a) that show a change in the anxiety levels of ‘T’.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Suggest one reason why the data gathered from ‘T’ might not be valid.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Explain two strengths of using quantitative data to assess the effectiveness of blood/injection/injury anxiety measures.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

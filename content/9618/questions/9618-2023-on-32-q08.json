@@ -1,0 +1,65 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-32-q08",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-18-artificial-intelligence/assets/9618-2023-on-32-q08-p01.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Calculate the shortest distance between the Start and each of the destinations in the diagram using Dijkstra’s algorithm.\n\n[[fig:f1]]\n\nShow your working and write your answers in the table provided.\n\nWorking\n\nAnswers:\n\n[[fig:f2]]",
+      "marks": 5,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A weighted network connecting Start and destinations A to F.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2023-on-32-q08-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1021,
+        0.1683,
+        0.8991,
+        0.5427
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "An answer table with columns labelled A, B, C, D, E and F and blank cells beneath.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2023-on-32-q08-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.8752,
+        0.9495,
+        0.9597
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

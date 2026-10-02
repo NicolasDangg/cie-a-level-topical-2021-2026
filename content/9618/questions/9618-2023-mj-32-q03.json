@@ -1,0 +1,112 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-32-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2023-mj-32-q03-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2023-mj-32-q03-p02.png"
+  ],
+  "marks_total": 9,
+  "stem": "Several syntax diagrams are shown.\n\n[[fig:f1]]\n\n[[fig:f2]]\n\n[[fig:f3]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State whether each variable is valid or invalid and give a reason for your choice in each case.\n\n9SW\nReason\n\nUWY\nReason",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "`<word>` contains one or more letters.\n\nComplete the Backus-Naur Form (BNF) for `<word>` and use this to complete the BNF for `<variable>`.\n\n`<word> ::= [[blank]]`\n\n`<variable> ::= [[blank]]`",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "Vehicle registrations must begin with two letters and be followed by one, two or three digits.\n\nValid letters and digits are shown in the syntax diagrams on page 4.",
+      "text": "State an example of a valid vehicle registration.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Draw a syntax diagram for a vehicle registration.",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A syntax diagram showing that a digit can be any numeral from 0 to 9.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2023-mj-32-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0646,
+        0.039,
+        0.4624,
+        0.588
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A syntax diagram showing that a letter can be any of the uppercase letters A, C, E, G, I, K, M, O, Q, S, U, W or Y.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2023-mj-32-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.544,
+        0.039,
+        0.9366,
+        0.7512
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A syntax diagram for a variable consisting of a letter followed by a digit, with a loop allowing further digits.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2023-mj-32-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1021,
+        0.7214,
+        0.5845,
+        0.8
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

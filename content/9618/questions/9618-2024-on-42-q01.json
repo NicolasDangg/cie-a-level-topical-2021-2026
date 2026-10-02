@@ -1,0 +1,182 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-42-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p06.png"
+  ],
+  "marks_total": 29,
+  "stem": "A computer game is designed for users to select characters. Each character can take part in a group of events. Each group has five events. There are four types of event: jump, swim, run, drive.\n\nThe program is written using object-oriented programming.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": "The class `EventItem` stores data about the events.",
+      "text": "[[fig:f1]]\n\nWrite program code to declare the class `EventItem` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language’s appropriate constructor.\n\nAll attributes must be private.\n\nIf you are writing in Python, include attribute declarations, using comments.\n\nSave your program as Question1_N24.\n\nCopy and paste the program code into part 1(a)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The get methods `GetName()`, `GetDifficulty()` and `GetEventType()` each return the relevant attribute.\n\nWrite program code for the three get methods.\n\nSave your program.\n\nCopy and paste the program code into part 1(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The array `Group` stores five objects of type `EventItem`.",
+      "text": "Write program code to declare `Group` local to the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "One group has the following events:\n\n[[fig:f2]]\n\nWrite program code to create an instance of `EventItem` for each of the five events, and store them in `Group`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The class `Character` stores data about the characters in the game.\n\nEach character has a skill level for each type of event. The skill level is an integer between 1 and 5 inclusive. Skill level 1 is the lowest skill level, and skill level 5 is the highest skill level.\n\n[[fig:f3]]\n\nWrite program code to declare the class `Character`, its constructor and get method.\n\nUse your programming language’s appropriate constructor.\n\nAll attributes must be private.\n\nIf you are writing in Python, include attribute declarations, using comments.\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The method `CalculateScore()` in the `Character` class calculates and returns the percentage chance of a character completing an event.\n\nWhen a character’s skill level is greater than or equal to the difficulty of that event, the percentage chance of completing the event is 100%.\n\nWhen a character’s skill level is less than the difficulty of that event, the character’s skill level is subtracted from the difficulty of that event. This difference is used to identify the percentage chance of success using this table:\n\n[[fig:f4]]\n\nFor example:\n\n• A character has a skill level of 3 for events of type run.\n• An event of type run has a difficulty level of 5\n• The character’s skill level is less than the difficulty, therefore the difference is calculated.\n• The difference is the character’s skill level subtracted from the event difficulty, 5 − 3 = 2\n• The difference is 2, therefore the percentage chance of succeeding is 60%\n\nWrite program code for the method `CalculateScore()` to:\n\n• take the type of event and difficulty as parameters\n• calculate the percentage chance of the character completing the event\n• return the percentage chance of completing the event as an integer number, for example 60\n\nSave your program.\n\nCopy and paste the program code into part 1(d) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "Two characters are attempting each event in the group you created in part 1(b).\n\nOne character has the name Tarz and the skill levels:\n\nJump  5\nSwim  3\nRun  5\nDrive  1\n\nThe second character has the name Geni and the skill levels:\n\nJump  2\nSwim  2\nRun  3\nDrive  4\n\nEach `Character` object is stored in a variable.",
+      "text": "Amend the main program to declare and create an instance of a `Character` object for Tarz and for Geni.\n\nSave your program.\n\nCopy and paste the program code into part 1(e)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Both characters Tarz and Geni take part in each event in the group you created in part 1(b).\n\nThese steps are repeated for all five events:\n\n• The percentage chance of each character completing the event is calculated and compared.\n• The character with the highest percentage chance of completing the event gets 1 point. Their character name is output together with a message telling them they have won that event.\n• If both characters have the same percentage chance of completing the event, the scores do not change, and a message is output stating that the event is a draw.\n\nWhen the total score for each character has been calculated, the name of the character with the highest score is output stating they have won and the number of points they have. If both characters have the same number of points, a message is output telling them the group is a draw.\n\nAmend the main program to:\n\n• calculate the score for each character in each event\n• output the name of the character that wins each event or that the event is a draw\n• output the name of the character that has the most points for the group or that the group is a draw.\n\nSave your program.\n\nCopy and paste the program code into part 1(e)(ii) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-iii",
+      "label": "(e)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 1(e)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-column class specification table for EventItem, listing its attributes, constructor, and three get methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p01.png",
+      "source_size": [
+        852,
+        960
+      ],
+      "box": [
+        0.0704,
+        0.1542,
+        0.9308,
+        0.5
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table of five events with their names, types, and difficulty levels.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.1796,
+        0.4058,
+        0.8216,
+        0.58
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A two-column class specification table for Character, listing its attributes, constructor, GetName method, and CalculateScore method.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0599,
+        0.104,
+        0.9413,
+        0.4098
+      ]
+    },
+    {
+      "id": "f4",
+      "caption": null,
+      "alt": "A table mapping differences 1 to 4 to percentage chances of success from 80% to 20%.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-42-q01-p04.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.2934,
+        0.1891,
+        0.7077,
+        0.353
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

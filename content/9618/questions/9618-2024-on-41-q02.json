@@ -1,0 +1,192 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p06.png"
+  ],
+  "marks_total": 34,
+  "stem": "A computer program is designed to simulate horses doing show jumping. In show jumping, horses jump over obstacles called fences. A horse successfully jumps a fence if it does not knock the fence down.\n\nThe program is written using Object-Oriented Programming (OOP).\n\nThe class `Horse` stores data about the horses.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Horse` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language’s appropriate constructor.\n\nAll attributes must be private. If you are writing in Python, include attribute declarations using comments.\n\nSave your program as **Question2_N24**.\n\nCopy and paste the program code into part **2(a)(i)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The get methods `GetName()` and `GetMaxFenceHeight()` each return the relevant attribute.\n\nWrite program code for the get methods.\n\nSave your program.\n\nCopy and paste the program code into part **2(a)(ii)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The array `Horses` stores objects of type `Horse`.",
+      "text": "The program has two horses:\n\n• The horse named ‘Beauty’ can jump a maximum height of 150 cm and has a success percentage rate of 72%.\n• The horse named ‘Jet’ can jump a maximum height of 160 cm and has a success percentage rate of 65%.\n\nWrite program code to:\n\n• declare the array, `Horses`, local to the main program with space for two `Horse` objects\n• store the two horses described in the array\n• output the name of both `Horse` objects from the array.\n\nSave your program.\n\nCopy and paste the program code into part **2(b)(i)** in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part **2(b)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The class `Fence` stores data about the fences. Each fence has a height in cm and a risk number.\n\nThe risk is a whole number between 1 and 5 inclusive. A risk of 1 means the fence is the easiest type to jump. A risk of 5 means the fence is the hardest type to jump.\n\n[[fig:f2]]",
+      "text": "Write program code to declare the class `Fence`, its constructor and get methods.\n\nUse your programming language’s appropriate constructor.\n\nAll attributes must be private.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part **2(c)(i)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "The array `Course` stores four `Fence` objects. The user inputs the height and risk for each fence, and these are validated before each fence is created.\n\nAmend the main program to:\n\n• declare the local array `Course`\n• take as input the data for four fences from the user\n• loop the input until both the height and risk are valid for each fence\n• create an instance of `Fence` for each of the four valid fences and store each instance in the array.\n\nSave your program.\n\nCopy and paste the program code into part **2(c)(ii)** in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The chance of a horse jumping a fence without knocking it down is calculated as follows.\n\nIf the height of the fence is more than the maximum height a horse can jump, the success percentage is 20% of the horse’s `PercentageSuccess`. The risk does not affect this value.\n\nIf the height of the fence is less than or equal to the maximum height a horse can jump, the risk gives a modifier value to multiply with the horse’s `PercentageSuccess`.\n\nThe risk values and their modifiers are given in this table:\n\n[[fig:f3]]\n\nFor example:\n\n• The horse Jet has `PercentageSuccess` of 65 and `MaxFenceHeight` of 160.\n• A fence has a height of 140 and a risk of 3.\n• The height of the fence is less than the horse’s `MaxFenceHeight`, therefore the risk is used.\n• The risk of 3 gives the modifier 0.8.\n• The modifier 0.8 is multiplied by the horse’s `PercentageSuccess` of 65, which gives 52.\n• The chance of the horse successfully jumping this fence is 52%.\n\nThe method `Success()` in the `Horse` class:\n\n• takes the height and risk of a fence as parameters\n• calculates the percentage chance of success for that horse jumping the fence without knocking it down\n• returns the calculated percentage chance of success as a real number.\n\nWrite program code for `Success()`.\n\nSave your program.\n\nCopy and paste the program code into part **2(d)** in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "Write program code to amend the main program to:\n\n• calculate and output the chance of the first horse jumping each of the four fences without knocking each fence down\n• calculate and output the chance of the second horse jumping each of the four fences without knocking each fence down.\n\nAll outputs must have appropriate messages including the name of the horse and the fence number.\n\nAn example output for one horse jumping two fences is:\n\n\"The horse Fox at fence 1 has a 68% chance of success\nThe horse Fox at fence 2 has a 72% chance of success\"\n\nSave your program.\n\nCopy and paste the program code into part **2(e)(i)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Write program code to amend the main program to:\n\n• calculate and output the average chance of success for each horse jumping over all four fences without knocking each fence down (the average is the total of values divided by the quantity of values). An example output for one horse jumping all of the fences is:\n\n\"The horse Fox has an average 70% chance of jumping over all four fences\"\n\n• output the name of the horse that has the highest average chance of success.\n\nYou can assume that each average will be different.\n\nAll outputs must have appropriate messages.\n\nSave your program.\n\nCopy and paste the program code into part **2(e)(ii)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-iii",
+      "label": "(e)(iii)",
+      "lead": null,
+      "text": "Test your program with the following input data for four fences:\n\n[[fig:f4]]\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part **2(e)(iii)** in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class specification table for Horse, listing its Name, MaxFenceHeight and PercentageSuccess attributes and its Constructor(), GetName(), GetMaxFenceHeight() and Success() methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.1369,
+        0.9941,
+        0.4952
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A class specification table for Fence, listing its Height and Risk attributes and its Constructor(), GetHeight() and GetRisk() methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0516,
+        0.1206,
+        0.9941,
+        0.3522
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A table showing risk values 5, 4, 3, 2 and 1 with modifier values 0.6, 0.7, 0.8, 0.9 and 1.0 respectively.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p04.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0962,
+        0.1891,
+        0.6115,
+        0.3783
+      ]
+    },
+    {
+      "id": "f4",
+      "caption": null,
+      "alt": "An input-data table for four fences, with Height and Risk columns and rows 152 and 5, 121 and 1, 130 and 3, and 145 and 4.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-41-q02-p06.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.1408,
+        0.052,
+        0.6561,
+        0.1994
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

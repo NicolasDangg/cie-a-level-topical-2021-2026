@@ -1,0 +1,75 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-32-q10",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-on-32-q10-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Define these Object-Oriented Programming (OOP) terms:\n\nEncapsulation\n\nGetter\n\nSetter",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "A school has a program written using OOP to maintain its staff and student records.\n\nThe object `SubstituteTeacher` allows the details of the school’s substitute teachers to be stored. This includes their full name, telephone number and whether or not they are in school today. For example:\n\n[[fig:f1]]\n\nComplete the diagram for the object `SubstituteTeacher`, including appropriate properties and their getters and setters.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A three-row table showing SubName as Sarah Jones, Telephone as 01223658721, and InSchool as TRUE.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2022-on-32-q10-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.3263,
+        0.3631,
+        0.6749,
+        0.4541
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "An incomplete class diagram for SubstituteTeacher, with some property and method names already printed and dotted lines for completion.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2022-on-32-q10-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1819,
+        0.5137,
+        0.8192,
+        0.9018
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

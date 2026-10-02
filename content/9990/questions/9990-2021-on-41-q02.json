@@ -1,0 +1,73 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2021-on-41-q02",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2021-on-41-q02-p01.png",
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2021-on-41-q02-p02.png"
+  ],
+  "marks_total": 15,
+  "stem": "Machleit et al. (2000) found that perceived crowding in shops, created by manipulating either human (social) density or spatial density, changed levels of pleasure and satisfaction.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Explain what is meant by ‘perceived crowding’.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Explain the difference between ‘human density’ and ‘spatial density’.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Outline the questionnaire that Machleit et al. (2000) used to measure perceived crowding.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Suggest how one model of the ‘effects of ambience’ explains how perceived crowding can make the ambience of a shop less pleasant.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the strengths and weaknesses of using questionnaires to investigate the effect of crowding when shopping in a retail store. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

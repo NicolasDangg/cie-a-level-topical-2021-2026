@@ -1,0 +1,122 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-31-q06",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2024-mj-31-q06-p01.png",
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2024-mj-31-q06-p02.png"
+  ],
+  "marks_total": 10,
+  "stem": "The diagram shows a logic circuit.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Complete the truth table for the given logic circuit.\n\nShow your working.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write the Boolean expression that corresponds to the logic circuit as a sum-of-products.\n\nZ =",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Complete the Karnaugh map (K-map) for the Boolean expression:\n\nA̅.B̅.C̅ + A̅.B.C̅ + A.B̅.C̅ + A.B̅.C + A.B.C̅ + A.B.C\n\n[[fig:f3]]",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Draw loop(s) around appropriate group(s) in the K-map to produce an optimal sum-of-products.",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "Write the Boolean expression from your answer to part (c)(ii) as a simplified sum-of-products.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A logic circuit with inputs A, B and C, gates labelled P, Q, R and S, and output Z.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2024-mj-31-q06-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0962,
+        0.0362,
+        0.894,
+        0.3196
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A blank truth table with columns A, B, C, P, Q, R, S and Z, and eight input rows.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2024-mj-31-q06-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0962,
+        0.4026,
+        0.7782,
+        0.7158
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A blank three-variable Karnaugh map with A as the row variable and BC columns ordered 00, 01, 11 and 10.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2024-mj-31-q06-p02.png",
+      "source_size": [
+        852,
+        567
+      ],
+      "box": [
+        0.1408,
+        0.2046,
+        0.5739,
+        0.522
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

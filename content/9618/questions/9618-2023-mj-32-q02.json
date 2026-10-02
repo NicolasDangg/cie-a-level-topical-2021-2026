@@ -1,0 +1,59 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-32-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-32-q02-p01.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe how records are organised and accessed in a sequential file.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "A hashing algorithm is used to calculate storage locations for records in a random access file. The algorithm calculates hash values using the function modulus 5.\n\nThe function modulus gives the remainder after integer division.\nFor example, 3003 modulus 5 = 3, so the record key 3003 gives a hash value of 3.\n\nComplete the table to show the remaining hash values.\n\n[[fig:f1]]",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table with columns headed Record key and Hash value, showing 3003 and 3 in the first row, with record keys 1029 and 7630 in the next two rows and blank hash-value cells.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-32-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.243,
+        0.3808,
+        0.7582,
+        0.5137
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

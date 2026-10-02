@@ -1,0 +1,45 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-31-q04",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2023-on-31-q04-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe sequential and random methods of file organisation.",
+      "marks": 4,
+      "kind": "written",
+      "slots": [
+        "Sequential file organisation",
+        "Random file organisation"
+      ],
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Outline the process of sequential access for serial and sequential files.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

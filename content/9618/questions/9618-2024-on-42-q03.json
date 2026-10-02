@@ -1,0 +1,103 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q03-p05.png"
+  ],
+  "marks_total": 17,
+  "stem": "The text file `HighScoreTable.txt` stores the top seven player scores for a game.\n\nThe data in the file is stored in the order:\n\nPlayer ID\n\nGame level\n\nScore\n\nEach item of data is stored on a new line. For example, the first set of data in the file is:\n\nPlayer ID:  GHEH\n\nGame level:  3\n\nScore:  10",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The data about the players and their scores is stored in a 2D array of strings with the identifier `HighScores`.\n\nThe first dimension of the array has seven elements: one for each player. The second dimension of the array has three elements: one for the player ID, one for the game level and one for the score. All data is stored in the array as strings.\n\n`HighScores` is declared local to the main program, and all elements are initialised to an empty string, for example `\"\"`.\n\nWrite program code to declare and initialise `HighScores`.\n\nSave your program as **Question3_N24**.\n\nCopy and paste the program code into part **3(a)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `ReadData()` reads the data from `HighScoreTable.txt` and stores the data in a 2D array. The function returns the 2D array.\n\nThe function uses exception handling when opening and reading data from the file.\n\nWrite program code for `ReadData()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(b)** in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The procedure `OutputHighScores()` takes a 2D array as a parameter. It outputs each player’s ID, level and score in the order they are in the array. The outputs are in the format:\n\nGHEH reached level 3 with a score of 10\n\nWrite program code for `OutputHighScores()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(c)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The scores in `HighScoreTable.txt` are not in order.\n\nThe player scores are first sorted by the game level they reached. For example, all players that reached level 5 are higher in the high score table than players that reached level 4.\n\nThe players that reached the same level are then sorted in descending order of score.\n\nAn example sorted high score table is:\n\n[[fig:f1]]\n\nThe function `SortScores()` uses a bubble sort to sort the data as described and returns the sorted array.\n\nWrite program code for `SortScores()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(d)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "Amend the main program to implement these steps in the order given:\n\n• call `ReadData()` and store the returned array in `HighScores`\n• output \"Before\"\n• call `OutputHighScores()` with `HighScores` as a parameter\n• call `SortScores()` and store the returned array in `HighScores`\n• output \"After\"\n• call `OutputHighScores()` with `HighScores` as a parameter.\n\nSave your program.\n\nCopy and paste the program code into part **3(e)(i)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part **3(e)(ii)** in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table with columns Position, Player ID, Game level and Score, listing seven players in sorted order.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-42-q03-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0974,
+        0.3916,
+        0.9038,
+        0.6202
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

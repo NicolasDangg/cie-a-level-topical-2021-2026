@@ -1,0 +1,102 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-on-31-q09",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-18-artificial-intelligence/assets/9618-2021-on-31-q09-p01.png",
+    "/9618/9618-topic-18-artificial-intelligence/assets/9618-2021-on-31-q09-p02.png"
+  ],
+  "marks_total": 10,
+  "stem": "The diagram shown represents an artificial neural network.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "State the reason for having multiple hidden layers in an artificial neural network.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Explain how artificial neural networks enable machine learning.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Find the shortest path between the Home and School nodes using the A* algorithm. Show your working in the table provided.\n\nThe first two rows in the table have been completed.\n\n[[fig:f2]]\n\n[[fig:f3]]",
+      "marks": 5,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "An artificial neural network diagram with input and output layers and three hidden layers of connected nodes.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2021-on-31-q09-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1033,
+        0.0346,
+        0.8979,
+        0.3414
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A weighted network graph connecting the Home and School nodes through nodes A, B, C, D, E and F, with heuristic values shown beside the nodes.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2021-on-31-q09-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.2019,
+        0.109,
+        0.7981,
+        0.442
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A table for recording each node, its cost from Home, heuristic and total, followed by a final path row.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2021-on-31-q09-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0516,
+        0.4413,
+        0.9495,
+        0.933
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

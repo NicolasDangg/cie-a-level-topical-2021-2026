@@ -1,0 +1,128 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-42-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-mj-42-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-42-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-42-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-42-q01-p04.png"
+  ],
+  "marks_total": 27,
+  "stem": "A program reads data from a text file and stores it in a stack. The stack `Stack` is stored as a 1D array of up to 20 elements. The pointer `TopOfStack` stores the index of the last element stored in the stack.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "`Stack` is a global array of strings with all elements initialised to \"-1\"\n\n`TopOfStack` is a global variable initialised to −1\n\nWrite program code to declare and initialise `Stack` and `TopOfStack`\n\nSave your program as **Question1_J25**.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `Push()` takes a string parameter and attempts to store it on the stack.\n\nThe function returns −1 if the stack is full.\n\nThe function returns 1 if the parameter is successfully pushed onto the stack.\n\nWrite program code for `Push()`\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Pop()` returns the next item from the stack.\n\nThe function returns \"-1\" if the stack is empty.\n\nWrite program code for `Pop()`\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The text file `StackData.txt` stores numbers and mathematical operators. Each number and operator are on a new line in the text file.\n\nThe mathematical operators used in this program are:\n\n[[fig:f1]]\n\nThe procedure `ReadData()`:\n\n• takes a string filename as a parameter\n• opens the file and reads in each line of data\n• uses the `Push()` function to insert each line of data onto the stack\n• outputs \"Stack full\" if any data cannot be stored on the stack because the stack is full\n• uses exception handling when opening and reading from the text file.\n\nThe procedure needs to work for a file that contains an unknown number of lines.\n\nWrite program code for `ReadData()`\n\nSave your program.\n\nCopy and paste the program code into part 1(d) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The values stored in the stack are used to perform mathematical operations.\n\nA total is initialised to the first value in the stack. The first value in the stack will always be a number.\n\nThe next value will be a mathematical operator and the next value will be the number to apply to the calculation. This is repeated until there are no values left in the stack. There will always be a number following a mathematical operator.\n\nFor example, the contents of a stack are:\n\n[[fig:f2]]\n\nThe total is initialised to the first value in the stack: 10\n\n    total = 10\n\nThe next two values are: + 3\n\n    total = 10 + 3 = 13\n\nThe next two values are: − 2\n\n    total = 13 − 2 = 11\n\nThe final total is 11 and this is returned.\n\nWrite program code for the function `Calculate()` to:\n\n• take each value from the stack\n• calculate and return the final total.\n\nSave your program.\n\nCopy and paste the program code into part 1(e) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-i",
+      "label": "(f)(i)",
+      "lead": null,
+      "text": "Write program code to extend the main program to:\n\n• take a filename as input from the user\n• call `ReadData()` with the input filename\n• call `Calculate()`\n• output the final total.\n\nSave your program.\n\nCopy and paste the program code into part 1(f)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-ii",
+      "label": "(f)(ii)",
+      "lead": null,
+      "text": "Test your program twice with the file names:\n\n`StackData.txt`\n`SecondStack.txt`\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 1(f)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-column table listing the mathematical operators +, −, /, *, and ^ with their meanings: addition, subtraction, division, multiplication, and power of.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-42-q01-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.3099,
+        0.3105,
+        0.6913,
+        0.502
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A stack diagram showing 10, +, 3, −, and 2 in vertically arranged boxes, with an arrow labelled TopOfStack pointing to the top value, 10.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-42-q01-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.1009,
+        0.209,
+        0.4707,
+        0.3522
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

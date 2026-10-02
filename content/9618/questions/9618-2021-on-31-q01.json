@@ -1,0 +1,75 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-on-31-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2021-on-31-q01-p01.png"
+  ],
+  "marks_total": 7,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": "Numbers are stored in a computer using floating-point representation with:\n\n• 12 bits for the mantissa\n• 4 bits for the exponent\n• two’s complement form for both the mantissa and exponent.",
+      "text": "Write the normalised floating-point representation of the following unsigned binary number using this system.\n\n1011100.011001\n\nWorking\n\n[[fig:f1]]",
+      "marks": 2,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "State the consequence of storing the binary number in part (a)(i) as a floating-point number in this system. Justify your answer.",
+      "marks": 2,
+      "kind": "written",
+      "slots": [
+        "Consequence",
+        "Justification"
+      ],
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Explain the reason why binary numbers are stored in normalised form.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A 12-cell mantissa grid and a 4-cell exponent grid, with labels above each grid.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2021-on-31-q01-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1408,
+        0.378,
+        0.9108,
+        0.4436
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

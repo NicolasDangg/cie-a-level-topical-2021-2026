@@ -1,0 +1,42 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-32-q06",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-mj-32-q06-p01.png"
+  ],
+  "marks_total": 9,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write pseudocode statements to declare the composite data type, `TAppointments`, to hold data about patients for a dental clinic. It will include for each patient:\n\n• name (first name and last name)\n• date of birth\n• telephone number\n• date of last appointment\n• date of next appointment\n• all treatments are complete (yes or no).",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "This pseudocode algorithm reads dental records stored in a random file using the user-defined data type `TAppointments` and prints the contents of the file, one record at a time.\n\nComplete this file handling pseudocode:\n\n```text\nDECLARE DentalRecord : ARRAY[1:250] OF TAppointments\nDECLARE DentalFile : STRING\nDECLARE Count : INTEGER\nDentalFile ← \"DentalFile.dat\"\nOUTPUT \"The file \", DentalFile, \" contains these records:\"\n\nOPENFILE [[blank]]\n[[blank]] ← 1\n\nREPEAT\n    SEEK DentalFile, Count\n\n            [[blank]]\n    OUTPUT DentalRecord[Count]\n    Count ← Count + 1\n\n[[blank]] (DentalFile)\n[[blank]]\n```",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q01-p02.png"
+  ],
+  "marks_total": 23,
+  "stem": "The text file `IntegerData.txt` stores 100 integer numbers between 1 and 100 inclusive. A program is required to read in this data and perform searching and sorting on the data.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare a global 1D array, `DataArray`, with space for 100 integer values.\n\nSave your program as Question1_N22.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `ReadFile()` must read in the numbers from the text file and store each one in the array. Use appropriate exception handling.\n\nWrite program code for the procedure `ReadFile()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `FindValues()` asks the user to enter a number to search for in the array. The number input must be a whole number between 1 and 100 inclusive. The function then returns the number of times the number input appears in the array.\n\nWrite program code for the function `FindValues()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "Write program code to call `ReadFile()` and `FindValues()` from the main program. The return value from `FindValues()` must be output with an appropriate message.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program using the number 61 as input.\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 1(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The procedure `BubbleSort()` needs to perform a bubble sort on the array and print the contents of the sorted array.\n\nWrite program code for the procedure `BubbleSort()` and call it from the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(e) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

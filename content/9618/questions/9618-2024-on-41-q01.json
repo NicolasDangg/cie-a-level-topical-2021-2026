@@ -1,0 +1,105 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q01-p04.png"
+  ],
+  "marks_total": 22,
+  "stem": "A program sorts string data using different sorting methods.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The text file `Data.txt` stores string data items. Each data item is on a new line in the text file.\n\nThe function `ReadData()`:\n\n• has a local array of strings that can store 45 items\n• reads each line of data and stores it in the array\n• returns the array.\n\nWrite program code for the function `ReadData()`.\n\nSave your program as **Question1_N24**.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The function `FormatArray()` takes an array of strings as a parameter. It concatenates the contents of the array into one string with a space between each array element. The function returns the concatenated string.",
+      "text": "Write program code for `FormatArray()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The main program:\n\n• calls `ReadData()` and stores the returned array\n• calls `FormatArray()` with the returned array and outputs the returned string.\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 1(b)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `CompareStrings()`:\n\n• takes two strings as parameters\n• compares each string, one character at a time, to identify which string comes first alphabetically. If the first two characters are the same, the second character of each string is compared. This continues until the two characters are different.\n\nThe function:\n\n• returns 1 if the first parameter comes before the second alphabetically\n• returns 2 if the second parameter comes before the first alphabetically.\n\nWrite program code for `CompareStrings()`.\n\nAssume that all strings are in lower case.\n\nAssume that a difference between two strings will always be identified before the end of one string is reached.\n\nDo not use an in-built string comparison function.\n\nThe strings must be compared one character at a time.\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The function `Bubble()` takes an array of strings as a parameter and sorts the data into ascending alphabetical order, using a bubble sort. The bubble sort uses `CompareStrings()` to compare each string.\n\nThe function returns the sorted list.",
+      "text": "Write program code for `Bubble()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Write program code to amend the main program to:\n\n• call `Bubble()` with the unsorted array as a parameter\n• call `FormatArray()` with the sorted array and output the returned string.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 1(d)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

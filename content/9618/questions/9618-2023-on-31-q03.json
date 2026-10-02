@@ -1,0 +1,35 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-31-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2023-on-31-q03-p01.png"
+  ],
+  "marks_total": 4,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Describe what is meant by enumerated and pointer data types.",
+      "marks": 4,
+      "kind": "written",
+      "slots": [
+        "Enumerated",
+        "Pointer"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

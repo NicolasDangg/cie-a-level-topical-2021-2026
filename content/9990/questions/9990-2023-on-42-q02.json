@@ -1,0 +1,73 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2023-on-42-q02",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2023-on-42-q02-p01.png",
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2023-on-42-q02-p02.png"
+  ],
+  "marks_total": 15,
+  "stem": "Eye-tracking is the technique of using scientific equipment to measure eye movements. Atalay et al. (2012) investigated the central gaze cascade effect using both laboratory and ‘offline’/‘real-life’ contexts. They used eye-tracking to study whether the shelf position of an item affected whether it was chosen by participants.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Explain what is meant by the term ‘central gaze cascade effect’ in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Suggest two strengths of using eye-tracking to gather data in this study.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Explain how Study 2 was conducted in an ‘offline’/‘real-life’ context.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Explain one finding from Study 2.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the strengths and weaknesses of using laboratory experiments to gather data on consumer product choice. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

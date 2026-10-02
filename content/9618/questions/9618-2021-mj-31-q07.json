@@ -1,0 +1,92 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-mj-31-q07",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2021-mj-31-q07-p01.png"
+  ],
+  "marks_total": 8,
+  "stem": "The diagram shows a logic circuit.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Complete the truth table for the given logic circuit. Show your working.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "State the name of the logic circuit.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Write the Boolean expressions for the two outputs Y and Z in the truth table as sum-of-products and state the purpose of each output.",
+      "marks": 4,
+      "kind": "written",
+      "slots": [
+        "Y",
+        "Purpose",
+        "Z",
+        "Purpose"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A logic circuit with inputs A, B and C, intermediate outputs P, Q and R, and outputs Y and Z.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2021-mj-31-q07-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.169,
+        0.0306,
+        0.8451,
+        0.3237
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A truth table with input columns A, B and C, working-space columns P, Q and R, and output columns Y and Z.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2021-mj-31-q07-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1596,
+        0.372,
+        0.8415,
+        0.6618
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [
+    "part c: duplicate slot labels"
+  ],
+  "warnings": []
+}

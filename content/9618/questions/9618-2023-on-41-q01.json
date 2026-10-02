@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q01-p02.png"
+  ],
+  "marks_total": 16,
+  "stem": "This iterative pseudocode algorithm for the function `IterativeVowels()` takes a string as a parameter and counts the number of lower-case vowels in this string.\nThe vowels are the letters a, e, i, o and u.\n\n```text\nFUNCTION IterativeVowels(Value : STRING) RETURNS INTEGER\n\n    DECLARE Total : INTEGER\n\n    DECLARE LengthString : INTEGER\n\n    DECLARE FirstCharacter : CHAR\n\n    Total ← 0\n\n    LengthString ← LENGTH(Value)\n\n    FOR X ← 0 TO LengthString - 1\n\n        FirstCharacter ← MID(Value, 0, 1)\n\n        IF FirstCharacter = 'a' OR FirstCharacter = 'e' OR\n            FirstCharacter = 'i' OR FirstCharacter = 'o' OR\n            FirstCharacter = 'u' THEN\n\n                Total ← Total + 1\n\n        ENDIF\n\n        Value ← MID(Value, 1, LENGTH(Value)-1)\n\n    NEXT X\n\n    RETURN Total\n\nENDFUNCTION\n```\n\nThe pseudocode function `MID(X, Y, Z)` returns Z number of characters from string X, starting at the character in position Y. The first character in a string is in position 0, for example:\n\n`MID(\"computer\", 0, 3)` returns \"com\"\n\nThe pseudocode function `LENGTH(X)` returns the number of characters in the string X, for example:\n\n`LENGTH(\"computer\")` returns 8",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code for the function `IterativeVowels()`.\n\nSave your program as Question1_N23.\n\nCopy and paste the program code into part 1(a)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Write program code to call the function `IterativeVowels()` with the parameter \"house\" from the main program.\n\nOutput the return value.\n\nSave your program.\n\nCopy and paste the program code into part 1(a)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 1(a)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Rewrite the function `IterativeVowels()` as a recursive function with the identifier `RecursiveVowels()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Write program code to call the function `RecursiveVowels()` with the parameter \"imagine\" from the main program.\n\nOutput the return value.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 1(b)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

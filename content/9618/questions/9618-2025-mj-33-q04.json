@@ -1,0 +1,45 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-33-q04",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2025-mj-33-q04-p01.png"
+  ],
+  "marks_total": 9,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The Internet layer and Link layer are two layers of the TCP/IP protocol suite.\n\nDescribe the purpose of the Internet layer and the purpose of the Link layer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": [
+        "Purpose of Internet layer",
+        "Purpose of Link layer"
+      ],
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Describe the function of a router in packet switching.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

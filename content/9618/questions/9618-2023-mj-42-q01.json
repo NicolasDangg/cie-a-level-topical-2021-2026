@@ -1,0 +1,74 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-42-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q01-p03.png"
+  ],
+  "marks_total": 14,
+  "stem": "A 1D array needs to store the names of 10 animals.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare the global string array `Animals` to store 10 items.\n\nSave your program as **Question1_J2023**.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The main program needs to store the following animals in the array:\n\nhorse\nlion\nrabbit\nmouse\nbird\ndeer\nwhale\nelephant\nkangaroo\ntiger\n\nWrite program code to store these animal names in the array.\nThe names must be in lower case and stored in the order given in the list.\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The following pseudocode procedure sorts the array into a descending alphabetical order using only the first character in each animal name.\n\nThe function `LENGTH(DataArray)` returns the number of elements in the array `DataArray`.\n\nThe function `MID(String, Start, Quantity)` returns `Quantity` number of characters from `String` starting at index `Start`. The first character in the string is index 0, for example:\n\n`MID(\"tiger\", 0, 2)` will return `\"ti\"`\n\nThere are four incomplete statements in the procedure.\n\n```text\nPROCEDURE SortDescending()\n\n    DECLARE ArrayLength : INTEGER\n\n    DECLARE Temp : STRING\n\n    ArrayLength ← LENGTH(Animals)\n\n    FOR X ← 0 TO ArrayLength - 1\n\n        FOR Y ← [[blank]] TO ArrayLength - X - 1\n\n            IF MID(Animals[Y], 0, 1) < MID(Animals[[blank]], 0, 1) THEN\n\n                Temp ← Animals[[blank]]\n\n                Animals[Y] ← Animals[Y + 1]\n\n                Animals[Y + 1] ← [[blank]]\n\n            ENDIF\n\n        NEXT Y\n\n    NEXT X\n\nENDPROCEDURE\n```\n\nWrite program code for the procedure `SortDescending()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "Write program code to amend the main program to:\n\n• call the procedure `SortDescending()`\n• output the sorted contents of the array with each animal name on a new line.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 1(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-32-q07",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-18-artificial-intelligence/assets/9618-2022-on-32-q07-p01.png"
+  ],
+  "marks_total": 4,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Supervised and unsupervised learning are two categories of machine learning.\n\nDescribe supervised learning and unsupervised learning\n\nSupervised learning\n\nUnsupervised learning",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-mj-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q02-p02.png"
+  ],
+  "marks_total": 20,
+  "stem": "A program stores the following ten integers in a 1D array with the identifier `arrayData`.\n\n10 5 6 7 1 12 13 15 21 8",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code for a new program to:\n\n• declare the global 1D array, `arrayData`, with ten elements\n• initialise `arrayData` in the main program using the data values shown.\n\nSave your program as question2.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "A function, `linearSearch()`, takes an integer as a parameter and performs a linear search on `arrayData` to find the parameter value. It returns True if it was found and False if it was not found.\n\nWrite program code for the function `linearSearch()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Edit the main program to:\n\n• allow the user to input an integer value\n• pass the value to `linearSearch()` as the parameter\n• output an appropriate message to tell the user whether the search value was found or not.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(ii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Test your program with one value that is in the array and one value that is not in the array.\n\nTake a screenshot to show the result of each test.\n\nSave your program.\n\nCopy and paste the screenshots into part 2(b)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The following bubble sort pseudocode algorithm sorts the data in `theArray` into descending numerical order. There are five incomplete statements.\n\n```text\nPROCEDURE bubbleSort()\n\n    DECLARE temp : INTEGER\n\n    FOR x ← 0 to [[blank]]\n\n        FOR y ← 0 to [[blank]]\n\n            IF theArray[y] [[blank]] theArray[y + 1] THEN\n\n                temp ← theArray[y]\n\n                theArray[y] ← [[blank]]\n\n                theArray[y + 1] ← [[blank]]\n\n            ENDIF\n\n        NEXT y\n\n    NEXT x\n\nENDPROCEDURE\n```\n\nWrite program code for the procedure `bubbleSort()` to sort the data in `arrayData` into descending order.\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

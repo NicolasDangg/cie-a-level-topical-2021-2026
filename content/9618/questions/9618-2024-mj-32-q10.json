@@ -1,0 +1,70 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-32-q10",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2024-mj-32-q10-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2024-mj-32-q10-p02.png"
+  ],
+  "marks_total": 9,
+  "stem": "A declarative programming language is used to allow clients to choose daily activities at the beach.\n\n```text\n01 activity(paddleboarding).\n02 activity(sailing).\n03 activity(rowing).\n04 activity(kayaking).\n05 activity(jetskiing).\n06 client(stevie).\n07 client(antonio).\n08 client(henry).\n09 client(eliza).\n10 client(rebeka).\n11 client(danny).\n12 client(erik).\n13 client(simone).\n14 client(petra).\n15 client(frankie).\n16 choice(petra, rowing).\n17 choice(frankie, sailing).\n18 choice(erik, sailing).\n19 choice(eliza, sailing).\n20 choice(stevie, jetskiing).\n21 choice(henry, sailing).\n22 done(henry, jetskiing).\n23 done(rebeka, jetskiing).\n24 done(antonio, kayaking).\n```\n\nThese clauses have the meanings:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Jane is a client who would like to choose the activity surfing and she has already done sailing.\n\nWrite additional clauses to represent this information.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Using the variable *List*, the goal:\n\n`choice(List, rowing)`\n\nreturns\n\n`List = petra, eliza`\n\nWrite the result returned by the goal:\n\n`choice(List, sailing)`",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "*C* is a client who would like to choose *A* if *A* is an activity and *C* has not already done *A*.\n\nWrite this as a rule:\n\n```text\nmay_choose_activity(C, A)\n\nIF [[blank]]\n[[blank]]\n[[blank]]\n[[blank]]\n```",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-column table headed Clause and Meaning, explaining clauses 01, 06, 16 and 22.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2024-mj-32-q10-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1256,
+        0.5258,
+        0.8756,
+        0.6763
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

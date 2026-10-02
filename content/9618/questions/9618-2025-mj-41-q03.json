@@ -1,0 +1,177 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p06.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p07.png"
+  ],
+  "marks_total": 30,
+  "stem": "A program stores data in a binary tree that is designed using Object-Oriented Programming (OOP).\n\nThe tree stores data in ascending numerical order, for example:\n\n[[fig:f1]]\n\nThe class `Node` stores data about the nodes.\n\n[[fig:f2]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Node` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as **Question3_J25**.\n\nCopy and paste the program code into part **3(a)(i)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Write program code for the three get methods.\n\nSave your program.\n\nCopy and paste the program code into part **3(a)(ii)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The method `SetLeft()` takes an object of type `Node` as a parameter. The method stores the parameter in the attribute `LeftNode`.\n\nThe method `SetRight()` takes an object of type `Node` as a parameter. The method stores the parameter in the attribute `RightNode`.\n\nWrite program code for `SetLeft()` and `SetRight()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(a)(iii)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write the main program to declare five objects of type `Node`:\n\n• Node 1 with the data 10\n• Node 2 with the data 20\n• Node 3 with the data 5\n• Node 4 with the data 15\n• Node 5 with the data 7\n\nSave your program.\n\nCopy and paste the program code into part **3(b)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The class `Tree` stores the tree.\n\n[[fig:f3]]",
+      "text": "Write program code to declare the class `Tree` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part **3(c)(i)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Write program code for `GetRootNode()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(c)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "The method `Insert()` takes a node as a parameter and then searches the tree to find the position to insert the new node by:\n\n• checking whether the node’s data is less than or greater than the root node’s data\n• moving to the left node if the data is less than the root node’s data\n• moving to the right node if the data is greater than or equal to the root node’s data\n• repeating until the final position of the node is found and stores the node in that position.\n\nWrite program code for `Insert()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(c)(iii)** in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The recursive procedure `OutputInOrder()` outputs the data stored in the binary tree in ascending numerical order.\n\nThe procedure takes a `Node` object as a parameter and then:\n\n• checks if the left node is null. If there is a left node, the function calls itself with the left node\n• outputs the data of the current node\n• checks if the right node is null. If there is a right node, the function calls itself with the right node.\n\nWrite program code for `OutputInOrder()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(d)** in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "Write program code to extend the main program to:\n\n• create a new object of type `Tree` with the node containing the data 10 as the first node\n• insert the nodes with the values 20, 5, 15 and 7 into the tree in the order given\n• call `OutputInOrder()` with the tree’s root node as a parameter.\n\nSave your program.\n\nCopy and paste the program code into part **3(e)(i)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part **3(e)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A binary tree diagram with 30 as the root, 20 and 45 as its children, and 1, 21, 33 and 63 as the next-level nodes.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1209,
+        0.087,
+        0.8803,
+        0.3221
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A two-column table titled Node listing its attributes and methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.007,
+        0.3639,
+        0.9941,
+        0.789
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A two-column table titled Tree listing FirstNode and the Constructor, GetRootNode and Insert methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-41-q03-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.007,
+        0.052,
+        0.9941,
+        0.2293
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

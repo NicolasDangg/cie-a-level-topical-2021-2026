@@ -1,0 +1,65 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-31-q07",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2025-mj-31-q07-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2025-mj-31-q07-p02.png"
+  ],
+  "marks_total": 6,
+  "stem": "Several syntax diagrams are shown.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State why each passcode is invalid for the given syntax diagrams.\n\n`#Jd7`\n\n`C%6A`",
+      "marks": 2,
+      "kind": "written",
+      "slots": [
+        "Reason",
+        "Reason"
+      ],
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Complete the Backus-Naur Form (BNF) for `<uppercase>` and `<passcode>`.\n\n`<uppercase> ::= [[blank]]`\n\n`<passcode> ::= [[blank]]`",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Syntax diagrams show the characters allowed for uppercase letters, lowercase letters, symbols and digits, and how these categories form a passcode.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2025-mj-31-q07-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0446,
+        0.0393,
+        0.9554,
+        0.9599
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [
+    "part a: duplicate slot labels"
+  ],
+  "warnings": []
+}

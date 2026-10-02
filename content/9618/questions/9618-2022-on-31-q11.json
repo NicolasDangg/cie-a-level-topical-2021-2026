@@ -1,0 +1,46 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-31-q11",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-on-31-q11-p01.png"
+  ],
+  "marks_total": 8,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Define these Object-Oriented Programming (OOP) terms:",
+      "marks": 3,
+      "kind": "written",
+      "slots": [
+        "Instance",
+        "Inheritance",
+        "Polymorphism"
+      ],
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "In OOP, a class contains attributes and methods.\n\nComplete the pseudocode for the class `Car` to enable objects to be created. The class needs to include:\n\n• string attributes to store the make, model, body type and fuel type\n• an integer attribute to store the number of cars of that type built.\n\nThe attributes must be available only through the methods of the class.\n\n```\nCLASS [[blank]]\n    PRIVATE Make : STRING\n    PRIVATE [[blank]]\n    [[blank]]\n    [[blank]]\n    [[blank]]\n    PUBLIC PROCEDURE New(CarMake : STRING, [[blank]],\n                         [[blank]])\n        Make ← [[blank]]\n        Model ← [[blank]]\n        BodyType ← CarBodyType\n        Fuel ← \"\"\n        NumberBuilt ← 0\n    ENDPROCEDURE\n    GetFuel()\n    GetNumberBuilt()\n[[blank]]\n```",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

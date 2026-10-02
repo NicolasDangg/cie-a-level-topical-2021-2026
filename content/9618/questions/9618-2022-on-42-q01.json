@@ -1,0 +1,121 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-42-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q01-p03.png"
+  ],
+  "marks_total": 23,
+  "stem": "A computer program is needed to store jobs in order of priority. Each job has a job number (for example, 123) and a priority from 1 to 10, with 1 being the highest priority and 10 the lowest.\n\nThe program stores the jobs in a global 2D array.\n\nThe pseudocode declaration for the array is:\n\n`DECLARE Jobs : ARRAY[0:99, 0:1] OF INTEGER`\n\nFor example:\n\n• `Jobs[0, 0]` stores the job number of the first job.\n• `Jobs[0, 1]` stores the priority of the first job.\n\nThe global variable, `NumberOfJobs`, stores the number of jobs currently in the array.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare the global 2D array `Jobs` and the global variable `NumberOfJobs`.\n\nSave your program as **Question1_N22**.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `Initialise()` stores −1 in each of the array elements and assigns 0 to `NumberOfJobs`.\n\nWrite program code for the procedure `Initialise()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The procedure `AddJob()`:\n\n• takes a job number and priority as parameters\n• stores the job in the next free array element\n• outputs ‘Added’ if the job was successfully stored in the array\n• outputs ‘Not added’ if the job was not successfully stored in the array.\n\nWrite program code for the procedure `AddJob()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The main program should call the procedure `Initialise()` and then use the `AddJob()` procedure to store the following jobs in the order given:\n\n[[fig:f1]]\n\nWrite program code for the main program and perform the tasks described.\n\nSave your program.\n\nCopy and paste the program code into part 1(d) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "When a new job has been added, the array is sorted into ascending numerical order of priority using an insertion sort.\n\nWrite program code for the procedure `InsertionSort()` to sort the data into ascending numerical order of priority.\n\nSave your program.\n\nCopy and paste the program code into part 1(e) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f",
+      "label": "(f)",
+      "lead": null,
+      "text": "The procedure `PrintArray()` outputs each job number and priority on a line, for example:\n\n`123 priority 1`\n\n`39 priority 3`\n\n`120 priority 7`\n\nWrite program code for the procedure `PrintArray()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(f) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-i",
+      "label": "(g)(i)",
+      "lead": "The main program needs to sort the array and then output the contents of the array.",
+      "text": "Amend the main program by writing program code to call procedures `InsertionSort()` and `PrintArray()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(g)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-ii",
+      "label": "(g)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nCopy and paste the screenshot into part 1(g)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-column table lists job numbers 12, 526, 33, 12 and 78 with priorities 10, 9, 8, 9 and 1 respectively.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2022-on-42-q01-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.3427,
+        0.3278,
+        0.7477,
+        0.5169
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

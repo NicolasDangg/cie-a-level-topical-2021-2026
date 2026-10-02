@@ -1,0 +1,128 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-31-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p01.png",
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p02.png"
+  ],
+  "marks_total": 9,
+  "stem": "Real numbers are stored in a computer system using floating-point representation with:\n\n• 8 bits for the mantissa\n• 8 bits for the exponent\n• two’s complement form for both mantissa and exponent.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write the normalised floating-point representation of +202 in this system.\nShow your working.\n\n[[fig:f1]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write the normalised floating-point representation of −202 in this system.\nShow your working.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "A binary number is stored in the computer system.\n\n[[fig:f3]]",
+      "text": "State why the number is not normalised.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Write the normalised floating-point representation of the number.\n\n[[fig:f4]]",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Empty eight-bit mantissa and exponent boxes.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.115,
+        0.165,
+        0.8862,
+        0.2254
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "Empty eight-bit mantissa and exponent boxes.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.115,
+        0.5378,
+        0.8862,
+        0.6006
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "Eight-bit mantissa 00011110 and eight-bit exponent 00011000.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p02.png",
+      "source_size": [
+        852,
+        697
+      ],
+      "box": [
+        0.115,
+        0.1105,
+        0.8862,
+        0.2224
+      ]
+    },
+    {
+      "id": "f4",
+      "caption": null,
+      "alt": "Empty eight-bit mantissa and exponent boxes.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p02.png",
+      "source_size": [
+        852,
+        697
+      ],
+      "box": [
+        0.115,
+        0.5294,
+        0.8862,
+        0.6428
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

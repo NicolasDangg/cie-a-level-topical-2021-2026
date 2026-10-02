@@ -1,0 +1,101 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-on-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-42-q03-p03.png"
+  ],
+  "marks_total": 21,
+  "stem": "A program stores integers in ascending order in an ordered binary tree. The tree is implemented as a 2D array.\n\nEach node is stored with three values:\n\n• a pointer to the left node\n• the data\n• a pointer to the right node.\n\nAll null values are stored as −1\n\nThe binary tree can store up to 50 nodes.\n\nNodes cannot be deleted from the binary tree.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The binary tree is stored as a global array with the identifier `TreeArray`. The left pointer, the data and the right pointer of each node are initialised to −1\n\nThe global variable `RootPointer` stores the index of the root node in the tree, initialised to −1\n\nThe global variable `FreeNode` stores the index of the next free node in the array, initialised to 0\n\nWrite program code to declare and initialise `TreeArray`, `RootPointer` and `FreeNode`\n\nSave your program as **Question3_N25**.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `AddNode()`:\n\n• takes an integer to store in the binary tree as a parameter\n• stores the parameter in the next free node in the array\n• finds the position to store the data in the tree by following the appropriate pointers\n• updates the pointer of the new node’s parent node.\n\nThe procedure outputs \"The tree is full\" if the parameter cannot be stored because the tree is full.\n\nWrite program code for `AddNode()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The text file `TreeData.txt` stores 50 integers. Each integer is on a new line in the file.\n\nThe main program reads each integer from the file and stores each integer in the binary tree in the order they are read.\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The procedure `WriteAllToFile()` stores the content of `TreeArray` in a new text file with the filename `Tree.txt`. The file `Tree.txt` is not provided.\n\nEach node in `TreeArray` is stored on one line with a comma separating each value.\n\nFor example, the current contents of `TreeArray` are:\n\n[[fig:f1]]\n\nAfter writing `TreeArray` to the text file, `Tree.txt` will contain:\n\n```\n−1,20,1\n−1,30,−1\n[[blank]]\n−1,−1,−1\n```\n\nWrite program code for `WriteAllToFile()`\n\nInclude exception handling when writing to the file.\n\nSave your program.\n\nCopy and paste the program code into part 3(d) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "Amend the main program to call `WriteAllToFile()`\n\nSave your program.\n\nCopy and paste the program code into part 3(e)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot that shows all of the content stored in the file `Tree.txt`\n\nIn this screenshot you need to make sure the filename is visible.\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 3(e)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table showing TreeArray values for indices 0, 1 and 49, with an ellipsis row between indices 1 and 49.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-42-q03-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0962,
+        0.3625,
+        0.5998,
+        0.5225
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

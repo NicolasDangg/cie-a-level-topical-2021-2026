@@ -1,0 +1,134 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-33-q09",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2025-mj-33-q09-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2025-mj-33-q09-p02.png"
+  ],
+  "marks_total": 6,
+  "stem": "Several syntax diagrams are shown.\n\n[[fig:f1]]\n\n[[fig:f2]]\n\n[[fig:f3]]\n\n[[fig:f4]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State why JJ90 is not a valid passcode for the given syntax diagrams.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Complete the Backus-Naur Form (BNF) for <upper> and <passcode>.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "A character can be an upper, a lower or a digit.\n\nThe rules for passcode have been changed so that the third character may also be selected from upper and the final character may be repeated one or more times.\n\nComplete the syntax diagram for passcode to show these changes.\n\n[[fig:f5]]",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A syntax diagram for upper, with choices J, K, L, V, X and Z.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2025-mj-33-q09-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.061,
+        0.0433,
+        0.4718,
+        0.355
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A syntax diagram for lower, with choices a, e, i, p, u and y.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2025-mj-33-q09-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.061,
+        0.3686,
+        0.4718,
+        0.6795
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A syntax diagram for digit, with choices 0 through 9.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2025-mj-33-q09-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.556,
+        0.0433,
+        0.9671,
+        0.567
+      ]
+    },
+    {
+      "id": "f4",
+      "caption": null,
+      "alt": "A syntax diagram for passcode consisting of upper, followed by a choice of lower or digit, another choice of lower or digit, and a final digit.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2025-mj-33-q09-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0528,
+        0.7123,
+        0.948,
+        0.847
+      ]
+    },
+    {
+      "id": "f5",
+      "caption": null,
+      "alt": "An incomplete syntax diagram for passcode, with an upper block followed by two lower-or-digit choices and a final digit block.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2025-mj-33-q09-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0634,
+        0.4342,
+        0.954,
+        0.524
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

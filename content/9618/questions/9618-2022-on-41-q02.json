@@ -1,0 +1,148 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q02-p04.png"
+  ],
+  "marks_total": 31,
+  "stem": "A computer program is being developed that uses a set of cards. The program is written using object-oriented programming.\n\nThe program has two classes: `Card` and `Hand`.\n\nThe methods and attributes of these classes are shown:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Card`, its attributes and constructor.\n\nDo not write program code for the get methods.\n\nUse your programming language appropriate constructor.\n\nAll attributes must be private. If you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question2_N22.\n\nCopy and paste the program code into part 2(a)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Write program code for the class methods `GetNumber()` and `GetColour()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The program is tested with the following cards:\n\n[[fig:f2]]\n\nWrite program code to declare each of these cards as a variable of type `Card` in the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Hand`, its attributes and constructor.\n\nDo not write the get methods.\n\nUse your programming language appropriate constructor.\n\nAll attributes must be private. If you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The get method `GetCard()` takes an index as a parameter and returns the card stored at that index in the array.\n\nWrite program code for the method `GetCard()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Two players are declared with 5 cards each.\n\nPlayer 1 has the cards: 1 red, 2 red, 3 red, 4 red, 1 yellow.\nPlayer 2 has the cards: 2 yellow, 3 yellow, 4 yellow, 5 yellow, 1 blue.\n\nWrite program code to declare player 1 and player 2 as objects of type `Hand`, with the cards indicated.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The function `CalculateValue()` takes a player’s hand as a parameter and returns a score calculated using the following rules:\n\n• If a card is red, 5 points are added to the player’s score.\n• If a card is blue, 10 points are added to the player’s score.\n• If a card is yellow, 15 points are added to the player’s score.\n• The number of each card in the hand is added to the player’s score.",
+      "text": "Write program code for the function `CalculateValue()`.\nAssume that there are only 5 cards in the player’s hand in this function.\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Amend the main program by writing program code to use the function `CalculateValue()` for each of the two players. The player with the highest score wins.\n\nOutput an appropriate message to identify the winning player, or if the game was a draw (both players have the same number of points).\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(ii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 2(c)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-part table showing the attributes and methods of the Card and Hand classes.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2022-on-41-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.124,
+        0.9941,
+        0.6047
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table listing card numbers 1 to 5 for each of the colours red, blue and yellow.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2022-on-41-q02-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.3263,
+        0.0575,
+        0.6749,
+        0.5051
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

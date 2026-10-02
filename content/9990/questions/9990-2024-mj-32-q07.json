@@ -1,0 +1,52 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2024-mj-32-q07",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2024-mj-32-q07-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Customers at a supermarket frequently purchase one tin of tomatoes at a time. The manager of the supermarket wants to encourage customers to buy multiple tins of tomatoes.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Suggest one way the manager could use her understanding of ‘point of purchase decisions’ to encourage customers to purchase multiple tins of tomatoes.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "For the suggestion you gave in part (a):\n\nExplain how this could change the customers’ thinking so that they purchase multiple tins of tomatoes.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "For the suggestion you gave in part (a):\n\nExplain one problem with this suggestion.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

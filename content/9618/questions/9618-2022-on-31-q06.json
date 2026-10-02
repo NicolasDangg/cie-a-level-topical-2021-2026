@@ -1,0 +1,53 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-31-q06",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-17-security/assets/9618-2022-on-31-q06-p01.png",
+    "/9618/9618-topic-17-security/assets/9618-2022-on-31-q06-p02.png"
+  ],
+  "marks_total": 8,
+  "stem": "A message is encrypted using a private key and sent to an individual using asymmetric encryption.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State what is meant by a private key.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Describe the process of asymmetric encryption.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Explain how a digital signature is used to verify a message when it is received.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-31-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2023-on-31-q02-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Draw one line to connect each protocol to its most appropriate use.\n\n[[fig:f1]]",
+      "marks": 4,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Outline the purpose of the Link layer in the TCP/IP protocol suite.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Protocol names are listed beside use descriptions for the student to connect with lines.",
+      "source_image": "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2023-on-31-q02-p01.png",
+      "source_size": [
+        852,
+        780
+      ],
+      "box": [
+        0.0962,
+        0.064,
+        0.8991,
+        0.646
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

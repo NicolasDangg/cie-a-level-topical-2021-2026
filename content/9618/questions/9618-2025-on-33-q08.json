@@ -1,0 +1,67 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-33-q08",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-18-artificial-intelligence/assets/9618-2025-on-33-q08-p01.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Calculate the shortest distance between the Start node and each of the nodes in the graph using Dijkstra’s algorithm.\n\nShow your working on the graph or in the working space. Write your answers in the table provided.\n\n[[fig:f1]]\n\nWorking\n\nAnswers:\n\n[[fig:f2]]",
+      "marks": 5,
+      "kind": "numeric",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A weighted undirected graph connecting Start, T, V, W, X, Y and Z, with edge weights shown.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2025-on-33-q08-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.1056,
+        0.0913,
+        0.8955,
+        0.5481
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "An answer table with columns labelled T, V, W, X, Y and Z, and a blank row beneath.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2025-on-33-q08-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.1138,
+        0.8045,
+        0.8873,
+        0.8798
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [
+    "part main: numeric part needs answer {symbol, unit} (either may be null)"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q03-p05.png"
+  ],
+  "marks_total": 21,
+  "stem": "A program uses a circular queue to store strings. The queue is created as a 1D array, `QueueArray`, with 10 string items.\n\nThe following data is stored about the queue:\n\n• the head pointer initialised to 0\n• the tail pointer initialised to 0\n• the number of items in the queue initialised to 0.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Declare the array, head pointer, tail pointer and number of items.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question3_J2022.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `Enqueue` is written in pseudocode. The function adds `DataToAdd` to the queue. It returns `FALSE` if the queue is full and returns `TRUE` if the item is added.\n\nThe function is incomplete, there are five incomplete statements.\n\n```text\nFUNCTION Enqueue (BYREF QueueArray[] : STRING, BYREF HeadPointer : INTEGER,\n                  BYREF TailPointer : INTEGER, NumberItems : INTEGER,\n                  DataToAdd : STRING) RETURNS BOOLEAN\n\n  IF NumberItems = [[blank]] THEN\n\n    RETURN [[blank]]\n\n  ENDIF\n\n  QueueArray[[blank]] ← DataToAdd\n\n  IF TailPointer >= 9 THEN\n\n    TailPointer ← [[blank]]\n\n  ELSE\n\n    TailPointer ← TailPointer + 1\n\n  ENDIF\n\n  NumberItems ← NumberItems [[blank]]\n\n  RETURN TRUE\n\nENDFUNCTION\n```\n\nWrite program code for the function `Enqueue()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Dequeue()` returns \"FALSE\" if the queue is empty, or it returns the next data item in the queue.\n\nWrite program code for the function `Dequeue()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "Amend the main program to:\n\n• take as input 11 string values from the user\n• use the `Enqueue()` function to add each element to the queue\n• output an appropriate message to state whether each addition was successful, or not\n• call `Dequeue()` function twice and output the return value each time.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program with the input data:\n\n`\"A\" \"B\" \"C\" \"D\" \"E\" \"F\" \"G\" \"H\" \"I\" \"J\" \"K\"`\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 3(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

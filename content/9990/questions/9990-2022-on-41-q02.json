@@ -1,0 +1,73 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2022-on-41-q02",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-on-41-q02-p01.png",
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-on-41-q02-p02.png"
+  ],
+  "marks_total": 15,
+  "stem": "Newspaper Headline: Bugs Bunny goes to Disney!\n\nBraun-LaTour et al. (2004) investigated the retroactive effect that advertising has on how consumers remember past experiences. In Experiment 1, students received course credits for participating. Data was collected and an inter-rater reliability correlation of 0.9 was found between the two independent judges (coders).",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Explain what is meant by the term ‘retroactive effect’ in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Give one example of the data that was collected in Experiment 1.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Explain what is meant by an ‘inter-rater reliability correlation of 0.9’.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Explain how this study relates to the debate about individual versus situational explanations.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the strengths and weaknesses of giving course credits to students in studies of ‘false advertising’. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

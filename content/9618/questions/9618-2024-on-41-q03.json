@@ -1,0 +1,139 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-41-q03-p05.png"
+  ],
+  "marks_total": 19,
+  "stem": "A linked list stores positive integer data in a 2D array. The first dimension of the array stores the integer data. The second dimension of the array stores the pointer to the next node in the linked list.\n\nA linked list node with no data is initialised with the integer −1. These nodes are linked together as an empty list. A pointer of −1 identifies that node as the last node.\n\nThe linked list can store 20 nodes.\n\nThe global 2D array `LinkedList` stores the linked list.\n\n`LinkedList` is initialised as an empty list. The data in each node is initialised to −1. Each node’s pointer stores the index of the next node. The last node stores the pointer value −1, which indicates it is the last node.\n\nThe global variable `FirstEmpty` stores the index of the first element in the empty list. This is the first node in the empty linked list when it is initialised, which is index 0.\n\nThe global variable `FirstNode` stores the index of the first element in the linked list. There is no data in the linked list when it is initialised, so `FirstNode` is initialised to −1.\n\nThis diagram shows the content of the initialised array.\n\n`FirstEmpty = 0`\n\n`FirstNode = −1`\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code for the main program to declare and initialise `LinkedList`, `FirstNode` and `FirstEmpty`.\n\nSave your program as **Question3_N24**.\n\nCopy and paste the program code into part **3(a)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `InsertData()` takes five positive integers as input from the user and inserts these into the linked list.\n\nEach data item is inserted at the front of the linked list.\n\nThe table shows the steps to follow depending on the state of the linked list:\n\n[[fig:f2]]\n\nAny node that is at the end of the linked list has a pointer of −1.\n\nWrite program code for `InsertData()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(b)** in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The procedure `OutputLinkedList()` outputs the data in the linked list in order by following the pointers from `FirstNode`.",
+      "text": "Write program code for `OutputLinkedList()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(c)(i)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Amend the main program to call `InsertData()` and then `OutputLinkedList()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(c)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "Test your program with the test data:\n\n5     1     2     3     8\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part **3(c)(iii)** in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The procedure `RemoveData()` removes a node from the linked list.\n\nThe procedure takes the data item to be removed from the linked list as a parameter.\n\nThe procedure checks each node in the linked list, starting with the node `FirstNode`, until it finds the node to be removed. This node is added to the empty list, and pointers are changed as appropriate. The procedure only removes the first occurrence of the parameter.\n\nAssume that the data item being removed is in the linked list.",
+      "text": "Write program code for `RemoveData()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(d)(i)** in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Amend the main program to:\n\n• call `RemoveData()` with the parameter 5\n• output the word \"After\"\n• call `OutputLinkedList()`.\n\nSave your program.\n\nCopy and paste the program code into part **3(d)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program with both sets of given test data:\n\nTest data set 1:     5     6     8     9     5\n\nTest data set 2:     10     7     8     5     6\n\nTake a screenshot of each output.\n\nSave your program.\n\nCopy and paste the screenshot(s) into part **3(d)(iii)** in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table of the initialised linked-list array with columns Index, Data and Pointer, showing rows 0 to 4 and 19.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-41-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.4734,
+        0.4836,
+        0.736
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table showing linked-list steps for the not-full and full states.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-on-41-q03-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0962,
+        0.1434,
+        0.9941,
+        0.3089
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-43-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q02-p03.png"
+  ],
+  "marks_total": 24,
+  "stem": "A program reads string data from a text file into a linear queue and then compresses the data.\n\nThe queue is created using the global 1D array `Queue`. The queue can store up to 100 elements. Each element is initialised to the empty string `\"\"`.\n\nThe queue has two pointers that are global to the program:\n\n• `QueueHead` that points to the index of the first element in the queue, initialised to −1\n• `QueueTail` that points to the index of the last element in the queue, initialised to −1\n\nThe global variable `NumberItems` stores the number of elements stored in the queue, initialised to 0",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare and initialise `Queue`, `QueueHead`, `QueueTail` and `NumberItems`\n\nSave your program as Question2_N25.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `Enqueue()` takes a string as a parameter. The function checks if the queue is full, and returns Boolean `FALSE` if the queue is full.\n\nIf the queue is not full, the parameter is inserted into the next position in `Queue`. The function updates the appropriate pointer(s), updates `NumberItems` and then returns Boolean `TRUE`\n\nWrite program code for `Enqueue()`\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Dequeue()` returns the string \"False\" if the queue is empty.\n\nIf the queue is not empty, the function returns the next element in the queue. The function updates the appropriate pointer(s) and updates `NumberItems`\n\nWrite program code for `Dequeue()`\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The text file `BinaryData.txt` stores individual binary digits, '1' and '0'. Each digit is on a new line. For example, the first line in the text file stores '1', the second line stores '1'\n\nThe procedure `ReadData()` reads in each line from the text file `BinaryData.txt` and inserts it into the queue using the appropriate method.\n\nThe procedure needs to work for a text file with any number of lines up to a maximum of 100.\n\nWrite program code for `ReadData()`\n\nSave your program.\n\nCopy and paste the program code into part 2(d) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The string data in the text file is compressed.\n\nThe compression algorithm counts the number of times each binary digit appears consecutively, then stores the binary digit followed by the number of times it appears. The algorithm stores the compressed data in a single string.\n\nFor example, if the text file contains the data:\n\n1\n1\n0\n0\n0\n1\n1\n1\n\nThe compression algorithm will create the string \"120313\" because there are two '1' digits, followed by three '0' digits, followed by three '1' digits.\n\nThe procedure `Compress()` uses `Dequeue()` to remove each element from the queue in turn. The procedure then compresses the data following the compression algorithm described. The new compressed string is stored in the global variable `NewString`\n\nYou can assume that one binary digit will never appear more than nine times consecutively in the sequence.\n\nYou can assume that there will always be at least one item in the queue.\n\nWrite program code for `Compress()`\n\nSave your program.\n\nCopy and paste the program code into part 2(e) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-i",
+      "label": "(f)(i)",
+      "lead": null,
+      "text": "Write program code for the main program to:\n\n• call `ReadData()`\n• call `Compress()`\n• output the content of the compressed string.\n\nSave your program.\n\nCopy and paste the program code into part 2(f)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-ii",
+      "label": "(f)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 2(f)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

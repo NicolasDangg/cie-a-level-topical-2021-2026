@@ -1,0 +1,64 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-31-q07",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-31-q07-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-31-q07-p02.png"
+  ],
+  "marks_total": 11,
+  "stem": "A program is to be written using Object-Oriented Programming (OOP) for a shop that sells knitting yarn. There are three types of yarn: acrylic, wool or mix.\n\nThe following data are stored for each type.\n\n• Name\n• Colour\n• Batch code\n• Weight\n• Number of balls of yarn in stock (can be edited)\n• Type of yarn\n\nThe following statements apply to yarn.\n\n• Acrylic can be soft or not soft.\n• Wool can be lamb, merino or alpaca.\n• Mix contains a percentage of acrylic.\n\nEach type of yarn has a method that will display all the information about the yarn.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Complete this class inheritance diagram to show the properties, methods and inheritance.\n\n[[fig:f1]]",
+      "marks": 5,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Describe what is meant by the terms properties, methods and inheritance.",
+      "marks": 6,
+      "kind": "written",
+      "slots": [
+        "Properties",
+        "Methods",
+        "Inheritance"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class inheritance diagram with a Yarn class above Acrylic, Wool and Mix classes, with properties, methods and blank dotted areas.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-31-q07-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0211,
+        0.3808,
+        0.98,
+        0.8969
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-32-q07",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-on-32-q07-p01.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "This logic circuit represents the Boolean expression: *X* = $\\overline{A + B + C}$\n\n[[fig:f1]]\n\nComplete this truth table for the given logic circuit.\n\n[[fig:f2]]",
+      "marks": 1,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Apply De Morgan’s laws to the expression: *X* = $\\overline{A + B + C}$\n\n*X* =",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Simplify the following expression using Boolean algebra.\n\nShow all the stages in your simplification.\n\n$T = X \\cdot Y \\cdot Z + \\overline{X} \\cdot \\overline{Y} \\cdot Z + \\overline{X}$.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A three-input OR-shaped logic gate with an inversion bubble at its output, connected to inputs A, B and C and output X.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-on-32-q07-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.266,
+        0.037,
+        0.744,
+        0.14
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A truth table with columns A, B, C and X; all eight input combinations are shown and the X column is blank.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2023-on-32-q07-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.2488,
+        0.186,
+        0.7523,
+        0.562
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

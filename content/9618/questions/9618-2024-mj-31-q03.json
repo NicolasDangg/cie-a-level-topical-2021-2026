@@ -1,0 +1,43 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-31-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q03-p01.png",
+    "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q03-p02.png"
+  ],
+  "marks_total": 7,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Explain what is meant by non-composite and composite data types.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write pseudocode statements to declare the record data type `FootballClub` to hold data about football clubs in a league, to include:\n\n• name of team\n• date team joined the league\n• main telephone number\n• name of the manager\n• number of members\n• current position in the league.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

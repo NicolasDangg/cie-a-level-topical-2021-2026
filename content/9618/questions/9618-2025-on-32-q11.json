@@ -1,0 +1,82 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-32-q11",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q11-p01.png",
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q11-p02.png"
+  ],
+  "marks_total": 7,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "The table shows assembly language instructions for a processor that has one register, the Accumulator (ACC).\n\n[[fig:f1]]\n\nThe current contents of memory are:\n\n[[fig:f2]]\n\nWrite assembly language code, using only the given instruction set to:\n\n• store the contents of location 300 as labelled variable `A`\n• store the contents of location 420 as labelled variable `B`\n• add the value stored in the address contained in variable `B` to the value contained in variable `A`\n• store the result in variable `Answer`.\n\nShow the initialisation and values of the variables `A`, `B` and `Answer` in the table provided.\n\n[[fig:f3]]",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "An instruction-set table listing the opcodes LDM, LDD, LDI, ADD, SUB and STO, their operands and explanations, followed by notes about denary numbers and using labels in place of addresses.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q11-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0634,
+        0.0593,
+        0.9378,
+        0.4383
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A memory table showing address 150 contains 26, address 300 contains 86, and address 420 contains 150.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q11-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.3756,
+        0.488,
+        0.6256,
+        0.605
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A blank table with columns Label and Content and four empty rows.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q11-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.2019,
+        0.4846,
+        0.8005,
+        0.6564
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

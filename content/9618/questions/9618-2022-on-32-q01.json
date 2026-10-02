@@ -1,0 +1,88 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-32-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q01-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Normalised floating-point numbers are stored in a computer system using two’s complement for both the mantissa and the exponent with:\n\n• 11 bits for the mantissa\n• 5 bits for the exponent.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write the largest positive two’s complement binary number that can be stored in this system.\n\n[[fig:f1]]",
+      "marks": 1,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Calculate the denary value of the given binary floating-point number.\nShow your working.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "State when underflow occurs in a binary floating-point system.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Blank bit boxes labelled Mantissa and Exponent, with 11 boxes for the mantissa and 5 for the exponent.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q01-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0962,
+        0.1473,
+        0.8662,
+        0.2126
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "Bit boxes labelled Mantissa and Exponent, showing 10110010011 for the mantissa and 01001 for the exponent.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q01-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0962,
+        0.2971,
+        0.8662,
+        0.3655
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

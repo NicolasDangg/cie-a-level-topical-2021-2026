@@ -1,0 +1,150 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-43-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q03-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q03-p06.png"
+  ],
+  "marks_total": 29,
+  "stem": "A program stores data in a linked list that is designed using Object-Oriented Programming (OOP).\n\nThe class `Node` stores data about the nodes.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Node` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question3_J25.\n\nCopy and paste the program code into part 3(a)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Write program code for the two get methods.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The method `SetNextNode()` takes an object of type `Node` as a parameter. The method stores the parameter in the attribute `NextNode`\n\nWrite program code for `SetNextNode()`\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The class `LinkedList` stores the linked list.\n\n[[fig:f2]]",
+      "text": "Write program code to declare the class `LinkedList` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The method `InsertNode()`:\n\n• takes an integer as a parameter\n• creates a new node with the parameter as the integer data\n• uses the new node’s method `SetNextNode()` to store the current `HeadNode` as the next node\n• replaces `HeadNode` with the current node.\n\nWrite program code for `InsertNode()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(ii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "The method `Traverse()` concatenates the integer data from the nodes in the linked list, starting with the node stored in `HeadNode`. The method returns the final string with each integer data separated with a space.\n\nWrite program code for `Traverse()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(iii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iv",
+      "label": "(b)(iv)",
+      "lead": null,
+      "text": "The method `RemoveNode()` takes an integer parameter to search for and remove from the linked list.\n\nThe method first checks if the linked list is empty. If the linked list is empty the method returns `FALSE`\n\nIf the linked list is not empty, the integer data in `HeadNode` is compared to the parameter. If it matches the parameter, `HeadNode` is changed to store the next node.\n\nIf the parameter does not match, the nodes are followed until either:\n\n• the node with matching integer data is found. This node is removed, the appropriate nodes updated and `TRUE` returned\n• or\n• none of the nodes contain matching integer data to the parameter. No nodes are removed and `FALSE` is returned.\n\nWrite program code for `RemoveNode()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(iv) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "The main program creates a new `LinkedList` object and uses the appropriate method to insert five nodes with the following integer data values in the order given:\n\n10     20     30     40     50\n\nThe main program then:\n\n• calls `Traverse()`\n• removes the node containing the integer data 30 using `RemoveNode()`\n• calls `Traverse()`\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 3(c)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table headed Node listing its attributes TheData and NextNode, and its Constructor(), GetData(), GetNextNode() and SetNextNode() methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-43-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.0717,
+        0.9448,
+        0.3575
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table headed LinkedList listing the HeadNode attribute and the Constructor(), InsertNode(), RemoveNode() and Traverse() methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-43-q03-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0962,
+        0.0575,
+        0.9061,
+        0.3365
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-31-q11",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-31-q11-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-31-q11-p02.png"
+  ],
+  "marks_total": 8,
+  "stem": "A declarative programming language is used to represent subjects that students can choose to study.\n\nStudents must choose two subjects.\n\n```text\n01 subject(mathematics).\n02 subject(physics).\n03 subject(chemistry).\n04 subject(computer_science).\n05 subject(geography).\n06 subject(history).\n07 subject(english).\n08 subject(biology).\n09 student(tomaz).\n10 student(josephine).\n11 student(elspeth).\n12 student(nico).\n13 student(teresa).\n14 student(pietre).\n15 choice1(tomaz, mathematics).\n16 choice1(teresa, chemistry).\n17 choice1(pietre, mathematics).\n18 choice1(nico, mathematics).\n19 choice1(elspeth, chemistry).\n20 choice2(tomaz, computer_science).\n21 choice2(nico, geography).\n```\n\nThese clauses have the meanings:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Anthony is a student who would like to study history and geography.\n\nWrite additional clauses to represent this information.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Using the variable X, the goal:\n\n`choice1(X, chemistry)`\n\nreturns\n\n`X = teresa, elspeth`\n\nWrite the result returned by the goal:\n\n`choice1(X, mathematics)`",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Students must choose two different subjects such that:\n\nN may choose S, if N is a student and S is a subject and N has not chosen S as the first choice.\n\nWrite this as a rule.\n\n```text\nmay_choose_subject(N, S)\nIF [[blank]]\n[[blank]]\n[[blank]]\n[[blank]]\n```",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-column table headed Clause and Meaning, listing clauses 01, 09, 15 and 20 with their meanings.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2023-on-31-q11-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1455,
+        0.6916,
+        0.9002,
+        0.8422
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

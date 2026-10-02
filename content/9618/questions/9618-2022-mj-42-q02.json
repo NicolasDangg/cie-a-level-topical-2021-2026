@@ -1,0 +1,84 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-42-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q02-p03.png"
+  ],
+  "marks_total": 23,
+  "stem": "A 2D array stores data entered by a user.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The main program declares a 2D array of 10 by 10 integer elements.\n\nThe array is initialised with a random number between 1 and 100 in each element.\n\nWrite program code for the main program.\n\nSave your program as Question2_J22.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The following bubble sort pseudocode algorithm sorts the data in the first dimension of the 2D array into ascending numerical order.\n\n```text\nArrayLength ← 10\n\nFOR X ← 0 TO ArrayLength − 1\n    FOR Y ← 0 TO ArrayLength − 2\n        FOR Z ← 0 TO ArrayLength − Y − 2\n            IF ArrayData[X, Z] > ArrayData[X, Z + 1] THEN\n                TempValue ← ArrayData[X, Z]\n                ArrayData[X, Z] ← ArrayData[X, Z+1]\n                ArrayData[X, Z + 1] ← TempValue\n            ENDIF\n        NEXT Z\n    NEXT Y\nNEXT X\n```",
+      "text": "Amend your main program by writing program code to implement the bubble sort algorithm after the initialisation of the array elements.\n\nYou must not use any built-in sorting functions for your programming language.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Write program code for a procedure to output all the values in the 2D array. The values should be output as a 2D grid, with values in rows and columns.\n\nCall the procedure before and after your bubble sort code.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 2(b)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The following pseudocode function uses recursion to perform a binary search in the first row of the array, for the value SearchValue in the array SearchArray.\n\nThe function returns −1 if the item was not found, or it returns the index where it is found.\n\nThere are six incomplete statements.\n\n```text\nFUNCTION BinarySearch(SearchArray, Lower, Upper, SearchValue)RETURNS\n                                                        INTEGER\n    IF Upper >= Lower THEN\n        Mid ← (Lower + (Upper − 1)) DIV [[blank]]\n        IF SearchArray[0, Mid] = [[blank]] THEN\n            RETURN [[blank]]\n        ELSE\n            IF SearchArray[0, Mid] > SearchValue THEN\n                RETURN BinarySearch(SearchArray, [[blank]], Mid − 1,\n                                    SearchValue)\n            ELSE\n                RETURN BinarySearch(SearchArray, Mid + 1, [[blank]],\n                                    SearchValue)\n            ENDIF\n        ENDIF\n    ENDIF\n    RETURN [[blank]]\nENDFUNCTION\n```\n\nNote: the arithmetic operator DIV performs integer division, e.g. the result of 10 DIV 3 will be 3.",
+      "text": "Write program code for the recursive function BinarySearch().\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(i) in the evidence document.",
+      "marks": 8,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "In the main program, test the function BinarySearch() twice, outputting the returned value each time.\n\nOne test should be for a number that is in the first line of the array.\nOne test should be for a number that is not in the first line of the array.\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 2(c)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

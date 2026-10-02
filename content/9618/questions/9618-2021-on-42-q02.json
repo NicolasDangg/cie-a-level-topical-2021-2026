@@ -1,0 +1,122 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-on-42-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q02-p04.png"
+  ],
+  "marks_total": 30,
+  "stem": "A program, written using object-oriented programming, stores pictures as objects.\n\nThe program stores the dimensions of the picture (width and height), the colour of the frame (e.g. black), and a description of the picture (e.g. flowers).\n\nThe class has the following attributes and methods.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The constructor takes the picture description, frame colour, height, and width as parameters and sets these to the private attributes.\n\nWrite the program code to declare the class Picture and its constructor.\nDo not write any other methods.\n\nUse your language appropriate constructor. All attributes should be private.\n\nIf you are writing in Python programming language, include attribute declarations using comments.\n\nSave your program as question 2.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The four get methods return the associated attribute, for example, `GetDescription()` returns the description of the picture.\n\nWrite the four get methods.\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The method `SetDescription()` takes a new description as a parameter, and writes this value to the appropriate attribute.\n\nWrite the method `SetDescription()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Write program code to declare an array of type `Picture` with 100 elements.\n\nSave your program.\n\nCopy and paste the program code into part 2(d) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The text file `Pictures.txt` stores the data for the pictures in the order: description, width, height, colour.\n\nFor example, for the first picture in the text file:\n\n`Flowers` is the description\n45 is the width\n50 is the height\n`black` is the frame colour.\n\nThe data read into the program from the text file is stored in an array of type `Picture`.\nThe main program and the function will need to access the array data.\n\nThe function `ReadData()`:\n\n• opens the file `Pictures.txt`\n• reads the data from the file\n• creates a new object of type `Picture` for each picture\n• writes each object to the array\n• raises an exception if the file cannot be found\n• counts and returns the number of pictures in the array.\n\nWrite program code for the function `ReadData()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(e) in the evidence document.",
+      "marks": 8,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f",
+      "label": "(f)",
+      "lead": null,
+      "text": "The main program calls the function `ReadData()`.\n\nWrite the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(f) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g",
+      "label": "(g)",
+      "lead": null,
+      "text": "The main program needs to ask the user to input their requirements for a picture. The user will enter the colour of the frame, the maximum width, and the maximum height of the picture.\n\nThe program will then search the array of pictures, and output the picture description, the width, and the height of any picture that meets the user’s requirements.\n\nThe program should allow the user to input the colour in any case (e.g. Silver, silver, or SILVER), and still output the correct results.\n\nEdit the main program to perform the described actions.\n\nSave your program.\n\nCopy and paste the program code into part 2(g) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "h",
+      "label": "(h)",
+      "lead": null,
+      "text": "Test your program by inputting the following search criteria:\n\n• BLACK, 100, 100\n• silver, 25, 25\n\nTake screenshots to show the output for both search criteria.\n\nCopy and paste the screenshots into part 2(h) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class table for Picture listing its four attributes and six methods with brief descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2021-on-42-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.124,
+        0.9507,
+        0.4058
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

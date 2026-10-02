@@ -1,0 +1,103 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q01-p02.png"
+  ],
+  "marks_total": 18,
+  "stem": "A program reads data from a file and searches for specific data.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": "The main program needs to read 25 integer data items from the text file `Data.txt` into a local 1D array, `DataArray`",
+      "text": "Write program code to declare the local array `DataArray`\n\nSave your program as **Question1_J2023**.\n\nCopy and paste the program code into **part 1(a)(i)** in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Amend the main program to read the contents of `Data.txt` into `DataArray`\n\nSave your program.\n\nCopy and paste the program code into **part 1(a)(ii)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "The procedure `PrintArray()` takes an integer array as a parameter and outputs the contents of the array in the order they are stored.\n\nThe items are printed on the same line, for example:\n\n10  4  5  13  25\n\nWrite program code for the procedure `PrintArray()`\n\nSave your program.\n\nCopy and paste the program code into **part 1(b)(i)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Amend the main program to output the contents of `DataArray` using the procedure `PrintArray()`\n\nSave your program.\n\nCopy and paste the program code into **part 1(b)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into **part 1(b)(iii)** in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `LinearSearch()`:\n\n• takes an integer array and integer search value as parameters\n• counts and returns the number of times the search value is found in the array.\n\nWrite program code for the function `LinearSearch()`\n\nSave your program.\n\nCopy and paste the program code into **part 1(c)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "Amend the main program to:\n\n• prompt the user to input a whole number between 0 and 100 inclusive\n• read and validate the input from the user\n• call `LinearSearch()` with `DataArray` and the validated input value\n• output the result in the format:\n  `The number 7 is found 2 times.`\n\nSave your program.\n\nCopy and paste the program code into **part 1(d)(i)** in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program by inputting the number 12.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into **part 1(d)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

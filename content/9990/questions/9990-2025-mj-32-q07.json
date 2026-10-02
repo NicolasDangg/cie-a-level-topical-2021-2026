@@ -1,0 +1,52 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2025-mj-32-q07",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2025-mj-32-q07-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Steven and Fred sell coats. They are talking about why coat sales have increased on their website.\n\n• Steven says customers decide to purchase a coat because their website allows customers to search for useful features.\n• Fred says customers decide to purchase a coat because their website is the first one customers find when they search online.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Outline which model of consumer decision-making has been suggested by Steven. Justify your answer.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Outline which model of consumer decision-making has been suggested by Fred. Justify your answer.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Outline one problem psychologists have when deciding which model of consumer decision-making is being used by customers.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

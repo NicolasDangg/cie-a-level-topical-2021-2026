@@ -1,0 +1,46 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-32-q10",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2024-on-32-q10-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Objects and classes form the basic structure of Object-Oriented Programming (OOP).",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Outline the structure of a class.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Give three differences between an object and a class.",
+      "marks": 3,
+      "kind": "written",
+      "slots": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

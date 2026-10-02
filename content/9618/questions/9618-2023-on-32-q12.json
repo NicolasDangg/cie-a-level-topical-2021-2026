@@ -1,0 +1,47 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-32-q12",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-32-q12-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-32-q12-p02.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-32-q12-p03.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-32-q12-p04.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-32-q12-p05.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-on-32-q12-p06.png"
+  ],
+  "marks_total": 9,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe, with an example, what is meant by an exception.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "A pseudocode algorithm searches for a customer record in a random file `AccountRecord.dat`. A user inputs the name of the customer.\n\nThe records are stored using the user-defined data type `TAccount`.\n\n```text\nTYPE TAccount\n    DECLARE AccountNumber : INTEGER\n    DECLARE Name : STRING\n    DECLARE Address : STRING\n    DECLARE Telephone : STRING\nENDTYPE\n```\n\nIf the record is found, it is output, otherwise an error message is displayed.\n\nComplete the file handling pseudocode.\n\n```text\nDECLARE Customer : TAccount\nDECLARE Location : INTEGER\nDECLARE MaxSize : INTEGER\nDECLARE FoundFlag : BOOLEAN\nDECLARE SearchCustomer : STRING\nMaxSize ← 1000\n\nOPENFILE [[blank]]\nLocation ← 1\n\n[[blank]] ← FALSE\nOUTPUT \"Enter the customer’s name\"\n\n[[blank]]\n\n[[blank]] AND Location <= MaxSize\n    [[blank]] \"AccountRecord.dat\", [[blank]]\n    GETRECORD \"AccountRecord.dat\", Customer\n    IF SearchCustomer = Customer.Name THEN\n        OUTPUT \"Customer found: \"\n        OUTPUT Customer          // output customer record\n        FoundFlag ← TRUE\n    ENDIF\n    Location ← Location + 1\nENDWHILE\nIF NOT FoundFlag THEN\n\n    OUTPUT \"[[blank]]\"\nENDIF\n```",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

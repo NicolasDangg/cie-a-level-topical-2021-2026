@@ -1,0 +1,219 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-43-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p06.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p07.png"
+  ],
+  "marks_total": 31,
+  "stem": "A program stores data for a board game using Object-Oriented Programming (OOP). The game has objects that are placed on the board. Each object has a string code (for example \"A\") and an integer value (for example, 2).\n\nThe class `BoardObject` stores the data about the objects that can be placed on the board:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `BoardObject` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question1_N25.\n\nCopy and paste the program code into part 1(a)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The methods `GetCode()` and `GetValue()` return the appropriate attribute.\n\nWrite program code for `GetCode()` and `GetValue()`\n\nSave your program.\n\nCopy and paste the program code into part 1(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The table shows the code and value of five board objects. The table has the variable identifier where each of the objects are stored.\n\n[[fig:f2]]\n\nWrite program code for the main program to instantiate each of the five board objects and store them in the variables with the identifiers given.\n\nSave your program.\n\nCopy and paste the program code into part 1(a)(iii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The board objects are placed on a board that is represented by a 0-indexed 2D array:\n\n• the board is a 10 × 10 grid\n• each position on the board is identified by a row and column number\n• rows are numbered 0 to 9\n• columns are numbered 0 to 9\n• board objects can be placed at a row and column position\n• each board position is initialised with an empty `BoardObject`, an empty `BoardObject` has `Code = \"-\"` and `Value = 0`\n\nFor example, the element highlighted in the given board is in row 1 and column 3.\n\n[[fig:f3]]\n\nThe class `Board` stores the data about the board and where the board objects are placed.\n\n[[fig:f4]]",
+      "text": "Write program code to declare the class `Board` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The method `GetObject()` takes a row number and column number as parameters.\n\nThe method returns the `BoardObject` stored at the parameter position.\n\nWrite program code for `GetObject()`\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "The method `SetObject()` takes three parameters: a `BoardObject`, row number and column number.\n\nThe method stores the `BoardObject` parameter in the row, column position in `TheBoard`\n\nWrite program code for `SetObject()`\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iv",
+      "label": "(b)(iv)",
+      "lead": null,
+      "text": "The method `DisplayBoard()` outputs the `Code` of each `BoardObject` stored in `TheBoard` using `GetCode()`\n\nEach row in `TheBoard` is output on one line with a space between each `Code`\n\nFor example, the following board contains these four board objects:\n\n• one object has code \"A\" in row 0 column 7\n• one object has code \"B\" in row 0 column 9\n• one object has code \"C\" in row 1 column 1\n• one object has code \"E\" in row 6 column 5\n\nThe other board objects are empty. The output for this board will be:\n\n```\n- - - - - - - A - B\n- C - - - - - - - -\n- - - - - - - - - -\n- - - - - - - - - -\n- - - - - - - - - -\n- - - - - - - - - -\n- - - - - E - - - -\n- - - - - - - - - -\n- - - - - - - - - -\n- - - - - - - - - -\n```\n\nWrite program code for `DisplayBoard()`\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(iv) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "The table gives the row and column position on the board to store each of the five objects created in part 1(a)(iii).\n\n[[fig:f5]]\n\nWrite program code to amend the main program to:\n\n• declare a new instance of `Board()`\n• store each `BoardObject` in the position given in the table\n• call `DisplayBoard()` for the new board object.\n\nSave your program.\n\nCopy and paste the program code into part 1(c)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 1(c)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "Amend the main program to:\n\n• repeatedly take a row position as input until it is between 0 and 9 inclusive\n• repeatedly take a column position as input until it is between 0 and 9 inclusive\n• use the appropriate method(s) to identify if there is an object in the array position input\n• output \"Miss\" if there is an empty `BoardObject` in that position\n• output the `Code` and `Value` if there is a non-empty `BoardObject` in that position.\n\nAll outputs must include appropriate messages.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program by entering this test data in the order given:\n\nRow position first input:              10\n\nRow position second input:             4\n\nColumn position first input:            −1\n\nColumn position second input:           5\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 1(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class specification table for BoardObject, showing its Code and Value attributes and its constructor and getter methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p01.png",
+      "source_size": [
+        852,
+        830
+      ],
+      "box": [
+        0.0516,
+        0.1602,
+        0.9495,
+        0.5084
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table listing five object identifiers with their codes and integer values.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.1408,
+        0.2427,
+        0.6232,
+        0.4263
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A 10 by 10 board grid with rows and columns numbered 0 to 9 and the position in row 1, column 3 highlighted.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.2007,
+        0.2285,
+        0.8005,
+        0.5666
+      ]
+    },
+    {
+      "id": "f4",
+      "caption": null,
+      "alt": "A class specification table for Board, showing its array attribute and constructor, GetObject, SetObject and DisplayBoard methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.007,
+        0.6076,
+        0.9941,
+        0.952
+      ]
+    },
+    {
+      "id": "f5",
+      "caption": null,
+      "alt": "A table listing five object identifiers and their row and column positions on the board.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-43-q01-p06.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.1408,
+        0.0749,
+        0.6232,
+        0.2664
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,128 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q03-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q03-p06.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q03-p07.png"
+  ],
+  "marks_total": 23,
+  "stem": "A program sorts an array of integers and searches the array for a particular value.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The array of integers, `NumberArray`, stores the following data in the order given:\n\n100     85     644     22     15     8     1\n\nThe array is declared and initialised local to the main program.\n\nWrite program code to declare and initialise the array.\n\nSave your program as Question3_J24.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "The following recursive pseudocode function sorts the array into ascending order using an insertion sort and returns the sorted array.\n\n```text\nDECLARE LastItem : INTEGER\nDECLARE CheckItem : INTEGER\nDECLARE LoopAgain : BOOLEAN\nFUNCTION RecursiveInsertion(IntegerArray : ARRAY[] OF INTEGER,\n                NumberElements : INTEGER) RETURNS ARRAY[] OF INTEGER\n    IF NumberElements <= 1 THEN\n        RETURN IntegerArray\n    ELSE\n        CALL RecursiveInsertion(IntegerArray, NumberElements - 1)\n        LastItem ← IntegerArray[NumberElements - 1]\n        CheckItem ← NumberElements - 2\n    ENDIF\n    LoopAgain ← TRUE\n    IF CheckItem < 0 THEN\n        LoopAgain ← FALSE\n    ELSE\n        IF IntegerArray[CheckItem] < LastItem THEN\n            LoopAgain ← FALSE\n        ENDIF\n    ENDIF\n    WHILE LoopAgain\n        IntegerArray[CheckItem + 1] ← IntegerArray[CheckItem]\n        CheckItem ← CheckItem - 1\n        IF CheckItem < 0 THEN\n            LoopAgain ← FALSE\n        ELSE\n            IF IntegerArray[CheckItem] < LastItem THEN\n                LoopAgain ← FALSE\n            ENDIF\n        ENDIF\n    ENDWHILE\n    IntegerArray[CheckItem + 1] ← LastItem\n    RETURN IntegerArray\nENDFUNCTION\n```\n\nWrite the program code for the pseudocode function `RecursiveInsertion()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Amend the main program to:\n\n• call `RecursiveInsertion()` with the initialised array `NumberArray` and the number of elements as parameters\n• output the word ‘Recursive’\n• output the content of the returned array.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 3(b)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The function `RecursiveInsertion()` can be changed to use iteration instead of recursion.",
+      "text": "Write program code for the function `IterativeInsertion()` to perform the same process as `RecursiveInsertion()` but using iteration instead of recursion.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Write program code to amend the main program to also:\n\n• call `IterativeInsertion()` with the original initialised array `NumberArray`\n• output the word ‘iterative’\n• output the content of the returned array.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 3(c)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The recursive function `BinarySearch()` takes the parameters:\n\n• `IntegerArray` – an array of integers\n• `First` – the index of the first array element\n• `Last` – the index of the last array element\n• `ToFind` – an integer to search for in the array.\n\nThe function uses recursion to perform a binary search for `ToFind` in `IntegerArray`.\nThe function returns the index where `ToFind` is stored or returns −1 if `ToFind` is not in the array.",
+      "text": "Write program code for the recursive function `BinarySearch()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Write program code to amend the main program to:\n\n• call `BinarySearch()` with the sorted array and the integer 644 as the search value\n• output ‘Not found’ if 644 is not found in the array\n• output the index if 644 is found in the array.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 3(d)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

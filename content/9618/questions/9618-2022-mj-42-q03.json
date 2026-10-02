@@ -1,0 +1,104 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q03-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q03-p06.png"
+  ],
+  "marks_total": 27,
+  "stem": "A programmer is designing a computer game that uses a set of cards.\n\nEach card has a number and a colour. The cards are saved in the text file `CardValues.txt`.\n\nThe program has a class named `Card`. The class has the following attributes and methods.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The constructor takes the number and colour of the card as parameters and sets them to the private attributes.\n\nWrite program code to declare the class `Card` and its constructor. Do not write any other methods.\n\nUse your programming language appropriate constructor.\n\nAll attributes should be private. If you are writing in Python, include attribute declarations using comments.\n\nSave your program as `Question3_J22`.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The two get methods return the associated attribute.\n\nWrite program code for the get methods `GetNumber()` and `GetColour()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The text file `CardValues.txt` stores the data for 30 cards, in the order: number, colour.\n\nFor example, the first card in the text file:\n\n1 is the number\nred is the colour.\n\nA 1D array of type `Card` is declared to store all the cards read in from `CardValues.txt`.\n\nWrite the main program to:\n\n• declare an array of type `Card` with 30 elements\n• read in the data for the 30 cards from `CardValues.txt` and assign each to the array.\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The program needs to allow all players (maximum of 5) to select 4 cards from the 30 available. A card can only be selected once, so the program needs to record which cards have already been selected.\n\nThe function, `ChooseCard()`:\n\n• takes as input an integer to represent an array index from 1 to 30\n• validates that the value is between 1 and 30 inclusive\n• checks if the card is available (it has not already been selected)\n• loops until an available card is selected.\n• returns the index of the card if it is available.\n\nAmend the program to store which cards have already been selected and write program code for the function `ChooseCard()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(d) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The main program needs to allow one player to select all their 4 cards.",
+      "text": "Amend the main program to:\n\n• create an array, `Player1`, for player 1 of type `Card`\n• ask player 1 to input 4 integers using the function from part 3(d)\n• store the cards in `Player1`\n• output the number and colour of the 4 cards in `Player1`.\n\nSave your program.\n\nCopy and paste the program code into part 3(e)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program with the following test data:\n\nTest 1:  1    5    9    10\n\nTest 2:  2    2    3    4    4    5\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 3(e)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table headed Card listing the Number and Colour attributes and the Constructor(), GetNumber() and GetColour() methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2022-mj-42-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.054,
+        0.1071,
+        0.9472,
+        0.3261
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

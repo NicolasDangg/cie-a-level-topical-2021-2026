@@ -1,0 +1,90 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2023-mj-42-q02",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2023-mj-42-q02-p01.png",
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2023-mj-42-q02-p02.png"
+  ],
+  "marks_total": 15,
+  "stem": "Gil et al. (2009) used closed-circuit television (CCTV) to record shopper movement patterns in a supermarket. Fig. 2.1 shows the movement pattern for a ‘short trip’ shopper. Shoppers were interviewed twice, with the second being an extensive interview when the shoppers left the supermarket.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Suggest how one ethical guideline could have been followed in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Explain two types of movement pattern identified by the CCTV recordings, other than ‘short trip’.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Explain one feature of the interviews conducted with shoppers in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Give one strength of using the feature you explained in (c)(i) in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the strengths and weaknesses of using CCTV to investigate shopper behaviour. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": "Fig. 2.1",
+      "alt": "A supermarket floor plan showing a shopper’s movement path through the aisles.",
+      "source_image": "/9990/9990-topic-02-consumer-psychology/assets/9990-2023-mj-42-q02-p01.png",
+      "source_size": [
+        852,
+        700
+      ],
+      "box": [
+        0.3286,
+        0.1671,
+        0.6725,
+        0.4657
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

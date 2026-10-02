@@ -1,0 +1,43 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2025-on-32-q04",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2025-on-32-q04-p01.png",
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2025-on-32-q04-p02.png"
+  ],
+  "marks_total": 16,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe the following treatments for anxiety disorders and fear-related disorders:\n• cognitive-behavioural therapy (CBT), and\n• applied tension focusing on treating blood/injection/injury phobia.",
+      "marks": 6,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Evaluate the following treatments for anxiety disorders and fear-related disorders:\n• cognitive-behavioural therapy (CBT), and\n• applied tension focusing on treating blood/injection/injury phobia,\nincluding a discussion of generalisations.\n\nEvaluation in your answer can include strengths, weaknesses and a discussion of issues and debates.",
+      "marks": 10,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-43-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q01-p02.png"
+  ],
+  "marks_total": 26,
+  "stem": "A program reads data from a text file and stores it in a queue. The linear queue `Queue` is stored as a 1D array of up to 50 elements. The queue has the following pointers:\n\n• `HeadPointer` – this stores the index of the first element in the queue, initialised to −1\n• `TailPointer` – this stores the index of the last element in the queue, initialised to −1",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "`Queue` is a global array of 50 integers with all elements initialised to −1 in the main program.\n\nThe two pointers are declared as global variables and initialised to −1\n\nWrite program code to declare and initialise `Queue`, `HeadPointer` and `TailPointer`\n\nSave your program as Question1_J25.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `Enqueue()`:\n\n• takes an integer parameter to store in the next position in the queue\n• returns `FALSE` if the queue is full and the parameter cannot be stored in the queue\n• returns `TRUE` if the parameter is stored in the queue\n• updates the pointers where appropriate.\n\nWrite program code for `Enqueue()`\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Dequeue()`:\n\n• returns the next item in the queue, if the queue is not empty\n• returns −1 if the queue is empty\n• updates the pointers where appropriate.\n\nWrite program code for `Dequeue()`\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The text file `QueueData.txt` stores positive integers. Each integer is on a new line in the file.\n\nThe procedure `CreateQueue()`:\n\n• opens the file `QueueData.txt`\n• reads in each line from the text file and uses `Enqueue()` to insert each line into the queue\n• outputs \"Queue full\" if any item cannot be inserted into the queue\n• uses exception handling when opening and reading from the text file.\n\nThe procedure needs to work for a file that contains an unknown number of lines.\n\nWrite program code for `CreateQueue()`\n\nSave your program.\n\nCopy and paste the program code into part 1(d) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "The main program needs extending to call `CreateQueue()`. The main program then adds together all of the integers stored in the queue, using `Dequeue()` to access each integer. The total is then output.\n\nWrite program code to extend the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(e)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 1(e)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

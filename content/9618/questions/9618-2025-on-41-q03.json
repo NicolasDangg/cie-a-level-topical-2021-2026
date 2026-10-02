@@ -1,0 +1,138 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q03-p04.png"
+  ],
+  "marks_total": 25,
+  "stem": "A program stores records in the 2D array `HashTable`. Each record is stored at a specific index of the array that is calculated using a hashing algorithm with the record’s key field.\n\nThe array has 100 × 10 elements. The hashing algorithm uses the key to generate an index between 0 and 99 (inclusive). If two key fields generate the same index, there is a collision. Any records that have a collision are stored in the next space in the same index.\n\nFor example: In this table two record keys generated the same hash value of 1. Four record keys generated the same hash value of 3.\n\n[[fig:f1]]\n\nThe program uses Object-Oriented Programming (OOP).",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The class `Record` stores data about the records:\n\n[[fig:f2]]\n\nThe attributes `Key` and `Data` are public.\n\nWrite program code to declare the class `Record` and its constructor.\n\nUse your programming language appropriate constructor.\n\nSave your program as Question3_N25.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `InitialiseHashTable()` initialises each element in the array to an empty or null record.\n\nWrite program code to declare the global 2D array `HashTable` and the procedure `InitialiseHashTable()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Hash()`:\n\n• takes an integer key field as a parameter\n• calculates and returns the hash value of the key field.\n\nThe hash value is the result from the formula: `key MOD 100`\n\nWrite program code for `Hash()`\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The procedure `InsertData()`:\n\n• takes an object of type `Record` as a parameter\n• calculates the hash value for the parameter using the appropriate function\n• stores the parameter in the correct position in `HashTable`\n\nYou can assume there will be no more than 10 objects that generate the same hash value.\n\nWrite program code for `InsertData()`\n\nSave your program.\n\nCopy and paste the program code into part 3(d) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The file `\"HashTableData.txt\"` stores 200 key values and string data items in the format:\n\n`key,string`\n\nFor example, the first row in the text file is:\n\n`528,permission`\n\nThe key is 528 and the string data is `\"permission\"`\n\nThe procedure `ReadData()`:\n\n• opens the text file and reads each line\n• splits each line into the key and data\n• calls `InsertData()` with an object containing each key and matching data.\n\nWrite program code for `ReadData()`\n\nSave your program.\n\nCopy and paste the program code into part 3(e) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f",
+      "label": "(f)",
+      "lead": null,
+      "text": "The function `GetRecord()`:\n\n• takes an integer key field as a parameter\n• calculates the hash value for the key field using the appropriate function\n• searches the hash table for the record with the matching key field\n• returns the data for the record if the record is found\n• returns `\"Not found\"` if the record is not found.\n\nWrite program code for `GetRecord()`\n\nSave your program.\n\nCopy and paste the program code into part 3(f) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-i",
+      "label": "(g)(i)",
+      "lead": "The main program:\n\n• calls `InitialiseHashTable()` and `ReadData()`\n• takes five integer key fields as input from the user\n• calls `GetRecord()` with each input and outputs the return value.",
+      "text": "Write program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 3(g)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-ii",
+      "label": "(g)(ii)",
+      "lead": null,
+      "text": "Test your program with the following five inputs in the order given:\n\n528\n1128\n1828\n1062\n39\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 3(g)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table shows array indices 0 to 99 in rows and positions 0 to 9 in columns, with example records in rows 0, 1 and 3.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-41-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.1715,
+        0.9941,
+        0.4259
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A class specification table for Record lists Key as an Integer, Data as a String, and a constructor that initialises both attributes to its parameter values.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-41-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.5032,
+        0.9941,
+        0.6377
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

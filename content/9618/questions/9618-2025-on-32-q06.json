@@ -1,0 +1,114 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-32-q06",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q06-p01.png",
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q06-p02.png"
+  ],
+  "marks_total": 9,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The diagram shows a logic circuit.\n\n[[fig:f1]]\n\nComplete the truth table for the given logic circuit.\nShow your working.",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Complete the Karnaugh map (K-map) for the Boolean expression:\n\n*A̅* × *B̅* × *C* + *A̅* × *B* × *C* + *A* × *B̅* × *C* + *A* × *B* × *C̅*\n\n[[fig:f3]]",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Draw loop(s) around appropriate group(s) in the K-map to produce an optimal sum-of-products.",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Write the Boolean expression from your answer to part b(ii) as a simplified sum-of-products. Do not carry out any further simplification.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A logic circuit with inputs A, B and C, an inverter, two XOR gates, an AND gate and an OR gate, and labelled signals P, Q, R, S and Z.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q06-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0622,
+        0.0393,
+        0.939,
+        0.355
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A truth table with columns A, B, C, P, Q, R, S and Z, with the eight input combinations filled in and the remaining cells blank.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q06-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.1596,
+        0.4199,
+        0.8415,
+        0.7588
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "An empty three-variable Karnaugh map with A as the row variable and BC as the column variables in the order 00, 01, 11, 10.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-32-q06-p02.png",
+      "source_size": [
+        852,
+        574
+      ],
+      "box": [
+        0.3016,
+        0.2317,
+        0.73,
+        0.5889
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [
+    "figure f2: placed 0 times in the text, expected once"
+  ],
+  "warnings": []
+}

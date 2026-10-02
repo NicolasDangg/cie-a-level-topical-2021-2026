@@ -1,0 +1,32 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-32-q04",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2023-on-32-q04-p01.png"
+  ],
+  "marks_total": 3,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Complete the following paragraph about a protocol suite, using words from the given list.\n\nBitTorrent    circuit switching    layered    link    list\npeer-to-peer    queue    stack    star    TCP/IP\n\nSome words are not used.\n\nThe protocols in a [[blank]] determine the interconnectivity rules for a [[blank]] network model such as the [[blank]] model.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

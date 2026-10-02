@@ -1,0 +1,63 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-31-q08",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-17-security/assets/9618-2022-mj-31-q08-p01.png",
+    "/9618/9618-topic-17-security/assets/9618-2022-mj-31-q08-p02.png"
+  ],
+  "marks_total": 8,
+  "stem": "A message is to be sent securely. Software uses a key to encrypt the message before it is sent.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Give two reasons for using key cryptography.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Give two methods of key cryptography that can be used.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "When there is a secure exchange of key(s), the message is sent.\n\nThe use of quantum cryptography is being considered for the secure exchange.",
+      "text": "State two possible benefits of using quantum cryptography.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "State two possible drawbacks of using quantum cryptography.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2022-on-42-q02",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-on-42-q02-p01.png",
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-on-42-q02-p02.png"
+  ],
+  "marks_total": 15,
+  "stem": "Results of Experiment 1 by Woods et al. on the effect of background noise on food perception are shown in Fig. 2.1:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Identify the conditions (levels) of the independent variable from the data in Fig. 2.1.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Give two findings from the data in Fig. 2.1.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Explain the experimental design that was used by Woods et al. in Experiment 1.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Suggest one problem if an alternative experimental design had been used.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the strengths and weaknesses of using laboratory experiments to investigate the effect of background noise on consumer behaviour. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": "Fig. 2.1",
+      "alt": "A bar chart compares differences in intensity of taste compared to baseline for sweetness, saltiness and liking under quiet and loud sound-volume conditions.",
+      "source_image": "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-on-42-q02-p01.png",
+      "source_size": [
+        852,
+        1198
+      ],
+      "box": [
+        0.133,
+        0.0618,
+        0.8615,
+        0.2913
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

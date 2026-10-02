@@ -1,0 +1,191 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p05.png"
+  ],
+  "marks_total": 30,
+  "stem": "A computer game is written using object-oriented programming.\n\nThe game has multiple characters that can move around the screen.\n\nThe class `Character` stores data about the characters. Each character has a name, a current X (horizontal) position and a current Y (vertical) position.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Character` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language’s appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question3_N23.\n\nCopy and paste the program code into part 3(a)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The get methods `GetXPosition()` and `GetYPosition()` each return the relevant attribute.\n\nWrite program code for the get methods.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The set methods `SetXPosition()` and `SetYPosition()` each take a value as a parameter and add this to the current X or Y position.\n\nIf the new value exceeds 10000, it is limited to 10000.\n\nIf the new value is below 0, it is limited to 0.\n\nWrite program code for the set methods.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(iii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iv",
+      "label": "(a)(iv)",
+      "lead": null,
+      "text": "The method `Move()` takes a string parameter: \"up\", \"down\", \"left\" or \"right\".\n\nThe table shows the change each direction will make to the X or Y position.\n\n[[fig:f2]]\n\nUse the appropriate method to change the position value.\n\nWrite program code for `Move()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(iv) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write program code to declare a new instance of `Character` with the identifier Jack.\n\nThe starting X position is 50 and the starting Y position is 50, the character’s name is Jack.\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The class `BikeCharacter` inherits from the class `Character`.\n\n[[fig:f3]]",
+      "text": "Write program code to declare the class `BikeCharacter` and its constructor.\n\nDo not declare the other method.\n\nUse your programming language’s appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "The method `Move()` overrides the method from the parent class.\n\nThe table shows the change each direction will make to the X or Y position.\n\n[[fig:f4]]\n\nWrite program code for `Move()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Write program code to declare a new instance of `BikeCharacter` with the identifier Karla.\n\nThe starting X position is 100, the starting Y position is 50 and the character’s name is Karla.\n\nSave your program.\n\nCopy and paste the program code into part 3(d) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "Write program code to:\n\n• take as input which of the two characters the user would like to move\n• take as input the direction the user would like the character to move\n• call the appropriate method to move the character\n• output the character’s new X and Y position in an appropriate format, for example:\n  \"Karla's new position is X = 100 Y = 200\"\n\nAll inputs require appropriate prompts and must be validated.\n\nSave your program.\n\nCopy and paste the program code into part 3(e)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program twice with the following inputs.\n\nTest 1: jack   right\n\nTest 2: karla   down\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 3(e)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table describing the Character class, its attributes, constructor and methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0434,
+        0.124,
+        0.9577,
+        0.6039
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table mapping the directions up, down, left and right to changes of 10 in the Y or X position.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.1408,
+        0.5169,
+        0.7007,
+        0.699
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A table describing the BikeCharacter constructor and its overridden Move method.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0434,
+        0.0567,
+        0.9577,
+        0.2151
+      ]
+    },
+    {
+      "id": "f4",
+      "caption": null,
+      "alt": "A table mapping the directions up, down, left and right to changes of 20 in the Y or X position.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-on-41-q03-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.1408,
+        0.5162,
+        0.5023,
+        0.6667
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-32-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2025-on-32-q01-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "The composite data type, `Car`, is defined in pseudocode as:\n\n```text\nTYPE Car\n    DECLARE RegNumber : STRING\n    DECLARE Make : STRING\n    DECLARE Model : STRING\n    DECLARE BodyStyle : STRING\n    DECLARE Colour : STRING\n    DECLARE IntoStock : DATE\n    DECLARE Price : REAL\nENDTYPE\n```",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write the pseudocode statement to set up a variable for one record of the composite data type, `Car`.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Write the pseudocode statements to assign the following values to the variable set up in part (a)(i):\n\n• `\"Blue\"` to `Colour`\n• `21/10/2025` to `IntoStock`",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The data type for `BodyStyle` is changed to an enumerated type, `Body`.",
+      "text": "Write the pseudocode statement for the type declaration of `Body` to hold the names of the available choices:\n\nConvertible, Hatchback, Saloon, SUV",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Write the new pseudocode statement required to update the declaration of `BodyStyle` in the definition of `Car`.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

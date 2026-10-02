@@ -1,0 +1,88 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-32-q06",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-32-q06-p01.png"
+  ],
+  "marks_total": 5,
+  "stem": "A logic circuit has two inputs A and B, and two outputs E and F.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Complete the truth table for this logic circuit.\n\n[[fig:f2]]",
+      "marks": 2,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "State the name of this logic circuit.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "State the purpose of each output E and F.",
+      "marks": 2,
+      "kind": "written",
+      "slots": [
+        "Purpose of E",
+        "Purpose of F"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A logic circuit with inputs A and B feeding an XOR gate whose output is E and an AND gate whose output is F.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-32-q06-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.3439,
+        0.04,
+        0.66,
+        0.18
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A truth table with input columns A and B and blank output columns E and F; the input rows are 0, 0; 0, 1; 1, 0; and 1, 1.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-32-q06-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1596,
+        0.229,
+        0.8415,
+        0.4034
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-31-q10",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2024-on-31-q10-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2024-on-31-q10-p02.png"
+  ],
+  "marks_total": 9,
+  "stem": "Several syntax diagrams are shown.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Complete the Backus-Naur Form (BNF) for the given syntax diagrams.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "A new syntax rule, password, is required. It must begin with a letter or a symbol, followed by a digit and end with one or two symbols.",
+      "text": "Draw a syntax diagram for password.",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Write the BNF for password.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Syntax diagrams show the possible letters, symbols, operators and digits, and the sequences that form a label and an equation.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2024-on-31-q10-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.034,
+        0.0393,
+        0.9671,
+        0.923
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

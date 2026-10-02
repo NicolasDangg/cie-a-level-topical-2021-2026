@@ -1,0 +1,41 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-31-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2022-mj-31-q03-p01.png"
+  ],
+  "marks_total": 8,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Data can be sent over networks using either circuit switching or packet switching.\n\nDescribe both methods of data transmission. Include a different advantage and disadvantage for each method.",
+      "marks": 8,
+      "kind": "written",
+      "slots": [
+        "Circuit switching",
+        "Advantage",
+        "Disadvantage",
+        "Packet switching",
+        "Advantage",
+        "Disadvantage"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [
+    "part main: duplicate slot labels"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,181 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p05.png"
+  ],
+  "marks_total": 30,
+  "stem": "A program stores data about trains and train stations using Object-Oriented Programming (OOP).\n\nThe class `Train` stores the data about the trains:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Train` and its constructor.\n\nDo not declare the other methods.\n\nAll attributes should be private.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question2_N25.\n\nCopy and paste the program code into part 2(a)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The methods `GetTrainIDNumber()` and `GetRoute()` return the appropriate attribute.\n\nWrite program code for `GetTrainIDNumber()` and `GetRoute()`\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The program is tested with four trains:\n\n[[fig:f2]]\n\nWrite program code to declare an instance of `Train` for each of the four trains.\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The class `Station` stores the data about the stations:\n\n[[fig:f3]]",
+      "text": "Write program code to declare the class `Station` and its constructor.\n\nDo not declare the other methods.\n\nAll attributes should be private.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "The method `AddTrain()` takes a `Train` parameter. The method compares the attributes `NumberTrains` and `NumberPlatforms` to identify if there is a platform available (a platform currently with no train).\n\nThe method returns `FALSE` if there are no platforms available.\n\nIf there is a platform available, the method:\n\n• stores the `Train` parameter in the array `Trains`\n• updates the appropriate attribute(s)\n• returns `TRUE`\n\nWrite program code for `AddTrain()`\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(ii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "The method `GetTrains()` returns the string `\"There are no trains\"` if there are no trains at the station platforms.\n\nIf there are trains at the station platforms, the method returns a string in the format:\n\n`The trains at station <StationID> are:`\n`<TrainIDNumber> on route number <Route>`\n\nThe line `<TrainIDNumber> on route number <Route>` is repeated for each train at the station platforms.\n\nFor example: If the station with the station ID `\"NT1\"` has two trains with the train ID numbers `\"48RTG\"`, `\"6UFH\"`, the method will produce this output:\n\n`The trains at station NT1 are:`\n`48RTG on route number 43`\n`6UFH on route number 12`\n\nWrite program code for `GetTrains()`\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(iii) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The program is tested with two stations:\n\n[[fig:f4]]",
+      "text": "Write program code to amend the main program to declare an instance of `Station` for each of the two stations.\n\nSave your program.\n\nCopy and paste the program code into part 2(d)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "The four trains attempt to stop at the following stations in the order given:\n\n• Train 12ADV, station STH\n• Train 33ART, station STH\n• Train 9FKF, station STH\n• Train 21VBC, station NTH\n\nWrite program code to amend the main program to:\n\n• add each train to the given station using `AddTrain()`\n• output `\"Station is full\"` for any train where the return value indicates it cannot be added to the station\n• output the trains at each station using `GetTrains()`\n\nSave your program.\n\nCopy and paste the program code into part 2(d)(ii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 2(d)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class table for Train listing its attributes and methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.0668,
+        0.9941,
+        0.2866
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table of four train ID numbers and their routes.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0962,
+        0.052,
+        0.4049,
+        0.212
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A class table for Station listing its attributes and methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0516,
+        0.052,
+        0.9941,
+        0.4208
+      ]
+    },
+    {
+      "id": "f4",
+      "caption": null,
+      "alt": "A table of two station IDs and their numbers of platforms.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-41-q02-p05.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0962,
+        0.052,
+        0.3991,
+        0.1671
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

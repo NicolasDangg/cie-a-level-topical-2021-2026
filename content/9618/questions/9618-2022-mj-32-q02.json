@@ -1,0 +1,70 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-32-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-32-q02-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-32-q02-p02.png"
+  ],
+  "marks_total": 7,
+  "stem": "A declarative language is used to represent the following facts about a school.\n\n```\n01 teaches(alan, mathematics).\n02 teaches(ioana, geography).\n03 teaches(nina, history).\n04 teaches(alan, statistics).\n05\n06 studies(ahmed, history).\n07 studies(freya, history).\n08 studies(kim, history).\n09 studies(freya, geography).\n10 studies(hua, mathematics).\n11 studies(hua, statistics).\n12 studies(hua, geography).\n13\n14 tutors(alan, kim).\n15 tutors(alan, hua).\n16 tutors(alan, freya).\n17 tutors(nina, ahmed).\n```\n\nThese clauses have the following meaning:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "More facts are to be included. Sam studies history and Nina is his tutor.\n\nWrite the additional clauses to record these facts.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Using the variable `Student`, the goal:\n\n```\nstudies(Student, history)\n```\n\nreturns\n\n```\nStudent = freya, ahmed, kim\n```\n\nWrite the result returned by the goal:\n\n```\nstudies(Student, geography)\n```\n\nStudent =",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Write the goal, using the variable X, to find all the students who have a tutor that teaches them. For example, Hua has Alan for a tutor and is also taught mathematics by Alan.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-column table gives clause numbers and their meanings: 01 means Alan teaches mathematics, 06 means Ahmed studies history, and 14 means Alan is Kim’s tutor.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-32-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.23,
+        0.3865,
+        0.7711,
+        0.5089
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}
