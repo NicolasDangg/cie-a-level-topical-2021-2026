@@ -42,6 +42,8 @@ export type QuestionMarking = {
   /** Self-marks for graph, drawing and other manual parts. */
   selfMarks: Record<string, { score: number; at: number }>
   feedback: { result: SavedFeedback; basedOn: number } | null
+  /** Provider cost reported for this question's marking and feedback, summed (USD); calls counted either way. */
+  usage?: { costUsd: number; calls: number }
   /** The last marking run's diagnostics, trimmed. Owner-only. */
   diagnostics: { at: string; markingRunId: string; data: MarkDiagnostics | Record<string, unknown> } | null
 }

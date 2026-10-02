@@ -22,6 +22,14 @@ function boundDiagnostics(d: MarkResult['diagnostics']) {
   return JSON.stringify(trimmed).length <= DIAGNOSTICS_CHARS ? trimmed : { ...trimmed, calls: calls.map((c) => ({ ...c, raw: '[trimmed]' })) }
 }
 
+const addUsage = (u: QuestionMarking['usage'], cost: number | null, calls: number) => ({ costUsd: (u?.costUsd ?? 0) + (cost ?? 0), calls: (u?.calls ?? 0) + calls })
+
+/** Reported provider cost for an attempt: practice and results marking plus feedback. */
+export function attemptUsage(a: Attempt) {
+  const all = [...Object.values(a.practice), ...Object.values(a.marking)]
+  return { costUsd: all.reduce((s, m) => s + (m.usage?.costUsd ?? 0), 0), calls: all.reduce((s, m) => s + (m.usage?.calls ?? 0), 0) }
+}
+
 const store = (a: Attempt, phase: Phase) => (phase === 'practice' ? a.practice : a.marking)
 
 export function answersFor(a: Attempt, phase: Phase, qid: string) {
@@ -80,6 +88,7 @@ export function mergeResult(a: Attempt, phase: Phase, question: ExtractedQuestio
     }
   }
   if (changed) m.revision += 1
+  m.usage = addUsage(m.usage, result.diagnostics.costUsd, result.diagnostics.calls.length)
   m.diagnostics = { at: result.markedAt, markingRunId: result.markingRunId, data: boundDiagnostics(result.diagnostics) }
   const next = { ...a, [phase === 'practice' ? 'practice' : 'marking']: { ...store(a, phase), [question.id]: m } }
   return next
@@ -130,13 +139,15 @@ export async function requestFeedback(api: Api, a: Attempt, question: ExtractedQ
   return result
 }
 
+const sumCost = (calls: { usage: Record<string, number> | null }[]) => calls.reduce((s, c) => s + (typeof c.usage?.cost === 'number' ? c.usage.cost : 0), 0)
+
 /** Applies feedback only to the attempt and marking revision it was written for. */
 export function mergeFeedback(a: Attempt, question: ExtractedQuestion, fb: FeedbackResult): Attempt | null {
   const m = a.marking[question.id]
   if (fb.attemptId !== a.id || !m || fb.markingRevision !== m.revision) return null
   const { diagnostics: _omit, ...saved } = fb
   void _omit
-  return { ...a, marking: { ...a.marking, [question.id]: { ...m, feedback: { result: saved, basedOn: fb.markingRevision } } } }
+  return { ...a, marking: { ...a.marking, [question.id]: { ...m, usage: addUsage(m.usage, sumCost(fb.diagnostics.calls), fb.diagnostics.calls.length), feedback: { result: saved, basedOn: fb.markingRevision } } } }
 }
 
 /** Every change to a question's marks goes through here: it bumps the marking revision. */

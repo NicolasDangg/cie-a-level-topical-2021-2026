@@ -6,7 +6,7 @@ import type { ExtractedQuestion, TopicFile } from '../../src/content/types'
 import { setHref } from '../../src/practice/data'
 import { MarkPicker, PartAnswerView } from '../../src/practice/ResultParts'
 import { downloadJson, type Attempt, type QuestionMarking } from './attempts'
-import { autoMarkOnOpen, changeMarking, mergeFeedback, requestFeedback } from './marking'
+import { attemptUsage, autoMarkOnOpen, changeMarking, mergeFeedback, partsToMark, requestFeedback } from './marking'
 import type { AttemptProps } from './OwnerDraft'
 import { OwnerShell } from './OwnerShell'
 import { PointList, StatusBadge, scoreText } from './PartViews'
@@ -66,6 +66,7 @@ export function OwnerResults({ attempt, update, latest, saveState, topic, questi
             <Download size={14} aria-hidden /> Export
           </button>
           <span className="flex-1" />
+          <UsageNote attempt={attempt} />
           <SaveStatus state={saveState} attempt={attempt} inline />
         </div>
         <p role="status" className="sr-only">
@@ -117,6 +118,7 @@ function QuestionResult({
       ? ms.image_paths.map((src, i) => <CropSheet key={src} src={src} alt={`Official mark scheme for ${q.id}, page ${ms.source_pages[i] ?? i + 1}`} sourcePdfUrl={ms.mark_scheme_url ?? meta?.source_pdf_url ?? ''} sourcePage={ms.source_pages[i]} />)
       : [<p key="none" className="m-0 text-sm text-ink-muted">The official mark scheme for this question isn't available.</p>]
 
+  const todo = partsToMark(attempt, 'results', q)
   const feedbackStale = m?.feedback && m.feedback.basedOn !== m.revision
   const canFeedback = !!m && parts.some((p) => p.ai?.mode === 'points' && p.points.length > 0 && (p.score !== null || p.overridden))
 
@@ -164,8 +166,8 @@ function QuestionResult({
           <button type="button" onClick={() => setChecking((c) => !c)} aria-pressed={checking} className="h-9 rounded-md border border-rule-strong px-3 text-sm">
             {checking ? 'Done checking' : 'Check marking'}
           </button>
-          <button type="button" onClick={() => marker.mark(q)} disabled={marker.busy[q.id]} className="h-9 rounded-md border border-rule-strong px-3 text-sm disabled:opacity-60">
-            {marker.busy[q.id] ? 'Marking…' : m && Object.keys(m.errors).length ? 'Retry failed parts' : 'Mark this question'}
+          <button type="button" onClick={() => marker.mark(q)} disabled={marker.busy[q.id] || todo.length === 0} className="h-9 rounded-md border border-rule-strong px-3 text-sm disabled:opacity-60">
+            {marker.busy[q.id] ? 'Marking…' : todo.length === 0 ? 'Marked' : m && Object.keys(m.errors).length ? 'Retry failed parts' : 'Mark this question'}
           </button>
           {canFeedback && (
             <button type="button" onClick={getFeedback} disabled={feedbackState.busy} className="h-9 rounded-md border border-rule-strong px-3 text-sm disabled:opacity-60">
@@ -307,5 +309,15 @@ function PartBlock({
         </>
       )}
     </li>
+  )
+}
+
+function UsageNote({ attempt }: { attempt: Attempt }) {
+  const u = attemptUsage(attempt)
+  if (!u.calls) return null
+  return (
+    <span className="text-xs text-ink-muted">
+      Marking cost for this attempt: ${u.costUsd.toFixed(4)} reported over {u.calls} provider call{u.calls === 1 ? '' : 's'}
+    </span>
   )
 }

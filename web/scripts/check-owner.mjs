@@ -246,6 +246,19 @@ async function ownerFlow() {
   if (!(await q1.textContent()).includes('Mock feedback')) fail('flow: feedback lost on reload')
   if (!(await q2.textContent()).includes('Your score: 2/')) fail('flow: graph self-mark lost on reload')
 
+  // The session expires mid-work: the app closes to the key box, nothing is
+  // lost, and signing in again continues the same attempt.
+  if (!(await q2.getByRole('button', { name: 'Marked' }).isDisabled())) fail('flow: a fully marked question still offers marking')
+  await context.clearCookies()
+  await q1.getByRole('button', { name: 'Update feedback' }).click()
+  await page.getByRole('dialog', { name: 'Sign in' }).waitFor()
+  await page.getByLabel('Key').fill(KEY)
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await page.getByRole('heading', { name: 'Saved sets' }).waitFor()
+  await page.goto(attemptUrl, { waitUntil: 'networkidle' })
+  await q1.locator('header').getByText('5/9').waitFor()
+  if (!(await page.getByText('Marking cost for this attempt').count())) fail('flow: per-attempt usage not shown')
+
   // Saved sets lists it; reopening shows the same results.
   await page.goto(`${BASE}/owner/`, { waitUntil: 'networkidle' })
   const entry = page.locator('li', { hasText: 'Gravitational' }).first()

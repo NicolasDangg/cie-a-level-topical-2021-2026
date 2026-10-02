@@ -11,7 +11,13 @@ npm run serve:site   # serve site/ like Vercel does (http://localhost:4174)
 npm run check:site -- <outDir>           # end-to-end checks of site/ (after build)
 npm run screenshots -- <outDir> [path]   # card checks; needs `npm run dev` running
 npm run check:review -- <outDir>         # review tool checks; needs `npm run dev` running
+npm run check:public                     # audit site/ for private material (also ends `build`)
+npm run check:owner-logic                # node:test: owner server and app logic, mocked providers
+npm run check:owner -- <outDir>          # owner flow in a browser against site/ (after build)
 ```
+
+`npm run build` also builds the owner pages into `private/` (never published;
+served by the `/owner` function after sign-in). See `../server/README.md`.
 
 ## How content is served
 
