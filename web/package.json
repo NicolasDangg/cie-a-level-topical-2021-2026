@@ -17,7 +17,7 @@
     "check:practice": "node scripts/check-practice.mjs",
     "build:owner": "OWNER_BUILD=login vite build -c vite.owner.config.ts && OWNER_BUILD=app vite build -c vite.owner.config.ts",
     "check:public": "node scripts/check-public.mjs",
-    "check:owner-logic": "node --test ../server/test/*.test.mjs",
+    "check:owner-logic": "node --test ../server/test/*.test.mjs && node --import ./scripts/ts-resolve.mjs --test owner/test/*.test.ts",
     "check:owner": "node scripts/check-owner.mjs"
   },
   "dependencies": {

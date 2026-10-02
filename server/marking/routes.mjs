@@ -18,8 +18,11 @@ function refusal(err) {
   return json(body, { status: err.status })
 }
 
-/** Builds the routes; tests pass a mock fetch. */
-export function makeMarkingRoutes({ fetchImpl, rubricsDir } = {}) {
+/**
+ * Builds the routes; tests pass a mock fetch. OWNER_RUBRICS_DIR points local
+ * checks at test rubrics; it is ignored on Vercel.
+ */
+export function makeMarkingRoutes({ fetchImpl, rubricsDir = process.env.VERCEL ? undefined : process.env.OWNER_RUBRICS_DIR || undefined } = {}) {
   return {
     async 'POST mark'({ request, store, env }) {
       const parsed = readMarkRequest(await readJson(request, LIMITS.requestBytes))
