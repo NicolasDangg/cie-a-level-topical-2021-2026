@@ -44,7 +44,10 @@ export type ResultPoint = {
   comment: string | null
 }
 
-export type PartError = { code: 'provider_unavailable' | 'provider_invalid' | 'rubric_missing' | 'rubric_unreviewed' | 'rubric_mismatch' | 'limit_reached' | 'unsupported' | 'internal'; message: string }
+export type PartError = {
+  code: 'provider_unavailable' | 'provider_invalid' | 'rubric_missing' | 'rubric_unreviewed' | 'rubric_mismatch' | 'rubric_invalid' | 'limit_reached' | 'missing_answer' | 'internal'
+  message: string
+}
 
 export type ResultPart = {
   partId: string
@@ -102,6 +105,9 @@ export type MarkDiagnostics = {
   probabilities: Record<string, number>
   totalMs: number
   costUsd: number | null
+  rubricStatus: string
+  escalationFailed?: boolean
+  problems?: string[]
 }
 
 export type FeedbackRequest = {
@@ -137,3 +143,4 @@ export function readMarkRequest(body: unknown): { ok: true; value: MarkRequest }
 export function answerIsEmpty(answer: MarkAnswer | undefined): boolean
 export function validateResult(result: unknown, options?: { maxima?: Record<string, number> | null; answers?: Record<string, MarkAnswer> | null }): string[]
 export function evidenceInAnswer(evidence: string, answer: MarkAnswer | undefined): boolean
+export function readFeedbackRequest(body: unknown): { ok: true; value: FeedbackRequest } | { ok: false; problems: string[] }

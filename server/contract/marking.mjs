@@ -173,3 +173,44 @@ export function evidenceInAnswer(evidence, answer) {
   const hay = [answer.text, answer.final, ...(answer.slots ?? []), ...(answer.blanks ?? [])].filter((s) => typeof s === 'string').map(squashSpace)
   return hay.some((h) => h.includes(needle))
 }
+
+/**
+ * Validates a feedback request: the original answers plus the effective
+ * decisions (after the owner's corrections) that feedback must explain.
+ */
+export function readFeedbackRequest(body) {
+  const problems = []
+  if (!isObject(body)) return { ok: false, problems: ['body is not an object'] }
+  const allowed = new Set(['schema', 'attemptId', 'answerRevision', 'markingRevision', 'subject', 'questionId', 'answers', 'parts'])
+  for (const key of Object.keys(body)) if (!allowed.has(key)) problems.push(`unexpected field ${key}`)
+  if (body.schema !== FEEDBACK_SCHEMA) problems.push('wrong schema')
+  if (!isUuid(body.attemptId)) problems.push('attemptId')
+  if (!isInt(body.answerRevision, 1, 1e9)) problems.push('answerRevision')
+  if (!isInt(body.markingRevision, 1, 1e9)) problems.push('markingRevision')
+  if (!/^\d{4}$/.test(body.subject ?? '') || !isQuestionId(body.questionId) || !String(body.questionId).startsWith(`${body.subject}-`)) problems.push('question')
+  const answers = {}
+  if (!isObject(body.answers)) problems.push('answers')
+  else
+    for (const [partId, value] of Object.entries(body.answers)) {
+      const [answer, problem] = isPartId(partId) ? readPartAnswer(value) : [null, 'bad part id']
+      if (problem) problems.push(`${partId}: ${problem}`)
+      else answers[partId] = answer
+    }
+  const parts = []
+  if (!Array.isArray(body.parts) || body.parts.length === 0 || body.parts.length > LIMITS.parts) problems.push('parts')
+  else
+    for (const p of body.parts) {
+      if (!isObject(p) || !isPartId(p.partId) || !(p.score === null || isInt(p.score, 0, 100)) || typeof p.overridden !== 'boolean' || !Array.isArray(p.points) || p.points.length > 40) {
+        problems.push('bad part')
+        continue
+      }
+      const points = []
+      for (const pt of p.points) {
+        if (!isObject(pt) || typeof pt.id !== 'string' || !POINT_DECISIONS.includes(pt.decision) || !(pt.awarded === null || isInt(pt.awarded, 0, 20))) problems.push(`${p.partId}: bad point`)
+        else points.push({ id: pt.id, awarded: pt.awarded, decision: pt.decision })
+      }
+      parts.push({ partId: p.partId, score: p.score, overridden: p.overridden, points })
+    }
+  if (problems.length) return { ok: false, problems }
+  return { ok: true, value: { schema: FEEDBACK_SCHEMA, attemptId: body.attemptId, answerRevision: body.answerRevision, markingRevision: body.markingRevision, subject: body.subject, questionId: body.questionId, answers, parts } }
+}

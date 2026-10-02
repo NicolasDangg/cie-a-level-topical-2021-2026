@@ -94,6 +94,49 @@ Graph sketches and every other drawn answer are `manual` (self-marked
 against the official scheme) whatever the draft says; level-marked parts keep
 their levels and stay unmarked by AI until evaluated against owner labels.
 
+## Marking
+
+`POST /owner/api/mark` marks one question (`server/marking/mark.mjs`):
+
+- Graph and drawing parts are `manual`: no provider call, ever.
+- Parts without an approved, current rubric are `needs_review` with the
+  rubric's error code. Level-marked parts stay `manual` until evaluated.
+- A blank answer scores 0 without a provider call; an answer field that was
+  never sent is `missing_answer`, not zero.
+- Numeric points are compared in code (`numbers.mjs`).
+- Each semantic mark point is one Jev noul question; all of a part's points
+  go in one request, with the question context, earlier answers and the
+  learner's answer as data. P(yes) ≥ award threshold is yes, ≤ deny threshold
+  is no, anything between is unsure.
+- Unsure points get one bounded Luna call per question; Luna must quote the
+  learner's own words to award, or the point stays unsure.
+- Code applies `impliedBy`, `requires`, groups and the part maximum
+  (`rules.mjs`). If the unsure points could change the score, the part is
+  `needs_review` with `score: null` and `confirmedScore` set.
+- Provider failures, malformed output and spending limits make a part
+  `error` with a code, never a zero. Results are validated before they are
+  returned; an invalid result is a 502, not a quietly corrected grade.
+
+`POST /owner/api/feedback` asks Luna for comments from the original answers
+and the effective decisions after corrections; it echoes `markingRevision`.
+
+Environment: `OPENROUTER_API_KEY` (server only), optional
+`MARKING_JUDGE_MODEL` / `MARKING_REASONER_MODEL` (allowlisted),
+`MARKING_AWARD_THRESHOLD` / `MARKING_DENY_THRESHOLD` (defaults 0.9 / 0.1, not
+yet evaluated), `MARKING_DAILY_USD` (default 1.00) and `MARKING_HOURLY_CALLS`
+(default 150). Spending limits use reported cost and are only as good as
+OpenRouter's usage reports: also put a credit limit on the key itself.
+
+### Before trusting it
+
+1. `node server/tools/smoke-providers.mjs --spend` confirms both endpoints,
+   their response shapes and the model versions that respond.
+2. Write labels (`server/eval/labels/README.md`), then
+   `node server/tools/evaluate-marking.mjs --labels <file> --out report.json`.
+   It compares Jev-only, Luna-only and the hybrid, and picks thresholds on
+   the tune split only.
+3. Set the thresholds and `MARKING_THRESHOLDS_EVALUATED=1` from that report.
+
 ## Checks
 
 ```sh
