@@ -1,0 +1,116 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q03-p05.png"
+  ],
+  "marks_total": 25,
+  "stem": "A program implements two stacks using 1D arrays. One stack stores the names of colours. One stack stores the names of animals.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The program contains the following global arrays and variables:\n\n• 1D array `Animal` to store the names of up to 20 animals.\n• 1D array `Colour` to store the names of up to 10 colours.\n• `AnimalTopPointer` to point to the next free space in the array `Animal`, initialised to 0.\n• `ColourTopPointer` to point to the next free space in the array `Colour`, initialised to 0.\n\nWrite program code to declare the global arrays and variables.\n\nSave your program as **Question3_J2023**.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Study the pseudocode function `PushAnimal()`:\n\n```\nFUNCTION PushAnimal(DataToPush : STRING) RETURNS BOOLEAN\n\n    IF AnimalTopPointer = 20 THEN\n\n        RETURN FALSE\n\n    ELSE\n\n        Animal[AnimalTopPointer] ← DataToPush\n\n        AnimalTopPointer ← AnimalTopPointer + 1\n\n        RETURN TRUE\n\n    ENDIF\n\nENDFUNCTION\n```\n\nWrite program code for the function `PushAnimal()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Study the pseudocode function `PopAnimal()`:\n\n```\nFUNCTION PopAnimal() RETURNS STRING\n\n    DECLARE ReturnData : STRING\n\n    IF AnimalTopPointer = 0 THEN\n\n        RETURN \"\"\n\n    ELSE\n\n        ReturnData ← Animal[AnimalTopPointer - 1]\n\n        AnimalTopPointer ← AnimalTopPointer - 1\n\n        RETURN ReturnData\n\n    ENDIF\n\nENDFUNCTION\n```\n\nWrite program code to declare the function `PopAnimal()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "The procedure `ReadData()`:\n\n• reads the animal names from the file `AnimalData.txt`\n• uses `PushAnimal()` to insert each name onto the stack\n• uses appropriate exception handling if the file does not exist.\n\nWrite program code for the procedure `ReadData()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(iii) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iv",
+      "label": "(b)(iv)",
+      "lead": null,
+      "text": "The function `PushColour()` performs the same actions as `PushAnimal()` but inserts an item into `Colour`.\n\nThe function `PopColour()` performs the same actions as `PopAnimal()` but removes the next item from `Colour`.\n\nWrite program code for the functions `PushColour()` and `PopColour()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(iv) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-v",
+      "label": "(b)(v)",
+      "lead": null,
+      "text": "Amend the procedure `ReadData()` so that it also:\n\n• reads the colours from the text file `ColourData.txt`\n• uses `PushColour()` to insert each colour onto the stack\n• uses appropriate exception handling if the file does not exist.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(v) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The procedure `OutputItem()`:\n\n• pops the next item from both `Animal` and `Colour`\n• outputs the colour and animal on one line, for example \"black horse\"\n\nIf there is no data in `Colour`:\n\n• the animal is pushed back onto `Animal`\n• \"No colour\" is output.\n\nIf there is no data in `Animal`:\n\n• the colour is pushed back onto `Colour`\n• \"No animal\" is output.\n\nWrite program code for the procedure `OutputItem()`\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The main program:\n\n• calls the procedure `ReadData()`\n• calls `OutputItem()` four times.",
+      "text": "Write program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 3(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

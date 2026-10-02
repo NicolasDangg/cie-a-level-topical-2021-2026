@@ -1,0 +1,49 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-33-q05",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-33-q05-p01.png"
+  ],
+  "marks_total": 4,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Complete the table by filling in the missing object-oriented programming (OOP) terms and descriptions.\n\n[[fig:f1]]",
+      "marks": 4,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A two-column table headed “OOP term” and “Description”, with two missing terms and descriptions for Object and Method.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-33-q05-p01.png",
+      "source_size": [
+        852,
+        560
+      ],
+      "box": [
+        0.0634,
+        0.1304,
+        0.9378,
+        0.9286
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

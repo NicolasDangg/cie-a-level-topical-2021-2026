@@ -1,0 +1,82 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2025-m-42-q09",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2025-m-42-q09-p01.png"
+  ],
+  "marks_total": 24,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Plan a study using an online questionnaire to investigate whether rational emotive behaviour therapy (REBT) is effective as a treatment for depression.\n\nYour plan must include details about:\n• question scoring/interpretation\n• ethical guidelines.",
+      "marks": 10,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "For one piece of psychological knowledge on which your plan is based:",
+      "text": "Describe this psychological knowledge.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Explain how you used two features of this psychological knowledge to plan your study.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Explain one reason for your choice of question scoring/interpretation.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Explain one weakness of your choice of question scoring/interpretation.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "Explain one reason for your choice of an ethical guideline that you followed.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2022-mj-41-q02",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-mj-41-q02-p01.png",
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-mj-41-q02-p02.png"
+  ],
+  "marks_total": 15,
+  "stem": "Dayan and Bar-Hillel (2011) conducted research on how the position of a food item on a menu influenced what participants ordered to eat. They compared four versions of menu item order. They described their sample and sampling technique in Study 1 as:\n• 240 participants\n• from the Hebrew University, Jerusalem\n• all were students\n• aged 19–35 years\n• 52% female, 48% male\n• recruited individually from around the campus.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Suggest which sampling technique could have been used in Study 1.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Suggest one strength of the sample used in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Suggest one weakness of the sample used in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Identify two of the versions of menu item order used in Study 1.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Explain why participants were randomly allocated to a version of menu item order.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the strengths and weaknesses of using a laboratory experiment to study menu item order. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

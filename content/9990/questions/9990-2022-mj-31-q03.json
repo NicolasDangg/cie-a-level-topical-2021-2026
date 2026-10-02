@@ -1,0 +1,52 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2022-mj-31-q03",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-mj-31-q03-p01.png"
+  ],
+  "marks_total": 12,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Lauterborn proposed ‘the 4 Cs marketing mix model’ of advertising.\n\nIdentify two of the ‘Cs’.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Describe the procedure and one result from the study by Auty and Lewis (2004) on product placement in films.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Explain one strength and one weakness of the study by Auty and Lewis.",
+      "marks": 6,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

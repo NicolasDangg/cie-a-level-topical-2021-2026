@@ -1,0 +1,86 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-on-31-q04",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2021-on-31-q04-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2021-on-31-q04-p02.png"
+  ],
+  "marks_total": 7,
+  "stem": "The following syntax diagrams for a particular programming language show the syntax of:\n\n• a digit\n• a capital letter\n• a character.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write the Backus-Naur Form (BNF) notation of the syntax diagram for character.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "A password must begin with a character and be followed by one or more digits or capital letters.",
+      "text": "State an example of a valid password.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "A valid password is represented by the syntax diagram:\n\n[[fig:f2]]\n\nWrite the BNF notation of the syntax diagram for password.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Three syntax diagrams show the alternatives for a digit, a capital letter and a character.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2021-on-31-q04-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.07,
+        0.11,
+        0.9354,
+        0.6908
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A password syntax diagram begins with a character, followed by one or more digits or capital letters.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2021-on-31-q04-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.09,
+        0.1749,
+        0.91,
+        0.3223
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

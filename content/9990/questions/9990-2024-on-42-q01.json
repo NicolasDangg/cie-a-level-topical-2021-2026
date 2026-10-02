@@ -1,0 +1,62 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2024-on-42-q01",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2024-on-42-q01-p01.png"
+  ],
+  "marks_total": 10,
+  "stem": "The key study by Chapman and DeLapp (2013) treated an individual with a blood/injection/injury phobia using an exposure hierarchy with applied tension:",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Explain what is meant by the term ‘exposure hierarchy’.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Give two examples of situations included in the exposure hierarchy in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Suggest how blood/injection/injury phobia could be diagnosed without using rating scales. Your suggestion must be ethical.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Explain one strength and one weakness of the case study research method as used in this study.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

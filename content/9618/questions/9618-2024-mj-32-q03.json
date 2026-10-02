@@ -1,0 +1,42 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-32-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-32-q03-p01.png"
+  ],
+  "marks_total": 7,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Explain what is meant by the term non-composite data type and give an example of a non-composite data type.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write pseudocode statements to declare the set data type `EvenNumbers` to hold this set of even numbers between 2 and 12:\n\n2, 4, 6, 8, 10, 12",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

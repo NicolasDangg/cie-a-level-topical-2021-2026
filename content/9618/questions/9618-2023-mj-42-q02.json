@@ -1,0 +1,111 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-42-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q02-p03.png"
+  ],
+  "marks_total": 28,
+  "stem": "A business sells a single product. Customers can purchase one or more of this product.\n\nEach sale has an ID and a quantity, for example \"ABC\" and 2\n\nThe business needs a program to store the data about the sales in a circular queue data structure.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare a record structure, `SaleData`, to store the data about each sale.\n\nSave your program as **Question2_J2023**.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write program code to:\n\n• declare a global array, `CircularQueue`, of 5 items to store the sale records\n• declare the global pointers `Head` and `Tail`\n• declare the global variable `NumberOfItems`\n• initialise all elements of the array `CircularQueue` to an empty record, where the ID is null (\"\") and quantity is -1\n• initialise `Head`, `Tail` and `NumberOfItems` to 0\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Enqueue()`:\n\n• takes a new record as a parameter\n• inserts the record in the circular queue at the element pointed to by `Tail`\n• updates pointers and other variables as required\n• returns -1 if the circular queue is full\n• returns 1 if the record is stored successfully.\n\nWrite program code for the function `Enqueue()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The function `Dequeue()`:\n\n• returns a null or empty record if the circular queue is empty\n• returns the first record in the queue if the circular queue is not empty\n• updates pointers and other variables as required.\n\nWrite program code for the function `Dequeue()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(d) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The procedure `EnterRecord()`:\n\n• takes an ID and quantity as input and creates a sale record\n• uses `Enqueue()` to insert the record in the circular queue\n• outputs \"Full\" if the record was not inserted in the circular queue\n• outputs \"Stored\" if the record was inserted in the circular queue.\n\nWrite program code for the procedure `EnterRecord()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(e) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-i",
+      "label": "(f)(i)",
+      "lead": "The following sale records need to be entered into the program:\n\n[[fig:f1]]",
+      "text": "Amend the main program to:\n\n• use `EnterRecord()` to input the six records in the table\n• use `Dequeue()` to remove one record\n• output either the ID and quantity of the removed record, or an error message if the circular queue is empty\n• use `EnterRecord()` to input the record with the ID \"LLP\" for a second time\n• output the ID and quantity for all the records currently stored in the array `CircularQueue`.\n\nWrite program code to perform these tasks.\n\nSave your program.\n\nCopy and paste the program code into part 2(f)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-ii",
+      "label": "(f)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 2(f)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table with columns ID and Quantity, listing ADF 10, OOP 1, BXW 5, XXZ 22, HQR 6, and LLP 3.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-mj-42-q02-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.3545,
+        0.052,
+        0.6467,
+        0.2537
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-31-q11",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-31-q11-p01.png",
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-31-q11-p02.png"
+  ],
+  "marks_total": 7,
+  "stem": "The table shows assembly language instructions for a processor that has one register, the Accumulator (ACC).\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write assembly language code, using only the given instruction set to:\n\n• store the denary value 100 as a named constant\n• subtract the constant from the value contained in address 632\n• store the result in variable `Answer`.\n\nShow the initialisation of the constant and `Answer` in the table provided.\n\n[[fig:f2]]",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The address 632 contains the value 45.\n\nState the value of `Answer` after the code described in part (a) has executed.",
+      "marks": 1,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table lists assembly language labels, instructions, opcodes, operands and explanations, followed by notes about denary values and labels.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-31-q11-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0634,
+        0.0553,
+        0.9378,
+        0.4343
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A blank table with the column headings Label and Contents and three empty rows.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2025-on-31-q11-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.25,
+        0.7668,
+        0.7512,
+        0.8838
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

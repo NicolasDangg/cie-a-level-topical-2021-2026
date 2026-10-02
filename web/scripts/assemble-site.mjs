@@ -10,8 +10,8 @@ import { PRACTICE_SUBJECTS, practiceIndex } from '../build/practice-index.mjs'
 
 const repo = fileURLToPath(new URL('../..', import.meta.url))
 const site = fileURLToPath(new URL('../site', import.meta.url))
-// Never published: VCS, build tooling, local state.
-const SKIP = new Set(['.git', '.gitignore', '.vercel', '.DS_Store', 'web', 'node_modules', '__pycache__'])
+// Never published: VCS, build tooling, local state, private planning docs.
+const SKIP = new Set(['.git', '.gitignore', '.vercel', '.DS_Store', 'web', 'node_modules', '__pycache__', 'IMPLE2.md', 'REDESIGN_PLAN.md'])
 
 if (!statSync(path.join(site, 'app', 'index.html'), { throwIfNoEntry: false })) {
   throw new Error('site/app/index.html missing: run `vite build` first')

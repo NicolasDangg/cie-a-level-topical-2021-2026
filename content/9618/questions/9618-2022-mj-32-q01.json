@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-32-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-32-q01-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-32-q01-p02.png"
+  ],
+  "marks_total": 9,
+  "stem": "Data types can be defined using pseudocode.\n\nThe data type, `BuildingRecord`, is defined in pseudocode as:\n\n```text\nTYPE BuildingRecord\n    DECLARE BuildingID : INTEGER\n    DECLARE BuildingGroup : STRING\n    DECLARE OwnerName : STRING\n    DECLARE BuildingAddress : STRING\n    DECLARE DateLastSold : DATE\n    DECLARE PriceLastSold : REAL\nENDTYPE\n```\n\nA variable, `BuildingRegister`, is declared in pseudocode as:\n\n```text\nDECLARE BuildingRegister : BuildingRecord\n```",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write pseudocode statements to assign:\n\n• 1067 to the `BuildingID` of `BuildingRegister`\n• house to the `BuildingGroup` of `BuildingRegister`",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The type definition for `BuildingRecord` is changed. The data type for `BuildingGroup` is changed to an enumerated type, `BuildingType`, with values of house, bungalow, apartment and farm.",
+      "text": "Write the type declaration for `BuildingType` in pseudocode.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Write the new declaration for `BuildingGroup` in pseudocode.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Write the new pseudocode statement to assign `house` to `BuildingGroup` of `BuildingRegister`.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The program is to be rewritten using Object-Oriented Programming (OOP). The data type `BuildingRecord` is to be changed to a class, `BuildingClass`.\n\nThe properties for `BuildingClass` are `BuildingID`, `BuildingGroup`, `OwnerName`, `BuildingAddress`, `DateLastSold` and `PriceLastSold`.\n\nAll the properties are set to `PRIVATE`, for example:\n\n```text\nPRIVATE PriceLastSold : REAL\n```",
+      "text": "Write the declaration in pseudocode for `OwnerName` as `PRIVATE`.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Explain why the properties have been set to `PRIVATE`.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

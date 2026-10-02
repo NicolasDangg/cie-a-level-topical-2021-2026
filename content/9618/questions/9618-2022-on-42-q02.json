@@ -1,0 +1,121 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-42-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q02-p03.png"
+  ],
+  "marks_total": 31,
+  "stem": "A computer game is being developed. The game has 10 different characters that are all active in the game.\n\nPart of the game is being written using object-oriented programming.\n\nThe class `Character` stores data about the characters. Each character has a name and the x coordinate and y coordinate of their current position.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare the class `Character` and its constructor. Do not write program code for the other methods.\n\nUse your programming language appropriate constructor.\n\nAll attributes must be private. If you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question2_N22.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write program code for the three get methods for the class `Character`.\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Write program code for the method `ChangePosition()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The main program has a 1D array of characters. Each character is stored as an object of type `Character`.\n\nThe game has a maximum of 10 characters. The character names, x coordinates and y coordinates are stored in the file `Characters.txt` in the order:\n\n• name\n• x coordinate\n• y coordinate.\n\nFor example, the first character in the file is named Amal, with the x coordinate 0 and the y coordinate 2.\n\nAmend the main program by writing program code to:\n\n• declare the array\n• read in all 10 characters from `Characters.txt`\n• store each character as an object in the array.\n\nSave your program.\n\nCopy and paste the program code into part 2(d) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The main program needs to read in a character’s name from the user, search for the character in the array and store the index of its position. It repeats until the user enters a name that exists in the array.\n\nAmend the main program by writing program code to perform this task.\n\nSave your program.\n\nCopy and paste the program code into part 2(e) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f",
+      "label": "(f)",
+      "lead": null,
+      "text": "The user will enter a letter to identify the direction the chosen character from part 2(e) should move.\n\n• If ‘A’ is input, the character moves left (x coordinate minus 1).\n• If ‘W’ is input, the character moves up (y coordinate plus 1).\n• If ‘S’ is input, the character moves down (y coordinate minus 1).\n• If ‘D’ is input, the character moves right (x coordinate plus 1).\n\nAmend the main program by writing program code to:\n\n• take a letter as input until it is a valid move (A, W, S or D)\n• change the position of the character using the appropriate method.\n\nSave your program.\n\nCopy and paste the program code into part 2(f) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-i",
+      "label": "(g)(i)",
+      "lead": null,
+      "text": "When a change to a character’s position has been made, the program needs to output the character’s name and the new x and y coordinates of the character, in the format:\n\n`Qui has changed coordinates to X = 83 and Y = 0`\n\nAmend the main program by writing program code to perform these tasks.\n\nSave your program.\n\nCopy and paste the program code into part 2(g)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-ii",
+      "label": "(g)(ii)",
+      "lead": null,
+      "text": "Test your program by inputting the following four items of data in the order given:\n\n```\nTHOMAS\nqui\nX\nA\n```\n\nTake a screenshot of the output.\n\nCopy and paste the screenshot into part 2(g)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class specification table for Character listing the Name, XCoordinate and YCoordinate attributes and the Constructor(), GetName(), GetX(), GetY() and ChangePosition() methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2022-on-42-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.1417,
+        0.9941,
+        0.5145
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

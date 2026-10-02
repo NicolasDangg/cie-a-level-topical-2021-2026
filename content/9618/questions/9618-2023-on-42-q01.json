@@ -1,0 +1,95 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-42-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q01-p04.png"
+  ],
+  "marks_total": 27,
+  "stem": "A program stores lower-case letters in two stacks.\n\nOne stack stores vowels (a, e, i, o, u) and one stack stores consonants (letters that are not vowels).\n\nEach stack is implemented as a 1D array.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare two 1D global arrays: `StackVowel` and `StackConsonant`.\n\nEach array needs to store up to 100 letters. The index of the first element in each array is 0.\n\nIf you are writing in Python, include declarations using comments.\n\nSave your program as **Question1_N23**.\n\nCopy and paste the program code into part 1(a)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The global variable `VowelTop` is a pointer that stores the index of the next free space in `StackVowel`.\n\nThe global variable `ConsonantTop` is a pointer that stores the index of the next free space in `StackConsonant`.\n\n`VowelTop` and `ConsonantTop` are both initialised to 0.\n\nWrite program code to declare and initialise the two variables.\n\nIf you are writing in Python, include declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 1(a)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "The procedure `PushData()` takes one letter as a parameter.\n\nIf the parameter is a vowel, it is pushed onto `StackVowel` and the relevant pointer updated.\n\nIf the stack is full, a suitable message is output.\n\nIf the parameter is a consonant, it is pushed onto `StackConsonant` and the relevant pointer updated.\n\nIf the stack is full, a suitable message is output.\n\nYou do not need to validate that the parameter is a letter.\n\nWrite program code for `PushData()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The file `StackData.txt` stores 100 lower-case letters.\n\nThe procedure `ReadData()` reads each letter from the file and uses `PushData()` to push each letter onto its appropriate stack.\n\nUse appropriate exception handling if the file does not exist.\n\nWrite program code for `ReadData()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(ii) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `PopVowel()` removes and returns the data at the top of `StackVowel` and updates the relevant pointer(s).\n\nThe function `PopConsonant()` removes and returns the data from the top of `StackConsonant` and updates the relevant pointer(s).\n\nIf either stack is empty, the string \"No data\" must be returned.\n\nWrite program code to declare `PopVowel()` and `PopConsonant()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The program first needs to call `ReadData()` and then:\n1. prompt the user to input their choice of vowel or consonant\n2. take, as input, the user’s choice\n3. depending on the user’s choice, call `PopVowel()` or `PopConsonant()` and store the return value.\n\nThe three steps are repeated until 5 letters have been successfully returned and stored.\n\nIf either stack is empty at any stage, an appropriate message must be output.\n\nOnce 5 letters have been successfully returned and stored, they are output on one line, for example:\n\n`abyti`",
+      "text": "Write program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program with the following inputs:\n\n`vowel`\n\n`consonant`\n\n`consonant`\n\n`vowel`\n\n`vowel`\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 1(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

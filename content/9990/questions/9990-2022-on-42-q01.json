@@ -1,0 +1,90 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2022-on-42-q01",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2022-on-42-q01-p01.png",
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2022-on-42-q01-p02.png"
+  ],
+  "marks_total": 15,
+  "stem": "The Blood Injection Phobia Inventory (BIPI) is a questionnaire with items about phobic situations. The participants rate their cognitive, behavioural and physiological responses to these phobic situations on four-point scales. Fig. 1.1 shows one of these items.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Suggest one physiological response statement that could be used for Response X in Fig. 1.1.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Suggest two strengths of using a four-point scale to measure anxiety in people with blood injection phobia.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Suggest one way in which anxiety in people with blood injection phobia could be measured, other than using a rating scale.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Suggest one weakness with the measure you suggested in (c)(i).",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss the strengths and weaknesses of using quantitative data to assess blood injection phobia. You should include a conclusion in your answer.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": "Fig. 1.1",
+      "alt": "Item 5 asks about hearing a conversation about blood and shows cognitive, behavioural and physiological response statements with a four-point scale from never to always.",
+      "source_image": "/9990/9990-topic-01-clinical-psychology/assets/9990-2022-on-42-q01-p01.png",
+      "source_size": [
+        852,
+        1068
+      ],
+      "box": [
+        0.0235,
+        0.0852,
+        0.9777,
+        0.3184
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

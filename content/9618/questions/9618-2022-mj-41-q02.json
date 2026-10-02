@@ -1,0 +1,121 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q02-p03.png"
+  ],
+  "marks_total": 25,
+  "stem": "A computer game is being developed using object-oriented programming.\n\nOne element of the game is a balloon. This is designed as the class `Balloon`.\n\nThe class has the following attributes and methods.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The constructor takes the name of the defence item and the balloon’s colour as parameters and sets these to the attributes. The health is initialised to `100`.\n\nWrite program code to declare the class `Balloon` and its constructor. Do not write any other methods.\n\nUse your language appropriate constructor.\n\nAll attributes should be private. If you are writing in Python include attribute declarations using comments.\n\nSave your program as **Question2_J2022**.\n\nCopy and paste the program code into part **2(a)** in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The get method `GetDefenceItem()` returns the defence item of the object.\n\nAmend your program code to include the get method `GetDefenceItem()`.\n\nSave your program.\n\nCopy and paste the program code into part **2(b)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The object’s method `ChangeHealth()` takes an integer number as a parameter and adds this to the health attribute of the object.\n\nAmend your program code to include the method `ChangeHealth()`.\n\nSave your program.\n\nCopy and paste the program code into part **2(c)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The object’s method `CheckHealth()` returns `TRUE` if the health of the object is 0 or less (no health remaining) and returns `FALSE` otherwise (health remaining).\n\nAmend your program code to include the method `CheckHealth()`.\n\nSave your program.\n\nCopy and paste the program code into part **2(d)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "Amend the main program to:\n\n• take as input a defence item and colour from the user\n• create a new balloon with the identifier `Balloon1` using the data input.\n\nSave your program.\n\nCopy and paste the program code into part **2(e)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f",
+      "label": "(f)",
+      "lead": null,
+      "text": "The function `Defend()`:\n\n• takes a balloon object as a parameter\n• takes as input the strength of an opponent from the user\n• uses the `ChangeHealth()` method to subtract the strength input from the object’s health\n• outputs the defence item of the balloon\n• checks the health of the object and outputs an appropriate message if it has no health remaining, or if it has health remaining\n• returns the amended balloon object.\n\nWrite program code to declare the function `Defend()`.\n\nSave your program.\n\nCopy and paste the program code into part **2(f)** in the evidence document.",
+      "marks": 8,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-i",
+      "label": "(g)(i)",
+      "lead": null,
+      "text": "Amend the main program to call the function `Defend()`.\n\nSave your program.\n\nCopy and paste the program code into part **2(g)(i)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-ii",
+      "label": "(g)(ii)",
+      "lead": null,
+      "text": "Test your program using the following inputs:\n\n• balloon defence method `\"Shield\"`\n• balloon colour `\"Red\"`\n• strength of opponent `50`\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part **2(g)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table headed Balloon lists the class's Health, Colour and DefenceItem attributes and its Constructor(), ChangeHealth(), GetDefenceItem() and CheckHealth() methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2022-mj-41-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.007,
+        0.1014,
+        0.9941,
+        0.4549
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

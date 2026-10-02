@@ -1,0 +1,49 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-32-q04",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-mj-32-q04-p01.png"
+  ],
+  "marks_total": 4,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Draw one line from each Object-Oriented Programming (OOP) term to its most appropriate description.\n\n[[fig:f1]]",
+      "marks": 4,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A matching diagram with four OOP terms on the left and five descriptions on the right.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2023-mj-32-q04-p01.png",
+      "source_size": [
+        852,
+        582
+      ],
+      "box": [
+        0.1045,
+        0.1186,
+        0.8967,
+        0.9072
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

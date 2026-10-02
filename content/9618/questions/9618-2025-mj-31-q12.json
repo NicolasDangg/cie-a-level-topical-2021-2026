@@ -1,0 +1,35 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-31-q12",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-31-q12-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-31-q12-p02.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-31-q12-p03.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-31-q12-p04.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "The pseudocode algorithm checks whether a location in a stock file `StockList.dat` is empty or not. The location is given by the user. If the location is empty, a suitable message is displayed, otherwise the item stored at that location is displayed.\n\nComplete this file-handling pseudocode algorithm.\n\n```text\nDECLARE Location : INTEGER\nDECLARE Item : STRING\nDECLARE Continue : BOOLEAN\nDECLARE Answer : CHAR\nContinue ← TRUE\n\nOPENFILE [[blank]]\nWHILE Continue\n    OUTPUT \"Enter a location between 1 and 500: \"\n    INPUT Location\n\n    [[blank]]\n    GETRECORD [[blank]]\n    IF Item = \"\" THEN\n        OUTPUT \"This record is missing.\"\n    ELSE\n        OUTPUT \"The item in stock is \", [[blank]]\n    ENDIF\n    OUTPUT \"Another location (Y or N)?\"\n    INPUT Answer\n    IF Answer <> 'Y' THEN\n        Continue ← FALSE\n    ENDIF\nENDWHILE\n\n[[blank]]\nOUTPUT \"End of program\"\n```",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

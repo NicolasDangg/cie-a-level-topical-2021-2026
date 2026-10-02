@@ -1,0 +1,42 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2024-mj-32-q03",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2024-mj-32-q03-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Dr Begum is a clinician who sees a patient, Joan. Joan describes how she spends her day feeling miserable and not knowing what to do with her time. She thinks it is her own fault because she cannot decide if she wants to go out, so she stays in. Joan wants to sleep but this is also difficult.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Suggest how Dr Begum could use the Beck depression inventory (BDI) with Joan.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Explain one reason why the Beck depression inventory (BDI) is valid.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,113 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-mj-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q03-p05.png"
+  ],
+  "marks_total": 31,
+  "stem": "A computer game requires users to travel around a world to find and open treasure chests. Each treasure chest has a mathematics question inside. The user enters the answer. The number of points awarded depends on the number of attempts before the user gives the correct answer.\n\nThe program will be created using object-oriented programming (OOP).\n\nThe following class diagram describes the class `TreasureChest`.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Create a new program.\n\nWrite program code to declare the class `TreasureChest`.\n\nDo not write any other methods.\n\nThe attributes are private.\n\nIf you are using the Python programming language, include attribute declarations using comments.\n\nSave your program as question3.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The text file `TreasureChestData.txt` stores data for five questions, in the order of question, answer, points.\n\nFor example, the first three lines of the file are for the first question:\n\n`2*2` question\n`4` answer\n`10` points\n\nWrite program code for the procedure, `readData()` to:\n\n• read each question, answer and points from the text file\n• create an object of type `TreasureChest` for each question\n• declare an array named `arrayTreasure` of type `TreasureChest`\n• append each object to the array\n• use exception handling to output an appropriate message if the file is not found.\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 8,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The main program repeats each question until the user inputs the correct answer. The number of points awarded depends on the number of attempts before the user gives the correct answer.",
+      "text": "The class `TreasureChest` has a method `getQuestion()` that returns the question.\n\nWrite the method `getQuestion()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "The class `TreasureChest` has a method `checkAnswer()` that takes the user’s answer as a parameter. It returns `True` if the answer is correct and `False` otherwise.\n\nWrite the method `checkAnswer()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "The class `TreasureChest` has a method `getPoints()` that takes the number of attempts as a parameter.\n\n• If the number of attempts is 1, it returns the value of `points`.\n• If the number of attempts is 2, it returns the integer value of `points` divided by 2 (`DIV 2`).\n• If the number of attempts is 3 or 4, it returns the integer value of `points` divided by 4 (`DIV 4`).\n• If the number of attempts is not 1 or 2 or 3 or 4, it returns 0 (zero).\n\nFor example, a question is worth 100 points and the user took 2 attempts to give the correct answer. The user is awarded 50 points (100 DIV 2).\n\nWrite the method `getPoints()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(iii) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iv",
+      "label": "(c)(iv)",
+      "lead": null,
+      "text": "Write program code for the main program to:\n\n• call the procedure `readData()`\n• ask the user to enter a question number between 1 and 5\n• output the question that matches the question number entered by the user\n• check if the answer input by the user is correct using the method `checkAnswer()`\n• repeat the question until the user inputs the correct answer\n• count how many times the user attempted the question\n• use the method `getPoints()` to return the number of points awarded\n• output the number of points the user is awarded.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(iv) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-v",
+      "label": "(c)(v)",
+      "lead": null,
+      "text": "Test the program.\n\nTake a screenshot showing the input(s) and output(s) for each of the following two tests.\n\nIn the first test:\n\n• select question 1 and answer it correctly the first time.\n\nIn the second test:\n\n• select question 5 and answer it correctly the second time.\n\nSave your program.\n\nCopy and paste the screenshots into part 3(c)(v) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class diagram for TreasureChest showing its three attributes and four methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2021-mj-41-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.054,
+        0.1417,
+        0.9472,
+        0.5113
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

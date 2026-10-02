@@ -1,0 +1,43 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2024-on-31-q08",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2024-on-31-q08-p01.png",
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2024-on-31-q08-p02.png"
+  ],
+  "marks_total": 16,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe what psychologists have discovered about consumer behaviour and personal space:\n• personal space at restaurant tables (including Hall’s four zones), and\n• overload, arousal and behaviour constraint.",
+      "marks": 6,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Evaluate what psychologists have discovered about consumer behaviour and personal space:\n• personal space at restaurant tables (including Hall’s four zones), and\n• overload, arousal and behaviour constraint,\nincluding a discussion of cultural differences.\n\nEvaluation in your answer can include strengths, weaknesses and a discussion of issues and debates.",
+      "marks": 10,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-33-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-33-q02-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Numbers are stored in a computer using binary floating-point representation with:\n\n• 8 bits for the mantissa\n• 8 bits for the exponent\n• two’s complement form for both the mantissa and the exponent.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Give the largest normalised positive two’s complement binary number that can be stored in this system and state its denary equivalent.\n\nThe denary answer should be expressed in terms of powers of 2.\n\n[[fig:f1]]",
+      "marks": 2,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Calculate the normalised binary floating-point representation of −3.59375 in this system. Show your working.\n\n[[fig:f2]]",
+      "marks": 4,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Two blank eight-bit boxes are labelled Mantissa and Exponent.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-33-q02-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0962,
+        0.2003,
+        0.8674,
+        0.274
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "Two blank eight-bit boxes are labelled Mantissa and Exponent.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-33-q02-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0962,
+        0.4391,
+        0.8674,
+        0.5136
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-31-q06",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2023-mj-31-q06-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2023-mj-31-q06-p02.png"
+  ],
+  "marks_total": 8,
+  "stem": "Several syntax diagrams are shown.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State whether each of the following passwords is valid or invalid and give a reason for your choice.\n\n`DPAD99$`\nReason\n\n`DAD#95`\nReason\n\n`ADY123?`\nReason",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Complete the Backus-Naur Form (BNF) for the syntax diagrams shown.\n\n`<symbol> ::=`\n\n`<letter> ::=`",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "An identifier begins with one or more letters, followed by zero digits or one digit or more digits.\n\nValid letters and digits are shown in the syntax diagrams on page 6.\n\nDraw a syntax diagram for an identifier.",
+      "marks": 4,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Syntax diagrams show the valid operators, symbols, letters and digits, and a password made of a letter, a digit and a symbol.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2023-mj-31-q06-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.07,
+        0.038,
+        0.9354,
+        0.926
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [
+    "part a: unbalanced $ (TeX)"
+  ],
+  "warnings": []
+}

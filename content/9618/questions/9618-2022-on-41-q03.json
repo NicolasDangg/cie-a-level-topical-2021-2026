@@ -1,0 +1,119 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-41-q03-p05.png"
+  ],
+  "marks_total": 21,
+  "stem": "A binary tree consists of nodes. Each node has 3 integer values: a left pointer, data and a right pointer.\n\nThe binary tree is stored using a global 2D array.\n\nThe pseudocode declaration for the array is:\n\n`DECLARE ArrayNodes : ARRAY[0:19, 0:2] OF INTEGER`\n\nFor example:\n\n- `ArrayNodes[0, 0]` stores the left pointer for the first node.\n- `ArrayNodes[0, 1]` stores the data for the first node.\n- `ArrayNodes[0, 2]` stores the right pointer for the first node.\n\n−1 indicates a null pointer, or null data.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to:\n\n- declare the global 2D array `ArrayNodes`\n- initialise all 3 integer values to −1 for each node.\n\nSave your program as **Question3_N22**.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The binary tree stores the following values:\n\n[[fig:f1]]\n\n`FreeNode` stores the index of the first free element in the array, initialised to 6.\n\n`RootPointer` stores the index of the first node in the tree, initialised to 0.\n\nAmend your program by writing program code to store the given data in `ArrayNodes` and initialise the free node and root node pointers.\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The following recursive pseudocode function searches the binary tree for a given value. If the value is found, the function must return the index of the value. If the value is not found, the function must return −1.\n\nThe function is incomplete. There are **four** incomplete statements.\n\n```text\nFUNCTION SearchValue(Root : INTEGER,\n                     ValueToFind : INTEGER) RETURNS INTEGER\n\n    IF Root = -1 THEN\n\n        RETURN -1\n\n    ELSE\n\n        IF ArrayNodes[Root, 1] = ValueToFind THEN\n\n            RETURN [[blank]]\n\n        ELSE\n\n            IF ArrayNodes[Root, 1] = -1 THEN\n\n                RETURN -1\n\n            ENDIF\n\n        ENDIF\n\n    ENDIF\n\n    IF ArrayNodes[Root, 1] [[blank]] ValueToFind THEN\n\n        RETURN SearchValue(ArrayNodes[[blank], 0], ValueToFind)\n\n    ENDIF\n\n    IF ArrayNodes[Root, [[blank]] ] < ValueToFind THEN\n\n        RETURN SearchValue(ArrayNodes[Root, 2], ValueToFind)\n\n    ENDIF\n\nENDFUNCTION\n```\n\nWrite program code for the function `SearchValue()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "A post order traversal performs the following operation:\n\n- visit the left node\n- visit the right node\n- output the root.\n\nFor example, in the following tree, the output would be: **3 9 25 60 50**\n\n[[fig:f2]]\n\nAn outline of the `PostOrder()` procedure is:\n\n- If left node is not empty, make a recursive call with the left node as the root.\n- If right node is not empty, make a recursive call with the right node as the root.\n- Output the current root node.\n\nThe procedure `PostOrder()` takes the root node as a parameter.\n\nWrite program code for the procedure `PostOrder()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(d) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "Amend the main program by writing program code to:\n\n- call the function `SearchValue()` to find the position of the number 15 in the tree\n- use the result from `SearchValue()` to output either the index of the value if found, or an appropriate message to state that the value was not found\n- call the procedure `PostOrder()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(e)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 3(e)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table of binary-tree nodes with columns for index, left pointer, data and right pointer, listing indices 0 to 6.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2022-on-41-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.177,
+        0.5201,
+        0.839,
+        0.7746
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A binary tree with root 50, children 25 and 60, and children 3 and 9 beneath 25.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2022-on-41-q03-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.2512,
+        0.1615,
+        0.7523,
+        0.4
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

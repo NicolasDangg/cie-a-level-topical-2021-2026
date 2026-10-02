@@ -1,0 +1,42 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2022-on-42-q06",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2022-on-42-q06-p01.png"
+  ],
+  "marks_total": 18,
+  "stem": "When looking at a drinks menu in a restaurant, some people would choose the first item listed and some people would choose the last item listed.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Design a study using a questionnaire to investigate whether drinks menu item choice is influenced by primacy or recency.",
+      "marks": 10,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Explain the psychological and methodological evidence on which your study is based.",
+      "marks": 8,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

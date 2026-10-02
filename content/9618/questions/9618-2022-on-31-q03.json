@@ -1,0 +1,106 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-31-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q03-p01.png",
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q03-p02.png"
+  ],
+  "marks_total": 8,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State what is meant by the term enumerated data type.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "State what is meant by the term pointer data type.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The months of the year are: January, February, March, April, May, June, July, August, September, October, November and December.\n\nWrite the pseudocode statement to define the data type `Quarter1`, to hold the names of the first three months of a year.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The composite data type `Pet` is used to store data about the various pets of a group of students. It uses these fields:\n\n[[fig:f1]]",
+      "text": "Write the pseudocode statement to set up a variable for one record of the composite data type `Pet`.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Write pseudocode to store the details of the following pet, in the variable you set up in part (d)(i).\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table with columns Field name and Data type, listing PetName—String, AnimalType—String, PetAge—Integer, PetGender—Char, and OwnerName—String.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.277,
+        0.5032,
+        0.7242,
+        0.6812
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table with columns PetName, AnimalType, PetAge, PetGender and OwnerName, containing the values Tibbles, Cat, 8, M and Jasmine Smith.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q03-p02.png",
+      "source_size": [
+        852,
+        460
+      ],
+      "box": [
+        0.1408,
+        0.1913,
+        0.9941,
+        0.363
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

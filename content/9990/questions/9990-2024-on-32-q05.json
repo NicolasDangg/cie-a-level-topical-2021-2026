@@ -1,0 +1,32 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2024-on-32-q05",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2024-on-32-q05-p01.png"
+  ],
+  "marks_total": 4,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "A mobile phone manufacturer wants to advertise a new phone. Advertisers propose creating an advertisement that is similar in design to advertisements for competitors’ similar phones. This may interfere with consumers’ memory.\n\nSuggest how consumers’ memory for details of the new phone may be affected by this proposed advertisement.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

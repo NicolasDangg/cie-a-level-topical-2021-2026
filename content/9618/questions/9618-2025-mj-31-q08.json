@@ -1,0 +1,45 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-31-q08",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2025-mj-31-q08-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe what is meant by multi-tasking and how it benefits process management.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Explain the function of the shortest remaining time scheduling routine and give a benefit of this routine.",
+      "marks": 4,
+      "kind": "written",
+      "slots": [
+        "Function",
+        "Benefit"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-32-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2022-mj-32-q03-p01.png"
+  ],
+  "marks_total": 8,
+  "stem": "The TCP/IP protocol suite has four layers. The application layer provides user services.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Identify two protocols used by this layer. Describe the use of each protocol.",
+      "marks": 4,
+      "kind": "written",
+      "slots": [
+        "Protocol 1",
+        "Description",
+        "Protocol 2",
+        "Description"
+      ],
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Identify two other layers of the TCP/IP protocol suite. Describe the function of each layer.",
+      "marks": 4,
+      "kind": "written",
+      "slots": [
+        "Layer 1",
+        "Description",
+        "Layer 2",
+        "Description"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [
+    "part a: duplicate slot labels",
+    "part b: duplicate slot labels"
+  ],
+  "warnings": []
+}

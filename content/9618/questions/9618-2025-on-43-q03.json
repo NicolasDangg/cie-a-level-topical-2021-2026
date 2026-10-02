@@ -1,0 +1,96 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-43-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-43-q03-p05.png"
+  ],
+  "marks_total": 20,
+  "stem": "A program is written to perform different individual processes using arrays.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": "A 1D array stores 10 integers.",
+      "text": "A recursive function `RecursiveCount()` takes three parameters:\n\n• `ArrayCopy`, an array of integers\n• `NumberElements`, the number of elements in the array of integers\n• `DataToFind`, an integer data to find in the array.\n\nThe function counts and returns the number of times `DataToFind` is in `ArrayCopy`\n\nThe recursive algorithm:\n\n• returns 0 if there are no elements in `ArrayCopy`\n• compares the first element in `ArrayCopy` with `DataToFind`\n  ◦ if the element matches, the function returns 1 added to the return value from a recursive call (passing the array without the first element)\n  ◦ if the element does not match, the function returns the return value from a recursive call (passing the array without the first element).\n\nWrite program code for `RecursiveCount()`\n\nSave your program as Question3_N25.\n\nCopy and paste the program code into part 3(a)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The main program stores the following data in a 1D array of integers in the order given:\n\n0 5 1 2 5 9 9 6 5 0\n\nThe main program calls `RecursiveCount()` with the parameters:\n\n• 0 as the data to find\n• 10 as the number of elements\n• the array of 10 integers.\n\nThe return value is output.\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 3(a)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The program stores the following string. The string has four statements that are each terminated by a semi-colon ';'\n\n`\"x=0; y=1; x=x+y; y++;\"`",
+      "text": "Write program code to amend the main program to store the string `\"x=0; y=1; x=x+y; y++;\"` in a local variable.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The function `SplitData()` splits a string parameter into four individual lines of code.\n\nThe function creates an array of the strings where each line is stored in a new array element without the semi-colon.\n\nThe function returns the array of strings.\n\nDo not use an inbuilt function to split the string.\n\nWrite program code for `SplitData()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(ii) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "The main program needs to call `SplitData()` with the string from part 3(b)(i). The main program then needs to output each element from the returned array on a new line.\n\nWrite program code to amend the main program.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iv",
+      "label": "(b)(iv)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 3(b)(iv) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

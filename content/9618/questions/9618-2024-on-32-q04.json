@@ -1,0 +1,81 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-32-q04",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q04-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Numbers are stored in a computer using binary floating-point representation with:\n• 12 bits for the mantissa\n• 4 bits for the exponent\n• two’s complement form for both the mantissa and the exponent.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Calculate the denary value of the given normalised binary floating-point number.\n\nShow your working.\n\n[[fig:f1]]",
+      "marks": 2,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Calculate the normalised binary floating-point representation of −49.1875 in this system.\n\nShow your working.\n\n[[fig:f2]]",
+      "marks": 4,
+      "kind": "numeric",
+      "slots": null,
+      "answer": {
+        "symbol": null,
+        "unit": null
+      }
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Mantissa and exponent boxes showing the bits 010001110111 and 0111, respectively.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q04-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.1185,
+        0.184,
+        0.8838,
+        0.2516
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "Blank mantissa and exponent boxes for writing a binary floating-point representation.",
+      "source_image": "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q04-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.1185,
+        0.493,
+        0.8838,
+        0.5609
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

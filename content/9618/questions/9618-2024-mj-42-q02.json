@@ -1,0 +1,164 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-42-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q02-p04.png"
+  ],
+  "marks_total": 30,
+  "stem": "A binary tree stores data in ascending order. For example:\n\n[[fig:f1]]\n\nA computer program stores integers in a binary tree in ascending order. The program uses Object-Oriented Programming (OOP).\n\nThe binary tree is stored as a 1D array of nodes. Each node contains a left pointer, a data value and a right pointer.\n\nThe class `Node` stores the data about a node.\n\n[[fig:f2]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Node` and its constructor.\n\nDo not declare the other methods.\n\nUse the appropriate constructor for your programming language.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question2_J24.\n\nCopy and paste the program code into part 2(a)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The get methods `GetLeft()`, `GetRight()` and `GetData()` each return the relevant attribute.\n\nWrite program code for the three get methods.\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The set methods `SetLeft()`, `SetRight()` and `SetData()` each take a parameter and then store this in the relevant attribute.\n\nWrite program code for the three set methods.\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(iii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The class `TreeClass` stores the data about the binary tree.\n\n[[fig:f3]]\n\nNodes cannot be deleted from this tree.",
+      "text": "Write program code to declare the class `TreeClass` and its constructor.\n\nDo not declare the other methods.\n\nUse the appropriate constructor for your programming language.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The method `InsertNode()` takes a `Node` object, `NewNode`, as a parameter and inserts it into the array `Tree`.\n\n`InsertNode()` first checks if the tree is empty.\n\nIf the tree is empty, `InsertNode()`:\n\n• stores `NewNode` in the array `Tree` at index `NumberNodes`\n• increments `NumberNodes`\n• stores 0 in `FirstNode`.\n\nIf the tree is not empty, `InsertNode()`:\n\n• stores `NewNode` in the array `Tree` at index `NumberNodes`\n• accesses the data in the array `Tree` at index `FirstNode` and compares it to the data in `NewNode`\n• repeatedly follows the pointers until the correct position for `NewNode` is found\n• once the position is found, `InsertNode()` sets the left or right pointer of its parent node\n• increments `NumberNodes`.\n\nWrite program code for `InsertNode()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(ii) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "The method `OutputTree()` outputs the left pointer, the data and the right pointer for each node that has been inserted into the tree. The outputs are in the order they are saved in the array.\n\nIf there are no nodes in the array, the procedure outputs ‘No nodes’.\n\nWrite program code for `OutputTree()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(iii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "The main program declares an instance of `TreeClass` with the identifier `TheTree`.\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "The main program inserts the following integers into the binary tree in the order given:\n\n10\n11\n5\n1\n20\n7\n15\n\nThe main program then calls the method `OutputTree()`.\n\nWrite program code to amend the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(c)(ii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-iii",
+      "label": "(c)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 2(c)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A binary tree with 15 at the root, 8 and 19 as its left and right children, and 3 and 10 as children of 8.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-mj-42-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.2418,
+        0.0378,
+        0.7606,
+        0.2158
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A two-column specification table describing the Node attributes, constructor and methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-mj-42-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.372,
+        0.9941,
+        0.7544
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A two-column specification table describing the TreeClass attributes, constructor and methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-mj-42-q02-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0962,
+        0.4216,
+        0.9941,
+        0.7218
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

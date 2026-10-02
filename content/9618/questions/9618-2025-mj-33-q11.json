@@ -1,0 +1,32 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-33-q11",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-33-q11-p01.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "The pseudocode algorithm below allows a user to input a new stock item. The random file is searched for the next empty location in the file and the new item is inserted there. A suitable message is displayed if the file is full.\n\nComplete this pseudocode.\n\n```\nDECLARE Location : INTEGER\nDECLARE NewStock : STRING\nDECLARE CurrentStock : STRING\nDECLARE Stored : BOOLEAN\nDECLARE Max : INTEGER\nMax ← 100000\nStored ← FALSE\nLocation ← 1\n[[blank]]\nOUTPUT \"Enter the new item you wish to store: \"\nINPUT NewStock\nWHILE NOT Stored AND Location <= Max\n    [[blank]]\n    GETRECORD \"StockList.dat\", [[blank]]\n    IF CurrentStock = \"\" THEN\n        [[blank]] \"StockList.dat\", NewStock\n        Stored ← TRUE\n    ELSE\n        Location ← Location + 1\n    ENDIF\nENDWHILE\n[[blank]] THEN\n    OUTPUT \"The new item has not been stored as the file was full.\"\nENDIF\nCLOSEFILE \"StockList.dat\"\n```",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-42-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q02-p04.png"
+  ],
+  "marks_total": 17,
+  "stem": "An integer is said to be divisible by another integer if the result of the division is also an integer.\n\nFor example:\n\n10 is divisible by 1, 2, 5 and 10:\n• 10 ÷ 1 = 10\n• 10 ÷ 2 = 5\n• 10 ÷ 5 = 2\n• 10 ÷ 10 = 1\n\n10 is not divisible by 4:\n\n• 10 ÷ 4 = 2.5\n\n1, 2, 5 and 10 are said to be the divisors of 10.\n\nThe iterative function `IterativeCalculate()` totals all the divisors of its integer parameter and returns this total.\n\nExample 1: if the parameter is 10, the total will be 18 (1 + 2 + 5 + 10).\nExample 2: if the parameter is 4, the total will be 7 (1 + 2 + 4).\n\nA pseudocode algorithm for `IterativeCalculate()` is shown.\n\n```text\nFUNCTION IterativeCalculate(Number : INTEGER) RETURNS INTEGER\n\n    DECLARE Total : Integer\n\n    DECLARE ToFind : Integer\n\n    ToFind ← Number\n\n    Total ← 0\n\n    WHILE Number <> 0\n\n        IF ToFind MODULUS Number = 0 THEN\n\n            Total ← Total + Number\n\n        ENDIF\n\n        Number ← Number - 1\n\n    ENDWHILE\n\n    RETURN Total\n\nENDFUNCTION\n```\n\nThe operator MODULUS calculates the remainder when one number is divided by another.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code for `IterativeCalculate()`.\n\nSave your program as Question2_N23.\n\nCopy and paste the program code into part 2(a)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Write program code to call `IterativeCalculate()` with 10 as the parameter and output the return value.\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 2(a)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": " `IterativeCalculate()` has been rewritten as the recursive function `RecursiveValue()`.\n\nA pseudocode algorithm for `RecursiveValue()` is given. The function is incomplete.\n\n```text\nFUNCTION RecursiveValue(Number : INTEGER, ToFind : INTEGER)\n    RETURNS INTEGER\n\n    IF Number = [[blank]] THEN\n\n        RETURN 0\n\n    ELSE\n\n        IF ToFind [[blank]] Number = 0 THEN\n\n            RETURN [[blank]] + RecursiveValue(Number - 1, ToFind)\n\n        ELSE\n\n            [[blank]] RecursiveValue(Number - 1, [[blank]])\n\n        ENDIF\n\n    ENDIF\n\nENDFUNCTION\n```",
+      "text": "Write program code for `RecursiveValue()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(i) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Write program code to call `RecursiveValue()` with 50 as the first parameter and 50 as the second parameter and output the return value.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 2(b)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

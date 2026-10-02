@@ -1,0 +1,43 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2024-on-32-q04",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2024-on-32-q04-p01.png",
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2024-on-32-q04-p02.png"
+  ],
+  "marks_total": 16,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe the psychological explanations of impulse control disorders:\n• behavioural: positive reinforcement, and\n• cognitive: Miller’s feeling-state theory.",
+      "marks": 6,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Evaluate the psychological explanations of impulse control disorders:\n• behavioural: positive reinforcement, and\n• cognitive: Miller’s feeling-state theory,\nincluding a discussion about nature versus nurture.\n\nEvaluation in your answer can include strengths, weaknesses and a discussion of issues and debates.",
+      "marks": 10,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

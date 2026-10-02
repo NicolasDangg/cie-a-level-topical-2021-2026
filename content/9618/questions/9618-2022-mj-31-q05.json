@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-31-q05",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2022-mj-31-q05-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2022-mj-31-q05-p02.png"
+  ],
+  "marks_total": 12,
+  "stem": "Part of a program’s calculations uses the integer variables *j*, *k*, *m*, *n* and *p*.\n\n```\nj = 3\nk = 2\nm = 10\nn = (j + k) / (j - k)\np = m * (m - j * k)\n```",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write the Reverse Polish Notation (RPN) for the expression:\n\n(*j* + *k*) / (*j* − *k*)",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Show the changing contents of the stack as the value for *p* is calculated from its RPN expression:\n\n`m m j k * - *`\n\n[[fig:f1]]",
+      "marks": 4,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Describe the main steps in the evaluation of this RPN expression using a stack.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "State two other uses of a stack.",
+      "marks": 2,
+      "kind": "written",
+      "slots": [
+        "1",
+        "2"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Seven empty vertical stacks, each divided into four compartments.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2022-mj-31-q05-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0962,
+        0.3285,
+        0.9049,
+        0.5064
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

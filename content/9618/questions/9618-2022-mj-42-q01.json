@@ -1,0 +1,93 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-42-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-42-q01-p02.png"
+  ],
+  "marks_total": 25,
+  "stem": "A program needs to use a stack data structure. The stack can store up to 10 integer elements.\n\nA 1D array `StackData` is used to store the stack globally. The global variable `StackPointer` points to the next available space in the stack and is initialised to 0.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare the array and pointer as global data structures. Initialise the pointer to 0.\n\nSave your program as Question1_J22.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write a procedure to output all 10 elements in the stack and the value of `StackPointer`.\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Push()` takes an integer parameter and returns `FALSE` if the stack is full. If the stack is not full, it puts the parameter value on the stack, updates the relevant pointer and returns `TRUE`.\n\nWrite program code for the function `Push()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "Edit the main program to test the `Push()` function. The main program needs to:\n\n• allow the user to enter 11 numbers and attempt to add these to the stack\n• output an appropriate message when a number is added to the stack\n• output an appropriate message when a number is not added to the stack if it is full\n• output the contents of the stack after attempting to add all 11 numbers.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program from part 1(d)(i) with the following 11 inputs:\n\n11\t12\t13\t14\t15\t16\t17\t18\t19\t20\t21\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 1(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The function `Pop()` returns −1 if the stack is empty. If the stack is not empty, it returns the element at the top of the stack and updates the relevant pointer.",
+      "text": "Write program code for the function `Pop()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(e)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "After the code you wrote in the main program for part 1(d)(i), add program code to:\n\n• remove two elements from the stack using `Pop()`\n• output the updated contents of the stack.\n\nTest your program and take a screenshot to show the output.\n\nCopy and paste the screenshot into part 1(e)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

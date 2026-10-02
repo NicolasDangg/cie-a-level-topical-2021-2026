@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-on-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2021-on-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2021-on-41-q01-p02.png"
+  ],
+  "marks_total": 17,
+  "stem": "Study the following pseudocode for a recursive function.\n\n```text\nFUNCTION Unknown(BYVAL X, BYVAL Y : INTEGER) RETURNS INTEGER\n\n    IF X < Y THEN\n\n        OUTPUT X + Y\n\n        RETURN (Unknown(X + 1, Y) * 2)\n\n    ELSE\n\n        IF X = Y THEN\n\n            RETURN 1\n\n        ELSE\n\n            OUTPUT X + Y\n\n            RETURN (Unknown(X - 1, Y) DIV 2)\n\n        ENDIF\n\n    ENDIF\n\nENDFUNCTION\n```\n\nThe operator `DIV` returns the integer value after division e.g. 13 DIV 2 would give 6",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare the function `Unknown()`.\n\nSave your program as question 1.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The main program needs to run all three of the following function calls and output the result of each call:\n\n```text\nUnknown(10, 15)\nUnknown(10, 10)\nUnknown(15, 10)\n```",
+      "text": "For each of the three function calls, the main program needs to:\n• output the value of the two parameters\n• call the function with those parameters\n• output the return value\n\nWrite the program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(b)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Take a screenshot to show the output from part 1(b)(i).\n\nCopy and paste the screenshot into part 1(b)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Rewrite the function `Unknown()` as an iterative function, `IterativeUnknown()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(c) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The iterative function needs to be called three times with the same parameters as in part (b).",
+      "text": "For each of the three function calls, the main program needs to:\n• output the value of the two parameters\n• call the iterative function with those parameters\n• output the return value\n\nAmend the main program to perform these tasks.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Take one or more screenshots to show the output of both functions for each set of parameters.\n\nCopy and paste the screenshot(s) into part 1(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2023-mj-42-q06",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2023-mj-42-q06-p01.png"
+  ],
+  "marks_total": 18,
+  "stem": "Advertising can be made more effective using a slogan. Two kinds of slogans are ‘jingle slogans’ (slogans with music) and ‘non-jingle slogans’ (slogans without music).",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Design a study to investigate whether jingle slogans are recalled significantly more than non-jingle slogans.",
+      "marks": 10,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Explain the psychological and methodological evidence on which your study is based.",
+      "marks": 8,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

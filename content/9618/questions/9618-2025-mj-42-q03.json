@@ -1,0 +1,164 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-mj-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-42-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-42-q03-p04.png"
+  ],
+  "marks_total": 26,
+  "stem": "A program stores data about animals using Object-Oriented Programming (OOP).\n\nThe class `Animal` stores the data about animals.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Animal` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as `Question3_J25`.\n\nCopy and paste the program code into part 3(a)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The method `Description()` creates and returns a string of the animal’s data in the format:\n\n`\"The animal's name is \" <Name> \", it makes a \" <Sound> \", its size is \" <Size> \" and its intelligence level is \" <Intelligence>`\n\nFor example:\n\n`The animal's name is Teddy, it makes a Bark, its size is 4 and its intelligence level is 6`\n\nWrite program code for `Description()`\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The class `Parrot` inherits from the class `Animal`\n\n`Parrot` inherits the attributes from `Animal` and overrides the `Description()` method. The additional attributes and methods in the class `Parrot` are:\n\n[[fig:f2]]",
+      "text": "Write program code to declare the class `Parrot`, its constructor and the method `ChangeNumberWords()`\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The method `Description()` in the class `Parrot` creates and returns a string of the animal’s data in the format:\n\n`\"The animal's name is \" <Name> \", it makes a \" <Sound> \", its size is \" <Size> \" and its intelligence level is \" <Intelligence> \". It has a wingspan of \" <WingSpan> \"cm and can say \" <NumberWords> \" words.\"`\n\nFor example:\n\n`The animal's name is Chewie, it makes a Squawk, its size is 1 and its intelligence level is 10. It has a wingspan of 30cm and can say 29 words.`\n\nWrite program code for `Description()`\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The class `Wolf` inherits from the class `Animal`\n\n`Wolf` inherits the attributes from `Animal` and overrides the `Description()` method. The additional attributes and methods in the class `Wolf` are:\n\n[[fig:f3]]",
+      "text": "Write program code to declare the class `Wolf`, its constructor and the method `SetTerritorySize()`\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "The method `Description()` in the class `Wolf` creates and returns a string of the animal’s data in the format:\n\n`\"The animal's name is \" <Name> \", it makes a \" <Sound> \", its size is \" <Size> \" and its intelligence level is \" <Intelligence> \". Its territory is \" <TerritorySize> \" square miles.\"`\n\nFor example:\n\n`The animal's name is Nighteyes, it makes a Howl, its size is 8 and its intelligence level is 7. Its territory is 100 square miles.`\n\nWrite program code for `Description()`\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "The main program declares instances of the classes for three animals:\n\n• A parrot with the name ‘Chewie’; it makes a ‘Squawk’ sound. Its size is 1, intelligence is 10, wingspan is 30 cm and it can say 29 words.\n• A wolf with the name ‘Nighteyes’; it makes a ‘Howl’ sound. Its size is 8, intelligence is 7 and its territory is 100 square miles.\n• An animal that is a horse with the name ‘Copper’; it makes a ‘Neigh’ sound. Its size is 10 and its intelligence is 6.\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "The main program also needs to:\n\n• decrease the territory for the wolf Nighteyes by 20 square miles\n• increase the number of words the parrot Chewie can say by 2 words\n• output the description for all three animals.\n\nWrite program code to extend the main program.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 3(d)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table listing the Animal class attributes and methods and describing each one.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-42-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.007,
+        0.076,
+        0.9941,
+        0.3398
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table listing the Parrot class attributes and methods and describing each one.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-42-q03-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.007,
+        0.1087,
+        0.9941,
+        0.3026
+      ]
+    },
+    {
+      "id": "f3",
+      "caption": null,
+      "alt": "A table listing the Wolf class attributes and methods and describing each one.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-mj-42-q03-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.007,
+        0.1087,
+        0.9941,
+        0.2853
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-33-q08",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2024-mj-33-q08-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2024-mj-33-q08-p02.png"
+  ],
+  "marks_total": 8,
+  "stem": "A declarative programming language is used to represent the features that are available and the features that are unavailable on different body styles of a car.\n\n```\n01 feature(sunroof).\n02 feature(automatic_tailgate).\n03 feature(heated_seats).\n04 feature(extra_seats).\n05 feature(reversing_camera).\n06 feature(dashboard_camera).\n07 feature(air_conditioning).\n08 feature(heated_windscreen).\n09 feature(satnav).\n10 bodystyle(saloon).\n11 bodystyle(hatchback).\n12 bodystyle(estate).\n13 bodystyle(minivan).\n14 bodystyle(convertible).\n15 available(sunroof, hatchback).\n16 available(sunroof, minivan).\n17 available(reversing_camera, hatchback).\n18 available(extra_seats, minivan).\n19 available(reversing_camera, saloon).\n20 unavailable(sunroof, convertible).\n21 unavailable(automatic_tailgate, saloon).\n22 unavailable(extra_seats, hatchback).\n```\n\nThese clauses have the meanings:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Sliding doors is a feature that is available on a minivan but unavailable on a hatchback.\n\nWrite additional clauses to represent this information.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Using the variable `Options`, the goal:\n\n`available(Options, saloon)`\n\nreturns\n\n`Options = reversing_camera`\n\nWrite the result returned by the goal:\n\n`available(Options, hatchback)`",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "*F* may be available for *B* if *F* is a feature and *B* is a body style and *F* is not unavailable for that body style.\n\nWrite this as a rule:\n\n```\nmay_choose_option(F, B)\nIF [[blank]]\n[[blank]]\n[[blank]]\n[[blank]]\n```",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table lists four clauses and their meanings, covering sunroof as a feature, saloon as a body style, and sunroof availability on a hatchback and unavailability on a convertible.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2024-mj-33-q08-p01.png",
+      "source_size": [
+        852,
+        1232
+      ],
+      "box": [
+        0.1256,
+        0.5,
+        0.8756,
+        0.6518
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

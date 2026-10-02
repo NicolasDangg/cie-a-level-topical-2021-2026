@@ -1,0 +1,112 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-42-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-on-42-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-42-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-42-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2025-on-42-q01-p04.png"
+  ],
+  "marks_total": 28,
+  "stem": "A program stores data about birds using Object-Oriented Programming (OOP).\n\nThe class `Bird` stores the data about the birds:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Bird` and its constructor.\n\nDo not declare the other methods.\n\nAll attributes should be private.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question1_N25.\n\nCopy and paste the program code into part 1(a)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The method `GetSpecies()` returns the species of the bird.\n\nWrite program code for `GetSpecies()`\n\nSave your program.\n\nCopy and paste the program code into part 1(a)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The method `GetPosition()` returns a string of the bird’s data in the format:\n\n`\"X = \" & <XPosition> & \" Y = \" & <YPosition>`\n\nAn example string for a bird is:\n\n`X = 500.0 Y = 250.0`\n\nWrite program code for `GetPosition()`\n\nSave your program.\n\nCopy and paste the program code into part 1(a)(iii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iv",
+      "label": "(a)(iv)",
+      "lead": null,
+      "text": "If the bird is travelling north, the vertical position increases. If the bird is travelling south, the vertical position decreases.\n\nIf the bird is travelling east, the horizontal position increases. If the bird is travelling west, the horizontal position decreases.\n\nThe method `Move()`:\n\n• takes the direction of travel as a parameter in the form ‘N’ for north, ‘S’ for south, ‘E’ for east or ‘W’ for west\n• takes the number of minutes that the bird has been flying (to the nearest minute) as a parameter\n• calculates the distance travelled by the bird using the formula:\n  distance travelled = (distance per hour/60) × minutes flying\n• updates the vertical or horizontal position using the distance calculated.\n\nYou do not need to validate the parameters.\n\nWrite program code for `Move()`\n\nSave your program.\n\nCopy and paste the program code into part 1(a)(iv) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The main program creates two instances of `Bird`\n\nThe first bird is the species ‘Cockatiel’ and flies 71.0 km/h.\n\nThe second bird is the species ‘Macaw’ and flies 56.0 km/h.\n\nWrite program code to declare and initialise the two birds.\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "The main program needs to:\n\n• output a message that includes the species and current X position and Y position for each bird\n• prompt the user to select one of the birds to move and take this as an input\n• prompt the user to enter the direction the bird has been travelling and take this as an input\n• prompt the user to enter the time to the nearest minute that the bird has been travelling and take this as an input\n• call the appropriate method to update the chosen bird’s position\n• output an update on the bird’s new position.\n\nEach input needs to repeat until valid data is entered. All outputs must be meaningful.\n\nWrite program code to amend the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(c)(i) in the evidence document.",
+      "marks": 8,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Test your program four times to meet these criteria:\n\nTest 1: The Cockatiel travels north for 60 minutes.\n\nTest 2: The Macaw travels south for 30 minutes.\n\nTest 3: The Cockatiel travels west for 30 minutes.\n\nTest 4: The Macaw travels east for 60 minutes.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 1(c)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class table for Bird listing the DistancePerHour, Species, XPosition and YPosition attributes and the Constructor(), GetPosition(), GetSpecies() and Move() methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2025-on-42-q01-p01.png",
+      "source_size": [
+        852,
+        873
+      ],
+      "box": [
+        0.0516,
+        0.1019,
+        0.9941,
+        0.6816
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

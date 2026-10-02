@@ -1,0 +1,77 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-31-q09",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-31-q09-p01.png",
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-31-q09-p02.png",
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-31-q09-p03.png"
+  ],
+  "marks_total": 10,
+  "stem": "The table shows assembly language instructions for a processor that has one general purpose register, the Accumulator (ACC).\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The address 500 contains the value 100 and the address 100 contains the value 20.\n\nState the addressing mode and the contents of ACC after each instruction has been executed.\n\n`LDM #500`  Addressing mode\nContents of ACC\n\n`LDD 500`  Addressing mode\nContents of ACC\n\n`LDI 500`  Addressing mode\nContents of ACC",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Use only the given instruction set to write assembly language code to:\n• use the constant 20 which needs to be stored\n• add this constant to the value stored in the address contained in the variable *y*\n• store the result in variable *z*.\n\n[[fig:f2]]",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table listing the assembly language instruction labels, opcodes, operands and explanations, followed by a note that # denotes a denary number.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-31-q09-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0293,
+        0.0491,
+        0.9718,
+        0.3631
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A blank assembly language table with columns for Label, Opcode and Operand and ten rows for instructions.",
+      "source_image": "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-31-q09-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.223,
+        0.1087,
+        0.7782,
+        0.4468
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

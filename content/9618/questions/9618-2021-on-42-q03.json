@@ -1,0 +1,113 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-on-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2021-on-42-q03-p05.png"
+  ],
+  "marks_total": 28,
+  "stem": "An ordered binary tree stores integer data in ascending numerical order.\n\nThe data for the binary tree is stored in a 2D array with the following structure:\n\n[[fig:f1]]\n\nEach row in the table represents one node on the tree.\nThe number -1 represents a null pointer.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The 2D array, `ArrayNodes`, is declared with space for 20 nodes.\n\nEach node has a left pointer, data and right pointer.\n\nThe program also initialises the:\n\n• `RootPointer` to -1 (null); this points to the first node in the binary tree\n• `FreeNode` to 0; this points to the first empty node in the array.\n\nWrite program code to declare `ArrayNodes`, `RootPointer` and `FreeNode` in the main program.\n\nIf you are writing in Python programming language, include attribute declarations using comments.\n\nSave your program as question 3.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `AddNode()` adds a new node to the array `ArrayNodes`.\n\nThe procedure needs to:\n\n• take the array, root pointer and free node pointer as parameters\n• ask the user to enter the data and read this in\n• add the node to the root pointer if the tree is empty\n• otherwise, follow the pointers to find the position for the data item to be added\n• store the data in the location and update all pointers.\n\nThere are six incomplete statements in the following pseudocode for the procedure `AddNode()`.\n\n```text\nPROCEDURE AddNode(BYREF ArrayNodes[] : ARRAY OF INTEGER,\n                  BYREF RootPointer : INTEGER, BYREF FreeNode : INTEGER)\n    OUTPUT \"Enter the data\"\n    INPUT NodeData\n    IF FreeNode <= 19 THEN\n        ArrayNodes[FreeNode, 0] ← -1\n        ArrayNodes[FreeNode, 1] ← [[blank]]\n        ArrayNodes[FreeNode, 2] ← -1\n        IF RootPointer = [[blank]] THEN\n            RootPointer ← 0\n        ELSE\n            Placed ← FALSE\n            CurrentNode ← RootPointer\n            WHILE Placed = FALSE\n                IF NodeData < ArrayNodes[CurrentNode, 1] THEN\n                    IF ArrayNodes[CurrentNode, 0] = -1 THEN\n                        ArrayNodes[CurrentNode, 0] ← [[blank]]\n                        Placed ← TRUE\n                    ELSE\n                        [[blank]] ← ArrayNodes[CurrentNode, 0]\n                    ENDIF\n                ELSE\n                    IF ArrayNodes[CurrentNode, 2] = -1 THEN\n                        ArrayNodes[CurrentNode, 2] ← FreeNode\n                        Placed ← [[blank]]\n                    ELSE\n                        CurrentNode ← ArrayNodes[CurrentNode, 2]\n                    ENDIF\n                ENDIF\n            ENDWHILE\n        ENDIF\n        FreeNode ← [[blank]] + 1\n    ELSE\n        OUTPUT \"Tree is full\"\n    ENDIF\nENDPROCEDURE\n```\n\nWrite program code for the procedure `AddNode()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 8,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The procedure `PrintAll()` outputs the data in each element in `ArrayNodes`, in the order they are stored in the array.\n\nEach element is printed in a row in the order:\n\n```text\nLeftPointer   Data   RightPointer\n```\n\nFor example:\n\n```text\n     1         20       -1\n    -1         10       -1\n```\n\nWrite program code for the procedure `PrintAll()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The main program should loop 10 times, each time calling the procedure `AddNode()`. It should then call the procedure `PrintAll()`.",
+      "text": "Edit the main program to perform the actions described.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test the program by entering the data:\n\n```text\n10\n5\n15\n8\n12\n6\n20\n11\n9\n4\n```\n\nTake a screenshot to show the output after the given data are entered.\n\nCopy and paste the screenshot into part 3(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "An in-order tree traversal visits the left node, then the root (and outputs this), then visits the right node.",
+      "text": "Write a recursive procedure, `InOrder()`, to perform an in-order traversal on the tree held in `ArrayNodes`.\n\nSave your program.\n\nCopy and paste the program code into part 3(e)(i) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test the procedure `InOrder()` with the same data entered in part (d)(ii).\n\nTake a screenshot to show the output after entering the data.\n\nCopy and paste the screenshot into part 3(e)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A 2D array table showing the index, left pointer, data and right pointer for three nodes.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2021-on-42-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1984,
+        0.084,
+        0.831,
+        0.2351
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

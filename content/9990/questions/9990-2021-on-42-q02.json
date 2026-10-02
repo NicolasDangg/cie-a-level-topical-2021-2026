@@ -1,0 +1,73 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2021-on-42-q02",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2021-on-42-q02-p01.png",
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2021-on-42-q02-p02.png"
+  ],
+  "marks_total": 15,
+  "stem": "Leisure environment design should serve two functions: to encourage the customer to spend more money, and to enable the customer to relax and enjoy the pleasant surroundings. Finlay et al. (2006) compared two casino designs, the Kranes ‘playground’ model and the Friedman design, to investigate which was preferred by customers.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Explain which design was preferred by customers.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Give two differences between the casino designs suggested by Kranes and by Friedman.",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "Finlay et al. (2006) gathered a sample of participants using opportunity sampling.",
+      "text": "Outline the sample of participants in this study.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Give one disadvantage of recruiting participants using opportunity sampling.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Discuss whether the findings of the study by Finlay et al. can be generalised. You should consider both sides of the argument and include a conclusion.",
+      "marks": 5,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

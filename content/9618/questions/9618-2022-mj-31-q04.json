@@ -1,0 +1,48 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-31-q04",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2022-mj-31-q04-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Reduced Instruction Set Computers (RISC) and Complex Instruction Set Computers (CISC) are two types of processor.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe what is meant by RISC and CISC processors.",
+      "marks": 4,
+      "kind": "written",
+      "slots": [
+        "RISC",
+        "CISC"
+      ],
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Identify two differences between RISC and CISC processors.",
+      "marks": 2,
+      "kind": "written",
+      "slots": [
+        "1",
+        "2"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

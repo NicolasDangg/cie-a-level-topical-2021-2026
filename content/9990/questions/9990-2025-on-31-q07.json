@@ -1,0 +1,52 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2025-on-31-q07",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-02-consumer-psychology/assets/9990-2025-on-31-q07-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "Supermarket shoppers do not all behave in the same way. Shoppers can be categorised into five types based on their different spatial behaviour patterns. Zelda visits all of the aisles of the supermarket when she does her main shopping. However, Louis spends a short time in the supermarket and visits only a few aisles.",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Identify which type of shopper spatial behaviour pattern would be most appropriate to describe:\n• Zelda\n• Louis.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Frank is a different type of shopper from Zelda and Louis. He shows a different spatial behaviour pattern.\n\nSuggest how Frank could behave in the supermarket.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Explain one problem that psychologists may have when investigating shoppers’ spatial behaviour patterns.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

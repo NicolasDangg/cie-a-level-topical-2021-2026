@@ -1,0 +1,148 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-41-q02-p04.png"
+  ],
+  "marks_total": 32,
+  "stem": "A computer game is being designed that will include different vehicles. A prototype for the game is being developed using object-oriented programming.\n\nThe class `Vehicle` stores data about the vehicles. Each vehicle has an identification name, a maximum speed, a current speed and a horizontal position. The value `IncreaseAmount` is added to the current speed each time the vehicle increases its speed.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Vehicle`. All attributes must be private.\n\nYou only need to declare the class and its constructor. Do not declare any other methods.\n\nUse your programming language’s appropriate constructor.\n\nIf you are writing program code in Python, include attribute declarations using comments.\n\nSave your program as **Question2_J2023**.\n\nCopy and paste the program code into part 2(a)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Write program code for the get methods `GetCurrentSpeed()`, `GetIncreaseAmount()`, `GetMaxSpeed()` and `GetHorizontalPosition()`\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "Write program code for the set methods `SetCurrentSpeed()` and `SetHorizontalPosition()`\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(iii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iv",
+      "label": "(a)(iv)",
+      "lead": null,
+      "text": "The method `IncreaseSpeed()`:\n\n• adds `IncreaseAmount` to the current speed\n• adds the updated current speed to the horizontal position.\n\nThe current speed of a vehicle cannot exceed its maximum speed.\n\nWrite program code for the method `IncreaseSpeed()`\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(iv) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The child class `Helicopter` inherits from the parent class `Vehicle`. A helicopter also has a vertical position and changes the vertical position when it increases speed.\n\n[[fig:f2]]",
+      "text": "Write program code to declare the class `Helicopter`. You only need to declare the class and its constructor. You do not need to declare the other methods.\n\nUse your programming language’s appropriate constructor.\n\nAll attributes must be private.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The `Helicopter` method `IncreaseSpeed()` overrides the method from the parent class and:\n\n• adds the amount of vertical change to the vertical position\n• adds `IncreaseAmount` to the current speed\n• adds the updated current speed to the horizontal position.\n\nThe vertical position of a helicopter cannot exceed its maximum height.\n\nThe current speed of a helicopter cannot exceed its maximum speed.\n\nWrite program code for the method `IncreaseSpeed()`\n\nSave your program.\n\nCopy and paste the program code into part 2(b)(ii) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "A procedure needs to output the horizontal position and speed of a vehicle. If the vehicle is a helicopter, it also outputs the vertical position.\n\nAll outputs must include appropriate messages.\n\nWrite program code for this procedure.\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The main program needs to:\n\n• instantiate a car as a new vehicle with the ID \"Tiger\", a maximum speed of 100 and an increase amount of 20\n• instantiate a new helicopter with the ID \"Lion\", a maximum speed of 350, an increase amount of 40, a vertical change of 3 and a maximum height of 100\n• call `IncreaseSpeed()` twice for the car and then call the output procedure from part 2(c) for the car\n• call `IncreaseSpeed()` twice for the helicopter and then call the output procedure from part 2(c) for the helicopter.",
+      "text": "Write program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(d)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 2(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table describing the attributes and methods of the Vehicle class.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-mj-41-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.007,
+        0.1192,
+        0.9941,
+        0.6659
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table describing the attributes and methods of the Helicopter class.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-mj-41-q02-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.007,
+        0.0693,
+        0.9941,
+        0.3483
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

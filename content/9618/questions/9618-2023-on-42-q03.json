@@ -1,0 +1,191 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-on-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p06.png",
+    "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p07.png"
+  ],
+  "marks_total": 31,
+  "stem": "A computer game is written using object-oriented programming.\n\nThe game has multiple characters.\n\nThe class `Character` stores data about the game characters. Each character has a name, date of birth, intelligence value and speed value.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Character` and its constructor.\n\nDo not declare the other methods.\n\nUse your programming language’s appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as Question3_N23.\n\nCopy and paste the program code into part 3(a)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The get methods `GetIntelligence()` and `GetName()` return the attribute values.\n\nWrite program code for the methods `GetIntelligence()` and `GetName()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The method `SetIntelligence()` assigns the value of its parameter to the attribute.\n\nWrite program code for `SetIntelligence()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iv",
+      "label": "(a)(iv)",
+      "lead": null,
+      "text": "The method `Learn()` increases the current value of `Intelligence` by 10%.\n\nWrite program code for `Learn()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(iv) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-v",
+      "label": "(a)(v)",
+      "lead": null,
+      "text": "The method `ReturnAge()` calculates and returns the age of the character in years as an integer.\n\nAssume that the current year is 2023 and only use the year from the date of birth for the calculation. For example, the method returns 18 if the character was born on any date in 2005.\n\nWrite program code for the method `ReturnAge()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(v) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": null,
+      "text": "Write program code to create a new instance of `Character` with the identifier `FirstCharacter`.\n\nThe name of the character is Royal, date of birth is 1 January 2019, intelligence is 70 and speed is 30.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Write program code to call the method `Learn()` for the character created in part 3(b)(i).\n\nOutput the name, age and intelligence of the character in an appropriate message.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-iii",
+      "label": "(b)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 3(b)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The class `MagicCharacter` inherits from the class `Character`. A magic character has an element, for example, water. This element changes how they learn. The magic character’s element is stored in the additional attribute `Element`.\n\n[[fig:f2]]",
+      "text": "Write program code to declare the class `MagicCharacter` and its constructor.\n\nDo not declare the other method.\n\nUse your programming language’s appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "The method `Learn()` overrides the parent class method and increases the intelligence depending on the character’s element.\n\n• If the element is fire or water, intelligence increases by 20%.\n• If the element is earth, intelligence increases by 30%.\n• If the element is not fire, water or earth the intelligence increases by 10%.\n\nWrite program code for `Learn()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "Write program code to create a new instance of `MagicCharacter` with the identifier `FirstMagic`.\n\nThe name of the character is Light, date of birth is 3 March 2018, intelligence is 75, speed is 22 and element is fire.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Write program code to call the method `Learn()` for the character created in part 3(d)(i).\n\nOutput the name, age and intelligence of the character in an appropriate message.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 3(d)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table titled Character listing its attributes and methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.0516,
+        0.1192,
+        0.9941,
+        0.5089
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table titled MagicCharacter showing its Element attribute and the Constructor() and Learn() methods with descriptions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-on-42-q03-p03.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0962,
+        0.2537,
+        0.9941,
+        0.4476
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

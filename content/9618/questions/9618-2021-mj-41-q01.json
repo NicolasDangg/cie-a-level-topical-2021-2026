@@ -1,0 +1,112 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2021-mj-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2021-mj-41-q01-p04.png"
+  ],
+  "marks_total": 24,
+  "stem": "An unordered linked list uses a 1D array to store the data.\n\nEach item in the linked list is of a record type, node, with a field data and a field nextNode.\n\nThe current contents of the linked list are:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The following is pseudocode for the record type node.\n\n```text\nTYPE node\n\n    DECLARE data : INTEGER\n\n    DECLARE nextNode : INTEGER\n\nENDTYPE\n```\n\nWrite program code to declare the record type node.\n\nSave your program as question1.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write program code for the main program.\n\nDeclare a 1D array of type node with the identifier linkedList, and initialise it with the data shown in the table on page 2. Declare the pointers.\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": "The procedure outputNodes() takes the array and startPointer as parameters. The procedure outputs the data from the linked list by following the nextNode values.",
+      "text": "Write program code for the procedure outputNodes().\n\nSave your program.\n\nCopy and paste the program code into part 1(c)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Edit the main program to call the procedure outputNodes().\n\nTake a screenshot to show the output of the procedure outputNodes().\n\nSave your program.\n\nCopy and paste the screenshot into part 1(c)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The function, addNode(), takes the linked list and pointers as parameters, then takes as input the data to be added to the end of the linkedList.\n\nThe function adds the node in the next available space, updates the pointers and returns True. If there are no empty nodes, it returns False.",
+      "text": "Write program code for the function addNode().\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Edit the main program to:\n\n• call addNode()\n• output an appropriate message depending on the result returned from addNode()\n• call outputNodes() twice; once before calling addNode() and once after calling addNode().\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program by inputting the data value 5 and take a screenshot to show the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 1(d)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "The current linked-list contents are shown in a table with index, data and nextNode columns, alongside startPointer set to 0 and emptyList set to 5.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2021-mj-41-q01-p01.png",
+      "source_size": [
+        852,
+        903
+      ],
+      "box": [
+        0.18,
+        0.1417,
+        0.8239,
+        0.5781
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

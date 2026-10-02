@@ -1,0 +1,124 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-mj-41-q01-p03.png"
+  ],
+  "marks_total": 29,
+  "stem": "The text file `HighScore.txt` stores the players who have scored the top ten scores in a game, in descending order of score. The file stores the 3-character name of the player, and their integer score, in the order: player, score.\n\nFor example, the current top player in the text file:\n\n`FYI` is the player name\n\n`10000` is the score\n\nThe program:\n\n• reads in the data from `HighScore.txt`\n• allows the user to enter a new player name and their score\n• if appropriate, inserts the new player (name and score) into the top ten\n• writes the top ten players (name and score) into a new text file `NewHighScore.txt`",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The program stores the players and their scores in an array of 11 elements (10 elements to be read from the file, 1 element to be inserted by the user).\n\nWrite a program to declare one or more arrays, as global data structures, to store the player names and their scores.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `ReadHighScores()` opens the file `HighScore.txt` and reads the data into the data structure(s) declared in part 1(a).\n\nWrite program code to declare the procedure `ReadHighScores()`.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The procedure `OutputHighScores()` outputs all the values in the data structure(s) in the format:\n\n`PlayerName Score`\n\nFor example, the first two data items:    `FYI 10000`\n                                                   `ABC 9092`\n\nWrite program code to declare the procedure `OutputHighScores()`.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The main program should first call `ReadHighScores()` and then `OutputHighScores()`.",
+      "text": "Write the program code for the main program.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot to show the output from part 1(d)(i).",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The main program needs to ask the user to input a new player name and a score. If this score is in the top ten then it will create a new top ten list that includes this score.",
+      "text": "Amend the main program to ask the user to input a 3-character player name and an integer score that must be between 1 and 100000 inclusive.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Write program code to declare a procedure that:\n\n• takes the player name and score as parameters\n• creates a new top ten list that includes the parameter if appropriate.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-iii",
+      "label": "(e)(iii)",
+      "lead": null,
+      "text": "Amend the main program to call the procedure from part 1(e)(ii).\n\nOutput the contents of the array before inserting the new player name and score, and output the contents of the array after inserting the new player name and score.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-iv",
+      "label": "(e)(iv)",
+      "lead": null,
+      "text": "Test your program by entering the player name \"JKL\" and the score \"9999\".\n\nTake a screenshot to show the output.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f",
+      "label": "(f)",
+      "lead": null,
+      "text": "The procedure `WriteTopTen()` stores the new top ten player names and scores in a text file called `NewHighScore.txt`.\n\nWrite program code to declare the procedure `WriteTopTen()`.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

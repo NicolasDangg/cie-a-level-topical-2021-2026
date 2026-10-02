@@ -1,0 +1,96 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-32-q09",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2025-mj-32-q09-p01.png",
+    "/9618/9618-topic-16-system-software/assets/9618-2025-mj-32-q09-p02.png"
+  ],
+  "marks_total": 6,
+  "stem": "Several syntax diagrams are shown.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State why 9K is not a valid variable for the given syntax diagrams.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Complete the Backus-Naur Form (BNF) for <operator>.\n\n<operator> ::= [[blank]]",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "An expression is defined as follows:\n\n• A variable is assigned to a variable followed by an operator followed by another variable.\n• The operator and final variable stage can be repeated as many times as necessary.\n\nComplete the syntax diagram for an expression.\n\n[[fig:f2]]",
+      "marks": 3,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "A character can be a letter or a digit.\n\nAn additional constraint has been applied to the definition of variable. It must comply with the given syntax diagram, but it will only pass validation if it has at least four characters.\n\nState one example of a valid variable.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Four syntax diagrams define letter, digit, variable and operator.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2025-mj-32-q09-p01.png",
+      "source_size": [
+        852,
+        1248
+      ],
+      "box": [
+        0.0258,
+        0.0393,
+        0.972,
+        0.9247
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "An incomplete syntax diagram for an expression shows a variable followed by an equals sign.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2025-mj-32-q09-p02.png",
+      "source_size": [
+        852,
+        900
+      ],
+      "box": [
+        0.0962,
+        0.5356,
+        0.5023,
+        0.61
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

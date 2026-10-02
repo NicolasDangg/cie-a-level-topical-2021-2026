@@ -1,0 +1,35 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-31-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2022-on-31-q02-p01.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Outline the functions of the Transport and Internet layers of the TCP/IP protocol suite.",
+      "marks": 5,
+      "kind": "written",
+      "slots": [
+        "Transport layer",
+        "Internet layer"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

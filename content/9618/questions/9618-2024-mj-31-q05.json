@@ -1,0 +1,69 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-31-q05",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-16-system-software/assets/9618-2024-mj-31-q05-p01.png"
+  ],
+  "marks_total": 9,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write this Reverse Polish Notation (RPN) in infix form:\n\n`5 2 + 9 3 − / 3 ×`",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Write this infix expression in RPN:\n\n`((7 + 3) − (2 × 8)) / 6`",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "Evaluate this RPN expression:\n\n`a b − c d + × e /`\n\nwhen\n\na = 17, b = 5, c = 7, d = 3 and e = 10\n\nShow the changing contents of the stack as the RPN expression is evaluated.\n\n[[fig:f1]]",
+      "marks": 4,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "Nine empty vertical stacks are shown, each divided into five cells.",
+      "source_image": "/9618/9618-topic-16-system-software/assets/9618-2024-mj-31-q05-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.1538,
+        0.5934,
+        0.8474,
+        0.7617
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

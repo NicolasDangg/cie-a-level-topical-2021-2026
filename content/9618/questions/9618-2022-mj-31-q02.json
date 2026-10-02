@@ -1,0 +1,80 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-31-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-31-q02-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-31-q02-p02.png"
+  ],
+  "marks_total": 6,
+  "stem": "A declarative language is used to represent the following facts about cats.\n\n```text\n01 type(leopard, wild).\n02 type(lion, wild).\n03 type(cheetah, wild).\n04 type(savannah, hybrid).\n05 type(persian, domestic).\n06\n07 hair(leopard, medium).\n08 hair(lion, short).\n09 hair(cheetah, medium).\n10 hair(savannah, medium).\n11 hair(persian, long).\n12\n13 spots(leopard, yes).\n14 spots(lion, no).\n15 spots(cheetah, yes).\n16 spots(savannah, yes).\n17 spots(persian, no).\n```\n\nThese clauses have the following meaning:\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "More facts are to be included. A caracal is a wild cat with short hair.\n\nWrite the additional clauses to record these facts.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Using the variable `Cat`, the goal:\n\n`hair(Cat, medium)`\n\nreturns\n\n`Cat = leopard, cheetah, savannah`\n\nWrite the result returned by the goal:\n\n`hair(Cat, long)`\n\n`Cat =`",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "Write the goal, using the variable `Pet`, to find all the domestic cats.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Write the goal, using the variable `WildSpotty`, to find all the wild cats with spots.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table maps clauses 01, 08 and 16 to their meanings: a leopard is a type of wild cat, a lion has short hair, and a savannah has spots.",
+      "source_image": "/9618/9618-topic-20-further-programming/assets/9618-2022-mj-31-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.2559,
+        0.3808,
+        0.7453,
+        0.5032
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

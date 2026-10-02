@@ -1,0 +1,62 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-on-31-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2025-on-31-q01-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "The composite record data type, `ClubMember`, is defined in pseudocode as:\n\n```text\nTYPE ClubMember\n    DECLARE Code : INTEGER\n    DECLARE LastName : STRING\n    DECLARE FirstName : STRING\n    DECLARE Telephone : STRING\n    DECLARE JoinDate : DATE\n    DECLARE Fees : REAL\n    DECLARE FeesPaid : BOOLEAN\nENDTYPE\n```",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write the pseudocode statement to set up a variable for one record of the composite data type, `ClubMember`.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "Write the pseudocode statements to assign the following values to the variable set up in part (a)(i):\n\n- `984632` to `Code`\n- `TRUE` to `FeesPaid`",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "An enumerated data type, `Activity`, is required, so that a new field, `Choice`, can be added to the composite data type, `ClubMember`, to allow members to choose an activity.",
+      "text": "Write the pseudocode statement for the type declaration of `Activity` to hold the names of the available activities:\n\nBadminton, Football, Golf, Snooker, Swimming, Tennis.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Write the new pseudocode statement required to update the declaration of `Choice` in the definition of `ClubMember`.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

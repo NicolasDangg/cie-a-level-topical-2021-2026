@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-41-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q01-p02.png"
+  ],
+  "marks_total": 20,
+  "stem": "A program stores positive integers in a circular queue.\n\nThe queue is stored as a global 1D array of 20 integers with the identifier `Queue`. Each index is initialised with the data −1\n\nThe global variable `HeadPointer`, initialised to −1, points to the first element in the queue.\nThe global variable `TailPointer`, initialised to −1, points to the last element in the queue.\nThe global variable `NumberItems`, initialised to 0, stores the number of items in the queue.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare and initialise `Queue`, `HeadPointer`, `TailPointer` and `NumberItems`\n\nSave your program as **Question1_J25**.\n\nCopy and paste the program code into part **1(a)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `Enqueue()`:\n\n• takes an integer as a parameter\n• checks if the queue is full\n• returns `FALSE` if the queue is full\n• stores the parameter in the next position in the queue and returns `TRUE` if the queue is not full\n• updates the appropriate pointers and `NumberItems`\n\nWrite program code for `Enqueue()`\n\nSave your program.\n\nCopy and paste the program code into part **1(b)** in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The main program:\n\n• attempts to store each of the integers 1 to 25 (inclusive) in the queue in ascending numerical order using `Enqueue()`\n• outputs the integer that was passed to `Enqueue()` and \"Successful\" if it was stored in the queue, or \"Unsuccessful\" if it was not stored in the queue.\n\nFor example:\n○ if the integer 5 is passed to `Enqueue()` and is stored in the queue, the output will be: \"5 Successful\"\n○ if the integer 23 is passed to `Enqueue()` and is not stored in the queue, the output will be: \"23 Unsuccessful\"\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part **1(c)** in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The function `Dequeue()` returns −1 if the queue is empty. If the queue is not empty, the function returns the next item in the queue, updates the appropriate pointers and updates `NumberItems`\n\nWrite program code for `Dequeue()`\n\nSave your program.\n\nCopy and paste the program code into part **1(d)** in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "Write program code to extend the main program to call `Dequeue()` twice and output the return value each time.\n\nSave your program.\n\nCopy and paste the program code into part **1(e)(i)** in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part **1(e)(ii)** in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

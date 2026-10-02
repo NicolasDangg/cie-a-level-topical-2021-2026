@@ -1,0 +1,63 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-mj-31-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-31-q01-p01.png",
+    "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-31-q01-p02.png"
+  ],
+  "marks_total": 8,
+  "stem": "Data types can be defined using pseudocode.\n\nThe data type, `LibraryRecord`, is defined in pseudocode as:\n\n```text\nTYPE LibraryRecord\n    DECLARE Title : STRING\n    DECLARE Fiction : BOOLEAN\n    DECLARE Author : STRING\n    DECLARE NumberOfCopies : INTEGER\nENDTYPE\n```\n\nA variable, `LibraryBook`, is declared in pseudocode as:\n\n```text\n    DECLARE LibraryBook : LibraryRecord\n```",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write pseudocode statements to assign:\n• `A Level Computer Science` to `Title` of `LibraryBook`\n• `FALSE` to `Fiction` of `LibraryBook`.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The type definition for `LibraryRecord` is changed.",
+      "text": "The value for `NumberOfCopies` must be between 1 and 10 inclusive.\n\nWrite the updated line of pseudocode from the type definition of `LibraryRecord` to implement the change.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "Every copy of every book is now uniquely identified by an accession number, `AccessionNumber`, as it is added to the library. Each library record will include one or more accession numbers. Each accession number is an integer.\n\nWrite the extra line of pseudocode needed in the type definition of `LibraryRecord`.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "A record is a user-defined composite data type.\n\nExplain what is meant by a user-defined composite data type.\nInclude an example of another user-defined composite data type in your answer.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

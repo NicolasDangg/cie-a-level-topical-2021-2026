@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The extracted-question format (schema "topicalpaper-question/v1") and its checks.
+r"""The extracted-question format (schema "topicalpaper-question/v1") and its checks.
 
 One file per distinct question: content/{subject}/questions/{questionId}.json.
 Used by extract_questions.py (to record problems on drafts), test_content.py,

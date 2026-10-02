@@ -1,0 +1,45 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-33-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-33-q01-p01.png"
+  ],
+  "marks_total": 6,
+  "stem": "A programmer is writing a program to manage a video library. They require a user-defined data type.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write pseudocode statements to declare the composite data type `VideoLibrary` to hold data about each video in the collection. This data includes:\n\n• identity code (any combination of letters and numbers)\n• title\n• year released\n• date purchased\n• format (for example DVD, Blu-ray, 4K, MP4)\n• running time (minutes)\n\nUse the most appropriate data type in each case.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Identify one field in `VideoLibrary` that could be an efficient enumerated data type and give a reason for your choice.",
+      "marks": 2,
+      "kind": "written",
+      "slots": [
+        "Field",
+        "Reason"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

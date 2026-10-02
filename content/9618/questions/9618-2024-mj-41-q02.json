@@ -1,0 +1,133 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q02-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q02-p05.png"
+  ],
+  "marks_total": 31,
+  "stem": "A computer program will store data about trees.\n\nThe user can enter their requirements for a tree and a suitable tree will be selected.\n\nThe program is written using object-oriented programming.\n\nThe class `Tree` stores data about the trees.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Tree` and its constructor.\n\nDo not declare the other methods.\n\nUse the appropriate constructor for your programming language.\n\nAll attributes must be private.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program as `Question2_J24`.\n\nCopy and paste the program code into part 2(a)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The get methods `GetTreeName()`, `GetGrowth()`, `GetMaxHeight()`, `GetMaxWidth()` and `GetEvergreen()` each return the relevant attribute.\n\nWrite program code for the get methods.\n\nSave your program.\n\nCopy and paste the program code into part 2(a)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The text file `Trees.txt` stores data about 9 trees.\n\nThe data in the file is stored in the format:\n\nTree name,Height growth each year,Maximum height,Maximum width,Evergreen\n\nFor example, the first row of data is:\n\n`Beech,30,400,200,No`\n\nThe tree is a Beech. It can grow 30 cm each year. It has a maximum height of 400 cm. It has a maximum width of 200 cm. It is not evergreen (it loses its leaves).\n\nThe function `ReadData()`:\n\n• creates an array of type `Tree`\n• reads the data from the file\n• raises an exception if the file is not found\n• creates a new object of type `Tree` for each tree in the file\n• appends each object to the array\n• returns the array.\n\nWrite program code for `ReadData()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The procedure `PrintTrees()` takes a `Tree` object as a parameter and outputs the tree’s name, height growth each year, maximum height, maximum width and whether it is evergreen.\n\nThe output message changes depending on whether it is evergreen.\n\nIf it is evergreen, it is in the format:\n\n`TreeName` has a maximum height `MaxHeight` a maximum width `MaxWidth` and grows `HeightGrowth` cm a year. It does not lose its leaves.\n\nIf it is not evergreen, it is in the format:\n\n`TreeName` has a maximum height `MaxHeight` a maximum width `MaxWidth` and grows `HeightGrowth` cm a year. It loses its leaves each year.\n\nWrite program code for `PrintTrees()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The main program calls `ReadData()`, stores the return value and calls `PrintTrees()` with the first object in the returned array.",
+      "text": "Write program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(d)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 2(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The procedure `ChooseTree()` takes an array of `Tree` objects as a parameter.\n\nThe procedure prompts the user to input their requirements for a tree.\nThe user needs to enter:\n\n• the maximum height the tree can be in cm\n• the maximum width the tree can be in cm\n• whether they want the tree to be evergreen, or not evergreen.\n\nA tree meets the requirements if:\n\n• the tree’s maximum height is not more than the user’s input\n\nand\n\n• the tree’s maximum width is not more than the user’s input\n\nand\n\n• the tree matches their evergreen input.\n\nThe procedure creates a new array of all the `Tree` objects that meet all the requirements.\n\nThe procedure calls `PrintTrees()` for each `Tree` object that meets all the requirements. If there are no trees that meet all the requirements, a suitable message is output.",
+      "text": "Write program code for `ChooseTree()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(e)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "The procedure `ChooseTree()` needs amending. After the procedure has output the list of trees that meet all the requirements, the procedure needs to:\n\n• take as input the name of one of the trees that the user would like to buy from those that meet all the requirements\n• take as input the height of the tree in cm when it is bought\n• calculate and output how many years it will take the tree to grow to its maximum height.\n\nFor example, the user inputs the tree, Beech. The tree’s height is 40 cm when bought. The tree will take 12 years to reach its maximum height of 400 cm.\n\nWrite program code to amend `ChooseTree()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(e)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-iii",
+      "label": "(e)(iii)",
+      "lead": null,
+      "text": "Write program code to amend the main program to call `ChooseTrees()`.\n\nTest your program with the following tree requirements:\n\n• a maximum height of 400 cm\n• a maximum width of 200 cm\n• a tree that is evergreen (does not lose its leaves).\n\nWhen asked for the tree selection, use the following data:\n\n• first tree name entered is ‘Blue Conifer’\n• starting height is 100 cm.\n\nTake a screenshot of the outputs.\n\nSave your program.\n\nCopy and paste the screenshot into part 2(e)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A class specification table for `Tree`, listing its five attributes, their types and descriptions, and its constructor and five get methods.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-mj-41-q02-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.007,
+        0.1361,
+        0.9941,
+        0.5966
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

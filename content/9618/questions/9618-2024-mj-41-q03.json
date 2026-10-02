@@ -1,0 +1,104 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-41-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q03-p05.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-41-q03-p06.png"
+  ],
+  "marks_total": 17,
+  "stem": "A program reads data from the user and stores the data that is valid in a linear queue.\n\nThe queue is stored as a global 1D array, `QueueData`, of string values. The array needs space for 20 elements.\n\nThe global variable `QueueHead` stores the index of the first element in the queue.\nThe global variable `QueueTail` stores the index of the last element in the queue.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The main program initialises all the elements in `QueueData` to a suitable null value, `QueueHead` to −1 and `QueueTail` to −1.\n\nWrite program code for the main program.\n\nSave your program as Question3_J24.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `Enqueue()` takes the data to insert into the queue as a parameter.\n\nIf the queue is not full, it inserts the parameter in the queue, updates the appropriate pointer(s) and returns TRUE. If the queue is full, it returns FALSE.\n\nWrite program code for `Enqueue()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The function `Dequeue()` returns \"false\" if the queue is empty. If the queue is not empty, it returns the next item in the queue and updates the appropriate pointer(s).\n\nWrite program code for `Dequeue()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": "The string values to be stored in the queue are 7 characters long. The first 6 characters are digits and the 7th character is a check digit. The check digit is calculated from the first 6 digits using this algorithm:\n\n• multiply the digits in position 0, position 2 and position 4 by 1\n• multiply the digits in position 1, position 3 and position 5 by 3\n• calculate the sum of the products (add together the results from all of the multiplications)\n• divide the sum of the products by 10 and round the result down to the nearest integer to get the check digit\n• if the check digit equals 10 then it is replaced with 'x'.\n\nExample:\n\nData is 954123\n\n[[fig:f1]]\n\nSum of products = 9 + 15 + 4 + 3 + 2 + 9 = 42\n\nDivide sum of products by 10: 42 / 10 = 4 (rounded down)\n\nThe check digit = 4. This is inserted into character position 6.\n\nThe data including the check digit is: 9541234\n\nA 7-character string is valid if the 7th character matches the check digit for that data. For example, the data 9541235 is invalid because the 7th character (5) does not match the check digit for 954123.",
+      "text": "The subroutine `StoreItems()` takes ten 7-character strings as input from the user and uses the check digit to validate each input.\n\nEach valid input has the check digit removed and is stored in the queue using `Enqueue()`. An appropriate message is output if the item is inserted. An appropriate message is output if the queue is already full.\n\nInvalid inputs are not stored in the queue.\n\nThe subroutine counts and outputs the number of invalid items that were entered.\n\n`StoreItems()` can be a procedure or a function as appropriate.\n\nWrite program code for `StoreItems()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Write program code to amend the main program to:\n\n• call `StoreItems()`\n• call `Dequeue()`\n• output a suitable message if the queue was empty\n• output the returned value if the queue was not empty\n\nSave your program.\n\nCopy and paste the program code into part 3(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test the program with the following inputs in the order given:\n\n999999X\n1251484\n5500212\n0033585\n9845788\n6666666\n3258746\n8111022\n7568557\n0012353\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 3(d)(iii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table shows character positions 0 to 5, the digits 9, 5, 4, 1, 2, 3, multipliers 1, 3, 1, 3, 1, 3, and products 9, 15, 4, 3, 2, 9.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2024-mj-41-q03-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.007,
+        0.2797,
+        0.9941,
+        0.396
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

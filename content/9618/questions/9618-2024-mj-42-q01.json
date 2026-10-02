@@ -1,0 +1,95 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-mj-42-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q01-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q01-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q01-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-mj-42-q01-p04.png"
+  ],
+  "marks_total": 22,
+  "stem": "A program outputs a main word. The program asks the user to enter the different words of 3 or more letters that can be made from the letters in the main word. These are called the answers.\n\nThere are 3 files: `Easy.txt`, `Medium.txt` and `Hard.txt`. Each file has the main word on the first line. For example, the main word in `Easy.txt` is house.\n\nThe answers are stored in the file. Each answer is on a new line after the main word. For example, `Easy.txt` has 14 answers that can be made from the letters in house.\n\nThe words read from the text file are stored in the global array `WordArray`. The number of words that can be made from the letters in the main word is stored in the global variable `NumberWords`.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The procedure `ReadWords()`:\n\n• takes a file name as a parameter\n• opens the file and reads in the data\n• stores the main word in the first element in `WordArray`\n• stores each answer in a new element in `WordArray`\n• counts and stores the number of answers.\n\nWrite program code for the procedure `ReadWords()`.\n\nSave your program as `Question1_J24`.\n\nCopy and paste the program code into part 1(a) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The main program asks the user to enter \"easy\", \"medium\" or \"hard\" and calls `ReadWords()` with the filename that matches the user’s input. For example, if the user enters \"easy\", the parameter is \"Easy.txt\".\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 1(b) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-i",
+      "label": "(c)(i)",
+      "lead": null,
+      "text": "The procedure `Play()`:\n\n• outputs the main word from the array and the number of answers\n• allows the user to enter words until they enter the word “no” to indicate they want to stop\n• outputs whether each word the user enters is an answer or not an answer\n• counts the number of answers the user gets correct\n• replaces each answer that the user gets correct with a null value in the array.\n\nWrite program code for the procedure `Play()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(c)(i) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c-ii",
+      "label": "(c)(ii)",
+      "lead": null,
+      "text": "Amend the procedure `Play()` so that when the user enters the command to stop, the procedure:\n\n• outputs the percentage of answers the user entered from the array\n• outputs all the answers that the user did not enter.\n\nWrite program code to amend `Play()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(c)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "The procedure `ReadWords()` calls `Play()` after the data in the file has been read.\n\nWrite program code to amend `ReadWords()`.\n\nSave your program.\n\nCopy and paste the program code into part 1(d)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program by inputting these words in the order shown:\n\neasy\n\nshe\n\nout\n\nno\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 1(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-iii",
+      "label": "(d)(iii)",
+      "lead": null,
+      "text": "Test your program by inputting these words in the order shown:\n\nhard\n\nfine\n\nfined\n\nidea\n\nno\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 1(d)(iii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9990-2024-mj-31-q01",
+  "subject": "9990",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9990/9990-topic-01-clinical-psychology/assets/9990-2024-mj-31-q01-p01.png"
+  ],
+  "marks_total": 4,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "Sarah is always thinking about germs. At work she eats lunch alone as she believes this will protect her colleagues. She always washes her hands for 15 minutes in very hot water. She feels better after this, but after 45 minutes she wants to wash again. When Sarah gets home, she washes her clothing, shoes and coat. One day, when Sarah had sat next to a colleague, she could not sleep that night as she was convinced that he would get ill.\n\nExplain how Sarah meets the diagnostic criteria for obsessive-compulsive disorder (OCD).",
+      "marks": 4,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

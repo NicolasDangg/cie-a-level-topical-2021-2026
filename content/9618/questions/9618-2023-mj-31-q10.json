@@ -1,0 +1,32 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-31-q10",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2023-mj-31-q10-p01.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "The pseudocode algorithm shown copies an active accounts text file `ActiveFile.txt` to an archive accounts text file `ArchiveFile.txt`, one line at a time. Any blank lines found in the active accounts text file are replaced with the words \"Account not present\" in the archive accounts text file.\n\nComplete this file-handling pseudocode.\n\n```\nDECLARE Account : STRING\n\n[[blank]]\n\nOPENFILE \"ArchiveFile.txt\" FOR WRITE\n\nWHILE NOT [[blank]]\n    READFILE \"ActiveFile.txt\", Account\n    IF Account = \"\" THEN\n\n        WRITEFILE \"ArchiveFile.txt\", \"[[blank]]\"\n    ELSE\n\n        WRITEFILE \"ArchiveFile.txt\", [[blank]]\n    ENDIF\nENDWHILE\n\n[[blank]]\nCLOSEFILE \"ArchiveFile.txt\"\n```",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

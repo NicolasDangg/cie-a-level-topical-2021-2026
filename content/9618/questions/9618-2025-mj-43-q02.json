@@ -1,0 +1,104 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-43-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-43-q02-p03.png"
+  ],
+  "marks_total": 20,
+  "stem": "A program sorts the data in the 1D array `DataArray` and searches `DataArray` for specific values.\n\n`DataArray` stores 14 integer values and is declared local to the main program.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to create `DataArray` and initialise it with the following data values in the order they are written:\n\n0  3  4  56  67  44  43  32  31  345  45  6  54  1\n\nSave your program as `Question2_J25`.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `InsertionSort()` takes an array of integers as a parameter. The function sorts the data in the array into ascending numerical order using an insertion sort. The function returns the sorted array.\n\nWrite program code for `InsertionSort()`\n\nYou must not use any inbuilt sorting functions for your programming language.\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The procedure `OutputArray()` takes an array of integers as a parameter. The procedure outputs each element in the array from the first element to the last element. The output is on one line with a space between each number.\n\nAn example output is:\n\n\"0 3 4 56 67 44 43 32 31 345 45 6 54 1\"\n\nWrite program code for `OutputArray()`\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-i",
+      "label": "(d)(i)",
+      "lead": null,
+      "text": "The main program needs extending to:\n\n• output the content of the unsorted array using `OutputArray()`\n• sort the array using `InsertionSort()`\n• output the content of the sorted array using `OutputArray()`\n\nWrite program code to extend the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(d)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d-ii",
+      "label": "(d)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 2(d)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e",
+      "label": "(e)",
+      "lead": null,
+      "text": "The function `Search()` performs a binary search to find `ItemToFind` in `DataArray`\n\nThe function takes two parameters:\n\n• `DataArray`, an array of integers\n• `ItemToFind`, an integer to find in `DataArray`\n\nThe function returns:\n\n• the index of `ItemToFind` if it is in `DataArray`\n• −1 if `ItemToFind` is not in `DataArray`\n\nWrite program code for `Search()`\n\nYou must not use any inbuilt searching functions for your programming language.\n\nSave your program.\n\nCopy and paste the program code into part 2(e) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-i",
+      "label": "(f)(i)",
+      "lead": null,
+      "text": "The main program needs extending to call `Search()` with the sorted array four times:\n\n• the first time to find the index of the integer 0\n• the second time to find the index of the integer 345\n• the third time to find the index of the integer 67\n• the fourth time to find the index of the integer 2\n\nIf the integer is found in the array, output an appropriate message that includes the index.\nIf the integer is not found, output that it was not found.\n\nWrite program code to extend the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(f)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f-ii",
+      "label": "(f)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output(s).\n\nSave your program.\n\nCopy and paste the screenshot into part 2(f)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

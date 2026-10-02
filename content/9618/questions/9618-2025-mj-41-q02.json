@@ -1,0 +1,83 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-41-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2025-mj-41-q02-p02.png"
+  ],
+  "marks_total": 25,
+  "stem": "A program reads data from a text file, splits the data depending on its content and stores the separated data into different files.\n\nThe text file `TheData.txt` contains 72 lines of data. Each line of data has an integer number and a string colour that are separated by a comma. For example, the first line in the file is:\n\n`10, red`\n\nThe integer is 10 and the string is \"red\"\n\nThe file contains six different colours: red, green, blue, orange, yellow, pink.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "The function `ReadData()`:\n\n• prompts the user to enter a filename and reads this filename from the user\n• opens the file and reads each line of data into a 1D array\n• returns the populated 1D array.\n\nThe function needs to work for a file that contains an unknown number of lines.\n\nWrite program code for `ReadData()`\n\nSave your program as `Question2_J25`.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The procedure `SplitData()` takes a 1D string array as a parameter with the identifier `DataArray`\n\nThe procedure declares six 1D arrays: one array for each colour that appears in the file (red, green, blue, orange, yellow, pink).\n\nThe procedure accesses each string in `DataArray`. The data in each string is split into the integer and the colour. The integer is stored in the array that matches the colour.\n\nFor example, the first string in `DataArray` has the integer 10 and the colour red, so the integer 10 is stored in the array for the colour red.\n\nWrite program code for `SplitData()`\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The procedure `StoreData()`:\n\n• takes two parameters: a 1D array `DataToStore` and a filename\n• opens the text file with the filename that is passed as a parameter\n• appends each item of data from `DataToStore` to a new line in the text file\n• uses exception handling when opening and writing data to the text file.\n\nWrite program code for `StoreData()`\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "Each of the six colours has a blank text file where the numbers will be stored. The names of these six text files are:\n\n• `Blue.txt`\n• `Green.txt`\n• `Orange.txt`\n• `Pink.txt`\n• `Red.txt`\n• `Yellow.txt`\n\nThe procedure `SplitData()` needs amending to call `StoreData()` six times, with each of the six colour arrays and the name of the text file that corresponds to that colour.\n\nFor example, `StoreData()` will be called with the red array and the file name \"`Red.txt`\"\n\nWrite program code to amend `SplitData()`\n\nSave your program.\n\nCopy and paste the program code into part 2(d) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The main program calls `ReadData()` and then `SplitData()`",
+      "text": "Write program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(e)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program. Input the text \"`TheData.txt`\" when prompted.\n\nTake a screenshot of the output(s) and a screenshot showing the content of the file that stores the red numbers.\n\nSave your program.\n\nCopy and paste the screenshot(s) into part 2(e)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

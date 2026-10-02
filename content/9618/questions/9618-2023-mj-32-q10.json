@@ -1,0 +1,76 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-32-q10",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-18-artificial-intelligence/assets/9618-2023-mj-32-q10-p01.png",
+    "/9618/9618-topic-18-artificial-intelligence/assets/9618-2023-mj-32-q10-p02.png"
+  ],
+  "marks_total": 6,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "State one category of machine learning.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "Calculate the path that takes the shortest time to travel from the Begin node to the End node, using the A* algorithm.\nShow your working in the table provided.\n\nThe first two rows have already been completed.\n\n[[fig:f1]]\n\n[[fig:f2]]",
+      "marks": 5,
+      "kind": "diagram",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A weighted graph of Begin, End and nodes A to G, with heuristic values at the nodes and travel times on the connecting edges.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2023-mj-32-q10-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0657,
+        0.12,
+        0.9343,
+        0.4957
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table for recording start node, destination node, cost from start node, heuristic and total, with the first two rows completed and a final path row.",
+      "source_image": "/9618/9618-topic-18-artificial-intelligence/assets/9618-2023-mj-32-q10-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.0822,
+        0.5004,
+        0.919,
+        0.9748
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

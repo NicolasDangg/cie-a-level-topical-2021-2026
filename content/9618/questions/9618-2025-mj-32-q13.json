@@ -1,0 +1,35 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2025-mj-32-q13",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-32-q13-p01.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-32-q13-p02.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-32-q13-p03.png",
+    "/9618/9618-topic-20-further-programming/assets/9618-2025-mj-32-q13-p04.png"
+  ],
+  "marks_total": 5,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "main",
+      "label": "",
+      "lead": null,
+      "text": "The pseudocode algorithm below uses random file access to copy 50 records from a live file `CurrentResults.dat` to a stored file `StoredResults.dat` one record at a time. It uses the user-defined type `StudentResult`.\n\n```text\nTYPE StudentResult\n    DECLARE LastName : STRING\n    DECLARE FirstName : STRING\n    DECLARE ExamGrade : STRING\nENDTYPE\n```\n\nIf any grades are missing in `CurrentResults.dat`, the text \"Missing grade\" is added to the `ExamGrade` field in `StoredResults.dat`\n\nComplete this file handling pseudocode algorithm.\n\n```text\nDECLARE Grade : StudentResult\nDECLARE Position : INTEGER\n[[blank]]\nOPENFILE \"StoredResults.dat\" FOR RANDOM\n[[blank]]\n    SEEK \"CurrentResults.dat\", Position\n    GETRECORD \"CurrentResults.dat\", Grade\n    IF Grade.ExamGrade = \"\" THEN\n        [[blank]]\n    ENDIF\n[[blank]]\n[[blank]]\nNEXT Position\nCLOSEFILE \"CurrentResults.dat\"\nCLOSEFILE \"StoredResults.dat\"\n```",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

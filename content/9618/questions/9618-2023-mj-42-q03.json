@@ -1,0 +1,159 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2023-mj-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2023-mj-42-q03-p05.png"
+  ],
+  "marks_total": 33,
+  "stem": "A company needs a computer program to store data about its employees.\n\nPart of the program is being written using object-oriented programming.\n\nThe class `Employee` stores data about the employees. Each employee has an employee number, a job title and hourly pay rate. The class will also store the amount they are paid each week over a 52-week year in a 1D array.\n\n[[fig:f1]]",
+  "parts": [
+    {
+      "partId": "a-i",
+      "label": "(a)(i)",
+      "lead": null,
+      "text": "Write program code to declare the class `Employee`.\n\nYou only need to declare the class and its constructor. Do not declare any other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing program code in Python, include attribute declarations using comments.\n\nSave your program as Question3_J2023.\n\nCopy and paste the program code into part 3(a)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-ii",
+      "label": "(a)(ii)",
+      "lead": null,
+      "text": "The method `GetEmployeeNumber()` returns the employee number.\n\nWrite program code for the method `GetEmployeeNumber()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iii",
+      "label": "(a)(iii)",
+      "lead": null,
+      "text": "The method `SetPay()`:\n\n• takes a week number and the number of hours worked that week as parameters\n• calculates the pay for that week by multiplying the hourly pay by the number of hours worked that week\n• stores the calculated pay in the appropriate index for that week in `PayYear2022`.\n\nWrite program code for the method `SetPay()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(iii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "a-iv",
+      "label": "(a)(iv)",
+      "lead": null,
+      "text": "The method `GetTotalPay()` returns the total of all the values in `PayYear2022`.\n\nWrite program code for the method `GetTotalPay()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(a)(iv) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-i",
+      "label": "(b)(i)",
+      "lead": "The child class `Manager` inherits from the parent class `Employee`.\n\nA manager gets a bonus. This bonus value is a percentage, for example 10.0%. When calculating the pay, the number of hours the manager worked that week is increased by the bonus value.\n\n[[fig:f2]]",
+      "text": "Write program code to declare the class `Manager`.\n\nYou only need to declare the class and its constructor. Do not declare any other methods.\n\nUse your programming language appropriate constructor.\n\nIf you are writing in Python, include attribute declarations using comments.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(i) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b-ii",
+      "label": "(b)(ii)",
+      "lead": null,
+      "text": "The `Manager` method `SetPay()` overrides the method from the parent class and:\n\n• takes the week number and number of hours worked as parameters\n• increases the number of hours worked by the bonus value\n• calls `SetPay()` from the parent class.\n\nWrite program code for the method `SetPay()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(b)(ii) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The main program has a global 1D array, `EmployeeArray`, to store data about eight employees. Each employee is stored as an object of type `Employee`.\n\nThe file `Employees.txt` stores data about the employees, in the order:\n\n• hourly pay\n• employee number\n• bonus value (where included)\n• job title.\n\nOnly employees who are managers have a bonus value saved. For example:\n\n• The first employee is a Junior Developer, with employee number 12452 and an hourly pay of $15.22. This employee does not have a bonus value.\n• The third employee is an Interface Manager, with employee number 02586 and an hourly pay of $22.50. This employee has a bonus value of 5.25%.\n\nWrite the main program to:\n\n• declare the array to store data about 8 employees\n• read in the data from the file for each employee\n• instantiate each employee as either `Employee` (if the employee does not have a bonus value) or `Manager` (if the employee has a bonus value).\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 7,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The file `HoursWeek1.txt` stores the number of hours each employee has worked in week 1, in the order:\n\n• employee number\n• number of hours worked.\n\nFor example, the first set of data is for employee 21548 who has worked 50.0 hours.\n\nThe procedure `EnterHours()`:\n\n• reads in the values from the file\n• finds the location of each employee in `EmployeeArray`\n• calls the method `SetPay()` for each employee.\n\nWrite program code for `EnterHours()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(d) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The main program needs to call `EnterHours()` and use the method `GetTotalPay()` to output the employee number and total pay for each of the eight employees.",
+      "text": "Amend the main program to perform these tasks.\n\nSave your program.\n\nCopy and paste the program code into part 3(e)(i) in the evidence document.",
+      "marks": 2,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 3(e)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "caption": null,
+      "alt": "A table listing the Employee class attributes, their descriptions, and the class methods and their functions.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-mj-42-q03-p01.png",
+      "source_size": [
+        852,
+        1242
+      ],
+      "box": [
+        0.007,
+        0.1361,
+        0.9941,
+        0.5628
+      ]
+    },
+    {
+      "id": "f2",
+      "caption": null,
+      "alt": "A table listing the Manager class bonus value attribute and the functions of its constructor and SetPay method.",
+      "source_image": "/9618/9618-practical-programming/assets/9618-2023-mj-42-q03-p02.png",
+      "source_size": [
+        852,
+        1269
+      ],
+      "box": [
+        0.007,
+        0.1127,
+        0.9941,
+        0.4129
+      ]
+    }
+  ],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

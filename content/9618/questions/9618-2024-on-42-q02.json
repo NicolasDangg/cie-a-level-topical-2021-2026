@@ -1,0 +1,115 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-42-q02",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q02-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q02-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q02-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2024-on-42-q02-p04.png"
+  ],
+  "marks_total": 29,
+  "stem": "A linear queue data structure is designed using a record structure.\n\nThe record structure `Queue` has the following fields:\n\n• `QueueArray`, a 1D array of up to 100 integer values\n• `Headpointer`, a variable that stores the index of the first data item in `QueueArray`.\n• `Tailpointer`, a variable that stores the index of the next free location in `QueueArray`.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Write program code to declare the record structure `Queue` and its fields.\n\nIf your programming language does not support record structures, a class can be declared instead.\n\nIf you are writing in Python, use comments to declare the appropriate data types.\n\nSave your program as Question2_N24.\n\nCopy and paste the program code into part 2(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The main program creates a new `Queue` record with the identifier `TheQueue`. The head pointer is initialised to −1. The tail pointer is initialised to 0. Each element in the array is initialised with −1.\n\nWrite program code for the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(b) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The pseudocode function `Enqueue()` inserts an integer value into the queue.\n\nThe function is incomplete. There are three incomplete statements.\n\n```text\nFUNCTION Enqueue(BYREF AQueue : Queue, BYVAL TheData : INTEGER)\n              RETURNS INTEGER\n\n    IF AQueue.Headpointer = -1 THEN\n        AQueue.QueueArray[AQueue.Tailpointer] ← [[blank]]\n        AQueue.Headpointer ← 0\n        AQueue.Tailpointer ← AQueue.Tailpointer + 1\n        RETURN 1\n    ELSE\n        IF AQueue.Tailpointer > [[blank]] THEN\n            RETURN -1\n        ELSE\n            AQueue.QueueArray[AQueue.Tailpointer] ← TheData\n            AQueue.Tailpointer ← AQueue.Tailpointer [[blank]]\n            RETURN 1\n        ENDIF\n    ENDIF\n\nENDFUNCTION\n```\n\nWrite program code for `Enqueue()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(c) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The function `ReturnAllData()` accesses `TheQueue`. It concatenates all the integer values that have been inserted into the queue’s array, starting from the value stored at `HeadPointer`, with a space between each integer value. The string of concatenated values is returned.\n\nNone of the integer values are removed from the queue.\n\nWrite program code for `ReturnAllData()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(d) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": null,
+      "text": "The main program asks the user to enter 10 integers with values of 0 or greater. It reads each input repeatedly until a valid number is entered.\n\nAll 10 valid inputs are added to the queue, using `Enqueue()`.\n\nIf the value returned from `Enqueue()` is −1, a message is output to state that the queue is full, otherwise a message is output to state that the item has been added to the queue.\n\nThe function `ReturnAllData()` is called once all 10 integers have been entered and the return value from the function call is output.\n\nAmend the main program to perform these actions.\n\nSave your program.\n\nCopy and paste the program code into part 2(e)(i) in the evidence document.",
+      "marks": 5,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program with the following inputs in the order given:\n\n10    9    −1    8    7    6    5    4    3    2    1\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 2(e)(ii) in the evidence document.",
+      "marks": 2,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "f",
+      "label": "(f)",
+      "lead": null,
+      "text": "The function `Dequeue()` accesses `TheQueue`. The function returns −1 if the queue is empty. If the queue is not empty, the function returns the next item in the queue and updates the relevant pointer(s).\n\nThe data is not replaced or deleted from the queue.\n\nWrite program code for `Dequeue()`.\n\nSave your program.\n\nCopy and paste the program code into part 2(f) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-i",
+      "label": "(g)(i)",
+      "lead": null,
+      "text": "The main program calls `Dequeue()` twice, and each time it either outputs ‘Queue empty’ if there is no data in the queue or outputs the return value.\n\nThe main program then calls `ReturnAllData()` a second time.\n\nAmend the main program.\n\nSave your program.\n\nCopy and paste the program code into part 2(g)(i) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "g-ii",
+      "label": "(g)(ii)",
+      "lead": null,
+      "text": "Test your program with the following inputs in the order given:\n\n10    9    8    7    6    5    4    3    2    1\n\nTake a screenshot of the output.\n\nSave your program.\n\nCopy and paste the screenshot into part 2(g)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

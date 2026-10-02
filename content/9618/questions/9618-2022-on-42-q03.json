@@ -1,0 +1,86 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2022-on-42-q03",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q03-p01.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q03-p02.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q03-p03.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q03-p04.png",
+    "/9618/9618-practical-programming/assets/9618-2022-on-42-q03-p05.png"
+  ],
+  "marks_total": 21,
+  "stem": "A program uses a linear queue to store up to 100 integers.",
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "A 1D array, `Queue`, is used to store the data. The head pointer points to the first number stored in the queue and the tail pointer points to the next free space in the queue.\n\nWrite program code to:\n\n• declare the global array `Queue`\n• declare the global variable head pointer and assign an appropriate initial value\n• declare the global variable tail pointer and assign an appropriate initial value.\n\nSave your program as Question3_N22.\n\nCopy and paste the program code into part 3(a) in the evidence document.",
+      "marks": 3,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "The function `Enqueue()` takes an integer value as a parameter and stores it in the queue. It returns `TRUE` if the value was successfully stored and `FALSE` otherwise.\n\nWrite program code for the function `Enqueue()`.\n\nSave your program.\n\nCopy and paste the program code into part 3(b) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "c",
+      "label": "(c)",
+      "lead": null,
+      "text": "The main program uses the `Enqueue()` function to store the numbers 1 to 20 (inclusive) in the queue, in ascending numerical order. The program should output ‘Successful’ if all numbers are successfully enqueued, and ‘Unsuccessful’ otherwise.\n\nAmend the main program by writing program code to perform this task.\n\nSave your program.\n\nCopy and paste the program code into part 3(c) in the evidence document.",
+      "marks": 4,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "d",
+      "label": "(d)",
+      "lead": null,
+      "text": "The following iterative pseudocode function calculates the total of all the values stored in the queue.\n\n```text\nFUNCTION IterativeOutput(Start: INTEGER) RETURNS INTEGER\n\n    DECLARE Total : INTEGER\n\n    Total ← 0\n\n    FOR Count ← Start - 1 TO HeadPointer STEP -1\n\n        Total ← Total + Queue[Count]\n\n    NEXT Count\n\n    RETURN Total\n\nENDFUNCTION\n```\n\nRewrite the function as a recursive function using program code.\n\nSave your program.\n\nCopy and paste the program code into part 3(d) in the evidence document.",
+      "marks": 6,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-i",
+      "label": "(e)(i)",
+      "lead": "The main program calls the recursive function from part 3(d) and outputs the value returned.",
+      "text": "Amend the main program by writing program code to perform this task.\n\nSave your program.\n\nCopy and paste the program code into part 3(e)(i) in the evidence document.",
+      "marks": 1,
+      "kind": "code",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "e-ii",
+      "label": "(e)(ii)",
+      "lead": null,
+      "text": "Test your program.\n\nTake a screenshot to show the output.\n\nCopy and paste the screenshot into part 3(e)(ii) in the evidence document.",
+      "marks": 1,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}

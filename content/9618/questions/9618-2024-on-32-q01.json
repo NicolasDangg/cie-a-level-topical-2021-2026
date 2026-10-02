@@ -1,0 +1,47 @@
+{
+  "schema": "topicalpaper-question/v1",
+  "id": "9618-2024-on-32-q01",
+  "subject": "9618",
+  "status": "draft",
+  "extracted_with": {
+    "model": "gpt-6-luna",
+    "prompt": "q-extract-5",
+    "date": "2026-09-28"
+  },
+  "source_images": [
+    "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2024-on-32-q01-p01.png"
+  ],
+  "marks_total": 7,
+  "stem": null,
+  "parts": [
+    {
+      "partId": "a",
+      "label": "(a)",
+      "lead": null,
+      "text": "Describe how packet switching is used to transmit messages across a network.",
+      "marks": 3,
+      "kind": "written",
+      "slots": null,
+      "answer": null
+    },
+    {
+      "partId": "b",
+      "label": "(b)",
+      "lead": null,
+      "text": "State two benefits and two drawbacks of packet switching as a method of transmitting messages across a network.",
+      "marks": 4,
+      "kind": "written",
+      "slots": [
+        "Benefit 1",
+        "Benefit 2",
+        "Drawback 1",
+        "Drawback 2"
+      ],
+      "answer": null
+    }
+  ],
+  "figures": [],
+  "notes": [],
+  "problems": [],
+  "warnings": []
+}
