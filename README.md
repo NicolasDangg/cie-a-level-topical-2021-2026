@@ -18,7 +18,7 @@ Question papers and mark schemes are © UCLES.
 
 ## Two ways to read it
 
-- **Classic view** (`/`, `/{subject}/…`): static pages with no JavaScript. Each
+- **Original view** (`/?view=classic`, `/{subject}/…`): static pages with no JavaScript. Each
   topic has a `questions.html` of cropped questions and an `answers.html` of
   mark-scheme crops. They print cleanly on A4, one question per page.
 - **App** (`/app/`): a React app built from the same content. It adds filters,
@@ -27,7 +27,8 @@ Question papers and mark schemes are © UCLES.
   answer on screen, and mark them in Practice or Test mode.
 
 Each view links to the same page in the other, and the home page remembers
-which one you picked.
+which one you picked. New visitors at `/` open the app in light mode;
+the theme menu can save a different preference.
 
 ## Repository layout
 

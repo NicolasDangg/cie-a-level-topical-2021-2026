@@ -61,7 +61,7 @@ export function AppShell({ crumbs = [], classicHref, children }: Props) {
           )}
           <ThemeMenu />
           <a href={classicHref} className="whitespace-nowrap text-sm text-ink-muted underline decoration-rule-strong underline-offset-2 hover:text-ink">
-            Classic view
+            Original view
           </a>
         </div>
       </header>

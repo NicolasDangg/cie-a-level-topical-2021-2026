@@ -1,13 +1,15 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <script>
-  // Students who chose the new view (key shared with /app/) go straight there.
-  // Fails safe: no storage or no JavaScript means this page stays.
+  // Open the app by default, unless the student explicitly chose classic.
+  // Without JavaScript this static page remains available.
   (function () {
+    var classic = new URLSearchParams(location.search).get('view') === 'classic';
     try {
-      if (new URLSearchParams(location.search).get('view') === 'classic') { localStorage.setItem('tp:view', 'classic'); return; }
-      if (localStorage.getItem('tp:view') === 'app') location.replace('/app/');
+      if (classic) localStorage.setItem('tp:view', 'classic');
+      else classic = localStorage.getItem('tp:view') === 'classic';
     } catch (e) {}
+    if (!classic) location.replace('/app/');
   })();
 </script>
 <title>CIE A-Level topical past papers 2021–2026</title>
