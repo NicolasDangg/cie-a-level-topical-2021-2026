@@ -8,7 +8,7 @@ const PAPER_KEY = 'tp:dark-paper'
 
 function readPreference(): ThemePreference {
   const value = readStorage(THEME_KEY)
-  return value === 'light' || value === 'dark' ? value : 'system'
+  return value === 'dark' || value === 'system' ? value : 'light'
 }
 
 function systemPrefersDark() {
@@ -43,7 +43,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
       darkPaper,
       setPreference(next) {
         setPreferenceState(next)
-        writeStorage(THEME_KEY, next === 'system' ? null : next)
+        writeStorage(THEME_KEY, next)
       },
       setDarkPaper(next) {
         setDarkPaperState(next)

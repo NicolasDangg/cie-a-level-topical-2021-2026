@@ -1,7 +1,7 @@
 import { writeStorage } from './storage'
 
 // Shared with the classic pages' inline scripts (build_classic_html.py and the
-// root index.html): 'app' makes the classic home page forward to /app/.
+// root index.html): only an explicit 'classic' choice keeps the original home page.
 export const VIEW_KEY = 'tp:view'
 
 export function rememberAppView() {
