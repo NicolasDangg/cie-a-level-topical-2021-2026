@@ -12,8 +12,9 @@ export default defineConfig(({ mode }) => ({
   // The app lives under /app/; the classic static pages keep every other URL.
   base: '/app/',
   define: {
-    // Dev-only pages (/dev/card) ship in Vercel preview builds for review, never in production.
-    __DEV_ROUTES__: JSON.stringify(mode === 'development' || process.env.VERCEL_ENV === 'preview'),
+    // Dev-only pages (/dev/card) exist in `vite dev` only. Preview deployments
+    // are public URLs too, so they get the production build.
+    __DEV_ROUTES__: JSON.stringify(mode === 'development'),
   },
   plugins: [
     react(),

@@ -4,7 +4,15 @@
   "installCommand": "npm ci --prefix web",
   "buildCommand": "npm run build --prefix web",
   "outputDirectory": "web/site",
+  "functions": {
+    "api/owner.mjs": {
+      "maxDuration": 60,
+      "includeFiles": "{web/private/**,server/**,content/*/questions/*.json,content/*/topics/*.json}"
+    }
+  },
   "rewrites": [
+    { "source": "/owner", "destination": "/api/owner?route=" },
+    { "source": "/owner/:path*", "destination": "/api/owner?route=:path*" },
     { "source": "/app", "destination": "/app/index.html" },
     { "source": "/app/:path*", "destination": "/app/index.html" }
   ],

@@ -1,0 +1,5 @@
+/* Owner pages reuse the site's tokens and components. Their Vite root is
+   web/owner/<build>, so point Tailwind at every source they can render. */
+@import "../src/styles.css";
+@source "../src";
+@source "./";
