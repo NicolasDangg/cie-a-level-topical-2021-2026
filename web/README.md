@@ -11,7 +11,13 @@ npm run serve:site   # serve site/ like Vercel does (http://localhost:4174)
 npm run check:site -- <outDir>           # end-to-end checks of site/ (after build)
 npm run screenshots -- <outDir> [path]   # card checks; needs `npm run dev` running
 npm run check:review -- <outDir>         # review tool checks; needs `npm run dev` running
+npm run check:public                     # audit site/ for private material (also ends `build`)
+npm run check:owner-logic                # node:test: owner server and app logic, mocked providers
+npm run check:owner -- <outDir>          # owner flow in a browser against site/ (after build)
 ```
+
+`npm run build` also builds the owner pages into `private/` (never published;
+served by the `/owner` function after sign-in). See `../server/README.md`.
 
 ## How content is served
 
@@ -37,8 +43,8 @@ Vercel builds this way too (`vercel.json` at the repo root): it runs
 that isn't a real file to the app. The source folder is `web/`, not `app/`,
 so it can never shadow the built app at `/app/`.
 
-`/dev/card` is built into Vercel **preview** deployments (`VERCEL_ENV=preview`)
-for review, and left out of production.
+`/dev/card` exists only under `npm run dev`. Preview deployments are public
+URLs, so they get the production build.
 
 ## Layout
 
@@ -57,6 +63,6 @@ for review, and left out of production.
   pages under the localStorage key `tp:view`.
 - `src/components/question-text/`: renders extracted question text (the
   format in `python files/question_schema.py`), with KaTeX and figure crops.
-- `src/routes/dev/`: `/dev/card` (dev and preview builds) and
+- `src/routes/dev/`: `/dev/card` (dev server only) and
   `/dev/review/:subject/:topic` (dev server only: it saves through
   `build/review-api.ts`, which re-runs the Python validator).

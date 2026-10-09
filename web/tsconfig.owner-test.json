@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.owner-test.tsbuildinfo",
+    "types": [
+      "node",
+      "vite/client"
+    ]
+  },
+  "include": [
+    "owner/test",
+    "src/env.d.ts"
+  ]
+}

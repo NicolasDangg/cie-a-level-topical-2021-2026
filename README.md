@@ -45,6 +45,7 @@ the theme menu can save a different preference.
 content/{subject}/    JSON the app reads (index, topics, extracted questions)
 python files/         Content pipeline: crops, manifests, export, extraction
 web/                  The app (Vite, React, TypeScript, Tailwind)
+api/ server/          Owner-only server code, never published (server/README.md)
 index.html            Classic home page
 vercel.json           Build and routing for Vercel
 REDESIGN_PLAN.md      The redesign plan, phase by phase

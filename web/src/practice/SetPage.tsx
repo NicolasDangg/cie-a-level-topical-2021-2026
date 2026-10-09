@@ -8,7 +8,7 @@ import { SUBJECTS, loadTopic, useResource } from '../content/api'
 import type { ExtractedQuestion, Question, TopicFile } from '../content/types'
 import { useMediaQuery } from '../lib/media'
 import { AnswerPanel } from '../routes/topic/AnswerPanel'
-import { markDone, partIsAnswered, readAnswers, useQuestionAnswers, useSetState } from './answers'
+import { markDone, partIsAnswered, readAnswers, useQuestionAnswers, useSetState, type PartAnswer, type QuestionAnswers, type SetState } from './answers'
 import { MINUTES_PER_MARK, loadQuestion, readSetSpec, setHref, type SetSpec } from './data'
 import { InlineAnswer } from './InlineAnswer'
 import { drawingTarget, partSummary } from './parts'
@@ -53,19 +53,62 @@ export default function SetPage() {
         <PageError title="This set didn't load" detail="Check your connection and try again." onRetry={data.retry} />
       </main>
     )
-  return <SetScreen spec={spec} topic={data.data.topic} questions={data.data.questions} />
+  return <PublicSet spec={spec} topic={data.data.topic} questions={data.data.questions} />
+}
+
+// The public set keeps answers per question and set state per set URL, on the device.
+function PublicSet({ spec, topic, questions }: { spec: SetSpec; topic: TopicFile; questions: ExtractedQuestion[] }) {
+  const navigate = useNavigate()
+  const [set, updateSet] = useSetState(setStoreKey(spec))
+  if (set.submittedAt) return <Navigate to={setHref(spec, 'results')} replace />
+  const submit = () => {
+    markDone(spec.subject, spec.ids)
+    updateSet((s) => ({ ...s, submittedAt: s.submittedAt ?? Date.now() }))
+    navigate(setHref(spec, 'results'))
+  }
+  return (
+    <SetScreen
+      spec={spec}
+      topic={topic}
+      questions={questions}
+      set={set}
+      updateSet={updateSet}
+      useAnswers={useQuestionAnswers}
+      readAnswers={readAnswers}
+      onSubmit={submit}
+      leaveHref={`/practice?subject=${spec.subject}&topic=${spec.topic}`}
+    />
+  )
 }
 
 type Editing = { partId: string | null; focus: boolean }
 
-function SetScreen({ spec, topic, questions }: { spec: SetSpec; topic: TopicFile; questions: ExtractedQuestion[] }) {
-  const navigate = useNavigate()
+export type SetScreenProps = {
+  spec: SetSpec
+  topic: TopicFile
+  questions: ExtractedQuestion[]
+  /** Flags and timing for this set. */
+  set: SetState
+  updateSet: (change: (s: SetState) => SetState) => void
+  /** A hook: the question's answers and a setter. Called once per render. */
+  useAnswers: (questionId: string) => [QuestionAnswers, (partId: string, change: Partial<PartAnswer>) => void]
+  readAnswers: (questionId: string) => QuestionAnswers
+  /** After the student confirms Submit / Finish. */
+  onSubmit: () => void
+  leaveHref: string
+  /** Extra controls for the current question, under the status panel (or the question on a phone). */
+  extras?: (question: ExtractedQuestion, answers: QuestionAnswers) => ReactNode
+  /** Shown under the current question's text. */
+  below?: (question: ExtractedQuestion, answers: QuestionAnswers) => ReactNode
+}
+
+/** A set being answered. Where answers live is up to the caller (see PublicSet). */
+export function SetScreen({ spec, topic, questions, set, updateSet, useAnswers, readAnswers, onSubmit, leaveHref, extras, below }: SetScreenProps) {
   const [params, setParams] = useSearchParams()
-  const [set, updateSet] = useSetState(setStoreKey(spec))
   const n = Math.min(questions.length, Math.max(1, Number(params.get('n')) || 1))
   const q = questions[n - 1]
   const meta = topic.questions.find((x) => x.id === q.id)
-  const [answers, onAnswer] = useQuestionAnswers(q.id)
+  const [answers, onAnswer] = useAnswers(q.id)
   const [editingByQuestion, setEditingByQuestion] = useState<Record<string, Editing>>({})
   const [view, setView] = useState<'text' | 'scan'>('text')
   const [checking, setChecking] = useState(false)
@@ -74,7 +117,6 @@ function SetScreen({ spec, topic, questions }: { spec: SetSpec; topic: TopicFile
   const totalMarks = questions.reduce((sum, x) => sum + (x.marks_total ?? 0), 0)
   const subjectName = SUBJECTS.find((s) => s.code === spec.subject)?.name ?? spec.subject
   const flagged = set.flagged.includes(q.id)
-  const leaveHref = `/practice?subject=${spec.subject}&topic=${spec.topic}`
 
   // A question opens on its first unanswered part, without taking the focus.
   const firstOpen = q.parts.find((p) => !partIsAnswered(answers[p.partId]))?.partId ?? null
@@ -110,11 +152,9 @@ function SetScreen({ spec, topic, questions }: { spec: SetSpec; topic: TopicFile
   const toggleFlag = () => updateSet((s) => ({ ...s, flagged: flagged ? s.flagged.filter((id) => id !== q.id) : [...s.flagged, q.id] }))
 
   const submit = () => {
-    markDone(spec.subject, spec.ids)
-    updateSet((s) => ({ ...s, submittedAt: s.submittedAt ?? Date.now() }))
-    navigate(setHref(spec, 'results'))
+    setConfirming(false)
+    onSubmit()
   }
-  if (set.submittedAt) return <Navigate to={setHref(spec, 'results')} replace />
 
   const partLabel = (i: number) => q.parts[i]?.label || 'the answer'
   const nextStep = (index: number) =>
@@ -188,6 +228,7 @@ function SetScreen({ spec, topic, questions }: { spec: SetSpec; topic: TopicFile
           <p className="m-0 mt-6 border-t border-rule pt-3 text-xs text-ink-muted">
             Text taken from the paper and checked by hand. Something looks wrong? Switch to Original scan.
           </p>
+          {below?.(q, answers)}
         </article>
       ) : (
         <div className="flex flex-col gap-6">
@@ -337,6 +378,7 @@ function SetScreen({ spec, topic, questions }: { spec: SetSpec; topic: TopicFile
               <BookOpenCheck size={15} aria-hidden /> Check with the mark scheme
             </button>
           )}
+          {extras?.(q, answers)}
           <span className="flex-1" />
           <button type="button" onClick={() => setConfirming(true)} className="h-10 rounded-md bg-ink text-sm font-medium text-desk hover:opacity-90">
             {submitLabel}
@@ -376,6 +418,7 @@ function SetScreen({ spec, topic, questions }: { spec: SetSpec; topic: TopicFile
 
       <main id="main" className="flex-1">
         {document_}
+        {extras && <div className="mx-auto -mt-16 flex max-w-[46rem] flex-col gap-3 px-4 pb-24">{extras(q, answers)}</div>}
       </main>
 
       <footer className="sticky bottom-0 z-20 border-t border-rule bg-desk pb-[env(safe-area-inset-bottom,0px)]">

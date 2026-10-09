@@ -1,0 +1,53 @@
+{
+  "schema": "topicalpaper-rubric/v1",
+  "questionId": "9702-2021-on-41-q02",
+  "subject": "9702",
+  "topic": "9702-topic-13-gravitational-fields",
+  "version": 1,
+  "prompt": "rubric-prep/v1",
+  "generatedWith": { "model": "test-fixture (hand-written for automated tests; not a reviewed rubric)", "respondedModel": null, "date": "2026-10-02T00:00:00.000Z", "usage": null, "schemeImages": 0 },
+  "source": { "question": "SET_BY_TEST", "scheme": "SET_BY_TEST" },
+  "status": "draft",
+  "review": null,
+  "general": ["Fixture: no general instructions copied."],
+  "flags": [{ "partId": "b-iii", "issue": "Fixture: scheme text reads 10–11 and 1024; interpreted as 10^-11 and 10^24." }],
+  "parts": [
+    {
+      "partId": "a", "maxMarks": 2, "mode": "points", "manualReason": null,
+      "source": "2(a) work done per unit mass B1\n(work done in) moving mass from infinity B1",
+      "points": [
+        { "id": "a-p1", "code": "B1", "marks": 1, "criterion": "Work done per unit mass", "source": "work done per unit mass B1", "accept": [], "reject": [], "check": "semantic", "numeric": null, "requires": [], "impliedBy": [] },
+        { "id": "a-p2", "code": "B1", "marks": 1, "criterion": "In moving the mass from infinity (to the point)", "source": "(work done in) moving mass from infinity B1", "accept": [], "reject": [], "check": "semantic", "numeric": null, "requires": [], "impliedBy": [] }
+      ],
+      "groups": [], "levels": null
+    },
+    {
+      "partId": "b-i", "maxMarks": 2, "mode": "points", "manualReason": null,
+      "source": "2(b)(i) (gravitational) fields from the Earth and Moon are in opposite directions B1\n(resultant is zero where gravitational) fields are equal (in magnitude) B1",
+      "points": [
+        { "id": "b-i-p1", "code": "B1", "marks": 1, "criterion": "The fields of the Earth and the Moon are in opposite directions", "source": "(gravitational) fields from the Earth and Moon are in opposite directions B1", "accept": [], "reject": [], "check": "semantic", "numeric": null, "requires": [], "impliedBy": [] },
+        { "id": "b-i-p2", "code": "B1", "marks": 1, "criterion": "The fields are equal in magnitude where the resultant is zero", "source": "(resultant is zero where gravitational) fields are equal (in magnitude) B1", "accept": [], "reject": [], "check": "semantic", "numeric": null, "requires": [], "impliedBy": [] }
+      ],
+      "groups": [], "levels": null
+    },
+    {
+      "partId": "b-ii", "maxMarks": 2, "mode": "points", "manualReason": null,
+      "source": "2(b)(ii) g ∝ M / r2 C1\n5.98 × 1024 / x2 = 7.35 × 1022 / (3.84 × 108 – x)2 A1\nleading to x = 3.5 × 108 (m)",
+      "points": [
+        { "id": "b-ii-p1", "code": "C1", "marks": 1, "criterion": "Uses g proportional to M / r^2", "source": "g ∝ M / r2 C1", "accept": ["g = GM/r^2"], "reject": [], "check": "semantic", "numeric": null, "requires": [], "impliedBy": ["b-ii-p2"] },
+        { "id": "b-ii-p2", "code": "A1", "marks": 1, "criterion": "Equates the two field strengths: 5.98e24 / x^2 = 7.35e22 / (3.84e8 - x)^2, leading to x = 3.5e8 m", "source": "5.98 × 1024 / x2 = 7.35 × 1022 / (3.84 × 108 – x)2 A1", "accept": [], "reject": [], "check": "semantic", "numeric": null, "requires": [], "impliedBy": [] }
+      ],
+      "groups": [], "levels": null
+    },
+    {
+      "partId": "b-iii", "maxMarks": 3, "mode": "points", "manualReason": null,
+      "source": "2(b)(iii) φ (Earth) = (–)6.67 × 10–11 × (5.98 × 1024 / 3.5 × 108) C1 ... = – 1.3 × 106 J kg–1 A1",
+      "points": [
+        { "id": "b-iii-p1", "code": "C1", "marks": 1, "criterion": "Potential due to the Earth or the Moon calculated as -GM/r with the correct distance", "source": "φ (Earth) = (–)6.67 × 10–11 × (5.98 × 1024 / 3.5 × 108) C1", "accept": [], "reject": [], "check": "semantic", "numeric": null, "requires": [], "impliedBy": ["b-iii-p3"] },
+        { "id": "b-iii-p2", "code": "C1", "marks": 1, "criterion": "Adds the potentials due to the Earth and the Moon", "source": "φ = (–)6.67 × 10–11 × [(5.98 × 1024 / 3.5 × 108) + (7.35 × 1022 / 0.38 × 108)] C1", "accept": [], "reject": [], "check": "semantic", "numeric": null, "requires": [], "impliedBy": ["b-iii-p3"] },
+        { "id": "b-iii-p3", "code": "A1", "marks": 1, "criterion": "φ = -1.3 × 10^6 J kg^-1", "source": "= – 1.3 × 106 J kg–1 A1", "accept": [], "reject": [], "check": "numeric", "numeric": { "value": -1300000, "tolerance": { "rel": 0.04 }, "field": "final", "signMatters": true }, "requires": [], "impliedBy": [] }
+      ],
+      "groups": [], "levels": null
+    }
+  ]
+}

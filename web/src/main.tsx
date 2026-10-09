@@ -38,7 +38,7 @@ const routes: RouteObject[] = [
   { path: '*', element: <NotFound /> },
 ]
 
-// Dev routes: in `vite dev` and in Vercel preview builds, never in production.
+// Dev routes: in `vite dev` only, never in a deployed build.
 if (import.meta.env.DEV || __DEV_ROUTES__) {
   // oxlint-disable-next-line react/only-export-components -- entry file, never hot-swapped
   const DevCard = lazy(() => import('./routes/dev/DevCard'))
