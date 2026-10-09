@@ -138,11 +138,12 @@ def switch_link(app_href, extra_script=""):
 
 def questions_page(subject, subject_name, topic, questions, switch=True):
     label = topic["label"]
+    level = "AS" if topic["slug"].startswith("9990-as-") else "A2"
     title = f"{subject} {subject_name} — {label} — questions"
     head = [REMEMBER_SCRIPT, SWITCH_CSS] if switch else []
     body = [switch_link(f"/app/{subject}/{topic['slug']}")] if switch else []
     out = ["<!doctype html><html lang='en'><head><meta charset='utf-8'>", f"<title>{html.escape(title)}</title>", question_css(), split_view_script(), *head, "</head><body>", "<div class='question-layout'><main class='question-pane'>", *body]
-    out.append(f"<header><h1>{html.escape(label)}</h1><div class='meta'>{subject} {html.escape(subject_name)} · A2 topical questions · {len(questions)} questions</div></header>")
+    out.append(f"<header><h1>{html.escape(label)}</h1><div class='meta'>{subject} {html.escape(subject_name)} · {level} topical questions · {len(questions)} questions</div></header>")
     if not questions:
         out.append("<p class='note'>No captured questions are currently classified in this topic.</p>")
     for q in questions:
@@ -211,8 +212,9 @@ def index_page(subject, index, switch=True):
         "</head><body>",
         *([switch_link(f"/app/{subject}")] if switch else []),
     ]
-    out.append(f"<header><h1>{subject} {html.escape(name)}</h1><div class='meta'>2021–2026 · A2 topical question crops · generated {index['generated']}</div></header>")
-    out.append("<p>Questions are grouped by official A2 topic. Each entry links to printable question and answer files.</p><div class='grid'>")
+    level = "AS and A2" if subject == "9990" else "A2"
+    out.append(f"<header><h1>{subject} {html.escape(name)}</h1><div class='meta'>2021–2026 · {level} topical question crops · generated {index['generated']}</div></header>")
+    out.append("<p>Questions are grouped by syllabus topic. Each entry links to printable question and answer files.</p><div class='grid'>")
     for t in index["topics"]:
         slug = t["slug"]
         label = INDEX_OPTIONS["topic_labels"].get(slug, t["label"])

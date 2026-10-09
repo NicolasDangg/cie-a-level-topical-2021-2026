@@ -8,9 +8,17 @@ sorted by topic, with the official mark scheme beside each one. Live at
 | --- | --- | --- |
 | 9702 Physics | 70 | 436 |
 | 9618 Computer Science | 58 | 407 |
-| 9990 Psychology (Clinical and Consumer options) | 64 | 376 |
+| 9990 Psychology (AS; A2 Clinical and Consumer options) | 128 | 1007 |
 
-A2 topics only. 2026 sessions are listed as unavailable until they are published.
+A2 topics plus AS Psychology. 2026 sessions are listed as unavailable where the
+download source did not provide them.
+
+AS Psychology includes Papers 1 and 2 from 2021–2025: 64 question papers and
+64 official mark schemes, split into 631 questions. Paper 1 is grouped by
+Biological, Cognitive, Learning and Social approaches; cross-approach questions
+are under Issues and Debates. Paper 2 is under Research Methods. Older core
+studies remain included for the 2021–2023 syllabus, so use year filters when
+revising the current syllabus.
 
 Past papers retrieved from [pastpapers.co](https://pastpapers.co) with
 [pastpaper-retrieve-aslevel](https://github.com/NicolasDangg/pastpaper-retrieve-aslevel).

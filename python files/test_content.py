@@ -17,7 +17,7 @@ CONTENT = ROOT / "content"
 SCHEMA = "topicalpaper-content/v2"
 SUBJECTS = ("9702", "9618", "9990")
 # Pinned totals (carried over from test_answer_links.py, 9990 added).
-EXPECTED_COUNTS = {"9702": 436, "9618": 407, "9990": 376}
+EXPECTED_COUNTS = {"9702": 436, "9618": 407, "9990": 1007}
 # Printed paper totals, by paper number. A question's marks are summed from its
 # text, so a total that doesn't match means marks were misread. 9990 isn't
 # checked: its papers print questions for options a student doesn't answer.

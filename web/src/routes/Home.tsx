@@ -16,7 +16,7 @@ export default function Home() {
           <div className="flex max-w-[60ch] flex-col gap-2.5">
             <h1 className="m-0 text-3xl font-semibold tracking-tight sm:text-[34px]">CIE A-Level past papers, by topic</h1>
             <p className="m-0 text-base leading-relaxed text-ink-muted">
-              Every A2 question from 2021 to 2026, sorted into topics. Read them with the official mark scheme beside each one, or build a practice set and
+              Past-paper questions from 2021 to 2026, sorted into topics. Read them with the official mark scheme beside each one, or build a practice set and
               answer them here.
             </p>
           </div>
@@ -28,7 +28,7 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <p className="m-0 text-[13px] text-ink-muted">A2 topics only. 2026 sessions show as unavailable where they were unpublished at collection time.</p>
+          <p className="m-0 text-[13px] text-ink-muted">A2 topics, plus AS Psychology. 2026 sessions show as unavailable where they were unpublished at collection time.</p>
         </main>
 
         <aside className="flex flex-col gap-7">

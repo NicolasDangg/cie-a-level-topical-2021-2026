@@ -10,6 +10,8 @@ from collections import defaultdict
 from pathlib import Path
 
 import pdfplumber
+import pypdfium2 as pdfium
+from datetime import date
 
 import build_classic_html
 import export_data
@@ -21,7 +23,7 @@ SUBJECTS = {
     "9990": {"name": "Psychology"},
 }
 
-def page_markers(text, question_count):
+def page_markers(text, question_count, bare_questions=()):
     markers = []
     lines = text.splitlines()
     for i, line in enumerate(lines):
@@ -31,6 +33,10 @@ def page_markers(text, question_count):
         )
         if m and 1 <= int(m.group(1)) <= question_count:
             markers.append((i, int(m.group(1))))
+        elif (bare := re.match(r"^\s*(\d{1,2})\s+[A-Z]", line)) and int(bare.group(1)) in bare_questions:
+            markers.append((i, int(bare.group(1))))
+        elif (bracketed := re.match(r"^\s*\((\d{1,2})\)\s+[A-Z]", line)) and 1 <= int(bracketed.group(1)) <= question_count:
+            markers.append((i, int(bracketed.group(1))))
     return markers
 
 def extract_sections(pdf_path, question_count):
@@ -43,7 +49,11 @@ def extract_sections(pdf_path, question_count):
             if "Question Answer Marks" not in text:
                 continue
             lines = text.splitlines()
-            markers = page_markers(text, question_count)
+            # AS questions without subparts still have a number in the Question column.
+            bare_questions = {int(w["text"]) for w in page.extract_words()
+                              if w["text"].isdigit() and 40 <= w["x0"] < 90
+                              and 1 <= int(w["text"]) <= question_count}
+            markers = page_markers(text, question_count, bare_questions)
             if not markers:
                 if current is not None and text.strip():
                     by_question[current].append((page_no, text.strip()))
@@ -89,7 +99,9 @@ def render_page(pdf_path, page_no, output_path):
         return
     pdftoppm = shutil.which("pdftoppm")
     if not pdftoppm:
-        raise RuntimeError("pdftoppm is required to render official mark-scheme pages")
+        with pdfium.PdfDocument(str(pdf_path)) as doc:
+            doc[page_no - 1].render(scale=150 / 72).to_pil().save(output_path)
+        return
     prefix = output_path.with_suffix("")
     subprocess.run(
         [pdftoppm, "-png", "-r", "150", "-f", str(page_no), "-l", str(page_no), "-singlefile", str(pdf_path), str(prefix)],
@@ -160,7 +172,7 @@ def build_subject(subject):
         "schema": "cie-topical-past-papers/answers-v1",
         "subject": subject,
         "subject_name": SUBJECTS[subject]["name"],
-        "generated": "2026-09-24",
+        "generated": date.today().isoformat(),
         "coverage": {
             "question_records": len(answer_records),
             "available_mark_scheme_entries": available_ms,

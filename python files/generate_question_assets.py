@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+from datetime import date
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote
@@ -15,7 +16,16 @@ import pypdfium2 as pdfium
 import export_data
 
 ROOT = Path(__file__).resolve().parent.parent
-TODAY = "2026-09-24"
+TODAY = date.today().isoformat()
+
+AS_TOPICS = [
+    (None, "AS Biological approach", "9990-as-biological"),
+    (None, "AS Cognitive approach", "9990-as-cognitive"),
+    (None, "AS Learning approach", "9990-as-learning"),
+    (None, "AS Social approach", "9990-as-social"),
+    (None, "AS Issues and Debates", "9990-as-issues-and-debates"),
+    (None, "AS Research Methods", "9990-as-research-methods"),
+]
 
 TOPICS = {
     "9702": [
@@ -72,7 +82,7 @@ SUBJECTS = {
     },
     "9990": {
         "name": "Psychology",
-        "allowed": {"31", "32", "33", "41", "42", "43"},
+        "allowed": {"11", "12", "13", "21", "22", "23", "31", "32", "33", "41", "42", "43"},
         "sessions": {"m": "March", "s": "May/June", "w": "Oct/Nov"},
         "slug": "Psychology-9990",
         "syllabus_url": "https://www.cambridgeinternational.org/Images/634461-2024-2026-syllabus.pdf",
@@ -117,6 +127,8 @@ PHYSICS_TOPIC_OVERRIDES = {
 def topic_defs(subject):
     excluded = SUBJECTS[subject].get("exclude_topics", set())
     defs = [(n, label, f"{subject}-topic-{n:02d}-{slug}") for n, label, slug in TOPICS[subject] if n not in excluded]
+    if subject == "9990":
+        defs = AS_TOPICS + defs
     if SUBJECTS[subject]["bucket"]:
         slug, label = SUBJECTS[subject]["bucket"]
         defs.append((None, label, f"{subject}-{slug}"))
@@ -203,6 +215,8 @@ def question_spans(meta, starts):
                 if bottom - top < 40:
                     continue
                 text = extract_range(page, top, bottom)
+                if "BLANK PAGE" in text:
+                    continue
                 ranges.append({"page": page_no, "top": top, "bottom": bottom})
                 text_parts.append(text)
                 marks += marks_in(text)
@@ -220,6 +234,21 @@ def classify(subject, paper, text, question_id=None):
     if subject == "9618" and paper == 4:
         return None, "Practical programming", "9618-practical-programming"
     if subject == "9990":
+        if paper == 2:
+            return AS_TOPICS[5]
+        if paper == 1:
+            t = text.lower().replace("ö", "o")
+            # Both syllabus generations share the same four approaches.
+            studies = (
+                ("dement", "kleitman", "canli", "schachter", "singer", "hassett", "holzel"),
+                ("andrade", "baron", "laney", "pozzulo"),
+                ("bandura", "saavedra", "silverman", "pepperberg", "fagen"),
+                ("milgram", "piliavin", "yamamoto", "perry"),
+            )
+            matches = {i for i, names in enumerate(studies) if any(re.search(r"\b" + re.escape(name) + r"\b", t) for name in names)}
+            matches.update(i for i, name in enumerate(("biological", "cognitive", "learning", "social")) if f"{name} approach" in t)
+            # Keep cross-approach comparisons together rather than choosing arbitrarily.
+            return AS_TOPICS[next(iter(matches))] if len(matches) == 1 else AS_TOPICS[4]
         year_match = re.search(r"9990-(\d{4})-", question_id or "")
         question_match = re.search(r"-q(\d{2})$", question_id or "")
         if not year_match or not question_match:
@@ -452,7 +481,7 @@ def build_subject(subject):
                 if (year < 2024 and raw_session == "m") or (year == 2026 and raw_session == "w"):
                     continue
                 if raw_session == "m":
-                    variants = ["32", "42"]
+                    variants = [v for v in variants if v.endswith("2")]
             for variant in variants:
                 if (year, raw_session, variant) not in available:
                     reason = "unpublished as of 2026-09-24" if year == 2026 and subject != "9990" else "not available from the local downloader/source search"
