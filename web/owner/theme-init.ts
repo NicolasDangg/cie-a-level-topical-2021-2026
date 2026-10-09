@@ -4,5 +4,5 @@ import { readStorage } from '../src/lib/storage'
 
 const theme = readStorage('tp:theme') ?? 'system'
 const dark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
-document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+document.documentElement.dataset.theme = dark ? 'dark' : theme === 'warm' ? 'warm' : 'light'
 document.documentElement.dataset.paper = dark && readStorage('tp:dark-paper') === '1' ? 'dark' : 'light'

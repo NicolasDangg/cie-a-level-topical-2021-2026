@@ -1,6 +1,6 @@
 // Screenshots + checks for a page of the running dev server.
 //   node scripts/screenshots.mjs [outDir] [path]
-// Captures light, dark, dark-paper (desktop), light + dark at 375px, and an
+// Captures light, warm, dark, dark-paper (desktop), light + dark at 375px, and an
 // A4 print PDF. Fails on console errors/warnings, page errors, horizontal
 // overflow at 375px, or axe accessibility violations.
 import { mkdirSync, readFileSync } from 'node:fs'
@@ -67,6 +67,7 @@ async function axe(page, name) {
 
 const shots = [
   { name: 'desktop-light', width: 1600, theme: 'light' },
+  { name: 'desktop-warm', width: 1600, theme: 'warm' },
   { name: 'desktop-dark', width: 1600, theme: 'dark' },
   { name: 'desktop-dark-paper', width: 1600, theme: 'dark', paper: true },
   { name: 'mobile-375-light', width: 375, theme: 'light' },

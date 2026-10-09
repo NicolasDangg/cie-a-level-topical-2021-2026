@@ -49,9 +49,9 @@ URLs, so they get the production build.
 ## Layout
 
 - `src/styles.css`: design tokens (`--color-desk`, `--color-paper`, …), with
-  dark mode and dark paper as alternate values of the same variables. Also
+  the warm theme, dark mode and dark paper as alternate values of the same variables. Also
   holds the print rules.
-- `src/theme/`: light / dark / system preference and the "Dark paper" toggle,
+- `src/theme/`: light / warm / dark / system preference and the "Dark paper" toggle,
   stored in localStorage (`tp:theme`, `tp:dark-paper`). An inline script in
   `index.html` applies them before first paint.
 - `src/components/question-card/`: the question card and its practice,

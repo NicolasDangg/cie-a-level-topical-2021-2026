@@ -1,9 +1,10 @@
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu'
-import { Check, Monitor, Moon, Sun } from 'lucide-react'
+import { Check, Monitor, Moon, Sun, Sunset } from 'lucide-react'
 import { useTheme, type ThemePreference } from '../theme/context'
 
 const OPTIONS: { value: ThemePreference; label: string; Icon: typeof Sun }[] = [
   { value: 'light', label: 'Light', Icon: Sun },
+  { value: 'warm', label: 'Warm', Icon: Sunset },
   { value: 'dark', label: 'Dark', Icon: Moon },
   { value: 'system', label: 'System', Icon: Monitor },
 ]
@@ -14,7 +15,7 @@ const item =
 
 export function ThemeMenu() {
   const { preference, resolved, darkPaper, setPreference, setDarkPaper } = useTheme()
-  const TriggerIcon = resolved === 'dark' ? Moon : Sun
+  const TriggerIcon = resolved === 'dark' ? Moon : resolved === 'warm' ? Sunset : Sun
 
   return (
     <DropdownMenu.Root>

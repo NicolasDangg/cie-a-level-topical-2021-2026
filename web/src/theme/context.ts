@@ -1,10 +1,10 @@
 import { createContext, use } from 'react'
 
-export type ThemePreference = 'light' | 'dark' | 'system'
+export type ThemePreference = 'light' | 'warm' | 'dark' | 'system'
 
 export type ThemeState = {
   preference: ThemePreference
-  resolved: 'light' | 'dark'
+  resolved: 'light' | 'warm' | 'dark'
   darkPaper: boolean
   setPreference: (value: ThemePreference) => void
   setDarkPaper: (value: boolean) => void

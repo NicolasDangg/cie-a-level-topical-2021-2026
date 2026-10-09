@@ -26,10 +26,10 @@ for (const blocked of [false, true]) {
 }
 assert.equal(boot('../../index.html', { 'tp:view': 'classic' }).redirect, undefined)
 assert.equal(boot('../../index.html', { 'tp:view': 'app' }).redirect, '/app/')
-for (const theme of ['light', 'dark', 'system', 'invalid']) {
+for (const theme of ['light', 'warm', 'dark', 'system', 'invalid']) {
   const state = boot('../index.html', { 'tp:theme': theme, 'tp:dark-paper': '1' })
   const expected = theme === 'dark' || theme === 'system' ? 'dark' : 'light'
-  assert.equal(state.document.documentElement.dataset.theme, expected)
+  assert.equal(state.document.documentElement.dataset.theme, theme === 'warm' ? 'warm' : expected)
   assert.equal(state.document.documentElement.dataset.paper, expected)
 }
 console.log('Default view and pre-paint theme checks passed')

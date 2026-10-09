@@ -8,7 +8,7 @@ const PAPER_KEY = 'tp:dark-paper'
 
 function readPreference(): ThemePreference {
   const value = readStorage(THEME_KEY)
-  return value === 'dark' || value === 'system' ? value : 'light'
+  return value === 'warm' || value === 'dark' || value === 'system' ? value : 'light'
 }
 
 function systemPrefersDark() {

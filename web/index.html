@@ -15,7 +15,7 @@
           paper = localStorage.getItem('tp:dark-paper') === '1'
         } catch (e) {}
         var dark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
-        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        document.documentElement.dataset.theme = dark ? 'dark' : theme === 'warm' ? 'warm' : 'light'
         document.documentElement.dataset.paper = dark && paper ? 'dark' : 'light'
       })()
     </script>

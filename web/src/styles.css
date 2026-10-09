@@ -71,6 +71,32 @@
   --crop-filter: brightness(0.85);
 }
 
+/* Warm: a low-glare parchment desk, after mdBook's "Rust" theme. Scans get a
+   light sepia wash so the white pages don't glare against it. */
+:root[data-theme="warm"] {
+  --color-desk: #e3e1d6;
+  --color-paper: #efecdf;
+  --color-surface: #e3dfd0;
+  --color-field: #f4f1e6;
+  --color-ink: #262625;
+  --color-ink-muted: #57534a; /* 5.8:1 on the desk */
+  --color-ink-faint: #645f53; /* 4.9:1 */
+  --color-rule: #d3cfbf;
+  --color-rule-strong: #857e6f;
+  --color-accent: #9a3f1c; /* rust (5.2:1) */
+  --color-accent-tint: #ecdcc6;
+  --color-accent-ring: #e6d2b8;
+  --color-flag: #8a5300;
+  --color-mark: #a3291f;
+  --color-sheet: #ebe5d3;
+  --color-tape: #d6c3a0;
+  --color-tape-ink: #4a3a24;
+  --color-pen: #1f5f99;
+  --color-answer: #1f6690;
+  --shadow-sheet: 0 1px 2px rgb(59 46 42 / 0.08), 0 1px 8px rgb(59 46 42 / 0.06);
+  --crop-filter: sepia(0.18) brightness(0.95);
+}
+
 /* "Dark paper": the student opted to invert the scans too. */
 :root[data-theme="dark"][data-paper="dark"] {
   --color-sheet: #1e1e1e;
@@ -292,6 +318,7 @@
   }
   /* Every theme prints as light paper, dark paper included. */
   :root,
+  :root[data-theme="warm"],
   :root[data-theme="dark"],
   :root[data-theme="dark"][data-paper="dark"] {
     color-scheme: light;
