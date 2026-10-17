@@ -799,54 +799,9 @@
         "status": "available",
         "reason": null,
         "image_paths": [
-          "/9618/answer-assets/9618_s22_ms_32-p08.png",
           "/9618/answer-assets/9618_s22_ms_32-p09.png"
         ],
         "tape": [
-          {
-            "x": [
-              0.0695,
-              0.1459,
-              0.9293
-            ],
-            "bands": [
-              {
-                "y": [
-                  0.1241,
-                  0.2716
-                ],
-                "wide": false
-              },
-              {
-                "y": [
-                  0.2716,
-                  0.3554
-                ],
-                "wide": false
-              },
-              {
-                "y": [
-                  0.3554,
-                  0.5238
-                ],
-                "wide": false
-              },
-              {
-                "y": [
-                  0.5834,
-                  0.6914
-                ],
-                "wide": false
-              },
-              {
-                "y": [
-                  0.6914,
-                  0.7325
-                ],
-                "wide": false
-              }
-            ]
-          },
           {
             "x": [
               0.0695,
@@ -886,11 +841,10 @@
           }
         ],
         "source_pages": [
-          8,
           9
         ],
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-May-June/9618_s22_ms_32.pdf?download=true",
-        "mark_scheme_text": "9 // LENGTH(MyList) - 1\nIndex + 1\n\"Value not found\" (or any similar phrase)\n8(b)(i) The list to be searched must be ordered/sorted 1\n© UCLES 2022 Page 8 of 9\n\n9 To trap (some) runtime errors 4\nTo prevent a program halting unexpectedly\nTo produce meaningful error messages for these errors\nExample divide by zero // end of file // file not found\n© UCLES 2022 Page 9 of 9"
+        "mark_scheme_text": "9 To trap (some) runtime errors 4\nTo prevent a program halting unexpectedly\nTo produce meaningful error messages for these errors\nExample divide by zero // end of file // file not found\n© UCLES 2022 Page 9 of 9"
       }
     },
     {
