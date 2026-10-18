@@ -1,0 +1,2768 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 43,
+    "label": "Chi-squared tests",
+    "slug": "9231-topic-43-chi-squared-tests"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-41-q02",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-mj-41-q02-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-mj-41-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6616
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_41.pdf?download=true",
+        "mark_scheme_text": "2 M1 At least 3 correct to 4sf.\n72 (61.425) 42 (44.46) 52 (54.405) 68 (73.71)\n33 (43.575) 34 (31.54) 41 (38.595) 58 (52.29)\nCalculates E values (in brackets above) A1 All correct to 4sf (if 6.037 not found).\n( O−E )2 M1 Correct formula used.\nTest value:  = 1.8206 + 0.1361 + 0.1063 +0.4423 +\nE\n2.5664 + 0.1919 + 0.1499 + 0.6235\n= 6.037 A1 Correct to 3 sf.\nH : (driving) test success is independent of instructor B1\n0\nTabular value: 3 df 10% = 6.251 M1 Compare with correct tabular value and conclusion.\n6.04 < 6.251\nAccept H\n0\nSufficient evidence to suggest that (driving) test success is A1 Correct conclusion, in context, following correct work. Level\nindependent of instructor of uncertainty in language is used.\nAllow ±1 in the third significant figure of test value.\n7\n© UCLES 2021 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-42-q02",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-mj-42-q02-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-mj-42-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6616
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_42.pdf?download=true",
+        "mark_scheme_text": "2 M1 At least 3 correct to 4sf.\n72 (61.425) 42 (44.46) 52 (54.405) 68 (73.71)\n33 (43.575) 34 (31.54) 41 (38.595) 58 (52.29)\nCalculates E values (in brackets above) A1 All correct to 4sf (if 6.037 not found).\n( O−E )2 M1 Correct formula used.\nTest value:  = 1.8206 + 0.1361 + 0.1063 +0.4423 +\nE\n2.5664 + 0.1919 + 0.1499 + 0.6235\n= 6.037 A1 Correct to 3 sf.\nH : (driving) test success is independent of instructor B1\n0\nTabular value: 3 df 10% = 6.251 M1 Compare with correct tabular value and conclusion.\n6.04 < 6.251\nAccept H\n0\nSufficient evidence to suggest that (driving) test success is A1 Correct conclusion, in context, following correct work. Level\nindependent of instructor of uncertainty in language is used.\nAllow ±1 in the third significant figure of test value.\n7\n© UCLES 2021 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-43-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-mj-43-q05-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-mj-43-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0729,
+              0.1487,
+              0.9248
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2901
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2901,
+                  0.5528
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5528,
+                  0.7808
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_43.pdf?download=true",
+        "mark_scheme_text": "5(a) (Mean of distribution = 2.4) M1 Allow 1.52.\nVariance = 2.25\nMean approx. equal to variance (so Poisson might be suitable) A1 Must have ‘approximately’ oe, not equality.\nMust have 2.25.\n2\n\n5(b) Po(2.5) leads to frequencies: M1 At least 3 correct to 3sf.\n14.77[5], 36.938, 46.173, 38.477, 24.048, 12.024, 5.010, 2.554 A1 All correct to 4sf.\nCombine last two values: 7.564 M1 FT their table values if final figure is less than 5.\n( O−E )2 M1 Apply correct formula to their frequencies.\n =2.6227+0.4198+0.00065+1.4529+0.04570\nE\n+1.3148+0.7845\n6.64 A1 Correct to 3sf.\n\n5(b) H : distribution fits the data B1 Must mention data and distribution .\n0\nTabular value, 5 degrees of freedom, is 9.236 M1 Compare with correct tabular value and conclusion.\n‘6.64’ < 9.236, so accept H\n0\nInsufficient evidence to show that data does not follow a Poisson A1 Correct conclusion, in context, following correct work.\ndistribution Level of uncertainty in language is used.\nAllow ±1 difference in third significant figure.\n8\n© UCLES 2021 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-41-q03",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-on-41-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-on-41-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_41-p08.png",
+          "/9231/answer-assets/9231_w21_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3691
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4384,
+                  0.7284
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5802
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a) B1 3 dp or better.\nx 0 1 2 3 4 5 6 or\nmore\nO 35 48 43 15 6 3 0\nE 40.874 57.704 35.641 12.579 2.775 0.392 0.0352\np = 57.704\nq = 0.035 or 0.036 B1 Accept numbers which round to 0.035 or 0.036.\n2\n© UCLES 2021 Page 8 of 14\n\n3(b) Combine frequencies less than 5: last 4 columns give 24 / 15.7812 M1 Allow last 2 or 3 columns combined for this M1.\n( O−E )2 M1\n =0.8444+1.6319+1.5199+4.2803\nE\n8.28 A1 Accept 8.27 – 8.28.\nSC: 25.60, if values not combined, scores M1A0.\nSC: 14.96 if last 3 combined, scores M1A0.\nSC: if last 2 combined, scores M1A0.\nH : B(8, 0.15) fits the data B1 Must mention distribution and data.\n0\n3 degrees of freedom, tabular value = 7.815. M1 Compare their value with 7.815 and correct FT conclusion\n8.28 > 7.815 3 columns combined compared with 9.488 and correct\nReject H . conclusion\n0\nInsufficient evidence to support manager’s claim. A1 Correct conclusion, in context, following correct work.\nLevel of uncertainty in language is used.\n6\n© UCLES 2021 Page 9 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-42-q02",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-on-42-q02-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-on-42-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3465
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3465,
+                  0.8396
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_42.pdf?download=true",
+        "mark_scheme_text": "2(a) P(130x<140) = P\n\n130−125 ≤Z< 140−125\n\n M1 Must be seen.\n 12 12  Must see 0.4167 and 1.25, may be implied by 0.8944 and 0.6616\nP( 0.4167<Z <1.25) Accept 0.417.\n0.8944−0.6616=0.2328 A1 AG\nMultiply by 60 leads to 13.97 Accept 0.6615. Need to see 0.2328 or 0.2329 or 13.968 or\n( 0.8944−0.6616 )×60.\n2\n\n2(b) M1 Combine first two values.\n0 3 15 23 11 8\n1.12 5.22 13.97 19.38 13.97 6.34\nTest stat = 1.7588 + 0.0761 + 0.6743 + 0.6309 + 0.4352 M1\n3.58 A1 Accept 3.57 – 3.58 .\nSC: 3.88, if values not combined, scores M1A0.\nH :distribution fits data B1 Must mention distribution and data.\n0\nN(125, 122) is a good model for the data oe\n4 degrees of freedom, so tabular value = 9.488 M1 Compare their value with 9.488 (9.49) and correct FT conclusion.\n3.58 < 9.488 Or, if values not combined, compare their value with 11.07 and\nAccept H . correct FT conclusion for M1A0.\n0\nThere is sufficient evidence that the normal distribution fits the A1 Correct conclusion, in context, following correct work. Level of\ndata uncertainty in language is used.\nThere is sufficient evidence that the claim is supported by the data\n6\n© UCLES 2021 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-43-q03",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-on-43-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2021-on-43-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2021-on-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_43-p08.png",
+          "/9231/answer-assets/9231_w21_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3691
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4384,
+                  0.7284
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5802
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a) B1 3 dp or better.\nx 0 1 2 3 4 5 6 or\nmore\nO 35 48 43 15 6 3 0\nE 40.874 57.704 35.641 12.579 2.775 0.392 0.0352\np = 57.704\nq = 0.035 or 0.036 B1 Accept numbers which round to 0.035 or 0.036.\n2\n© UCLES 2021 Page 8 of 14\n\n3(b) Combine frequencies less than 5: last 4 columns give 24 / 15.7812 M1 Allow last 2 or 3 columns combined for this M1.\n( O−E )2 M1\n =0.8444+1.6319+1.5199+4.2803\nE\n8.28 A1 Accept 8.27 – 8.28.\nSC: 25.60, if values not combined, scores M1A0.\nSC: 14.96 if last 3 combined, scores M1A0.\nSC: if last 2 combined, scores M1A0.\nH : B(8, 0.15) fits the data B1 Must mention distribution and data.\n0\n3 degrees of freedom, tabular value = 7.815. M1 Compare their value with 7.815 and correct FT conclusion\n8.28 > 7.815 3 columns combined compared with 9.488 and correct\nReject H . conclusion\n0\nInsufficient evidence to support manager’s claim. A1 Correct conclusion, in context, following correct work.\nLevel of uncertainty in language is used.\n6\n© UCLES 2021 Page 9 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-41-q04",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-mj-41-q04-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-mj-41-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_41-p09.png",
+          "/9231/answer-assets/9231_s22_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7043,
+                  0.8372
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7953
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_41.pdf?download=true",
+        "mark_scheme_text": "4(a) p 16.03 B1\nq 1.70 B1 Condone 1.7\n2\n© UCLES 2022 Page 9 of 13\n\n4(b) M1 Add last 2 columns (or 3 columns: 13.06).\n0 1 2 3 4 5 6 7\n12 20 36 32 13 6 1 0\n9.85 24.63 30.78 25.65 16.03 8.02 3.34 1.70\nCombine last two columns: O value = 1, E value = 5.04\nCalculate values of\nOE2\n:\nM1 Calculate values.\nE\n0.4693 0.8704 0.8853 1.5720\n0.5727 0.5088 3.2384\nTest statistic = 8.12 A1\nH : data fits a Poisson distribution with mean 2.5 B1 Need data and distribution.\n0\nH : data does not fit a Poisson distribution with mean 2.5 e.g Data fits the given distribution.\n1\nNumber of butterflies per square metre fits Po(2.5).\nCritical value of chi-squared = 10.64 M1 Compare their test statistic with 10.64.\nCompare: ‘8.12’ < 10.64, accept H Note: allow 9.236 if 3 columns combined\n0\nor 12.02 if none combined.\nThere is sufficient evidence to support the scientist’s claim / there A1 Correct conclusion, in context.\nis sufficient evidence to suggest that the data fits a Poisson Level of uncertainty in language is used.\ndistribution with mean 2.5\n6\n© UCLES 2022 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-42-q04",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-mj-42-q04-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-mj-42-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-41-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_42-p09.png",
+          "/9231/answer-assets/9231_s22_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7043,
+                  0.8372
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7953
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_42.pdf?download=true",
+        "mark_scheme_text": "4(a) p 16.03 B1\nq 1.70 B1 Condone 1.7\n2\n© UCLES 2022 Page 9 of 13\n\n4(b) M1 Add last 2 columns (or 3 columns: 13.06).\n0 1 2 3 4 5 6 7\n12 20 36 32 13 6 1 0\n9.85 24.63 30.78 25.65 16.03 8.02 3.34 1.70\nCombine last two columns: O value = 1, E value = 5.04\nCalculate values of\nOE2\n:\nM1 Calculate values.\nE\n0.4693 0.8704 0.8853 1.5720\n0.5727 0.5088 3.2384\nTest statistic = 8.12 A1\nH : data fits a Poisson distribution with mean 2.5 B1 Need data and distribution.\n0\nH : data does not fit a Poisson distribution with mean 2.5 e.g Data fits the given distribution.\n1\nNumber of butterflies per square metre fits Po(2.5).\nCritical value of chi-squared = 10.64 M1 Compare their test statistic with 10.64.\nCompare: ‘8.12’ < 10.64, accept H Note: allow 9.236 if 3 columns combined\n0\nor 12.02 if none combined.\nThere is sufficient evidence to support the scientist’s claim / there A1 Correct conclusion, in context.\nis sufficient evidence to suggest that the data fits a Poisson Level of uncertainty in language is used.\ndistribution with mean 2.5\n6\n© UCLES 2022 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-43-q02",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-mj-43-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8227
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_43.pdf?download=true",
+        "mark_scheme_text": "2 H : the size of shell is independent of the location B1\n0\nH : the size of shell is not independent of the location\n1\nM1 A1 Attempt at calculation of E values.\nO 68 69 96 81\nE 60.29 77.87 100.48 75.36\nO 28 55 64 39\nE 35.71 46.13 59.52 44.64\nOE2 M1 Attempt at Chi-squared contributions.\nCalculate values of : Accuracy of 0.1.\nE\n0.9859 1.0104 0.1997 0.4221\n1.6646 1.7055 0.3372 0.7126\nTest statistic = 7.04 A1 Correct total to 3sf.\nTabular value for 3df = 6.251 M1 Compare with 6.251 and correct FT conclusion.\n7.04 > 6.251 May be implied by FT correct conclusion in words.\nReject H\no\nInsufficient evidence to suggest size of shell is independent of A1 Correct conclusion, in context.\nlocation/Evidence suggests that size of shell is dependent on Level of uncertainty in language is used.\n(beach) location\n7\n© UCLES 2022 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-41-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-on-41-q02-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-on-41-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.2683
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2683,
+                  0.3312
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3312,
+                  0.3932
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3932,
+                  0.477
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.477,
+                  0.5181
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5181,
+                  0.6229
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.6849
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6849,
+                  0.726
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_41.pdf?download=true",
+        "mark_scheme_text": "2(a) Using B(8, 0.6) B1 One correct.\np=0.098, q=41.804, r =31.353\nB1 Other two correct.\nIf B0B0 scored, SCB1 if all 3 correct but not rounded to 3dp.\n2\n\n2(b) H : the data fits the binomial distribution B(8, 0.6) B1\n0\nH : the data does not fit the binomial distribution B(8, 0.6)\n1\nAdd first 3 columns: O value 8, E value 7.471 M1\nAND last two columns: O value 11, E value 15.956 Both.\nChi-squared sum: M1\n0.0374 + 1.5817 + 2.9655 + 0.8058 + 0.9139 + 1.5394 Method must be seen.\n7.84 A1 If M0 awarded SCB1 for 7.84.\nCritical value, 5df = 9.236 M1 Compare calculated value with 9.236 OR\n7.84 < 9.236 13.36 if no columns added.\nAccept H 12.02 adding only last 2 columns.\n0\n10.64 adding only first 3 columns.\nThere is insufficient evidence to reject the director’s claim. A1 Correct work only except possibly B1 for hypotheses, in context,\nlevel of uncertainty in language. ‘prove’ scores A0\n6\n© UCLES 2022 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-on-42-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-on-42-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1861,
+                  0.3304
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3304,
+                  0.3924
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3924,
+                  0.4545
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4545,
+                  0.5415
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5415,
+                  0.6253
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6253,
+                  0.6664
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_42.pdf?download=true",
+        "mark_scheme_text": "2 H : performance is independent of region B1\n0\nH : performance is not independent of region\n1\nM1 A1 Calculate expected frequencies, allow 1 error.\n62 (53.9) 41 (44.1) 44 (49)\n102 (106.7) 94 (87.3) 95 (97)\n56 (59.4) 45 (48.6) 61 (54)\nTest stat = 1.217 + 0.218 + 0.510 + 0.207 + 0.514 + 0.041 + 0.195 M1 Calculate test statistic.\n+ 0.267 + 0.907\n4.08 A1 SCB2 for 4.08 if totally unsupported.\nSCM1A1 B1 for 4.08 supported only by expected frequencies.\nTabular value, 4df = 7.779 M1 Compare with 7.779 and conclusion.\n1.08 < 7.779\nAccept H\n0\nInsufficient evidence that performance is not independent of A1 Correct conclusion in context, following correct work, level of\nregion uncertainty in language.\n‘Prove’ gives A0.\n7\n© UCLES 2022 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-43-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-on-43-q02-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2022-on-43-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2022-on-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.2683
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2683,
+                  0.3312
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3312,
+                  0.3932
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3932,
+                  0.477
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.477,
+                  0.5181
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5181,
+                  0.6229
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.6849
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6849,
+                  0.726
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_43.pdf?download=true",
+        "mark_scheme_text": "2(a) Using B(8, 0.6) B1 One correct.\np=0.098, q=41.804, r =31.353\nB1 Other two correct.\nIf B0B0 scored, SCB1 if all 3 correct but not rounded to 3dp.\n2\n\n2(b) H : the data fits the binomial distribution B(8, 0.6) B1\n0\nH : the data does not fit the binomial distribution B(8, 0.6)\n1\nAdd first 3 columns: O value 8, E value 7.471 M1\nAND last two columns: O value 11, E value 15.956 Both.\nChi-squared sum: M1\n0.0374 + 1.5817 + 2.9655 + 0.8058 + 0.9139 + 1.5394 Method must be seen.\n7.84 A1 If M0 awarded SCB1 for 7.84.\nCritical value, 5df = 9.236 M1 Compare calculated value with 9.236 OR\n7.84 < 9.236 13.36 if no columns added.\nAccept H 12.02 adding only last 2 columns.\n0\n10.64 adding only first 3 columns.\nThere is insufficient evidence to reject the director’s claim. A1 Correct work only except possibly B1 for hypotheses, in context,\nlevel of uncertainty in language. ‘prove’ scores A0\n6\n© UCLES 2022 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-41-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-mj-41-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-mj-41-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_41-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3779,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a) 2 1  4  1  4 x3 M1 Integration with correct powers and correct limits\n  x2  dx    seen.\n1.5 24x2  24  x 3 \na500.092014 = 4.6007 A1 AG\n53 1325\nor or 0.092014 or 4.60069 seen\n576 288\nb11.4211 B1 Or 11.421(0)\n3\n\n3(b) Combine first two columns: 6, 9.0278 M1 Must be seen, or implied by 1.0155.\nCalculate value of chi-squared: 1.0155 + 0.5715 + 0.7661 + 0.2183 + 0.5885 M1 At least 2 correct values (at least 3sf) or\nexpressions seen.\nAllow columns not combined or three columns\ncombined.\n3.16 A1 CWO.\nDependent on M1M1 scored.\nSCB1 for 3.16 with no working\nH : f is a good fit for the data B1\n0\nH : f is not a good fit for the data\n1\nTabular value of chi-squared: 7.78 M1 Correct tabular value: allow correct FT value if\n‘3.16’ < 7.78 and accept H columns not combined (9.236) or three columns\n0\ncombined (6.251).\nInsufficient evidence to suggest that f is not a good fit for the data A1 Correct conclusion in context, following correct\nCondone: sufficient evidence to suggest that f is a good fit for the data. work, level of uncertainty in language (not ‘prove’,\nnot ‘there is no evidence’), no contradictions.\nA0 if hypotheses reversed\n6\n© UCLES 2023 Page 8 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-42-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-mj-42-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-mj-42-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_42-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3779,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_42.pdf?download=true",
+        "mark_scheme_text": "3(a) 2 1  4  1  4 x3 M1 Integration with correct powers and correct limits\n  x2  dx    seen.\n1.5 24x2  24  x 3 \na500.092014 = 4.6007 A1 AG\n53 1325\nor or 0.092014 or 4.60069 seen\n576 288\nb11.4211 B1 Or 11.421(0)\n3\n\n3(b) Combine first two columns: 6, 9.0278 M1 Must be seen, or implied by 1.0155.\nCalculate value of chi-squared: 1.0155 + 0.5715 + 0.7661 + 0.2183 + 0.5885 M1 At least 2 correct values (at least 3sf) or\nexpressions seen.\nAllow columns not combined or three columns\ncombined.\n3.16 A1 CWO.\nDependent on M1M1 scored.\nSCB1 for 3.16 with no working\nH : f is a good fit for the data B1\n0\nH : f is not a good fit for the data\n1\nTabular value of chi-squared: 7.78 M1 Correct tabular value: allow correct FT value if\n‘3.16’ < 7.78 and accept H columns not combined (9.236) or three columns\n0\ncombined (6.251).\nInsufficient evidence to suggest that f is not a good fit for the data A1 Correct conclusion in context, following correct\nCondone: sufficient evidence to suggest that f is a good fit for the data. work, level of uncertainty in language (not ‘prove’,\nnot ‘there is no evidence’), no contradictions.\nA0 if hypotheses reversed\n6\n© UCLES 2023 Page 8 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-43-q06",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-mj-43-q06-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-mj-43-q06-p02.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-mj-43-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_43-p12.png",
+          "/9231/answer-assets/9231_s23_ms_43-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6632
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6632,
+                  0.8292
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.249
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_43.pdf?download=true",
+        "mark_scheme_text": "6(a) H : grade is independent of age B1 Condone ‘Ability to remember’ instead of ‘grade’.\n0\nH : grade is not independent of age\n1\nCalculate expected values, shown in table in bold M1 At least 2 correct values or expressions.\n25 21.2 16 24.4 19 14.4 60\nA1 6 correct values or expressions.\n28 31.8 45 36.6 17 21.6 90\n53 61 36 150\nCalculate chi-squared values: M1 At least 2 correct values (at least 3sf) or expressions seen.\n0.6811 + 2.8918 + 1.4694 + 0.4541 + 1.9279 + 0.9796\n8.40[4] A1\nTabular value, 2 degrees of freedom = 7.378 M1 Compare their value with 7.378 and conclusion without context.\n‘8.404’ > 7.378 and reject H /significant Condone ‘accept H ’.\n0 1\nSufficient evidence to suggest that grade is not independent of A1 Correct conclusion in context, following correct work, level of\nage. uncertainty in language (not ‘prove’, not ‘there is no evidence’),\nno contradictions.\nA0 if hypotheses wrong way round.\n7\n\n6(b) Value, 4 degrees of freedom = 11.14 M1 Condone ‘reject H ’.\n1\n10.91 < 11.14 Accept H /not significant\n0\nInsufficient evidence to suggest that grade is not independent of A1 CAO\nage.\n2\n© UCLES 2023 Page 12 of 13\n\n6(c) For example, result in part (b) because the table contains more B1 Any appropriate comment to support part (a) or part (b).\ninformation Allow ‘more specific’. Not ‘more data’ or ‘more accurate’ on its\ne.g. More degrees of freedom, more groups, more detail own.\n1\n© UCLES 2023 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-41-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-on-41-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.556
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_41.pdf?download=true",
+        "mark_scheme_text": "2 H : opinion is independent of street H : opinion is not independent of street B1\n0 1\nM1 At least 2 correct values or expressions.\n33 32.24 54 57.66 42 43.4 26 21.7 155\nA1 6 correct values or expressions.\n19 19.76 39 35.34 28 26.6 9 13.3 95\n52 93 70 35 250\nCalculate chi-squared values: M1 Correct to 3 decimal places.\n0.0179 + 0.2323 + 0.0452 + 0.8521 + 0.0292 + 0.3790 + 0.0737 + 1.3902 At least 2 correct values or expressions.\n3.02 A1 SC B1 3.02 following M1M0\nSC B2 3.02 following M0M0\nTabular value, 3 degrees of freedom 7.815: ‘3.02’ < 7.815, accept H M1 Allow ‘not significant’.\n0\nInsufficient evidence to suggest that opinion depends on street. A1 CWO. Correct conclusion in context, following correct\nwork, level of uncertainty in language.\nA0 if hypotheses wrong way round or missing.\n7\n© UCLES 2023 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-42-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-on-42-q02-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-on-42-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2675
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2675,
+                  0.8533
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_42.pdf?download=true",
+        "mark_scheme_text": "2(a) B1 Each.\n0 5 13 17 21 16 9 5 4\nB1\n2.718 9.512 16.646 19.421 16.993 11.895 6.939 3.469 2.407\n2\n\n2(b) H : Po(3.5) is a good fit to the data B1\n0\nH : Po(3.5) is not a good fit to the data\n1\nCombine first 2 columns: 5, 12.23 M1 Both.\nAnd last 2 columns: 9, 5.876\nChi-squared values: M1 Allow if no or incorrect number of columns\n4.274 + 0.799 + 0.302 + 0.945 + 1.417 + 0.612 + 1.661 added.\nAt least two ‘correct’ values (3 sf) or\nexpressions seen from their grouping (or lack\nof).\n2.718 + 2.140 + … + 0.6757 + 1.054\n10.0 A1 AWRT 10.0\nIf M0 awarded then SC B1 for 10.0.\nTabular value: 10.64 ‘10.0’ < 10.64, accept H /not significant M1 Allow equivalent to 10.64 if columns not\n0\ncombined or only one pair combined\n(12.02 one pair combined, 13.36 none\ncombined).\nInsufficient evidence to suggest that Po(3.5) is not a good fit to the data A1 Correct conclusion in context, following correct\nwork, level of uncertainty in language.\nA0 if hypotheses the wrong way round or\nmissing.\n6\n© UCLES 2023 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-43-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2023-on-43-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2023-on-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.556
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_43.pdf?download=true",
+        "mark_scheme_text": "2 H : opinion is independent of street H : opinion is not independent of street B1\n0 1\nM1 At least 2 correct values or expressions.\n33 32.24 54 57.66 42 43.4 26 21.7 155\nA1 6 correct values or expressions.\n19 19.76 39 35.34 28 26.6 9 13.3 95\n52 93 70 35 250\nCalculate chi-squared values: M1 Correct to 3 decimal places.\n0.0179 + 0.2323 + 0.0452 + 0.8521 + 0.0292 + 0.3790 + 0.0737 + 1.3902 At least 2 correct values or expressions.\n3.02 A1 SC B1 3.02 following M1M0\nSC B2 3.02 following M0M0\nTabular value, 3 degrees of freedom 7.815: ‘3.02’ < 7.815, accept H M1 Allow ‘not significant’.\n0\nInsufficient evidence to suggest that opinion depends on street. A1 CWO. Correct conclusion in context, following correct\nwork, level of uncertainty in language.\nA0 if hypotheses wrong way round or missing.\n7\n© UCLES 2023 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-41-q05",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-mj-41-q05-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-mj-41-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_41-p11.png",
+          "/9231/answer-assets/9231_s24_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.755
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2909
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2909,
+                  0.469
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) M1 A1 Calculate E values to at least 2dp, allow one error.\nCompany Poor Satisfactory Good\nThese must be seen.\nFor A1, working to at least 2dp.\nP (18) (43) (64)\n25 40.625 59.375\nQ (22) (22) (31)\n15 24.375 35.625\nChi-squared contributions: M1\nCompany Poor Satisfactory Good\nAt least 2 correct values or expressions seen.\nOr may be implied by AWRT 6.56\nP 1.96 0.1388 0.3603\nQ 3.2667 0.2314 0.6004\nTest statistic = 6.56 A1 AWRT 6.56.\nH : Quality (of items) is independent of company B1 Condone ‘no association/relationship between….’\n0\nH : Quality (of items) is not independent of company ‘association/relationship between….’.\n1\n6.56 > 5.991 Reject H M1 ‘6.56’ from their attempt at chi-squared, 5.991\n0\nmust be correct.\nConsistent signs in comparison.\nFT conclusion from their 6.56.\nCondone ‘Accept H ’.\n1\n‘Reject H ’ can be implied by a conclusion that is\n0\nconsistent with their 6.56.\n© Cambridge University Press & Assessment 2024 Page 11 of 15\n\n5(a) There is sufficient evidence to suggest that the quality of brushes is not A1 Correct work only, conclusion in context with\nindependent of company. level of uncertainty in language. Not ‘prove’.\nAccept ‘enough evidence’.\nCondone ‘some evidence’.\nDo not accept ‘there is insufficient…’.\n7\n\n5(b) P produces better quality brushes (than Q) B1 Condone P is better (than Q).\nor Q produces worse quality brushes (than P)\nP has fewer poor quality brushes than expected AND Q has more poor quality\nbrushes than expected\n1\n© Cambridge University Press & Assessment 2024 Page 12 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-42-q05",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-mj-42-q05-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-mj-42-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_42-p11.png",
+          "/9231/answer-assets/9231_s24_ms_42-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.755
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2909
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2909,
+                  0.469
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) M1 A1 Calculate E values to at least 2dp, allow one error.\nCompany Poor Satisfactory Good\nThese must be seen.\nFor A1, working to at least 2dp.\nP (18) (43) (64)\n25 40.625 59.375\nQ (22) (22) (31)\n15 24.375 35.625\nChi-squared contributions: M1\nCompany Poor Satisfactory Good\nAt least 2 correct values or expressions seen.\nOr may be implied by AWRT 6.56\nP 1.96 0.1388 0.3603\nQ 3.2667 0.2314 0.6004\nTest statistic = 6.56 A1 AWRT 6.56.\nH : Quality (of items) is independent of company B1 Condone ‘no association/relationship between….’\n0\nH : Quality (of items) is not independent of company ‘association/relationship between….’.\n1\n6.56 > 5.991 Reject H M1 ‘6.56’ from their attempt at chi-squared, 5.991\n0\nmust be correct.\nConsistent signs in comparison.\nFT conclusion from their 6.56.\nCondone ‘Accept H ’.\n1\n‘Reject H ’ can be implied by a conclusion that is\n0\nconsistent with their 6.56.\n© Cambridge University Press & Assessment 2024 Page 11 of 15\n\n5(a) There is sufficient evidence to suggest that the quality of brushes is not A1 Correct work only, conclusion in context with\nindependent of company. level of uncertainty in language. Not ‘prove’.\nAccept ‘enough evidence’.\nCondone ‘some evidence’.\nDo not accept ‘there is insufficient…’.\n7\n\n5(b) P produces better quality brushes (than Q) B1 Condone P is better (than Q).\nor Q produces worse quality brushes (than P)\nP has fewer poor quality brushes than expected AND Q has more poor quality\nbrushes than expected\n1\n© Cambridge University Press & Assessment 2024 Page 12 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-43-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-mj-43-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_43-p09.png",
+          "/9231/answer-assets/9231_s24_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8525
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.382,
+                  0.4948
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4948,
+                  0.6898
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_43.pdf?download=true",
+        "mark_scheme_text": "3 M1 A1 Calculate expected values, at least 4 correct to 3sf.\nBus Bus Bus\nThese must be seen.\ncompany company company\nA1 for all correct to at least 3sf.\nA B C\nArrived 22 (17.28) 22 (21.60) 10 (15.12)\nearly\nArrived 30 (39.68) 52 (49.60) 42 (34.72)\non time\nArrived 28 (23.04) 26 (28.80) 18 (20.16)\nlate\nM1 At least 4 correct values (to 2sf) or expressions.\n1.2893 0.00741 1.7338\nMay be implied by 8.600 – 8.615.\n2.3615 0.1161 1.5265\n1.0678 0.2722 0.2314\nTest statistic = 8.61 A1 8.600 – 8.615\nUnsupported 8.600 – 8.615 scores M0A0 M1A1.\nH : Reliability of buses is independent of bus B1 Condone ‘No association/relationship between…’\n0\ncompany ‘Association/relationship between…’\nH : Reliability of buses is not independent\n1\nof/dependent on bus company\n‘8.61’ < 9.488 Accept H M1 ‘8.61’ from an attempt at chi-squared, 9.488 must be correct.\n0\nft conclusion from their 8.61.\nCondone ‘Reject H ’.\n1\n‘Accept H ’ can be implied by a conclusion in context that is consistent with their\n0\n8.61.\n© Cambridge University Press & Assessment 2024 Page 9 of 15\n\n3 There is insufficient evidence to support/ suggest A1 Correct work only, ignoring their hypotheses, conclusion in context with level of\nthat reliability of buses is dependent/not uncertainty in language. Not ‘prove’ or equivalent.\nindependent of bus company\nCondone ‘no sufficient’ ‘not enough’.\nDo not accept statements such as ‘there is sufficient evidence to suggest…..’\n7\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-41-q03",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-on-41-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-on-41-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3167,
+                  0.44
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.44,
+                  0.5858
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5858,
+                  0.6479
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6479,
+                  0.689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.689,
+                  0.7518
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7518,
+                  0.7929
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7929,
+                  0.8961
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a) 17.098 8.122 3.086 B1 One correct.\nB1 All correct.\n2\n\n3(b) M1\n0 1 2 3 4 or more\nLast two or three columns combined.\n10 18 35 21 16\n14.957 28.418 26.997 17.098 12.53\nContributions to test statistic are: M1\n1.6428 3.8192 2.3724 0.8905 0.9609(7) May be implied by awrt 9.69\nTest statistic is 9.69 A1 9.686\nH : Po(1.9) is a good fit for the data B1\n0\nH : Po(1.9) is not a good fit for the data\n1\nCritical value is 7.779, compare ‘9.69’ > 7.779 reject H M1 4 degrees of freedom\n0\nSufficient evidence to suggest that Po(1.9) is a not a good fit for the data/ A1 Correct work only, including hypotheses, in\nSufficient evidence to reject/not support the statistician’s claim context, level of uncertainty in language.\n6\n© Cambridge University Press & Assessment 2024 Page 7 of 11"
+      }
+    },
+    {
+      "id": "9231-2024-on-42-q03",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-on-42-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-on-42-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_42-p07.png",
+          "/9231/answer-assets/9231_w24_ms_42-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.3175
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3175,
+                  0.4279
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4279,
+                  0.531
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6003,
+                  0.7107
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3546
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3546,
+                  0.3956
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3956,
+                  0.4585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4585,
+                  0.4996
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4996,
+                  0.5826
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5826,
+                  0.6454
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6454,
+                  0.6865
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6865,
+                  0.7897
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_42.pdf?download=true",
+        "mark_scheme_text": "3(a) 40+86+105+64+20 315 2.1 B1 Must see either 315 or 2.1.\nx = = =2.1, p= =0.42\nAG\n150 150 5\n1\n© Cambridge University Press & Assessment 2024 Page 7 of 13\n\n3(b) B1 Calculate expected frequencies (must be seen)\nNumber of 0 1 2 3 4 5\nat least 2 correct to at least 2 decimal places.\nseeds that\ngerminate\nB1 At least 4 correct to at least 2 decimal places.\nNumber of 12 40 43 35 16 4\npots\nExpected 9.846 35.6475 51.627 37.3845 13.536 1.9605\nfrequency\nCombine last two columns M1 20, 15.50, may be implied by answer 3.90 – 3.91.\nChi-squared contributions: M1 At least 2 correct, may be implied by answer 3.90\n0.4712 0.5314 1.4416 0.1521 1.3088 – 3.91.\nTest statistic = 3.905 A1 accept 3.90 – 3.910\nH : Binomial B(5, 0.42) fits the data B1 Allow ‘Binomial’ for ‘B(5, 0.42)’\n0\nH : Binomial B(5, 0.42) does not fit the data Allow ‘Number of seeds that germinate can be\n1\nmodelled by B(5, 0.42)’\nCritical value is 6.251 B1 Must come from combined columns.\nAllow 7.779.\n‘3.905’ < ‘6.251’ Accept H M1 Reject H , not significant.\n0 1\nInsufficient evidence to suggest that B(5, 0.42) is a not a good fit (to the data) A1 Correct work only, including hypotheses, level of\nuncertainty in language.\n9\n© Cambridge University Press & Assessment 2024 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-on-43-q03",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-on-43-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2024-on-43-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2024-on-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3167,
+                  0.44
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.44,
+                  0.5858
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5858,
+                  0.6479
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6479,
+                  0.689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.689,
+                  0.7518
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7518,
+                  0.7929
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7929,
+                  0.8961
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a) 17.098 8.122 3.086 B1 One correct.\nB1 All correct.\n2\n\n3(b) M1\n0 1 2 3 4 or more\nLast two or three columns combined.\n10 18 35 21 16\n14.957 28.418 26.997 17.098 12.53\nContributions to test statistic are: M1\n1.6428 3.8192 2.3724 0.8905 0.9609(7) May be implied by awrt 9.69\nTest statistic is 9.69 A1 9.686\nH : Po(1.9) is a good fit for the data B1\n0\nH : Po(1.9) is not a good fit for the data\n1\nCritical value is 7.779, compare ‘9.69’ > 7.779 reject H M1 4 degrees of freedom\n0\nSufficient evidence to suggest that Po(1.9) is a not a good fit for the data/ A1 Correct work only, including hypotheses, in\nSufficient evidence to reject/not support the statistician’s claim context, level of uncertainty in language.\n6\n© Cambridge University Press & Assessment 2024 Page 7 of 11"
+      }
+    },
+    {
+      "id": "9231-2025-mj-41-q03",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-mj-41-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-mj-41-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_41-p11.png",
+          "/9231/answer-assets/9231_s25_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4649
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5351,
+                  0.6495
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6495,
+                  0.8574
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7123
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7123,
+                  0.8372
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a) 01844+1143+211+30+41+50+61  7 B1 175 , AWRT 0.01458.\n= 12000\n \n 20006  480\n1\n\n3(b) a=2000−(1831.3+6.016+0.119+0.001)=162.6 B1 AG, shown convincingly.\nAlternative method for question 3(b)\n6 B1 AG, shown convincingly.\na=  7  ( 1− 7 )5 2000 = 162.6\n1 480 480\n1\n© Cambridge University Press & Assessment 2025 Page 11 of 16\n\n3(c) H : A binomial distribution is a satisfactory model for the data. B1 Must mention binomial and data.\n0\nH : A binomial distribution is not a satisfactory model for the data.\n1\n(1844−1831.3)2 (143−162.6)2 (13−6.136)2 M1 Expression of correct form with cells correctly\n+ + =0.08807+2.3626+7.6784 combined.\n1831.3 162.6 6.136\nMay use 6.1 (found by subtraction).\nOR\nImplied by 2 correct contributions.\n18442 1432 132\n+ + −2000\n1831.3 162.6 6.136\n10.1 A1 AWRT 10.1.\nAllow AWRT 10.3 from using 6.1.\nSC unsupported 10.1 (or 10.3) scores M0 B1.\n[1 degree of freedom so critical value is 7.879.] M1 Compare their 10.1 (or 10.3) with 7.879 and\n'10.1'7.879, reject H (significant). appropriate conclusion (may be in terms of H ).\n0 1\nReject H can be implied by an attempt at an\n0\nappropriate conclusion in context.\nAllow M1 for comparison of their 10.1 (or 10.3)\nwith 10.6 and appropriate conclusion.\nSufficient evidence to suggest that the manager’s model is not satisfactory. A1 Correct conclusion in context from correct\nworking ignoring hypotheses.\nLevel of uncertainty in language used (for\nexample, not ‘prove’).\n5\n\n3(d) Not independent or probability of “success” may not be constant or plausible reason B1 Credit any valid comment in context.\nin context (for example, higher number of boxes with more than 1 broken egg due to\nboxes being dropped).\n1\n© Cambridge University Press & Assessment 2025 Page 12 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-42-q03",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-mj-42-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-mj-42-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_42-p11.png",
+          "/9231/answer-assets/9231_s25_ms_42-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4649
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5351,
+                  0.6503
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6503,
+                  0.8566
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7115
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7115,
+                  0.8364
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_42.pdf?download=true",
+        "mark_scheme_text": "3(a) 01844+1143+211+30+41+50+61  7 B1 175 , AWRT 0.01458.\n= 12000\n \n 20006  480\n1\n\n3(b) a=2000−(1831.3+6.016+0.119+0.001)=162.6 B1 AG, shown convincingly.\nAlternative method for question 3(b)\n6 B1 AG, shown convincingly.\na=  7  ( 1− 7 )5 2000 = 162.6\n1 480 480\n1\n© Cambridge University Press & Assessment 2025 Page 11 of 15\n\n3(c) H : A binomial distribution is a satisfactory model for the data. B1 Must mention binomial and data.\n0\nH : A binomial distribution is not a satisfactory model for the data.\n1\n(1844−1831.3)2 (143−162.6)2 (13−6.136)2 M1 Expression of correct form with cells correctly\n+ + =0.08807+2.3626+7.6784 combined.\n1831.3 162.6 6.136\nMay use 6.1 (found by subtraction).\nOR\nImplied by 2 correct contributions.\n18442 1432 132\n+ + −2000\n1831.3 162.6 6.136\n10.1 A1 AWRT 10.1.\nAllow AWRT 10.3 from using 6.1.\nSC unsupported 10.1 (or 10.3) scores M0 B1.\n[1 degree of freedom so critical value is 7.879.] M1 Compare their 10.1 (or 10.3) with 7.879 and\n'10.1'7.879, reject H (significant). appropriate conclusion (may be in terms of H ).\n0 1\nReject H can be implied by an attempt at an\n0\nappropriate conclusion in context.\nAllow M1 for comparison of their 10.1 (or 10.3)\nwith 10.6 and appropriate conclusion.\nSufficient evidence to suggest that the manager’s model is not satisfactory. A1 Correct conclusion in context from correct\nworking ignoring hypotheses.\nLevel of uncertainty in language used (for\nexample, not ‘prove’).\n5\n\n3(d) Not independent or probability of “success” may not be constant or plausible reason B1 Credit any valid comment in context.\nin context (for example, higher number of boxes with more than 1 broken egg due to\nboxes being dropped).\n1\n© Cambridge University Press & Assessment 2025 Page 12 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-mj-43-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-mj-43-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9379
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.689
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_43.pdf?download=true",
+        "mark_scheme_text": "1 H : uniform distribution fits the data. B1 Must mention data and uniform distribution (or\n0\nH : uniform distribution does not fit the data. uniform distribution clearly described).\n1\nExpected frequencies are 40, 40, 40. B1\n(38−40)2 (52−40)2 (30−40)2 M1 Expression of correct form.\n+ + =0.1+3.6+2.5 May see individual terms not summed.\n40 40 40\nOR\n382 522 302\n+ + −120\n40 40 40\n6.2 A1 SC unsupported 6.2 scores M0 B1.\nNote: 6.208 scores M0 A0 XP.\n[2 degrees of freedom, so critical value is 5.991.] M1 Compare their 6.2 with 5.991 and appropriate\n'6.2'5.991, reject H (significant). conclusion (may be in terms of H ).\n0 1\nReject H can be implied by an attempt at an\n0\nappropriate conclusion in context.\nSufficient evidence to suggest that the scientist’s claim is incorrect. A1 Correct conclusion in context from correct\nOR Sufficient evidence eye colour is not uniformly distributed. working ignoring hypotheses.\nOR Sufficient evidence to suggest that uniform distribution is not a good fit. Level of uncertainty in language is used (for\nexample, not ‘prove’).\n6\n© Cambridge University Press & Assessment 2025 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-44-q03",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-mj-44-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-mj-44-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_44-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.863
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_44.pdf?download=true",
+        "mark_scheme_text": "3 H : type of item sold is independent of salesperson. B1 Allow dependent, association or relationship for not independent.\n0\nFor example: H : No association/relationship between…\nH : type of item sold is not independent of salesperson. 0\n1 H : Association/relationship between…\n1\nLaptop Camera Television M1 Calculate expected values (must be seen).\nM1 for at least 4 expected values correct to 3sf or better.\nAvril 31 (28.5) 40 (41.80) 24 (24.70)\nBen 23 (29.1) 45 (42.68) 29 (25.22)\nA1 All expected values correct to 3sf or better.\nCharlie 21 (17.4) 25 (25.52) 12 (15.08)\n(31−28.5)2 (40−41.8)2 (15.08−12)2 M1 At least 2 terms (not including 250) of correct form seen.\n+ ++ May see individual terms not summed.\n28.5 41.8 15.08\nMay be implied by AWRT 3.67 or 3.68.\nOR\n312 402 122\n+ ++ −250\n28.5 41.8 15.08\nTest statistic = 3.67 (or 3.68) A1 AWRT 3.67 or 3.68.\n'3.67' < 7.779, accept H (not significant). M1 Compare their 3.67 (or 3.68) with 7.779 and appropriate\n0\nconclusion (may be in terms of H ).\n1\nAccept H can be implied by an attempt at an appropriate\n0\nconclusion in context.\nAllow M1 for comparison of their 3.67 (or 3.68) with 9.488 and\nappropriate conclusion.\nInsufficient evidence to suggest that type of item sold and A1 Correct conclusion in context from correct working ignoring\nsalesperson are not independent. hypotheses. Condone ‘no sufficient evidence’.\nOR Level of uncertainty in language used (for example, not ‘prove’).\nInsufficient evidence to suggest that there is dependence between Must refer to both item and salesperson.\ntype of item sold and salesperson. Do not accept statements such as ‘there is sufficient evidence to\nsuggest…’.\n7\n© Cambridge University Press & Assessment 2025 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-41-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-on-41-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.311,
+                  0.834
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_41.pdf?download=true",
+        "mark_scheme_text": "2(a) e−2.8(2.8)3 B1 Or by subtraction.\np= 100=22.248 Allow 22.2 or 22.3.\n3!\n(29−22.25)2 B1 AWRT 2.05.\nq= =2.05\n22.25\n2\n\n2(b) H : Po(2.8) fits the data. B1 Must mention distribution and data/number of cars.\n0\nH : Po(2.8) does not fit the data.\n1\nOR\nH : Po(2.8) is a satisfactory model for the number of cars (entering\n0\nthe car park).\nH : Po(2.8) is not a satisfactory model for the number of cars\n1\n(entering the car park).\n2.739+0.241+2.152+'2.049'+0.425+3.753+0.037 =11.396 M1 Sum of chi-square contributions using their q.\nMay be implied by 11.4.\n'11.4'12.59, accept H / do not reject H / not significant. M1 Compare their 11.4 with 12.59 and appropriate result (may be in\n0 0\nterms of H ).\n1\nTest result may be implied by an attempt at an appropriate\nconclusion in context ignoring hypotheses.\nInsufficient evidence to suggest that Po(2.8) is not a good fit to the A1 Correct conclusion from correct working ignoring hypotheses.\ndata. In context.\nOR Level of uncertainty in language is used (for example, not ‘prove’).\nInsufficient evidence to suggest that the manager’s claim is false. Allow ‘Not enough evidence that / to show / conclude that…’\nDo not accept statements such as ‘there is sufficient evidence to\nsuggest…’ or ‘no evidence…..’\n4\n© Cambridge University Press & Assessment 2025 Page 10 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-42-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-on-42-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_42-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1505,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.249
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.249,
+                  0.9033
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_42.pdf?download=true",
+        "mark_scheme_text": "3(a) m=69.522 B1\nn=0.156 or 0.157 B1 Subtraction gives 0.156.\n2\n\n3(b) H : Po(0.7) fits the data. B1 Must mention distribution and data/number of breakdowns.\n0\nMay see H : Po(0.7) is a satisfactory model for the data.\nH : Po(0.7) does not fit the data. 0\n1\nH : Po(0.7) is not a satisfactory model for the data.\n1\nCombining last 3 columns give 13 and 6.828 or 6.829. M1 Combine expected frequencies less than 5.\n(88−99.317)2 (73−69.552)2 (13−6.829)2 M1 At least 2 expressions (not including 200) of correct form seen.\n+ ++ May see individual terms not summed.\n99.317 69.552 6.829\nMay be implied by 2 contributions correct to 3sf seen.\n[1.2896+0.1740+0.1142+5.5764]\n6.828 gives 5.5790.\nOR\n882 732 262 132\n+ + + −200\n99.317 69.552 24.333 6.829\n7.15 or 7.16 A1 SC B1 for 7.15 or 7.16 following M0.\n'7.15'7.815, accept H / do not reject H / not significant. M1 Compare their 7.15 with 7.815 (9.488 if 2 columns combined, 11.07 if\n0 0\nno columns combined) and appropriate result (may be in terms of H ).\n1\nTest result may be implied by an attempt at an appropriate conclusion\nin context ignoring hypotheses.\nInsufficient evidence to reject expert’s claim. A1 Correct conclusion from correct working ignoring hypotheses.\nOR In context.\nInsufficient evidence to suggest that Po(0.7) is not a good Level of uncertainty in language is used (for example, not ‘prove’)\nAllow ‘Not enough evidence that / to show / conclude that…’.\nfit/model [for the data].\nDo not accept statements such as ‘there is sufficient evidence to\nsuggest…’ or ‘no evidence…’.\n6\n© Cambridge University Press & Assessment 2025 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-43-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-on-43-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2025-on-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.311,
+                  0.834
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_43.pdf?download=true",
+        "mark_scheme_text": "2(a) e−2.8(2.8)3 B1 Or by subtraction.\np= 100=22.248 Allow 22.2 or 22.3.\n3!\n(29−22.25)2 B1 AWRT 2.05.\nq= =2.05\n22.25\n2\n\n2(b) H : Po(2.8) fits the data. B1 Must mention distribution and data/number of cars.\n0\nH : Po(2.8) does not fit the data.\n1\nOR\nH : Po(2.8) is a satisfactory model for the number of cars (entering\n0\nthe car park).\nH : Po(2.8) is not a satisfactory model for the number of cars\n1\n(entering the car park).\n2.739+0.241+2.152+'2.049'+0.425+3.753+0.037 =11.396 M1 Sum of chi-square contributions using their q.\nMay be implied by 11.4.\n'11.4'12.59, accept H / do not reject H / not significant. M1 Compare their 11.4 with 12.59 and appropriate result (may be in\n0 0\nterms of H ).\n1\nTest result may be implied by an attempt at an appropriate\nconclusion in context.\nInsufficient evidence to suggest that Po(2.8) is not a good fit to the A1 Correct conclusion from correct working ignoring hypotheses.\ndata. In context.\nOR Level of uncertainty in language is used (for example, not ‘prove’).\nInsufficient evidence to suggest that the manager’s claim is false. Allow ‘Not enough evidence that / to show / conclude that…’\nDo not accept statements such as ‘there is sufficient evidence to\nsuggest…’ or ‘no evidence…..’\n4\n© Cambridge University Press & Assessment 2025 Page 10 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-44-q05",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 5,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2025-on-44-q05-p01.png"
+      ],
+      "source_pages": [
+        10
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_44-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.8759
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_44.pdf?download=true",
+        "mark_scheme_text": "5 H : performance is independent of age. B1 Allow dependent, association or relationship for not independent.\n0\nH : performance is not independent of age. For example:\n1\nOR H : No association/relationship between…\n0\nH : passing test is independent of age. H : Association/relationship between…\n0 1\nH : passing test is not independent of age. Must refer to “performance” and “age” in H .\n1 0\n34 (27.93) 41 (44.69) 6 (8.38) M1 At least 3 correct to 3sf (must be seen).\n16 (22.07) 39 (35.31) 9 (6.62)\nA1 All correct to 3sf.\n(34−27.93)2 (41−44.69)2 (9−6.62)2 M1 At least 2 expressions (not including 145) of correct form seen.\n+ ++ May see individual terms not summed.\n27.93 44.69 6.62\nMay be implied by 2 contributions correct to 3sf seen.\n1.319+0.305+0.676+1.669+0.386+0.856\nMay be implied by AWRT 5.21.\nOR\n 342 412 92 \n + ++ −145\n27.93 44.69 6.62\n \n5.21 A1 AWRT 5.21.\n'5.21'4.605, reject H / significant. M1 Compare their 5.21 with 4.605 and appropriate result (may be in\n0\nterms of H ).\n1\nTest result may be implied by an attempt at an appropriate\nconclusion in context ignoring hypotheses.\nSufficient evidence to suggest that performance and age are not A1 Correct conclusion from correct working ignoring hypotheses.\nindependent. Must refer to both performance and age.\nOR Sufficient evidence to suggest that performance and age are In context.\ndependent. Level of uncertainty in language is used (for example, not ‘prove’).\nOR Sufficient evidence to suggest that performance and age are Do not accept statements such as ‘there is insufficient evidence to\nassociated. suggest…’.\nOR Sufficient evidence to support the (driving) instructor’s belief.\n7\n© Cambridge University Press & Assessment 2025 Page 16 of 17"
+      }
+    },
+    {
+      "id": "9231-2026-mj-41-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2026-mj-41-q02-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2026-mj-41-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-41.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_41-p09.png",
+          "/9231/answer-assets/9231_s26_ms_41-p10.png",
+          "/9231/answer-assets/9231_s26_ms_41-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6882
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7542
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6551
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6551,
+                  0.8211
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-41.pdf?download=1",
+        "mark_scheme_text": "2(a) H : reliability of service is independent of bus company. B1 Allow dependent, association or relationship for\n0\nH : reliability of service is not independent of bus company. not independent, for example,\n1\n“H : No association/relationship between…,\n0\nH : Association/relationship between…”.\n1\nMust refer to ‘reliability’ and ‘company’ in H .\n0\nM1 Calculate expected frequencies (must be seen).\n7 (12.25) 22 (19.11) 20 (17.64)\nAt least two correct to at least 2 significant\nfigures.\n14 (9.25) 11 (14.43) 12 (13.32)\nA1 All expected frequencies correct to at least 3\n4 (3.50) 6 (5.46) 4 (5.04)\nsignificant figures.\nM1 Combine rows (for example rows 2 and 3).\n7 (12.25) 22 (19.11) 20 (17.64)\nOR\nCombine columns (for example columns A and B)\n18 (12.75) 17 (19.89) 16 (18.36)\nOR\n29 (31.36) 20 (17.64)\n25 (23.68) 12 (13.32)\n10 (8.96) 4 (5.04)\n© Cambridge University Press & Assessment 2026 Page 9 of 17\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2(a) Combining rows 2 and 3:\n(7−12.25)2 (22−19.11)2 (16−18.36)2\n+ ++\n12.25 19.11 18.36\n© Cambridge University Press & Assessment 2026 Page 10 of 17\n = 2 .2 5 + 0 .4 3 7 0 5 + 0 .3 1 5 7 4 + 2 .1 6 1 7 6 + 0 .4 1 9 9 1 + 0 .3 0 3 3 6 \nOR\n1\n7\n2\n2\n.2 5\n+\n1\n2\n9\n2 2\n.1 1\n+  +\n1\n1\n8\n2 6\n.3 6\n− 1 0 0\nCombining columns A and B:\n(29−31.36)2 (20−17.64)2 (4−5.04)2\n+ ++\n31.36 17.64 5.04\n = 0 .1 7 7 6 0 + 0 .3 1 5 7 4 + 0 .0 7 3 5 8 + 0 .1 3 0 8 1 + 0 .1 2 0 7 1 + 0 .2 1 4 6 0 \nOR\n3\n2\n1\n2 9\n.3 6\n+\n1\n2\n7\n2 0\n.6 4\n+  +\n5\n2 4\n.0 4\n− 1 0 0\nNo rows / columns combined:\n( 7 −\n1\n1\n2\n2 .2\n.2 5\n5 ) 2\n+\n( 2 2 −\n1\n1\n9\n9\n.1\n.1\n1\n1 ) 2\n+  +\n( 4 −\n5\n5 .0\n.0 4\n4 ) 2\nM1 At least 2 expressions (not including 100) of\ncorrect form seen.\nMay see individual terms not summed.\nMay be implied by 2 contributions correct to 3\nsignificant figures seen.\nMay be implied by AWRT 5.89 or AWRT 1.03 or\nAWRT 6.73.\n[= 2.250+0.43705+0.31574+2.4392+0.81531+0.13081+0.07143+0.05341+0.21460]\nCombining rows 2 and 3: Test statistic = 5.888 A1 AWRT 5.89\nOR OR\nCombining columns A and B: Test statistic = 1.033 AWRT 1.03\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2(a) Combining rows 2 and 3: M1 Compare their test statistic with 5.991 (or 9.488 if\n‘5.888’ < 5.991, accept H / do not reject H / not significant. no rows/columns combined) and appropriate\n0 0\nconclusion (may be in terms of H ).\nOR 1\nTest result can be implied by an attempt at an\nCombining columns A and B:\nappropriate conclusion in context ignoring\n‘1.033’ < 5.991, accept H / do not reject H / not significant.\n0 0 hypotheses.\nOR\nNo cells combined:\n‘6.73’ < 9.488, accept H / do not reject H / not significant.\n0 0\nInsufficient evidence to suggest reliability (of service) is not independent of (bus) A1 Correct conclusion from correct working ignoring\ncompany. hypotheses.\nOR In context. Must refer to both reliability and\nInsufficient evidence to suggest reliability (of service) is associated with (bus) company. company.\nOR Level of uncertainty in language is used (for\nInsufficient evidence to suggest that reliability (of service) is dependent on (bus) example not ‘prove’).\ncompany. Allow ‘Not enough evidence / no sufficient\nevidence that / to show / to conclude that …’\nDo not accept ‘No evidence…’.\nDo not accept statements such as ‘there is\nsufficient evidence to suggest…’.\n8 No cells combined can earn a maximum of 5/8\n(B1 M1 A1 M0 M1 A0 M1 A0).\n\n2(b) Company A (appears less reliable). B1\nThe observed frequencies are higher than the (combined) expected frequencies for DB1 Comparison of observed and expected\ncompany A for late and cancelled, but not for company B and company C. frequencies.\n2\n© Cambridge University Press & Assessment 2026 Page 11 of 17\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-42-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2026-mj-42-q02-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2026-mj-42-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-42.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_42-p09.png",
+          "/9231/answer-assets/9231_s26_ms_42-p10.png",
+          "/9231/answer-assets/9231_s26_ms_42-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6882
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.755
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6551
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6551,
+                  0.8211
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-42.pdf?download=1",
+        "mark_scheme_text": "2(a) H : reliability of service is independent of bus company. B1 Allow dependent, association or relationship for\n0\nH : reliability of service is not independent of bus company. not independent, for example,\n1\n“H : No association/relationship between…,\n0\nH : Association/relationship between…”.\n1\nMust refer to ‘reliability’ and ‘company’ in H .\n0\nM1 Calculate expected frequencies (must be seen).\n7 (12.25) 22 (19.11) 20 (17.64)\nAt least two correct to at least 2 significant\nfigures.\n14 (9.25) 11 (14.43) 12 (13.32)\nA1 All expected frequencies correct to at least 3\n4 (3.50) 6 (5.46) 4 (5.04)\nsignificant figures.\nM1 Combine rows (for example rows 2 and 3).\n7 (12.25) 22 (19.11) 20 (17.64)\nOR\nCombine columns (for example columns A and B)\n18 (12.75) 17 (19.89) 16 (18.36)\nOR\n29 (31.36) 20 (17.64)\n25 (23.68) 12 (13.32)\n10 (8.96) 4 (5.04)\n© Cambridge University Press & Assessment 2026 Page 9 of 17\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2(a) Combining rows 2 and 3:\n(7−12.25)2 (22−19.11)2 (16−18.36)2\n+ ++\n12.25 19.11 18.36\n© Cambridge University Press & Assessment 2026 Page 10 of 17\n = 2 .2 5 + 0 .4 3 7 0 5 + 0 .3 1 5 7 4 + 2 .1 6 1 7 6 + 0 .4 1 9 9 1 + 0 .3 0 3 3 6 \nOR\n1\n7\n2\n2\n.2 5\n+\n1\n2\n9\n2 2\n.1 1\n+  +\n1\n1\n8\n2 6\n.3 6\n− 1 0 0\nCombining columns A and B:\n(29−31.36)2 (20−17.64)2 (4−5.04)2\n+ ++\n31.36 17.64 5.04\n = 0 .1 7 7 6 0 + 0 .3 1 5 7 4 + 0 .0 7 3 5 8 + 0 .1 3 0 8 1 + 0 .1 2 0 7 1 + 0 .2 1 4 6 0 \nOR\n3\n2\n1\n2 9\n.3 6\n+\n1\n2\n7\n2 0\n.6 4\n+  +\n5\n2 4\n.0 4\n− 1 0 0\nNo rows / columns combined:\n(7−12.25)2 (22−19.11)2 (4−5.04)2\n+ ++\n12.25 19.11 5.04\n[ = 2 .2 5 0 + 0 .4 3 7 0 5 + 0 .3 1 5 7 4 + 2 .4 3 9 2 + 0 .8 1 5 3 1 + 0 .1 3 0 8 1 + 0 .0 7 1 4 3 + 0 .0 5 3 4 1 + 0 .2 1 4 6 0 ]\nM1 At least 2 expressions (not including 100) of\ncorrect form seen.\nMay see individual terms not summed.\nMay be implied by 2 contributions correct to 3\nsignificant figures seen.\nMay be implied by AWRT 5.89 or AWRT 1.03 or\nAWRT 6.73.\nCombining rows 2 and 3: Test statistic = 5.888 A1 AWRT 5.89\nOR OR\nCombining columns A and B: Test statistic = 1.033 AWRT 1.03\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2(a) Combining rows 2 and 3: M1 Compare their test statistic with 5.991 (or 9.488 if\n‘5.888’ < 5.991, accept H / do not reject H / not significant. no rows/columns combined) and appropriate\n0 0\nconclusion (may be in terms of H ).\nOR 1\nTest result can be implied by an attempt at an\nCombining columns A and B:\nappropriate conclusion in context ignoring\n‘1.033’ < 5.991, accept H / do not reject H / not significant.\n0 0 hypotheses.\nOR\nNo cells combined:\n‘6.73’ < 9.488, accept H / do not reject H / not significant.\n0 0\nInsufficient evidence to suggest reliability (of service) is not independent of (bus) A1 Correct conclusion from correct working ignoring\ncompany. hypotheses.\nOR In context. Must refer to both reliability and\nInsufficient evidence to suggest reliability (of service) is associated with (bus) company. company.\nOR Level of uncertainty in language is used (for\nInsufficient evidence to suggest that reliability (of service) is dependent on (bus) example not ‘prove’).\ncompany. Allow ‘Not enough evidence / no sufficient\nevidence that / to show / to conclude that …’\nDo not accept ‘No evidence…’.\nDo not accept statements such as ‘there is\nsufficient evidence to suggest…’.\n8 No cells combined can earn a maximum of 5/8\n(B1 M1 A1 M0 M1 A0 M1 A0).\n\n2(b) Company A (appears less reliable). B1\nThe observed frequencies are higher than the (combined) expected frequencies for DB1 Comparison of observed and expected\ncompany A for late and cancelled, but not for company B and company C. frequencies.\n2\n© Cambridge University Press & Assessment 2026 Page 11 of 17\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-43-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2026-mj-43-q04-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2026-mj-43-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-43.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_43-p11.png",
+          "/9231/answer-assets/9231_s26_ms_43-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4827
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4827,
+                  0.606
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6873,
+                  0.9049
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-43.pdf?download=1",
+        "mark_scheme_text": "4(a)  2 2   1  2 7  M1 Attempt at integral with correct limits.\n dx = − = \n x3    x2  36\n1.5  1.5 \na= 7 200=38.89 A1 AG, convincingly obtained with no errors seen.\n36\n5.89 or 5.90 B1 Summing to 200 gives 5.89, integration gives 5.90.\n3\nTrace ID: PC-1E62B2C2D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/43 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b) H : f is a good fit for the data. B1 Allow ‘satisfactory model for the data’.\n0\nH : f is not a good fit for the data. Must refer to f and data.\n1\nCombine 5th and 6th columns: (16, 9.72) B1 SOI\nOR 5.90 gives 9.73 instead of 9.72.\nCombine final two columns: (20, 16.33)\n5th and 6th columns combined:\n© Cambridge University Press & Assessment 2026 Page 12 of 15\n( 9 7 −\n1\n1\n1\n1\n1\n1\n.1\n.1\n1\n1 ) 2\n+  +\n( 1 6 −\n9\n9\n.7\n.7\n2\n2 ) 2\n+\n( 1 4 −\n1\n1\n2\n2\n.5\n.5\n0\n0 ) 2\n=1.792+0.389+1.389+2.786+4.057+0.18\nFinal 2 columns combined:\n(97−111.11)2 (10−5.89)2 (20−16.33)2\n++ +\n111.11 5.89 16.33\n = 1 .7 9 2 + 0 .3 8 9 + 1 .3 8 9 + 2 .7 8 6 + 2 .8 6 8 ( 2 .8 4 9 ) + 0 .8 2 5 \nM1 At least 2 terms correct.\n972 162 142\nOE, for example, ++ + −200.\n111.11 9.72 12.50\nUse of 9.73 instead of 9.72 from using 5.90 for b gives\n1 .7 9 2 + 0 .3 8 9 + 1 .3 8 9 + 2 .7 8 6 + 4 .0 4 0 + 0 .1 8 .\nOE, for example,\n1\n9\n1\n7\n1\n2\n.1 1\n+  +\n1\n5\n0\n.8\n2\n9\n+\n1\n2\n6\n2 0\n.3 3\n− 2 0 0 .\nUsing 5.90 instead of 5.89 for b gives\n1 .7 9 2 + 0 .3 8 9 + 1 .3 8 9 + 2 .7 8 6 + 2 .8 4 9 + 0 .8 2 5 .\nM1 possible if no columns combined, may be implied by answer\nin the range 10.61 to 10.63.\n5th and 6th columns combined: 10.6 A1 SC Unsupported answer of 10.6 or 10.0 or 10.1 scores B1.\nFinal two columns combined: 10.0 or 10.1 Must combine columns to earn this mark.\n'1 0 .6 '  9 .2 3 6 , reject H / significant. M1 Compare their 10.6 with 9.236 and appropriate conclusion (may\n0\nbe in terms of H ). If no evidence of columns combined, compare\n1\ntheir 10.6 with 10.64. Test result can be implied by appropriate\nconclusion that is consistent with their 10.6.\nSufficient evidence to suggest that f is not a good fit (for the data). A1 Correct conclusion from correct working, ignoring hypotheses.\nLevel of uncertainty in language used (for example, not ‘prove’).\nDo not accept statements such as ‘there is insufficient evidence to\nsuggest…’.\n6\nTrace ID: PC-1E62B2C2D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/43 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-44-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2026-mj-44-q03-p01.png",
+        "/9231/9231-topic-43-chi-squared-tests/assets/9231-2026-mj-44-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-44.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_44-p11.png",
+          "/9231/answer-assets/9231_s26_ms_44-p12.png",
+          "/9231/answer-assets/9231_s26_ms_44-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2288
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2288,
+                  0.3384
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3384,
+                  0.3884
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3884,
+                  0.5342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5342,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.6253
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6954,
+                  0.7881
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7881,
+                  0.8421
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8421,
+                  0.8832
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2925
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2925,
+                  0.3763
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3763,
+                  0.6301
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6301,
+                  0.6704
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6704,
+                  0.7115
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7115,
+                  0.859
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3779,
+                  0.419
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4883,
+                  0.614
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.614,
+                  0.6551
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-44.pdf?download=1",
+        "mark_scheme_text": "3(a) X ~N ( 236.5,1 1.62 )\n \n c = 1 2 0  P ( 2 5 0 ≤ X ≤ 2 6 0 ) =  1 2 .1 0\nB1 12.09 or 12.10 or 12.11\nAccept 12.1 for 12.10.\nd =120(1−Φ(2.026))=2.57 or [(120 – total) =] 2.56 B1 2.55, 2.56 or 2.57.\n \n2\nTrace ID: PC-1430F78DC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(b) H : A normal distribution fits the data. B1 0 Condone\nH : A normal distribution does not fit the data.\n1\nOR\nH : A normal distribution is a satisfactory/suitable model for the masses (of this\n0\nspecies of frog).\nH : A normal distribution is not a satisfactory/suitable model for the masses (of this\n1\nspecies of frog).\n© Cambridge University Press & Assessment 2026 Page 12 of 18\nN ( 2 3 6 .5 ,1 1 .6 2 ) included in\nhypotheses.\nMust mention distribution/model and\ndata/masses.\nCombines expected frequencies in either first two cells or last two cells. M1 At least one cell must have an expected\nfrequency less than 5 seen. May be implied by a\ncorresponding contribution seen.\n( 1 1 −\n9\n9\n.2\n.2\n8\n8 ) 2\n+\n( 2 0 −\n2\n2\n5\n5\n.2\n.2\n2\n2 ) 2\n+  +\n( 1 0 −\n'1\n 1\n4\n4\n.6\n.6\n7\n7\n'\n)' 2\n0.3188+1.0804+0.0134+2.5404+1.4866\nOR\n1\n9\n1\n.2\n2\n8\n+\n2\n2\n5\n2 0\n.2 2\n+  +\n'1\n1\n4\n2 0\n.6 7 '\n− 1 2 0\nM1 At least 2 expressions (not including 120) of\ncorrect form seen.\nMay see individual terms not summed.\nMay be implied by 2 contributions correct to 3\ndecimal places seen.\nMay be implied by AWRT 5.43 or 5.44 or 5.45.\nFor contribution from combining last two cells\nallow AWRT 1.48 or 1.49 to 3 significant\nfigures.\nNo combining gives\nFor last two cells: 12.09 gives 1.3836, 2.57 gives\n0.3251+0.1415+1.0804+0.0134+2.5404+1.3893+0.1225\n0.1264.\n5.440 A1 AWRT 5.43 or 5.44 or 5.45\nCritical value is 5.991 B1 With both first 2 cells and last 2 cells combined.\n'5.440' < 5.991, accept H / do not reject H / not significant. M1 Compare their 5.44 with 5.991 or 7.815 or 9.488\n0 0\nor 11.07 or 12.59 and appropriate conclusion\n(may be in terms of H ).\n1\nTest result can be implied by an attempt at an\nappropriate conclusion in context ignoring\nhypotheses.\nTrace ID: PC-1430F78DC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(b) Insufficient evidence to suggest the masses (of this species of frog) are not normally A1 Correct conclusion from correct working (using\ndistributed. 5.99) ignoring hypotheses.\nIn context.\nOR Level of uncertainty in language used (for\nexample, not ‘prove’).\nInsufficient evidence to reject the biologist’s belief. Allow ‘Not enough evidence / no sufficient\nevidence that / to show / to conclude that …’.\nOR Do not accept ‘No evidence…’.\nDo not accept statements such as “there is\nInsufficient evidence to suggest that a normal distribution is not a suitable model / sufficient evidence to suggest…”.\ngood fit (for the data).\n7\nQuestion Answer Marks Guidance"
+      }
+    }
+  ]
+}

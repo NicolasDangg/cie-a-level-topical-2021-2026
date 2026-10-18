@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-SUBJECTS = ("9702", "9618", "9990")
+SUBJECTS = ("9702", "9618", "9990", "9231", "9700", "9701")
 
 # Subject index adjustments chosen by the site owner.
 INDEX_OPTIONS = {
@@ -138,7 +138,7 @@ def switch_link(app_href, extra_script=""):
 
 def questions_page(subject, subject_name, topic, questions, switch=True):
     label = topic["label"]
-    level = "AS" if topic["slug"].startswith("9990-as-") else "A2"
+    level = "A-Level" if subject == "9231" else "AS" if topic["slug"].startswith("9990-as-") else "A2"
     title = f"{subject} {subject_name} — {label} — questions"
     head = [REMEMBER_SCRIPT, SWITCH_CSS] if switch else []
     body = [switch_link(f"/app/{subject}/{topic['slug']}")] if switch else []
@@ -212,7 +212,7 @@ def index_page(subject, index, switch=True):
         "</head><body>",
         *([switch_link(f"/app/{subject}")] if switch else []),
     ]
-    level = "AS and A2" if subject == "9990" else "A2"
+    level = "AS and A Level" if subject in ("9990", "9231") else "A2"
     out.append(f"<header><h1>{subject} {html.escape(name)}</h1><div class='meta'>2021–2026 · {level} topical question crops · generated {index['generated']}</div></header>")
     out.append("<p>Questions are grouped by syllabus topic. Each entry links to printable question and answer files.</p><div class='grid'>")
     for t in index["topics"]:

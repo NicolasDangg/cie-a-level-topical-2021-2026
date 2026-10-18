@@ -1,0 +1,3236 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 13,
+    "label": "Summation of series",
+    "slug": "9231-topic-13-summation-of-series"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-11-q02",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-mj-11-q02-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-mj-11-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_11-p06.png",
+          "/9231/answer-assets/9231_s21_ms_11-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3981
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4577,
+                  0.6116
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.473
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.473,
+                  0.5657
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6253,
+                  0.8695
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_11.pdf?download=true",
+        "mark_scheme_text": "2(a) n−1n(n+1)−1n(n+1)(2n+1) M1A1 Substitutes correct formulae from MF19.\n2 6\nExpanding brackets correctly.\n1n−n2 −1n3 A1 Simplifies by collecting terms.\n3 3\n3\n© UCLES 2021 Page 6 of 14\n\n2(b) r+1 r (r+1) r2 +1 −r r2 +2r+2 1−r−r2 M1 A1 Puts over a common denominator and expands, AG.\n− =\n( )( )\n=\n( )( )\n(r+1)2 +1 r2 +1 r2 +2r+2 r2 +1 r2 +2r+2 r2 +1\nn 1−r−r2 n  r+1 r  M1 A1 Shows at least three complete terms including first and\n = −\n( )( )   last. Cancellation may be implicit.\nr=1\nr2 +2r+2 r2 +1\nr=1\n(r+1)2 +1 r2 +1\n2 1 3 2 4 3 n+1 n\n= − + − + − ++ −\n5 2 10 5 17 10 (n+1)2 +1 n2 +1\n1 n+1 A1 ISW\n=− +\n2 ( n+1 )2 +1\n5\n\n2(c) −1 B1 FT FT from their answer to part (b).\n2\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-mj-12-q02",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-mj-12-q02-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-mj-12-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-11-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_12-p06.png",
+          "/9231/answer-assets/9231_s21_ms_12-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3981
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4577,
+                  0.6116
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.473
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.473,
+                  0.5657
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6253,
+                  0.8695
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_12.pdf?download=true",
+        "mark_scheme_text": "2(a) n−1n(n+1)−1n(n+1)(2n+1) M1A1 Substitutes correct formulae from MF19.\n2 6\nExpanding brackets correctly.\n1n−n2 −1n3 A1 Simplifies by collecting terms.\n3 3\n3\n© UCLES 2021 Page 6 of 14\n\n2(b) r+1 r (r+1) r2 +1 −r r2 +2r+2 1−r−r2 M1 A1 Puts over a common denominator and expands, AG.\n− =\n( )( )\n=\n( )( )\n(r+1)2 +1 r2 +1 r2 +2r+2 r2 +1 r2 +2r+2 r2 +1\nn 1−r−r2 n  r+1 r  M1 A1 Shows at least three complete terms including first and\n = −\n( )( )   last. Cancellation may be implicit.\nr=1\nr2 +2r+2 r2 +1\nr=1\n(r+1)2 +1 r2 +1\n2 1 3 2 4 3 n+1 n\n= − + − + − ++ −\n5 2 10 5 17 10 (n+1)2 +1 n2 +1\n1 n+1 A1 ISW\n=− +\n2 ( n+1 )2 +1\n5\n\n2(c) −1 B1 FT FT from their answer to part (b).\n2\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-mj-13-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-mj-13-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-mj-13-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_13-p06.png",
+          "/9231/answer-assets/9231_s21_ms_13-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5842
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5842,
+                  0.7865
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.253
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.253,
+                  0.4327
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4327,
+                  0.5246
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5246,
+                  0.6873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6873,
+                  0.8743
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_13.pdf?download=true",
+        "mark_scheme_text": "1(a) sin(r+1) sinr sin(r+1)cosr−cos(r+1)sinr sin(r+1−r) M1 Applies all relevant correct addition formulae\n− = =\ncos(r+1) cosr cos(r+1)cosr cos(r+1)cosr from MF19 for the route chosen and combines\ninto a single fraction.\nsin(r+1) sinr sinrcos1+cosrsin1 sinr\nOR − = −\ncos(r+1) cosr cos(r+1) cosr\nsinrcosrcos1+cos2rsin1−sinrcosrcos1+sin2rsin1\n=\ncos(r+1)cosr\nsin1 A1 SC B2 for this route completely correct to AG.\n=\ncos(r+1)cosr\ntanr+tan1 tanr+tan1−tanr+tan2rtan1\n−tanr =\n1−tanrtan1 1−tanrtan1\ntan1sec2r tan1 sin1\n= = =\n1−tanrtan1 cosr(cosr−sinrtan1) cosr(cosrcos1−sinrsin1)\nsin1\n=\ncosrcos(r+1)\n2\n\n1(b) n M1 A1 Shows enough terms for cancellation to be clear.\n[ ]\nsin1 u =tan2−tan1+tan3−tan2+...+tan(n+1)−tann There must be three complete terms including first\nr\nr=1 and last. Cancelling may be implied.\nn tan(n+1)−tan1 A1 OE and ISW.\nu =\nr sin1\nr=1\n3\n© UCLES 2021 Page 6 of 16\n\n1(c) tan(n+1) oscillates as n→∞ so u +u +u + does not converge. B1 States ‘oscillates’ or refers to diverging values of\n1 2 3\ntan(n+1), or states that tan(n+1)does not tend to\na limit.\n1"
+      }
+    },
+    {
+      "id": "9231-2021-on-11-q02",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-on-11-q02-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-on-11-q02-p02.png"
+      ],
+      "source_pages": [
+        3,
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_11-p06.png",
+          "/9231/answer-assets/9231_w21_ms_11-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4819,
+                  0.6575
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5431
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5431,
+                  0.6358
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_11.pdf?download=true",
+        "mark_scheme_text": "2(a) n ( ) M1 A1 Expands and substitutes formulae.\n r3+3r2 +2r = 1n2(n+1)2 +1n(n+1)(2n+1)+n(n+1)\nAt least two formulae used for M1.\n4 2\nr=1\n( )\n= 1n(n+1) n2 +n+4n+2+4 = 1n(n+1)(n+2)(n+3) A1\n4 4\n3\n© UCLES 2021 Page 6 of 14\n\n2(b) 1 1 1 1 M1 A1 Finds partial fractions.\n= − +\nr(r+1)(r+2) 2r r+1 2(r+2)\nn 1 M1 A1 Shows enough terms for cancelation to be clear.\n = 1 f(1)− f(2)+1 f(3)\nr(r+1)(r+2) 2 2\nr=1\n+1 f(2)− f(3)+1 f(4) 1\n2 2 Where f(x)=\n+1 f(3)− f(4)+1 f(5) r\n2 2\n\n+1 f(n−1)− f(n)+1 f(n+1)\n2 2\n+1 f(n)− f(n+1)+1 f(n+2)\n2 2\n1 1 1 A1 ISW\n= − +\n4 2 ( n+1 ) 2 ( n+2 )\n5\n\n2(c) 1 B1 FT FT from their answer to part (b).\n4\n1\n© UCLES 2021 Page 7 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-12-q03",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-on-12-q03-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-on-12-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_12-p07.png",
+          "/9231/answer-assets/9231_w21_ms_12-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4214
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4819,
+                  0.8638
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3199
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3795,
+                  0.5133
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5133,
+                  0.6471
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_12.pdf?download=true",
+        "mark_scheme_text": "3(a) n B1 Separates logarithms into correct form using a\n( lnr−2ln(r+1)+ln(r+2) )\ndifference.\nr=1 Or as logarithm of product.\nln1−2ln2+ln3 M1 A1 Shows enough terms to make cancellation clear.\nln2−2ln3+ln4\nln3−2ln4+ln5\n\nln(n−1)−2lnn+ln(n+1)\nlnn−2ln(n+1)+ln(n+2)\nn+2 A1 AG\n[ln1]−ln2−ln(n+1)+ln(n+2)=ln .\n2(n+1)\n4\n© UCLES 2021 Page 7 of 16\n\n3(b) S =−ln2 B1 States sum to infinity. AEF\nS n −S =ln    n n + +1 2   <0.01 leading to n+2<e0.01(n+1) M1 Forms inequality\nLeast value of n is 99 A1 CAO\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-on-12-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-on-12-q04-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-on-12-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_12-p08.png",
+          "/9231/answer-assets/9231_w21_ms_12-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3199
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3795,
+                  0.5133
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5133,
+                  0.6471
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4666
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_12.pdf?download=true",
+        "mark_scheme_text": "4(a) (−2)2 −2(3) M1 Uses formula for sum of squares.\n−2 A1\n2\n\n4(b) α3+β3+γ3 =−2(−2)−3(−2)−3(3) M1 Uses original equation or formula for sum of cubes.\n1 A1 AG\n2\n© UCLES 2021 Page 8 of 16\n\n4(c) (α+r )3 =α3 +3α2r+3αr2 +r3 B1 Expands.\nn ( ) n ( ) M1 A1 Collects like terms and uses results from parts (a) and\n (α+r )3 +(β+r )3 +(γ+r )3 = 1+3(−2)r+3(−2)r2 +3r3\n(b).\nr=1 r=1\n( ) ( )\nn−6 1n(n+1) −6 1n(n+1)(2n+1) + 3n2(n+1)2 M1 Applies formulae from MF19.\n2 6 4\nn−3n(n+1)−n(n+1)(2n+1)+ 3n2(n+1)2\n4\nn+1n(n+1) (−12−4(2n+1)+3n(n+1) ) M1 A1 Simplifies.\n4\n( )\nn+1n(n+1) 3n2 −5n−16\n4\n6\n© UCLES 2021 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2021-on-13-q02",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-on-13-q02-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2021-on-13-q02-p02.png"
+      ],
+      "source_pages": [
+        3,
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2021-on-11-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_13-p06.png",
+          "/9231/answer-assets/9231_w21_ms_13-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4819,
+                  0.6575
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5431
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5431,
+                  0.6358
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_13.pdf?download=true",
+        "mark_scheme_text": "2(a) n ( ) M1 A1 Expands and substitutes formulae.\n r3+3r2 +2r = 1n2(n+1)2 +1n(n+1)(2n+1)+n(n+1)\nAt least two formulae used for M1.\n4 2\nr=1\n( )\n= 1n(n+1) n2 +n+4n+2+4 = 1n(n+1)(n+2)(n+3) A1\n4 4\n3\n© UCLES 2021 Page 6 of 14\n\n2(b) 1 1 1 1 M1 A1 Finds partial fractions.\n= − +\nr(r+1)(r+2) 2r r+1 2(r+2)\nn 1 M1 A1 Shows enough terms for cancelation to be clear.\n = 1 f(1)− f(2)+1 f(3)\nr(r+1)(r+2) 2 2\nr=1\n+1 f(2)− f(3)+1 f(4) 1\n2 2 Where f(x)=\n+1 f(3)− f(4)+1 f(5) r\n2 2\n\n+1 f(n−1)− f(n)+1 f(n+1)\n2 2\n+1 f(n)− f(n+1)+1 f(n+2)\n2 2\n1 1 1 A1 ISW\n= − +\n4 2 ( n+1 ) 2 ( n+2 )\n5\n\n2(c) 1 B1 FT FT from their answer to part (b).\n4\n1\n© UCLES 2021 Page 7 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-11-q01",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-mj-11-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_11-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3948
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3948,
+                  0.5568
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_11.pdf?download=true",
+        "mark_scheme_text": "1(a) 1 1 1 1  M1 A1 Finds partial fractions.\n   \n(ar1)(ara1) aar1 ara1\nn 1 1 1 1 1 1 1 1  M1 Writes at least three complete terms,\n         including first and last.\n(ar1)(ara1) aa1 2a1 2a1 3a1 an1 ana1\nr1\nn 1 1 1 1  A1 OE ISW\n \n\n\n\n(ar1)(ara1) aa1 ana1\nr1\n4\n\n1(b)  1 1 1 M1 A1 Finds sum to infinity, forms quadratic.\n   leading to a2 a60\n(ar1)(ara1) a2 a 6\nr1\na2 A1 CAO\n3\n© UCLES 2022 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-mj-12-q01",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-mj-12-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-11-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_12-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3948
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3948,
+                  0.5568
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_12.pdf?download=true",
+        "mark_scheme_text": "1(a) 1 1 1 1  M1 A1 Finds partial fractions.\n   \n(ar1)(ara1) aar1 ara1\nn 1 1 1 1 1 1 1 1  M1 Writes at least three complete terms,\n         including first and last.\n(ar1)(ara1) aa1 2a1 2a1 3a1 an1 ana1\nr1\nn 1 1 1 1  A1 OE ISW\n \n\n\n\n(ar1)(ara1) aa1 ana1\nr1\n4\n\n1(b)  1 1 1 M1 A1 Finds sum to infinity, forms quadratic.\n   leading to a2 a60\n(ar1)(ara1) a2 a 6\nr1\na2 A1 CAO\n3\n© UCLES 2022 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-mj-13-q04",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-mj-13-q04-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-mj-13-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_13-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4432
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4432,
+                  0.6011
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6011,
+                  0.8276
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_13.pdf?download=true",
+        "mark_scheme_text": "4(a) n M1 A1 Shows enough complete terms to make pattern of\nerx e2x 2ex 1  e3x 2e2x ex cancelling clear\nr1\ne4x 2e3x e2x GP method.\ne5x 2e4x e3x  e2x 2ex 1  n erx   e2x 2ex 1  ex (ex)n 1\n ex 1\nr1\ne(n1)x 2enx e(n1)x\ne(n2)x 2e(n1)x enx\nex e2x e(n1)x e(n2)x A1 OE\nex(ex 1)(enx 1)\n3\n\n4(b) x0 B1 Accept x0.\nenx 0as n leading to u u u ex e2x M1 A1 Must see enx 0[as n] agreeing with their set of\n1 2 3\nx\n3\n\n4(c) n n M1* Uses laws of logarithms correctly.\nlnu (rxln(ex 1)2)\nr\nr1 r1\nn dM1 A1 n\nlnu  1xn(n1)nln(ex 1)2 Applies r  1n(n1).\nr 2 2\nr1 r1\nAEF for nln(ex 1)2\n3\n© UCLES 2022 Page 12 of 17"
+      }
+    },
+    {
+      "id": "9231-2022-on-11-q03",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-on-11-q03-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-on-11-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_11-p07.png",
+          "/9231/answer-assets/9231_w22_ms_11-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4682,
+                  0.7204
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6801
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6801,
+                  0.772
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_11.pdf?download=true",
+        "mark_scheme_text": "3(a) 8r3+12r2 +6r+1− ( 8r3−12r2 +6r−1 ) =24r2 +2 M1 Expands.\nn M1 A1 A1 Sums both sides and uses method of differences\n24r2 +2n=(2n+1)3−1\nwith sufficient complete terms.\nr=1\nn A1 AG.\n24r2 =8n3+12n2 +4n=4n(n+1)(2n+1)\nr=1\n5\n© UCLES 2022 Page 7 of 15\n\n3(b) 2n n 2n n M1 Relates with sum of squares.\nS =r2 +2(2r)2 =r2 +8r2\n2n\nr=1 r=1 r=1 r=1\nS = 1(2n)(2n+1)(4n+1)+ 8n(n+1)(2n+1) M1 n\n2n 6 6 Applies r2 =1n(n+1)(2n+1).\n6\nr=1\nS = 1n(2n+1)(4n+1+4n+4)= 1n(2n+1)(8n+5) A1 n\n2n 3 3 r = 1n(n+1).\n2\nr=1\nAlternative for 3(b)\nn n n M1 Relates with sum of squares.\nS =(2r−1)2 +3(2r)2 =( 4r2 −4r+1+12r2)\n2n\nr=1 r=1 r=1\n16n(n+1)(2n+1) n(n+1) M1 Applies\n−4 +n\n6 2 n n\nr2 =1n(n+1)(2n+1) and r = 1n(n+1)\n6 2\nr=1 r=1\nn( 16n2 +18n+5 ) = n (2n+1)(8n+5) A1\n3 3\n3\n\n3(c) 16 B1 FT\n3\n1\n© UCLES 2022 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-12-q01",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-on-12-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-on-12-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_12-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.6174,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2015
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2015,
+                  0.2635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2635,
+                  0.3046
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3046,
+                  0.3803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3803,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.6616
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6616,
+                  0.7027
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7027,
+                  0.7534
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7534,
+                  0.7945
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_12.pdf?download=true",
+        "mark_scheme_text": "1(a) n n M1 Uses List of formulae (MF19).\nr(r+2)=r2 +2r=1n(n+1)(2n+1)+n(n+1)\n6\nr=1 r=1\n1n(n+1)(2n+7) A1 At least all like terms collected and\n6\nfractions simplified.\n2\n\n1(b) 1 11 1  M1 A1 Expresses in partial fractions.\n=  − \nr(r+2) 2r r+2\nn 2 1 1 1 M1 Writes enough terms.\n =1− + −\nr(r+2) 3 2 4\nr=1\n1 1 1 1\n+ − + −\n3 5 4 6\n1 1 1 1\n+ − + −\nn−1 n+1 n n+2\nn 1 13 1 1  A1 OE\n = − −\n \nr(r+2) 22 n+1 n+2\nr=1\n4\n\n1(c) 3 B1 FT FT their part (b) of correct form.\n4\n1\n© UCLES 2022 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-13-q03",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-on-13-q03-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2022-on-13-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2022-on-11-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_13-p07.png",
+          "/9231/answer-assets/9231_w22_ms_13-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4682,
+                  0.7204
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6801
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6801,
+                  0.772
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_13.pdf?download=true",
+        "mark_scheme_text": "3(a) 8r3+12r2 +6r+1− ( 8r3−12r2 +6r−1 ) =24r2 +2 M1 Expands.\nn M1 A1 A1 Sums both sides and uses method of differences\n24r2 +2n=(2n+1)3−1\nwith sufficient complete terms.\nr=1\nn A1 AG.\n24r2 =8n3+12n2 +4n=4n(n+1)(2n+1)\nr=1\n5\n© UCLES 2022 Page 7 of 15\n\n3(b) 2n n 2n n M1 Relates with sum of squares.\nS =r2 +2(2r)2 =r2 +8r2\n2n\nr=1 r=1 r=1 r=1\nS = 1(2n)(2n+1)(4n+1)+ 8n(n+1)(2n+1) M1 n\n2n 6 6 Applies r2 =1n(n+1)(2n+1).\n6\nr=1\nS = 1n(2n+1)(4n+1+4n+4)= 1n(2n+1)(8n+5) A1 n\n2n 3 3 r = 1n(n+1).\n2\nr=1\nAlternative for 3(b)\nn n n M1 Relates with sum of squares.\nS =(2r−1)2 +3(2r)2 =( 4r2 −4r+1+12r2)\n2n\nr=1 r=1 r=1\n16n(n+1)(2n+1) n(n+1) M1 Applies\n−4 +n\n6 2 n n\nr2 =1n(n+1)(2n+1) and r = 1n(n+1)\n6 2\nr=1 r=1\nn( 16n2 +18n+5 ) = n (2n+1)(8n+5) A1\n3 3\n3\n\n3(c) 16 B1 FT\n3\n1\n© UCLES 2022 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-11-q02",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-11-q02-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-11-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_11-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2562
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2562,
+                  0.6052
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_11.pdf?download=true",
+        "mark_scheme_text": "2(a) (4)2 2(6) M1 Uses formula for sum of squares.\n4 A1\n2\n\n2(b) r2 2 2rr2 B1 Expands.\n n  r2 r2 r2  n  42(4)r3r2 M1 A1 Collects like terms and uses 4 and\ntheir result from part (a).\nr1 r1\n4n4nn1 1nn12n1 M1 Applies formulae from MF19.\n2\n4n2  1nn12n1 M1 A1 Simplifies.\n2\nn  4n 1  2n2 3n1 \n2\nn  n2 5n 1 \n2 2\n6\n© UCLES 2023 Page 7 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-mj-11-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-11-q03-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-11-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_11-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3908
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3908,
+                  0.5004
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5004,
+                  0.7035
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_11.pdf?download=true",
+        "mark_scheme_text": "3(a) 1 1 1 1  M1 A1 Finds partial fractions.\n   \n(kr1)(krk1) kk(r1)1 kr1\nn 1 1 1 1 1 1 1  M1 Writes at least three complete terms, including\n  1      last.\n(kr1)(krk1) k k1 k1 2k1 k(n1)1 kn1\nr1\n1 1  A1 n\n1  OE e.g.\nk kn1 kn1\n4\n\n3(b) 1 B1\nk\n1\n\n3(c) n2 1 n2 1 n1 1 M1 Or applies the method of differences again.\n  \n(kr1)(krk1) (kr1)(krk1) (kr1)(krk1)\nrn r1 r1\n1 1  1  1 1 1  A1 n2 (n1)\nk \n1\nkn21\n\n \n1\nk(n1)1  \n\nk  k(n1)1\n\nkn21 \nOE e.g.\nkn2 1\n\nk(n1)1\n2\n© UCLES 2023 Page 8 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-mj-12-q02",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-12-q02-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-12-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-11-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_12-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2562
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2562,
+                  0.6052
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_12.pdf?download=true",
+        "mark_scheme_text": "2(a) (4)2 2(6) M1 Uses formula for sum of squares.\n4 A1\n2\n\n2(b) r2 2 2rr2 B1 Expands.\n n  r2 r2 r2  n  42(4)r3r2 M1 A1 Collects like terms and uses 4 and\ntheir result from part (a).\nr1 r1\n4n4nn1 1nn12n1 M1 Applies formulae from MF19.\n2\n4n2  1nn12n1 M1 A1 Simplifies.\n2\nn  4n 1  2n2 3n1 \n2\nn  n2 5n 1 \n2 2\n6\n© UCLES 2023 Page 7 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-mj-12-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-12-q03-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-12-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-11-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_12-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3908
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3908,
+                  0.5004
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5004,
+                  0.7035
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_12.pdf?download=true",
+        "mark_scheme_text": "3(a) 1 1 1 1  M1 A1 Finds partial fractions.\n   \n(kr1)(krk1) kk(r1)1 kr1\nn 1 1 1 1 1 1 1  M1 Writes at least three complete terms, including\n  1      last.\n(kr1)(krk1) k k1 k1 2k1 k(n1)1 kn1\nr1\n1 1  A1 n\n1  OE e.g.\nk kn1 kn1\n4\n\n3(b) 1 B1\nk\n1\n\n3(c) n2 1 n2 1 n1 1 M1 Or applies the method of differences again.\n  \n(kr1)(krk1) (kr1)(krk1) (kr1)(krk1)\nrn r1 r1\n1 1  1  1 1 1  A1 n2 (n1)\nk \n1\nkn21\n\n \n1\nk(n1)1  \n\nk  k(n1)1\n\nkn21 \nOE e.g.\nkn2 1\n\nk(n1)1\n2\n© UCLES 2023 Page 8 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-mj-13-q02",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-13-q02-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-mj-13-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_13-p06.png",
+          "/9231/answer-assets/9231_s23_ms_13-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4923,
+                  0.6535
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4738
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4738,
+                  0.7172
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_13.pdf?download=true",
+        "mark_scheme_text": "2(a) 1  1  M1 Substitutes formulae for r2 and r.\n6 nn12n1 6 nn1  5n\n6  2 \n2n36n2n A1\n2\n© UCLES 2023 Page 6 of 16\n\n2(b) 6r2 6r5 5 B1 Divides by denominator.\n6\nr2 r r(r1)\n1 1 1 B1 Finds partial fractions.\n \nrr1 r r1\nn 1 1 1 1 1 1 M1 Writes at least three complete terms, including the last\n 1     term, to show cancelation.\nrr1 2 2 3 n n1\nr1\nn 6r2 6r5 5 A1 6n2 n\n 6n5 OE e.g.\nr2 r n1 n1\nr1\n4\n\n2(c) 2n 6r2 6r5 n 6r2 6r5 M1 Or uses method of differences again.\n \nr2 r r2 r\nr1 r1\n5 5\n12n5 6n5\n2n1 n1\n5 5 5 5 A1 5n\n12n5 6n5 6n  Or 6n . OE, like terms collected.\n2n1 n1 2n1 n1 n12n1\n2\n© UCLES 2023 Page 7 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-on-11-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-on-11-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-on-11-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_11-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3699,
+                  0.6164
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_11.pdf?download=true",
+        "mark_scheme_text": "1(a) r2 +2r+1−r2 =2r+1 B1 Expands\nn M1 A1 Uses method of differences and sums both sides.\n2r+n=(n+1)2 −12\nr=1\nn A1 AG.\n2r=n2 +n=n(n+1)\nr=1\n4\n\n1(b) n n M1 Relates with r.\n(r+a)=r+an\nr=1 r=1\n1n(n+1)+an=n M1 n\n2 Applies r= 1n(n+1).\n2\nr=1\na= 1(1−n) A1\n2\n3\n© UCLES 2023 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-12-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 1,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-on-12-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-on-12-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_12-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.923
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.274
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.274,
+                  0.6035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6035,
+                  0.6857
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_12.pdf?download=true",
+        "mark_scheme_text": "1(a) 1n(n+1)(2n+1)+ 3n(n+1)+n M1 A1 Substitutes correct formulae from\n2 2\nMF19.\nn3+3n2+3n A1 Simplifies\n3\n\n1(b) 1 1 (r+1)3−r3 r3+3r2 +3r+1−r3 3r2 +3r+1 M1 A1 Puts over a common denominator and\n− = = = expands, AG.\nr3 (r+1)3 r3(r+1)3 r3(r+1)3 r3(r+1)3\nn 3r2 +3r+1 n  1 1  M1 A1 Shows three complete terms, including\n =  −  last.\nr3(r+1)3 r3 (r+1)3\n\nr=1 r=1\n1 1 1 1 1\n=1− + − + + −\n23 23 33 n3 (n+1)3\n1 A1\n1−\n(n+1)3\n5\n\n1(c) 1 B1FT FT from their answer to part (b).\n1\n© UCLES 2023 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-13-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-on-13-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2023-on-13-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2023-on-11-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_13-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3699,
+                  0.6164
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_13.pdf?download=true",
+        "mark_scheme_text": "1(a) r2 +2r+1−r2 =2r+1 B1 Expands\nn M1 A1 Uses method of differences and sums both sides.\n2r+n=(n+1)2 −12\nr=1\nn A1 AG.\n2r=n2 +n=n(n+1)\nr=1\n4\n\n1(b) n n M1 Relates with r.\n(r+a)=r+an\nr=1 r=1\n1n(n+1)+an=n M1 n\n2 Applies r= 1n(n+1).\n2\nr=1\na= 1(1−n) A1\n2\n3\n© UCLES 2023 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-11-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-mj-11-q03-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-mj-11-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_11-p07.png",
+          "/9231/answer-assets/9231_s24_ms_11-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4263
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4964,
+                  0.7631
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3924
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3924,
+                  0.4859
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5552,
+                  0.7695
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_11.pdf?download=true",
+        "mark_scheme_text": "3(a) N N N N B1 Expands.\nr(r1)3r43r3 7r2 4r\nr1 r1 r1 r1\n3N2N 12  7 N(N 1)(2N 1)2NN 1 M1 Substitutes formulae from MF19.\n4 6\n1 N  9N  N2 2N 1  14  2N2 3N 1  24N 24  A1\n12\n1 N  9N346N2 75N 38   1 N(N 1)(N 2)(9N 19) AG\n12 12\n3\n© Cambridge University Press & Assessment 2024 Page 7 of 16\n\n3(b) 3r4 4 1 M1 A1 Finds partial fractions.\n \nr(r1) r r1\nN 3r4 1 r1  1 4 1  1 4 1  1  4 1  M1 Writes at least three terms, including last.\n\n \n\n \n\n\n\n \n\n\n\n \n\n\nr(r1)4 42 1 2 43 2 3 4N1N N 1\nr1\n1 1 A1\n\n4 4N1(N 1)\n4\n\n3(c) 1 B1 CAO\n4\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-12-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-mj-12-q03-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-mj-12-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-11-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_12-p07.png",
+          "/9231/answer-assets/9231_s24_ms_12-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.423
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4932,
+                  0.7607
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.39
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.39,
+                  0.4851
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5544,
+                  0.7695
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_12.pdf?download=true",
+        "mark_scheme_text": "3(a) N N N N B1 Expands.\nr(r1)3r43r3 7r2 4r\nr1 r1 r1 r1\n3N2N 12  7N(N 1)(2N 1)2NN 1 M1 Substitutes formulae from MF19.\n4 6\n1 N  9N  N2 2N 1  14  2N2 3N 1  24N 24  A1\n12\n1 N  9N3 46N2 75N 38   1 N(N 1)(N 2)(9N 19) AG\n12 12\n3\n© Cambridge University Press & Assessment 2024 Page 7 of 16\n\n3(b) 3r4 4 1 M1 A1 Finds partial fractions.\n \nr(r1) r r1\nN 3r4 1 r1  1 4 1  1 4 1  1  4 1  M1 Writes at least three terms, including last.\n\n \n\n \n\n\n\n \n\n\n\n \n\n\nr(r1)4 42 1 2 43 2 3 4N1N N 1\nr1\n1 1 A1\n\n4 4N1(N 1)\n4\n\n3(c) 1 B1 CAO\n4\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-13-q04",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 4,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-mj-13-q04-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-mj-13-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_13-p10.png",
+          "/9231/answer-assets/9231_s24_ms_13-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4754
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4754,
+                  0.8985
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.274
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3433,
+                  0.7043
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7043,
+                  0.8276
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_13.pdf?download=true",
+        "mark_scheme_text": "4(a) 12  1(1)(2)(3) so H is true. B1 Checks base case.\n6 1\nk B1 States inductive hypothesis.\nAssume that r2  1k(k1)(2k1).\n6\nr1\nk1 M1 Considers sum to k1.\nr2  1k(k1)(2k1)k12\n6\nr1\n1(k1)  2k2 k6k6   1(k1)  2k2 7k6   1(k1)k22k3 A1\n6 6 6\nSo H is true. By induction, H is true for all positive integers n. A1 States conclusion.\nk1 n\n5\n\n4(b) 35 15 55 35 75 552n15 (2n1)5 M1 Applies method of differences to LHS,\nwrites complete terms for at least three\nvalues of r including the first and last.\n2n15\n1\nA1 SCB1 for insufficient complete terms\nshown.\n160S  40n(n1)(2n1)2n M1 A1 Sums RHS and applies standard formulae.\nn 3\n160S 2n15  40n(n1)(2n1)(2n1) M1 Makes S n the subject and factorises.\nn 3\n160S (2n1)  2n14  40n(n1)1 \nn 3\n2n1 16n4 32n3  32n2 16n  16n2n1 3n3 6n2 2n1  A1 AG\n3 3 3\nS  1 n(n1)(2n1)(3n2 3n1)\nn 30\n6\n© Cambridge University Press & Assessment 2024 Page 10 of 16\n\n4(c) n5S  1 1 12 1 3 3  1  M1 Divides by n5.\nn 30 n n n n2\n1 A1\n5\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-11-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-on-11-q04-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-on-11-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_11-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1998,
+                  0.2764
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2764,
+                  0.3505
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3505,
+                  0.3916
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3916,
+                  0.4609
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4609,
+                  0.502
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.502,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.7091
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7091,
+                  0.7502
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_11.pdf?download=true",
+        "mark_scheme_text": "4(a) 5k  1 1  M1 A1 Finds partial fractions. (Don’t allow a\n=k\n\n−\n substitution of a value for k.)\n(5r+k)(5r+5+k) 5r+k 5r+5+k\nn 5k  1 1 1 1 1 1  M1 Writes at least three terms, including last.\n =k  − + − + + −  (Allow any value of k.)\n(5r+k)(5r+5+k) 5+k 10+k 10+k 15+k 5n+k 5n+5+k\nr=1\n 1 1  A1\n=k\n\n−\n\n5+k 5n+5+k\n4\n\n4(b) k 1 5 M1 A1\n= 3k =5+kk =\n5+k 3 2\n2\n\n4(c) n2 5k n2 5k n−1 5k M1 Or applies the method of differences again.\n = −\n(5r+k)(5r+5+k) (5r+k)(5r+5+k) (5r+k)(5r+5+k)\nr=n r=1 r=1\n 1 1   1 1   1 1  A1FT FT on their value of k (must be substituted in).\n=k − −k − =k − \n5+k 5n2 +5+k 5+k 5n+k 5n+k 5n2 +5+k\n1 1\n= −\n2n+1 2n2 +3\n2\n© Cambridge University Press & Assessment 2024 Page 9 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-on-12-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-on-12-q05-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-on-12-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_12-p09.png",
+          "/9231/answer-assets/9231_w24_ms_12-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2055
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2055,
+                  0.2893
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2893,
+                  0.3707
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3707,
+                  0.4118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4811,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.5745
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5745,
+                  0.6156
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2345
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2345,
+                  0.311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.311,
+                  0.3876
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3876,
+                  0.4287
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4287,
+                  0.4754
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4754,
+                  0.527
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.527,
+                  0.6035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6035,
+                  0.6527
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6527,
+                  0.6938
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_12.pdf?download=true",
+        "mark_scheme_text": "5(a) xf(1) −xf(2) +xf(2) −xf(3) + +xf(n) −xf(n+1) M1 Writes at least three terms, including last.\n= xf(1) −xf(n+1) A1\n2\n© Cambridge University Press & Assessment 2024 Page 9 of 16\n\n5(b) 0x1 B1 Accept 0x1\nn\nu =1−xln(n+1)\nr\nr=1\n B1 Without wrong working.\nu =1 [for x1]\nr\nr=1\n B1\nu =0 for x=1\nr\nr=1\n3\n\n5(c) Uses x2log x r =r2 M1\nS =1−(n+1)2 =−n2−2n A1\nn\nN M1 Substitutes formulae from MF19.\n−n2 −2n=−1 N(N+1)(2N+1)−N(N+1)\n6\nn=1\n−1 N(N +1)(2N +7) A1\n6\n4\n© Cambridge University Press & Assessment 2024 Page 10 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-on-13-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-on-13-q04-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2024-on-13-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2024-on-11-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_13-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1998,
+                  0.2764
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2764,
+                  0.3497
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3497,
+                  0.3908
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3908,
+                  0.4609
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4609,
+                  0.502
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.502,
+                  0.5842
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5842,
+                  0.7083
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7083,
+                  0.7494
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_13.pdf?download=true",
+        "mark_scheme_text": "4(a) 5k  1 1  M1 A1 Finds partial fractions. (Don’t allow a\n=k\n\n−\n substitution of a value for k.)\n(5r+k)(5r+5+k) 5r+k 5r+5+k\nn 5k  1 1 1 1 1 1  M1 Writes at least three terms, including last.\n =k  − + − + + −  (Allow any value of k.)\n(5r+k)(5r+5+k) 5+k 10+k 10+k 15+k 5n+k 5n+5+k\nr=1\n 1 1  A1\n=k − \n5+k 5n+5+k\n4\n\n4(b) k 1 5 M1 A1\n= 3k =5+kk =\n5+k 3 2\n2\n\n4(c) n2 5k n2 5k n−1 5k M1 Or applies the method of differences again.\n = −\n(5r+k)(5r+5+k) (5r+k)(5r+5+k) (5r+k)(5r+5+k)\nr=n r=1 r=1\n 1 1   1 1   1 1  A1FT FT on their value of k (must be substituted in).\n=k − −k − =k − \n5+k 5n2 +5+k 5+k 5n+k 5n+k 5n2 +5+k\n1 1\n= −\n2n+1 2n2 +3\n2\n© Cambridge University Press & Assessment 2024 Page 9 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-mj-11-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 1,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-mj-11-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-mj-11-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_11-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3215
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3215,
+                  0.6519
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6519,
+                  0.7736
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_11.pdf?download=true",
+        "mark_scheme_text": "1(a) (2−3r)(5−3r)=9r2 −21r+10 B1\n9 (1n(n+1)(2n+1) ) −21 (1n(n+1) ) +10n M1 Substitutes formulae for r2 and r.\n6 2\n=3n3−6n2 +n A1\n3\n\n1(b) 1 1 1 1  B1 Finds partial fractions.\n=\n\n−\n\n(2−3r)(5−3r) 32−3r 5−3r\nn 1 1 1 1 1 1 1  1 1 1  M1 A1 Writes at least three terms, including first and\n =  −  +  −  +  −  last, to demonstrate cancelation.\n(2−3r)(5−3r) 3−1 2 3−4 −1 3−7 −4\nr=1\n1 1 1 \n+ +  − \n32−3n 5−3n\n1 1 A1\n=− +\n6 3(2−3n)\n4\n\n1(c)  1 1 B1 Allow FT from (b) if of similar form.\n =−\n(2−3r)(5−3r) 6\nr=1\n1\n© Cambridge University Press & Assessment 2025 Page 9 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-12-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 1,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-mj-12-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-mj-12-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-11-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_12-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3215
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3215,
+                  0.6519
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6519,
+                  0.7736
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_12.pdf?download=true",
+        "mark_scheme_text": "1(a) (2−3r)(5−3r)=9r2 −21r+10 B1\n9 (1n(n+1)(2n+1) ) −21 (1n(n+1) ) +10n M1 Substitutes formulae for r2 and r.\n6 2\n=3n3−6n2 +n A1\n3\n\n1(b) 1 1 1 1  B1 Finds partial fractions.\n=\n\n−\n\n(2−3r)(5−3r) 32−3r 5−3r\nn 1 1 1 1 1 1 1  1 1 1  M1 A1 Writes at least three terms, including first and\n =  −  +  −  +  −  last, to demonstrate cancelation.\n(2−3r)(5−3r) 3−1 2 3−4 −1 3−7 −4\nr=1\n1 1 1 \n+ +  − \n32−3n 5−3n\n1 1 A1\n=− +\n6 3(2−3n)\n4\n\n1(c)  1 1 B1 Allow FT from (b) if of similar form.\n =−\n(2−3r)(5−3r) 6\nr=1\n1\n© Cambridge University Press & Assessment 2025 Page 9 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-13-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-mj-13-q04-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-mj-13-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_13-p12.png",
+          "/9231/answer-assets/9231_s25_ms_13-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4996
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5697,
+                  0.7107
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7107,
+                  0.8646
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3078
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3771,
+                  0.6108
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_13.pdf?download=true",
+        "mark_scheme_text": "4(a) w −w =(r+1)(r+2) (r+10)−r(r+1)(r+2) (r+9) M1 Correct expression seen for the difference.\nr+1 r\n(r+1)(r+2) (r+9)(r+10−r)=10(r+1)(r+2) (r+9) A1 Must see the (r + 10 – r) AG.\n2\n\n4(b) 1 (w −w )+ 1 (w −w )+ + 1 (w −w ) M1 A1 Writes at least three terms, including last. Can\n10 2 1 10 3 2 10 n+1 n\nbe implied by correct final answer.\n= 1 (w −w )= 1 (n+1)(n+2) (n+10)−10!= 1 (n+1)(n+2) (n+10)−9! A1 ISW\n10 n+1 1 10 10 10\n3\n© Cambridge University Press & Assessment 2025 Page 12 of 19\n\n4(c) v +v + +v = xw 2 −xw 1 +xw 3 −xw 2 + +xw n+1 −xw n = xw n+1 −xw 1 M1\n1 2 n\nFor −1x1,sum to infinity is −xw 1 =−x10! A1\nFor x=1, sum to infinity is 0. A1\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-14-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-mj-14-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-mj-14-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_14.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_14-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1998,
+                  0.2458
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2458,
+                  0.2869
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2869,
+                  0.3715
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3715,
+                  0.4126
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4126,
+                  0.4827
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4827,
+                  0.5528
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5528,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.6438
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6438,
+                  0.6841
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_14.pdf?download=true",
+        "mark_scheme_text": "1(a) n n(n+1) M1 Uses formula for r.\n2r+n=2 +n\n2\nr=1\n=n(n+2) A1 Or n2 +2n\n2\n\n1(b) 1 1 r2 +2r+2−r2 −1 2r+1 B1 Puts over common denominator.\n− = =\nr2 +1 r2 +2r+2 ( r2 +1 )( r2 +2r+2 ) ( r2 +1 )( r2 +2r+2 )\n1\n\n1(c) 1 1 1 1 1 1 1 1 M1 Shows enough complete terms to demonstrate\n− + − + − + + −\n2 5 5 10 10 17 n2 +1 n2 +2n+2 cancellation.\n1 1 A1\n−\n2 n2 +2n+2\n2\n\n1(d) 1 B1 FT\n2\n1\n© Cambridge University Press & Assessment 2025 Page 9 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-on-11-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 1,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-on-11-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-on-11-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_11-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2635,
+                  0.5947
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5947,
+                  0.6785
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.747,
+                  0.8832
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_11.pdf?download=true",
+        "mark_scheme_text": "1(a) 2n2(n+1)2 +2n(n+1)(2n+1)+2n(n+1)+3n M1 A1 Substitutes correct formulae from MF19.\n=2n4 +8n3+10n2 +7n A1 Simplifies.\n3\n\n1(b) 1 1 (r+1)4 −r4 r4 +4r3+6r2 +4r+1−r4 4r3+6r2 +4r+1 M1 A1 Puts over a common denominator and\n− = = = expands, AG.\nr4 (r+1)4 r4(r+1)4 r4(r+1)4 r4(r+1)4\nn 4r3 +6r2 +4r+1 n  1 1  M1 A1 Shows three complete terms, including\n =  −  first and last.\nr4(r+1)4 r4 (r+1)4\n\nr=1 r=1\n1 1 1 1 1\n=1− + − + + −\n24 24 34 n4 (n+1)4\n1 A1\n=1−\n(n+1)4\n5\n\n1(c) 1 B1FT FT from their answer to part (b).\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-12-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 1,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-on-12-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-on-12-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_12-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0667,
+              0.138,
+              0.9333
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2917
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2917,
+                  0.6849
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6849,
+                  0.8098
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_12.pdf?download=true",
+        "mark_scheme_text": "1(a) n M1 A1 Substitutes formulae. For the 1st A mark\n( r3−r ) =1n2(n+1)2 −1n(n+1) allow any letter for n.\n4 2\nr=1\n= 1n(n+1)(n−1)(n+2) A1 Factorises.\n4\n3\n\n1(b) r+3 2 3 1 M1 A1 Finds partial fractions. M mark is for an\n= − +\nr3−r r−1 r r+1 equation that would lead to values for\nA, B and C.\nn r+3 M1 A1 Shows five complete terms including\n = 2f(1)−3f(2)+ f(3) first two and last two.\n(r−1)r(r+1)\nr=2\n+2f(2)−3f(3)+ f(4)\n+2f(3)−3f(4)+ f(5)\n\n+2f(n−2)−3f(n−1)+ f(n)\n+2f(n−1)−3f(n)+ f(n+1)\n3 2 1 A1 SCB1 if insufficient terms to show all\n= − +\nof the cancelling, but must start at r = 2\n2 n n+1\n5\n\n1(c) 3 B1FT FT from their part (b). Needs at least\n2\ntwo terms in part (b) with one\ninvolving a number and a term in n.\n1\n© Cambridge University Press & Assessment 2025 Page 9 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-13-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 1,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-on-13-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-on-13-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2025-on-11-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_13-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2635,
+                  0.5947
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5947,
+                  0.6785
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.747,
+                  0.8832
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_13.pdf?download=true",
+        "mark_scheme_text": "1(a) 2n2(n+1)2 +2n(n+1)(2n+1)+2n(n+1)+3n M1 A1 Substitutes correct formulae from MF19.\n=2n4 +8n3+10n2 +7n A1 Simplifies.\n3\n\n1(b) 1 1 (r+1)4 −r4 r4 +4r3+6r2 +4r+1−r4 4r3+6r2 +4r+1 M1 A1 Puts over a common denominator and\n− = = = expands, AG.\nr4 (r+1)4 r4(r+1)4 r4(r+1)4 r4(r+1)4\nn 4r3 +6r2 +4r+1 n  1 1  M1 A1 Shows three complete terms, including\n =  −  first and last.\nr4(r+1)4 r4 (r+1)4\n\nr=1 r=1\n1 1 1 1 1\n=1− + − + + −\n24 24 34 n4 (n+1)4\n1 A1\n=1−\n(n+1)4\n5\n\n1(c) 1 B1FT FT from their answer to part (b).\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-14-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-on-14-q03-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2025-on-14-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_14.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_14-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2998,
+                  0.6873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6873,
+                  0.7792
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_14.pdf?download=true",
+        "mark_scheme_text": "3(a) n M1 A1 Expands and substitutes formulae.\n( r3+6r2 +11r+6 ) = 1n2(n+1)2 +n(n+1)(2n+1)+11n(n+1)+6n\n4 2\nr=1\n= 1n ( n3+10n2 +35n+50 ) A1\n4\n3\n\n3(b) 2 1 2 1 M1 A1 Finds partial fractions.\n= − +\n(r+1)(r+2)(r+3) r+1 r+2 r+3\nn 2 M1 A1 Shows enough complete terms for cancellation to be\n = f(1)−2f(2)+ f(3) clear and any terms that form part of the final answer.\n(r+1)(r+2)(r+3)\nr=1 1\n+f(2)−2f(3)+ f(4) f(r)= .\nr+1\n+f(3)−2f(4)+ f(5)\n\n+f(n−1)−2f(n)+ f(n+1)\n+f(n)−2f(n+1)+ f(n+2)\n1 1 1 A1 1 1\n= − + Accept −\n6 n+2 n+3 6 (n+2)(n+3)\n5\n\n3(c) 1 B1 FT their result of similar form\n6\n1\n© Cambridge University Press & Assessment 2025 Page 11 of 20"
+      }
+    },
+    {
+      "id": "9231-2026-mj-11-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 1,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2026-mj-11-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2026-mj-11-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-11.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_11-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1741
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1741,
+                  0.2264
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2264,
+                  0.3143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3143,
+                  0.3892
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3892,
+                  0.4875
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4875,
+                  0.5923
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5923,
+                  0.7091
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7091,
+                  0.8276
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-11.pdf?download=1",
+        "mark_scheme_text": "1(a)\n© Cambridge University Press & Assessment 2026 Page 9 of 23\n( 4 r − 3 ) (1 2 r + 3 ) = 4 8 r 2 − 2 4 r − 9 B1\n4 8 ( 16 n ( n + 1 ) ( 2 n + 1 ) ) − 2 4 ( 12 n ( n + 1 ) ) − 9 n M1 Substitutes formulae for  r 2 and  r .\n=16n3+12n2 −13n A1 CAO Must be in this form.\n3\n\n1(b) 1 1  1 1  B1 Finds partial fractions. Accept equivalent\n=  −  form.\n(4r−3)(12r+3) 124r−3 4r+1\nr\nn\n= 1\n( 4 r − 3 )\n1\n(1 2 r + 3 )\n=\n1\n1\n2\n 1\n1\n−\n1\n5\n\n+\n1\n1\n2\n 1\n5\n−\n1\n9\n\n+\n1\n1\n2\n 1\n9\n−\n1\n1 3\n M1 Write enough correct sections of terms so\nthat all that are left in the answer appear\nplus one pair that cancel.\n+  +\n1\n1\n2\n\n4 n\n1\n− 3\n−\n4 n\n1\n+ 1\n A1 All necessary complete terms to\ndemonstrate the cancellation. Either two\nat the beginning and one at the end or one\nat the beginning and two at the end.\n=\n1\n1\n2\n−\n1 2 ( 4\n1\nn + 1 )\nB1 Accept any equivalent form.\n4\n\n1(c) \nr\n= 1\n( 4 r − 3 )\n1\n(1 2 r + 3 )\n=\n1\n1\n2\nB1 FT their answer for 1(b) of similar form.\n1\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-12-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 1,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2026-mj-12-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2026-mj-12-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-12.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_12-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1741
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1741,
+                  0.2264
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2264,
+                  0.3143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3143,
+                  0.3892
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3892,
+                  0.4875
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4875,
+                  0.5923
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5923,
+                  0.7091
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7091,
+                  0.8276
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-12.pdf?download=1",
+        "mark_scheme_text": "1(a)\n© Cambridge University Press & Assessment 2026 Page 9 of 23\n( 4 r − 3 ) (1 2 r + 3 ) = 4 8 r 2 − 2 4 r − 9 B1\n4 8 ( 16 n ( n + 1 ) ( 2 n + 1 ) ) − 2 4 ( 12 n ( n + 1 ) ) − 9 n M1 Substitutes formulae for  r 2 and  r .\n=16n3+12n2 −13n A1 CAO Must be in this form.\n3\n\n1(b) 1 1  1 1  B1 Finds partial fractions. Accept equivalent\n=  −  form.\n(4r−3)(12r+3) 124r−3 4r+1\nr\nn\n= 1\n( 4 r − 3 )\n1\n(1 2 r + 3 )\n=\n1\n1\n2\n 1\n1\n−\n1\n5\n\n+\n1\n1\n2\n 1\n5\n−\n1\n9\n\n+\n1\n1\n2\n 1\n9\n−\n1\n1 3\n M1 Write enough correct sections of terms so\nthat all that are left in the answer appear\nplus one pair that cancel.\n+  +\n1\n1\n2\n\n4 n\n1\n− 3\n−\n4 n\n1\n+ 1\n A1 All necessary complete terms to\ndemonstrate the cancellation. Either two\nat the beginning and one at the end or one\nat the beginning and two at the end.\n=\n1\n1\n2\n−\n1 2 ( 4\n1\nn + 1 )\nB1 Accept any equivalent form.\n4\n\n1(c) \nr\n= 1\n( 4 r − 3 )\n1\n(1 2 r + 3 )\n=\n1\n1\n2\nB1 FT their answer for 1(b) of similar form.\n1\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-13-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2026-mj-13-q04-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2026-mj-13-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-13.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_13-p12.png",
+          "/9231/answer-assets/9231_s26_ms_13-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1003,
+              0.6328,
+              0.9692
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.4585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4585,
+                  0.5334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5334,
+                  0.6495
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1003,
+              0.6328,
+              0.9692
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.22
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.22,
+                  0.2949
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2949,
+                  0.3602
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3602,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4222,
+                  0.4827
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4827,
+                  0.6124
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6124,
+                  0.6656
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6656,
+                  0.7067
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-13.pdf?download=1",
+        "mark_scheme_text": "4(a) 16r4 +32r3+24r2 +8r+1− ( 16r4 −32r3+24r2 −8r+1 ) =64r3+16r M1 Some evidence of expansion or evidence of\nusing difference of two squares.\nAllow one error overall.\nA1 Correct answer with like terms collected.\n© Cambridge University Press & Assessment 2026 Page 12 of 20\nr =\nr =\n...\nr =\n\n6\n\n4\n4 1 3\n4 2 5\n( n 2 n\nn\n 3 r +\nr = 1\n− 1\n− 3\n+\n1 6\n4\n4\n) 1\nn\nr\n=\n4\n1\n−\nr\n(\n=\n2\n\nn\n(\n−\n2\n1\nn\n)\n+\n4\n1 ) 4 − 1\nM1 Write enough correct rows of terms so that all\nthat are left in the answer appear plus one pair\nthat cancel.\nA1 All necessary rows of terms to demonstrate the\ncancellation. Either two at the beginning and one\nat the end or one at the beginning and two at the\nend.\n 6 4 r\nn\n= 1\nr 3 = 1 6 n 4 + 3 2 n 3 + 2 4 n 2 + 8 n − 8 n ( n + 1 )\nM1\nApplies r\nn\n= 1\nr = 12 n ( n + 1 ) .\nn n A1 AG. Must see at least one intermediate step of\n64r3 =16n2( n2 +2n+1 ) r3 =1n2(n+1)2\nworking before the answer given.\n4\nr=1 r=1\n6\nTrace ID: PC-39A0636DD7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/13 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b) EITHER:\n© Cambridge University Press & Assessment 2026 Page 13 of 20\n S\n2 n\n =\n2 n\nr\n= 1\nr 3 − 2 r\nn\n= 1\n( 2 r ) 3\n(*M1 Relates with sum of cubes.\n S\n2 n\n = 14 ( 2 n ) 2 ( 2 n + 1 ) 2 − 1 64 n 2 ( n + 1 ) 2 DM1 Applies r n\n= 1\nr 3 = 14 n 2 ( n + 1 ) 2 .\nS\n2 n\n= n 2 ( ( 2 n + 1 ) 2 − 4 ( n + 1 ) 2 ) = n 2 ( − 4 n − 3 ) A1) Accept − n 2 ( 4 n + 3 )\nOR:\nAlternative method\n S\n2 n\n = ( 1 3 + 3 3 + ... + ( 2 n − 1 ) 3 ) − ( 2 3 + 4 3 + ... + ( 2 n ) 3 ) (*M1 Relates with difference of cubes\n S\n2 n\n = − 1 2 r\nn\n= 1\nr 2 + 6 r\nn\n= 1\nr − n\n S\n2 n\n =\n− 1\n6\n2 n\n( n + 1 ) ( 2 n + 1 ) +\n6\n2\nn ( n + 1 ) − n\nDM1 Applies\nr\nn\n= 1\nr 2 =\nn\n6\n( n + 1 ) ( 2 n + 1 ) a n d r\nn\n= 1\nr =\nn\n2\n( n + 1 )\nS =−4n3−6n2−2n+3n2+3n−n=n2(−4n−3) A1) Accept −n2(4n+3)\n2n\nAvailable marks 3\nTrace ID: PC-39A0636DD7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/13 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-14-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2026-mj-14-q01-p01.png",
+        "/9231/9231-topic-13-summation-of-series/assets/9231-2026-mj-14-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-14.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_14-p09.png",
+          "/9231/answer-assets/9231_s26_ms_14-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2828
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2828,
+                  0.6938
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5375
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5375,
+                  0.6495
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-14.pdf?download=1",
+        "mark_scheme_text": "1(a) 1n(n+1)(2n+1)−n(n+1)+n M1 Substitutes all three correct formulae\n6 (two from MF19).\n© Cambridge University Press & Assessment 2026 Page 9 of 25\n13 n 3 − 12 n 2 + 16 n A1 Must be in this form.\n2\n\n1(b) EITHER:\n1 1 1 1\n− = −\nr2 −2r+1 r2 +2r+1 (r−1)2 (r+1)2\n1 1 1 1 1 1 1 1 1 1 1 1 (M1 Writes enough correct sections of terms\n− + − + − + − ++ − + −\nso that three of the four sections which\n12 32 22 42 32 52 42 62 (n−2)2 n2 (n−1)2 (n+1)2\nappear in the final answer are seen.\nA1 All four correct sections correct and at\nleast one cancellation pair included.\nA1 At least five complete n- value terms,\neither first three and last two, or first\ntwo and last three.\n5\n4\n−\n1\nn 2\n−\n( n\n1\n+ 1 ) 2\nB1) OE WWW\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n1(b) OR:\nAlternative method for 1(b)\n© Cambridge University Press & Assessment 2026 Page 10 of 25\n\n1\n2 1\n+\n1\n2 2\n+\n1\n3 2\n+\n1\n4 2\n+  +\n( n\n1\n− 2 ) 2\n+\n( n\n1\n− 1 ) 2\n\n−\n\n1\n3 2\n+\n1\n4 2\n+\n1\n5 2\n+\n1\n6 2\n+  +\n1\nn 2\n+\n( n\n1\n+ 1 ) 2\n (M1 Writes enough correct sections of terms\nso that three of the four sections which\nappear in the final answer are seen.\nA1 All four correct sections correct and at\nleast one cancellation pair included.\nA1 At least five complete n- value terms,\neither first three and last two, or first\ntwo and last three. WWW\n5 1 1 B1) OE WWW\n− −\n4 n2 (n+1)2\n4\n\n1(c) 5 B1 FT FT their 1(b) of similar form.\n4\n1\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

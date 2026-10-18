@@ -1,0 +1,3745 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 14,
+    "label": "Matrices (Further Pure 1)",
+    "slug": "9231-topic-14-matrices-further-pure-1"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-11-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 4,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-mj-11-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-mj-11-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_11-p08.png",
+          "/9231/answer-assets/9231_s21_ms_11-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.282
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.282,
+                  0.415
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4754,
+                  0.7695
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7695,
+                  0.9025
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4287
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4287,
+                  0.6962
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_11.pdf?download=true",
+        "mark_scheme_text": "4(a) cos60 −sin60  1 − 3 B1 Rotation 60° anticlockwise about the origin.\n \n= 2 2 \nsin60 cos60   3 1 \n \n2 2\nd 0 B1 One-way stretch in the x-direction, scale factor d.\n \n0 1\nd 0  1 − 3  d −d 3 M1 A1 Correct order.\nM=\n \n 2 2 = 2 2 \n0 1  3 1   3 1 \n   \n2 2 2 2\n4\n\n4(b) d = 1d2 M1 Uses value of detM.\n2\nd ≠0d =2 A1 AG\n2\n© UCLES 2021 Page 8 of 14\n\n4(c) 1  1 3 B1 FT Inverse of their M.\nM −1 =  2 \n2− 3 1 \n \n2\n1 1 1  1 31 1 M1 Multiplies on the left by the inverse of their M.\nN=M −1   =  2  \n 1 2 1 2  2  − 2 3 1   1 2 1 2 \n11+ 3 1+ 3 A1 CAO\n=  \n4 1− 3 1− 3  \n3\n\n4(d) 1 1x  x+ y  B1 x X\n  1 1    y   =   1x+ 1 y   Transforms  y   to  Y   .\n2 2 2 2\n1x+ 1mx=m ( x+mx ) M1 A1 Uses y=mx and Y =mX .\n2 2\n1+m=2m+2m2 2m2 +m−1=0 A1\ny= 1x and y=−x A1 WWW\n2\n5\n© UCLES 2021 Page 9 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-mj-12-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 4,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-mj-12-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-mj-12-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-11-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_12-p08.png",
+          "/9231/answer-assets/9231_s21_ms_12-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.282
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.282,
+                  0.415
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4754,
+                  0.7695
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7695,
+                  0.9025
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4287
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4287,
+                  0.6962
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_12.pdf?download=true",
+        "mark_scheme_text": "4(a) cos60 −sin60  1 − 3 B1 Rotation 60° anticlockwise about the origin.\n \n= 2 2 \nsin60 cos60   3 1 \n \n2 2\nd 0 B1 One-way stretch in the x-direction, scale factor d.\n \n0 1\nd 0  1 − 3  d −d 3 M1 A1 Correct order.\nM=\n \n 2 2 = 2 2 \n0 1  3 1   3 1 \n   \n2 2 2 2\n4\n\n4(b) d = 1d2 M1 Uses value of detM.\n2\nd ≠0d =2 A1 AG\n2\n© UCLES 2021 Page 8 of 14\n\n4(c) 1  1 3 B1 FT Inverse of their M.\nM −1 =  2 \n2− 3 1 \n \n2\n1 1 1  1 31 1 M1 Multiplies on the left by the inverse of their M.\nN=M −1   =  2  \n 1 2 1 2  2  − 2 3 1   1 2 1 2 \n11+ 3 1+ 3 A1 CAO\n=  \n4 1− 3 1− 3  \n3\n\n4(d) 1 1x  x+ y  B1 x X\n  1 1    y   =   1x+ 1 y   Transforms  y   to  Y   .\n2 2 2 2\n1x+ 1mx=m ( x+mx ) M1 A1 Uses y=mx and Y =mX .\n2 2\n1+m=2m+2m2 2m2 +m−1=0 A1\ny= 1x and y=−x A1 WWW\n2\n5\n© UCLES 2021 Page 9 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-mj-13-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 4,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-mj-13-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-mj-13-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_13-p10.png",
+          "/9231/answer-assets/9231_s21_ms_13-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4343
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4343,
+                  0.5947
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.473
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5334,
+                  0.8614
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_13.pdf?download=true",
+        "mark_scheme_text": "4(a) 2 k k1 0 2+k k  M1 A1 Multiplies two matrices correctly.\n 0 1 1    0 1 1 \n  −1 2 0    5 −1 3     0 1   =   −1 2 0     8 −1  \n1 0 11 0  2 0 \n2 k k1 0 1 0\n 0 1 1   6 −1 4  \nOr   −1 2 0     5 −1 3     0 1   =  8 −k−2 −k+6     0 1  \n1 0 11 0 1 0\n 10 −1  A1\n \n\n−k+14 −k−2\n3\n\n4(b) −1 3 5 3 5 −1 M1 A1 Sets determinant equal to zero and forms linear\n2 −k +k =0 leading to −2−2k+k =0 equation.\n0 1 1 1 1 0\nk =−2 A1\n3\n© UCLES 2021 Page 10 of 16\n\n4(c) 10 −1x 10x− y M1 x\n   =   Transforms  .\n16 0 y  16x  y\n1 \nAllow q  where q is x, t or a nonzero number.\nm\n10x−mx= X and 16x=mX M1 A1 Uses y=mx and Y =mX .\nExpect 16x=m ( 10x−mx ) .\n16=10m−m2 [m2 −10m+16=0] A1 OE\ny=2x and y=8x A1\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-on-11-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 4,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-on-11-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-on-11-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_11-p08.png",
+          "/9231/answer-assets/9231_w21_ms_11-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4521,
+                  0.6172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6777,
+                  0.7816
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6479
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_11.pdf?download=true",
+        "mark_scheme_text": "4(a) One-way stretch [scale factor 3 parallel to the x-axis] followed by a rotation, B2 Award B1 if given in the wrong order.\n[anticlockwise centred at the origin, through an angle θ.]\n2\n© UCLES 2021 Page 8 of 14\n\n4(b) 3cosθ −sinθ  B1\nM=\n \n3sinθ cosθ\n\n3cosθ −sinθ x 3xcosθ− ysinθ  B1 x X\n   =   Transforms   to  .\n3sinθ cosθ y 3xsinθ+ ycosθ  y Y \n3xsinθ+mxcosθ=3mxcosθ−m2xsinθ M1 A1 Uses y=mx and Y =mX .\nm2sinθ−2mcosθ+3sinθ=0 A1\n4cos2θ−12sin2θ=0 M1 A1 Sets discriminant equal to 0.\n1 M1 Uses an appropriate trigonometric identity.\ntanθ=± or\n3\n( )\n4cos2θ−12 1−cos2θ =0 leading to 16cos2θ−12=0 leading to\ncosθ=± 3\n2\nθ= 1π and θ= 5π A1 Allow 30° and 150°\n6 6\n9\n© UCLES 2021 Page 9 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-12-q01",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 1,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-on-12-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_12-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2063
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2063,
+                  0.3409
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3409,
+                  0.5351
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5351,
+                  0.8058
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_12.pdf?download=true",
+        "mark_scheme_text": "1(a) Enlargement, scale factor 6. B1\n1\n\n1(b) detA=6−8=−2 M1 Finds detA.\nArea\n=2×13=26cm2 A1\n2\n\n1(c)  2 −4 M1 Finds A −1.\nA −1 =−1  \n2  −2 3 \n 2 −4  −6 12 A1 AEF\nB=−3\n\n=\n  Could be solved by equations.\n −2 3   6 −9\n2\n\n1(d) 3 4x 3x+4y B1 X\n   =   Finds  \n2 2y 2x+2y Y \n3x+4y= x 2x+4y=0 M1 x X \n leading to  Uses   =   to form simultaneous equations.\n2x+2y= y 2x+ y=0 y Y \ny=−2xleading to −6x=0 leading tox=0, y=0 M1 A1 2 4\nSolves equations or states thatdet  ≠0, AG.\n2 1\n4\n© UCLES 2021 Page 6 of 16"
+      }
+    },
+    {
+      "id": "9231-2021-on-13-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 4,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-on-13-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2021-on-13-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2021-on-11-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_13-p08.png",
+          "/9231/answer-assets/9231_w21_ms_13-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4521,
+                  0.6172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6777,
+                  0.7816
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6479
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_13.pdf?download=true",
+        "mark_scheme_text": "4(a) One-way stretch [scale factor 3 parallel to the x-axis] followed by a rotation, B2 Award B1 if given in the wrong order.\n[anticlockwise centred at the origin, through an angle θ.]\n2\n© UCLES 2021 Page 8 of 14\n\n4(b) 3cosθ −sinθ  B1\nM=\n \n3sinθ cosθ\n\n3cosθ −sinθ x 3xcosθ− ysinθ  B1 x X\n   =   Transforms   to  .\n3sinθ cosθ y 3xsinθ+ ycosθ  y Y \n3xsinθ+mxcosθ=3mxcosθ−m2xsinθ M1 A1 Uses y=mx and Y =mX .\nm2sinθ−2mcosθ+3sinθ=0 A1\n4cos2θ−12sin2θ=0 M1 A1 Sets discriminant equal to 0.\n1 M1 Uses an appropriate trigonometric identity.\ntanθ=± or\n3\n( )\n4cos2θ−12 1−cos2θ =0 leading to 16cos2θ−12=0 leading to\ncosθ=± 3\n2\nθ= 1π and θ= 5π A1 Allow 30° and 150°\n6 6\n9\n© UCLES 2021 Page 9 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-11-q07",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 17,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-11-q07-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-11-q07-p02.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-11-q07-p03.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-11-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_11-p14.png",
+          "/9231/answer-assets/9231_s22_ms_11-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2861,
+                  0.5624
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4811,
+                  0.7832
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_11.pdf?download=true",
+        "mark_scheme_text": "7(a) k 6 4 6 4 k M1 A1 Sets detA0. SOI\n2 3 012k600\n8 9 7 9 7 8\nk 5 A1\n3\n\n7(b) 1 k 6 9k48 3k16 M1 A1 Finds one correct entry.\n \n6012k 8 9 6012k 45k\n1 2 3 6 1 A1\n \n6012k 8 9 6012k 2(5k)\n1 2 3 123k 4k A1\n \n6012k k 6 6012k 45k\n4\n© UCLES 2022 Page 14 of 15\n\n7(c) 1 2 3 M1 A1 Finds BA.\n1 0 0  1 2 3\nBA  4 k 6   \n0 1 0\n\n4 k 6\n7 8 9\na d M1 Sets C as 32 matrix.\n1 2 3   a2b3c d 2e3f  2 1\n  b e    \n4 k 6  4akb6c 4d ke6f  k 4\nc f \n0 1 A1 Accept any a, b, c, d, e and f such that\nC  1 0   a2b3c d 2e3f  2 1\n    .\n 0 0   4akb6c 4d ke6f  k 4\n4\n\n7(d) 2 1x 2x y  B1 x X\n    Transforms   to  .\nk 4y kx4y y Y \nkx4mxm2xmx M1 A1 Uses y mx and Y mX .\nm2 2mk 0 A1\n44k 0 M1 Sets discriminant positive.\nk1 k8 A1\n6\n© UCLES 2022 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-mj-12-q07",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 17,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-12-q07-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-12-q07-p02.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-12-q07-p03.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-12-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-11-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_12-p14.png",
+          "/9231/answer-assets/9231_s22_ms_12-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2861,
+                  0.5624
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4811,
+                  0.7832
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_12.pdf?download=true",
+        "mark_scheme_text": "7(a) k 6 4 6 4 k M1 A1 Sets detA0. SOI\n2 3 012k600\n8 9 7 9 7 8\nk 5 A1\n3\n\n7(b) 1 k 6 9k48 3k16 M1 A1 Finds one correct entry.\n \n6012k 8 9 6012k 45k\n1 2 3 6 1 A1\n \n6012k 8 9 6012k 2(5k)\n1 2 3 123k 4k A1\n \n6012k k 6 6012k 45k\n4\n© UCLES 2022 Page 14 of 15\n\n7(c) 1 2 3 M1 A1 Finds BA.\n1 0 0  1 2 3\nBA  4 k 6   \n0 1 0\n\n4 k 6\n7 8 9\na d M1 Sets C as 32 matrix.\n1 2 3   a2b3c d 2e3f  2 1\n  b e    \n4 k 6  4akb6c 4d ke6f  k 4\nc f \n0 1 A1 Accept any a, b, c, d, e and f such that\nC  1 0   a2b3c d 2e3f  2 1\n    .\n 0 0   4akb6c 4d ke6f  k 4\n4\n\n7(d) 2 1x 2x y  B1 x X\n    Transforms   to  .\nk 4y kx4y y Y \nkx4mxm2xmx M1 A1 Uses y mx and Y mX .\nm2 2mk 0 A1\n44k 0 M1 Sets discriminant positive.\nk1 k8 A1\n6\n© UCLES 2022 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-mj-13-q02",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-13-q02-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-13-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_13-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4786,
+                  0.6761
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_13.pdf?download=true",
+        "mark_scheme_text": "2(a) 10 B1 SOI\n2 2 2 52 205 M1 A1 Uses 2 2 2 2 2.\nAlternative method for question 2(a)\nPut yx2 and form cubic not involving x M1 A1 y(y10)2 25y2 20y4(need not be simplified).\ny35y2 120y40\n2 2 2 (5)5 A1\n3\n\n2(b) 1   M1 A1 Finds determinant.\n1     1\n 1     12 2 2 2\n 1  1  \n  1\n12 2 2 2152(2)0 M1 A1 Substitutes and uses 2\n4\n© UCLES 2022 Page 8 of 17"
+      }
+    },
+    {
+      "id": "9231-2022-mj-13-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-13-q05-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-mj-13-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_13-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2063
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2063,
+                  0.5423
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5423,
+                  0.8864
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_13.pdf?download=true",
+        "mark_scheme_text": "5(a) A shear in the x-direction. B1 Accept ‘shear’.\n1\n\n5(b) 1 a B1 States base case.\nA  so true when n1.\n0 1\n1 ka B1 States inductive hypothesis.\nAssume that it is true for nk, so Ak  .\n0 1 \n1 ka1 a 1 aak 1 (k1)a M1 A1 Multiplies Ak with A.\nThen Ak1     \n0 1 0 1 0 1  0 1 \nIf it is true for [n1 and] nk then it is also true for nk1. Hence, A1 Everything correct and states conclusion.\n[by induction,] true for all positive integers.\n5\n\n5(c) 1 nab b bn bn M1 A1 Uses formula given in part (b).\nAnB   \n0 1  1 a 1 a  1 a a 1 \nbn bnx (bn)(x y) B1 x X \n    Transforms   by multiplying matrices to find  .\n 1 a 1 a y  1 a (x y)  y Y \n1(1m)m(bn)(1m) M1 Uses ymx and Y mX\na\ny x A1\ny 1 x A1\na(bn)\n6\n© UCLES 2022 Page 13 of 17"
+      }
+    },
+    {
+      "id": "9231-2022-on-11-q05",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 5,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-on-11-q05-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-on-11-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_11-p10.png",
+          "/9231/answer-assets/9231_w22_ms_11-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.3956
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3956,
+                  0.8114
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5971
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_11.pdf?download=true",
+        "mark_scheme_text": "5(a) Shear (in the x-direction) followed by a rotation (anticlockwise about the origin B2 Award B1 if given in the wrong order.\nthrough 45°).\n2\n\n5(b)  k+1 k−1  k+1 k−1 M1 A1 Finds M−1.\n− −\n   \n1 2 2 2 2\nM−1 =  = \n1 1 1   1 1 \n− −\n   \n 2 2   2 2 \n2\n\n5(c) 1 2 1(k−1) 2 B1\nM=2 2 \n1 2 1(k+1) 2 \n \n2 2\n1 k−1x x+(k−1)y B1 x X\n1 2  = 1 2  Transforms   to  .\n2 1 k+1y 2 \n\nx+(k+1)y\n\n y Y \nx+m(k+1)x=m ( x+m(k−1)x ) M1 A1 Uses y=mx and Y =mX .\n(k−1)m2 −km−1=0 A1\nk2 +4k−40 M1 Sets discriminant negative.\n( ) ( ) A1\n2 −1− 2 k2 −1+ 2\n© UCLES 2022 Page 10 of 15\n\n5(c) Alternative method for question 5(c)\n1 2 1(k−1) 2 B1\nM=2 2 \n1 2 1(k+1) 2 \n \n2 2\nB1 Sets up to find characteristic equation.\n1 2− 1(k−1) 2\n[M - I =] 2 2 =0\n1 2 1(k+1) 2−\n2 2\n( 1 2− )( 1(k+1) 2− ) −1(k−1) 21 2=0 M1 A1 Evaluates determinant.\n2 2 2 2\n22− 2(k+2)+2=0 A1\nk2 +4k−40 M1 Sets discriminant negative.\n( ) ( ) A1\n2 −1− 2 k2 −1+ 2\n7\n© UCLES 2022 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-12-q03",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 3,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-on-12-q03-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-on-12-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_12-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.6174,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2063
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2063,
+                  0.2885
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2885,
+                  0.3666
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3666,
+                  0.4077
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4077,
+                  0.4883
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4883,
+                  0.5689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5689,
+                  0.6454
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6454,
+                  0.7172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7172,
+                  0.7583
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7583,
+                  0.809
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.809,
+                  0.8509
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8509,
+                  0.892
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_12.pdf?download=true",
+        "mark_scheme_text": "3(a) Shear [in the y-direction] followed by a stretch, [parallel to the y-axis, scale factor k]. B2 Award B1 if given in the wrong order.\n2\n\n3(b) 1 0 −1  1 0 1 0 −1 1 0 B1\n  =  ,   = \nk 1 −k 1 0 k\n\n0 1\n\nk\n 1 01 0 B1 Correct order.\nM−1=\n \n−k 1 0 1\n\nk\n2\n\n3(c)  1 0 B1\nM= \nk2 k\n 1 0x  x  B1 x X\n  =  Transforms   to  \nk2 ky k2x+ky y Y \nk2x+ky= y M1 X x\nSets  = \nY  y\nk2 A1 AG.\ny= x\n1−k\n4\n\n3(d) 1= k M1 Uses DEF = detM ABC\nk=−1 A1\n2\n© UCLES 2022 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-13-q05",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 5,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-on-13-q05-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2022-on-13-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2022-on-11-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_13-p10.png",
+          "/9231/answer-assets/9231_w22_ms_13-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.3956
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3956,
+                  0.8114
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5971
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_13.pdf?download=true",
+        "mark_scheme_text": "5(a) Shear (in the x-direction) followed by a rotation (anticlockwise about the origin B2 Award B1 if given in the wrong order.\nthrough 45°).\n2\n\n5(b)  k+1 k−1  k+1 k−1 M1 A1 Finds M−1.\n− −\n   \n1 2 2 2 2\nM−1 =  = \n1 1 1   1 1 \n− −\n   \n 2 2   2 2 \n2\n\n5(c) 1 2 1(k−1) 2 B1\nM=2 2 \n1 2 1(k+1) 2 \n \n2 2\n1 k−1x x+(k−1)y B1 x X\n1 2  = 1 2  Transforms   to  .\n2 1 k+1y 2 \n\nx+(k+1)y\n\n y Y \nx+m(k+1)x=m ( x+m(k−1)x ) M1 A1 Uses y=mx and Y =mX .\n(k−1)m2 −km−1=0 A1\nk2 +4k−40 M1 Sets discriminant negative.\n( ) ( ) A1\n2 −1− 2 k2 −1+ 2\n© UCLES 2022 Page 10 of 15\n\n5(c) Alternative method for question 5(c)\n1 2 1(k−1) 2 B1\nM=2 2 \n1 2 1(k+1) 2 \n \n2 2\nB1 Sets up to find characteristic equation.\n1 2− 1(k−1) 2\n[M - I =] 2 2 =0\n1 2 1(k+1) 2−\n2 2\n( 1 2− )( 1(k+1) 2− ) −1(k−1) 21 2=0 M1 A1 Evaluates determinant.\n2 2 2 2\n22− 2(k+2)+2=0 A1\nk2 +4k−40 M1 Sets discriminant negative.\n( ) ( ) A1\n2 −1− 2 k2 −1+ 2\n7\n© UCLES 2022 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-11-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 4,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-mj-11-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-mj-11-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_11-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2965
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2965,
+                  0.5753
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5753,
+                  0.7728
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7728,
+                  0.8985
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_11.pdf?download=true",
+        "mark_scheme_text": "4(a)  a b2 cos sin M1 Uses correct matrix for rotation.\n  \n c2 a   sin cos\nb2 c2 which is impossible since b and c are real and b0. A1 AG\n2\n\n4(b)  a b2x axb2y B1 x X \n    Transforms   to  .\n c2 a  y  c2xay   y Y \nc2xamxm  axb2mx  M1 A1 Uses ymx and Y mX .\nc2 ammab2m2 c2 b2m2 A1\ny c x and yc x A1\nb b\n5\n\n4(c) 1 55 0 M1 A1* Award M1 if matrices correct but order is\nM   wrong.\n0 10 5\n5 52 DA1 Dep: previous A1\n \n0 5\n3\n\n4(d) 12detM M1 Using their M.\n300 cm2 A1FT\n2\n© UCLES 2023 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-mj-12-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 4,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-mj-12-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-mj-12-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-11-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_12-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2965
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2965,
+                  0.5753
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5753,
+                  0.7728
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7728,
+                  0.8985
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_12.pdf?download=true",
+        "mark_scheme_text": "4(a)  a b2 cos sin M1 Uses correct matrix for rotation.\n  \n c2 a   sin cos\nb2 c2 which is impossible since b and c are real and b0. A1 AG\n2\n\n4(b)  a b2x axb2y B1 x X \n    Transforms   to  .\n c2 a  y  c2xay   y Y \nc2xamxm  axb2mx  M1 A1 Uses ymx and Y mX .\nc2 ammab2m2 c2 b2m2 A1\ny c x and yc x A1\nb b\n5\n\n4(c) 1 55 0 M1 A1* Award M1 if matrices correct but order is\nM   wrong.\n0 10 5\n5 52 DA1 Dep: previous A1\n \n0 5\n3\n\n4(d) 12detM M1 Using their M.\n300 cm2 A1FT\n2\n© UCLES 2023 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-mj-13-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 4,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-mj-13-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-mj-13-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_13-p09.png",
+          "/9231/answer-assets/9231_s23_ms_13-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3118,
+                  0.5101
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5101,
+                  0.8622
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5399
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6092,
+                  0.801
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_13.pdf?download=true",
+        "mark_scheme_text": "4(a) Rotation [anticlockwise] B1\nabout the origin through angle2. B1\nShear [in the x-direction] followed by a rotation [anticlockwise about the B1\norigin through angle2].\n3\n\n4(b) 1 1 B1\n1 k 1 k cos2 sin2  cos2 sin2\n    ,    \n0 1 0 1  sin2 cos2 sin2 cos2\n1 k cos2 sin2 B1 Correct order\nM1   \n0 1 sin2 cos2\n2\n\n4(c) cos21 kcos2sin2  B1\nMI \n sin2 ksin2cos21\ncos21(ksin2cos21)ksin2θcos2θsin22 0 M1 Evaluates detMI\n22cos2ksin20 A1 Brackets removed correctly and = 0\n4sin22ksincos M1 Uses 1cos22sin2 andsin22sincos or all\nnecessary double angle formulae.\ntan 1k A1\n2\n5\n© UCLES 2023 Page 9 of 16\n\n4(d)  1 3 3 B1\nM 2 2 .\n1 3 5 \n \n2 2\n 1 3 3x 1x 3 3y B1FT x X\n   1 2 2 3 2 5 2     y      1 2 2 3x 2 5 2 y    Transforms  y   to  Y  \n1 3  3 3  M1 X x\n x 3yx   x 3y0  x 3y0  Sets   \n2 2  2 2  Y  y\nand\n1 5  1 3 \n3x y y  3x y0  3x3y0\n \n2 2  2 2 \n3x3y0 A1 AG.\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-11-q05",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 5,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-on-11-q05-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-on-11-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_11-p10.png",
+          "/9231/answer-assets/9231_w23_ms_11-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4255,
+                  0.6946
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5536
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.8187
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_11.pdf?download=true",
+        "mark_scheme_text": "5(a) 1 3 2 3 2 1 M1 A1 Sets determinant of A equal to zero.\n−k +3 =0−1−k+3=0k=2\n2 5 3 5 3 2\n1 2 3 0 −2 −2 4  M1 Multiplying two matrices correctly, correct\n−2 −1 1   −2 −1 1  dimensions.\n  2 1 3  −1 3  =  −1 −1 \n 1 1 3    1 1 3 \n3 2 5 0 0  −2 0 \n 3 −7 M1 A1 Completing matrix multiplication, AG.\n \n−9 3 \n5\n\n5(b)  3 −7x 3x−7y  B1 x X\n  =  Transforms   to  .\n−9 3 y −9x+3y y Y \n−9x+3mx=m(3x−7mx) M1 A1 Uses y=mx and Y =mX .\n−9+3m=3m−7m2 7m2 =9 A1\ny= 3 x and y=− 3 x A1\n7 7\n5\n© UCLES 2023 Page 10 of 15\n\n5(c)  0 B1\nD= \n0 \n 0 B1\nE= \n0 1\n0 1 B1\nF= \n1 0\n 3 −7  0 0  M1 Setting up simultaneous equations using their D and\n = −9  E.\n−9 3  0  1 0\n3 0 7 0 A1 Condone =3,= 7 if it is clear that they refer to\nD=  E= 9  9\n0 3 0 1 the correct matrices.\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-12-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-on-12-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_12-p07.png",
+          "/9231/answer-assets/9231_w23_ms_12-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.923
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.502
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5721,
+                  0.6543
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6543,
+                  0.8219
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.923
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7123
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_12.pdf?download=true",
+        "mark_scheme_text": "3(a) Shear followed by a stretch. B2 Award B1 if given in the wrong order.\n2\n\n3(b) OPQR = detM = k B1\n1 1 0 M1 A1\nM−1 =  \nk−1 k\n3\n© UCLES 2023 Page 7 of 15\n\n3(c) k 0 x  B1 Sets y= 1 x.\nk−1\n  \n1 1 1 x\n\nk−1\nk 0 x   kx   kx  M1 Shows that Y = 1 X.\n  = =  k−1\n1 1 1 x\n \nx+ 1 x\n \nk x\n\nk−1 k−1 k−1\n x  A1\nk \n1 x\n \nk−1\nAlternative method for 3(c)\nk 0x  kx  B1 x X\n  =  Transforms   to  \n1 1y x+ y y Y \nX =kx and mX =x+ y M1 Uses y = mx and Y = mX\nmkx=x+mx\n1 A1 AG\nm=\nk−1\n1\ny= x\nk−1\n3\n© UCLES 2023 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-13-q05",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 5,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-on-13-q05-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2023-on-13-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2023-on-11-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_13-p10.png",
+          "/9231/answer-assets/9231_w23_ms_13-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4255,
+                  0.6946
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5536
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.8187
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_13.pdf?download=true",
+        "mark_scheme_text": "5(a) 1 3 2 3 2 1 M1 A1 Sets determinant of A equal to zero.\n−k +3 =0−1−k+3=0k=2\n2 5 3 5 3 2\n1 2 3 0 −2 −2 4  M1 Multiplying two matrices correctly, correct\n−2 −1 1   −2 −1 1  dimensions.\n  2 1 3  −1 3  =  −1 −1 \n 1 1 3    1 1 3 \n3 2 5 0 0  −2 0 \n 3 −7 M1 A1 Completing matrix multiplication, AG.\n \n−9 3 \n5\n\n5(b)  3 −7x 3x−7y  B1 x X\n  =  Transforms   to  .\n−9 3 y −9x+3y y Y \n−9x+3mx=m(3x−7mx) M1 A1 Uses y=mx and Y =mX .\n−9+3m=3m−7m2 7m2 =9 A1\ny= 3 x and y=− 3 x A1\n7 7\n5\n© UCLES 2023 Page 10 of 15\n\n5(c)  0 B1\nD= \n0 \n 0 B1\nE= \n0 1\n0 1 B1\nF= \n1 0\n 3 −7  0 0  M1 Setting up simultaneous equations using their D and\n = −9  E.\n−9 3  0  1 0\n3 0 7 0 A1 Condone =3,= 7 if it is clear that they refer to\nD=  E= 9  9\n0 3 0 1 the correct matrices.\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-11-q04",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 4,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-mj-11-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-mj-11-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_11-p08.png",
+          "/9231/answer-assets/9231_s24_ms_11-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3924
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3924,
+                  0.4859
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5552,
+                  0.7695
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3425
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3425,
+                  0.7196
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7196,
+                  0.8606
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_11.pdf?download=true",
+        "mark_scheme_text": "4(a) [One way] stretch, rotation B1\nStretch followed by rotation B1 Correct order.\nStretch parallel to the x-axis, scale factor 14 B1\nRotation, 1π [anticlockwise] about the origin. B1\n3\n4\n© Cambridge University Press & Assessment 2024 Page 8 of 16\n\n4(b)  1 1 3 1  1 1 3 14 0 1 1 1 0  B1 Both inverses correct.\n 2 2   2 2  ,     \n1 3 1   1 3 1   0 1 140 14\n   \n2 2 2 2\n 1 0 1 1 3 B1 Correct order.\nM1  14  2 2 \n0 1 \n\n1 3 1 \n\n2 2\n2\n\n4(c)  7 1 3 B1\nM 2 \n 7 3 1 \n \n2\n 7 1 3x 7x1 3y B1 x X\n   7 3 2 1 2     y      7 3x 2  1 2 y    Transforms  y   to  Y  \n7 3x 1mxm  7x1 3mx  M1 Uses ymx and Y mX .\n2 2\n7 3 1m7m1 3m2  1 3m2 13m7 30 A1\n2 2 2 2\ny2 3x and y 7 3x A1\n3\n5\n\n4(d) 2814 ABC M1 Uses DEF  detM ABC .\n2cm2 A1 Allow with units missing.\n2\n© Cambridge University Press & Assessment 2024 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-mj-12-q04",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 4,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-mj-12-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-mj-12-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-11-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_12-p08.png",
+          "/9231/answer-assets/9231_s24_ms_12-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.39
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.39,
+                  0.4851
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5544,
+                  0.7695
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3425
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3425,
+                  0.7236
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7236,
+                  0.8662
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_12.pdf?download=true",
+        "mark_scheme_text": "4(a) [One way] stretch, rotation B1\nStretch followed by rotation B1 Correct order.\nStretch parallel to the x-axis, scale factor 14 B1\nRotation, 1π [anticlockwise] about the origin. B1\n3\n4\n© Cambridge University Press & Assessment 2024 Page 8 of 16\n\n4(b)  1 1 3 1  1 1 3 14 0 1 1 1 0  B1 Both inverses correct.\n 2 2   2 2  ,     \n1 3 1   1 3 1   0 1 140 14\n   \n2 2 2 2\n 1 0 1 1 3 B1 Correct order.\nM1  14  2 2 \n0 1 \n\n1 3 1 \n\n2 2\n2\n\n4(c)  7 1 3 B1\nM 2 \n 7 3 1 \n \n2\n 7 1 3x 7x1 3y B1 x X\n   7 3 2 1 2      y     7 3x 2  1 2 y    Transforms  y   to  Y  \n7 3x1mxm  7x1 3mx  M1 Uses ymx and Y mX .\n2 2\n7 31m7m1 3m2  1 3m2 13m7 30 A1\n2 2 2 2\ny2 3x and y7 3x A1\n3\n5\n\n4(d) 2814 ABC M1 Uses DEF  detM ABC .\n2cm2 A1 Allow with units missing.\n2\n© Cambridge University Press & Assessment 2024 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-mj-13-q01",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-mj-13-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_13-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.332
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.332,
+                  0.5101
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_13.pdf?download=true",
+        "mark_scheme_text": "1(a) 5 2 6 2 M1 A1 Evaluates determinant, forms quadratic\nk  k(5k6)(6k2)5k2 2 expression.\n3 k 1 k\n(Allow 1 slip in the calculation of the\ndeterminant for M1 only)\nNo real value of k  Non-singular A1 Convincing conclusion using the\ndiscriminant or determinant.\n3\n\n1(b) 3k11 or  1  1 M1 Uses AA1 Iordet(A1)(detA)1to\n2 5k2 2\nfind equation in k. Could also use a minor\ndeterminant e.g. k1300\nk 0 A1 Only k = 0, A0 for any additional solutions.\n2\n© Cambridge University Press & Assessment 2024 Page 6 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-mj-13-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 3,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-mj-13-q03-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-mj-13-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_13-p08.png",
+          "/9231/answer-assets/9231_s24_ms_13-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5391
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6084,
+                  0.8179
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4625,
+                  0.6003
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_13.pdf?download=true",
+        "mark_scheme_text": "3(a) [One-way] stretch, shear B1 Both types.\nStretch followed by shear B1 Correct order.\nStretch parallel to the x-axis, scale factor 7 B1\nShear, x-axis fixed, with (0,1) mapped to (2,1). B1\n4\n© Cambridge University Press & Assessment 2024 Page 8 of 16\n\n3(b) 7 2 B1\nM \n0 1\n7 2x 7x2y B1 FT x X\n    Transforms   to  .\n0 1y  y  y Y \nmxm7x2mx M1 Uses ymx and Y mX .\n2m2 6m0 A1\ny0 and y3x A1 SCB1 if M0 and both straight lines correct\n5\n\n3(c) Area of PQR  |7|Area of DEF M1\nArea of DEF5cm2 A1 SCB1 for an answer of 245 (35  7)\n2\n© Cambridge University Press & Assessment 2024 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-on-11-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 1,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-on-11-q01-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-on-11-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_11-p06.png",
+          "/9231/answer-assets/9231_w24_ms_11-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1998,
+                  0.282
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.282,
+                  0.3586
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3586,
+                  0.3997
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3997,
+                  0.4754
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4754,
+                  0.552
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.552,
+                  0.6213
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6213,
+                  0.6624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6624,
+                  0.7389
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7389,
+                  0.78
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1878
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1878,
+                  0.2385
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2385,
+                  0.2796
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3489,
+                  0.4295
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4295,
+                  0.5036
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5036,
+                  0.5842
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5842,
+                  0.6454
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6454,
+                  0.7293
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7293,
+                  0.7703
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_11.pdf?download=true",
+        "mark_scheme_text": "1(a) k 0 B1 [Stretch parallel to the x-axis, scale factor k\n  (k0)]. (Allow without identification.)\n0 1\n1 k B1 [Shear, x-axis fixed, with (0,1) mapped to\n \n0 1 (k,1).] (Allow without identification.)\n1 kk 0 k k M1 A1 Correct order for M1, must have identified\nM=  =  which matrix gives which transformation, AG.\n0 10 1 0 1\n4\n\n1(b) k kx kx+ky B1 x X\n  =  Transforms   to  \n0 1y  y  y Y \nkx+ky=x M1 X x\nSets  = \nY  y\n1−k A1\ny= x oe\nk\n3\n\n1(c) 11 −k B1 (An alternative is possible.)\nM−1=\n \nk0 k \n1\n© Cambridge University Press & Assessment 2024 Page 6 of 15\n\n1(d) |k|=3k2 M1 Uses that detM=k. Without modulus is SC\nB1.\nk 0k =1 A1\n3\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-12-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 4,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-on-12-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-on-12-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_12-p08.png",
+          "/9231/answer-assets/9231_w24_ms_12-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.332
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.332,
+                  0.4134
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4134,
+                  0.4545
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4545,
+                  0.5351
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5351,
+                  0.589
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.589,
+                  0.6358
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6358,
+                  0.689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.689,
+                  0.7301
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7301,
+                  0.7712
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7712,
+                  0.8122
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8122,
+                  0.8533
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2055
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2055,
+                  0.2893
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2893,
+                  0.3707
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3707,
+                  0.4118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4811,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.5745
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5745,
+                  0.6156
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_12.pdf?download=true",
+        "mark_scheme_text": "4(a) 1 2 3 0 −2 −2 4  M1 A1 Multiplying two matrices correctly,\n−2 −1 1   −2 −1 1  correct dimensions.\n \n2 1 3\n\n−1 3\n\n=\n \n−1 −1\n\n 1 1 3    1 1 3 \n3 2 5 0 0 −2 0\n    \n1 2 3 0 −2  0 −2\n−2 −1 1   −1 −3 −4 \nOr   2 1 3  −1 3  =   −1 3 \n 1 1 3   12 9 21 \n3 2 5 0 0 0 0\n    \n 3 −7 B1 Convincingly completing matrix\n=   multiplication, AG.\n−9 3 \n3\n\n4(b)  3 −7x 3x−7y  B1 x X\n   =   Transforms   to  .\n−9 3 y −9x+3y y Y \n−9x+3mx=m(3x−7mx) M1 A1 Uses y=mx and Y =mX .\n−9+3m=3m−7m2 7m2 =9 A1\ny= 3 x and y=− 3 x A1\n7 7\n5\n\n4(c) Stretch B1\nparallel to the x-axis, scale factor 3. B1\n2\n© Cambridge University Press & Assessment 2024 Page 8 of 16\n\n4(d) 11 0 B1\nM−1 =\n \n30 3\n1 3 −71 0  3 −71 0 M1 Correct order\nN=    or N=   3 \n3−9 3 0 3 −9 3 0 1\n 1 −7 A1\n=\n \n−3 3 \n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-13-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 1,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-on-13-q01-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2024-on-13-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2024-on-11-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_13-p06.png",
+          "/9231/answer-assets/9231_w24_ms_13-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1998,
+                  0.282
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.282,
+                  0.3586
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3586,
+                  0.3997
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3997,
+                  0.4754
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4754,
+                  0.5512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5512,
+                  0.6221
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6221,
+                  0.6632
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6632,
+                  0.7389
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7389,
+                  0.78
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1878
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1878,
+                  0.2385
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2385,
+                  0.2796
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3489,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5036
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5036,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.6463
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6463,
+                  0.7301
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7301,
+                  0.7712
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_13.pdf?download=true",
+        "mark_scheme_text": "1(a) k 0 B1 [Stretch parallel to the x-axis, scale factor k\n  (k0)]. (Allow without identification.)\n0 1\n1 k B1 [Shear, x-axis fixed, with (0,1) mapped to\n \n0 1 (k,1).] (Allow without identification.)\n1 kk 0 k k M1 A1 Correct order for M1, must have identified\nM=  =  which matrix gives which transformation, AG.\n0 10 1 0 1\n4\n\n1(b) k kx kx+ky B1 x X\n  =  Transforms   to  \n0 1y  y  y Y \nkx+ky=x M1 X x\nSets  = \nY  y\n1−k A1\ny= x oe\nk\n3\n\n1(c) 11 −k B1 (An alternative is possible.)\nM−1=\n \nk0 k \n1\n© Cambridge University Press & Assessment 2024 Page 6 of 15\n\n1(d) |k|=3k2 M1 Uses that detM=k. Without modulus is SC\nB1.\nk 0k =1 A1\n3\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-11-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-mj-11-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-mj-11-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_11-p11.png",
+          "/9231/answer-assets/9231_s25_ms_11-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.411
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.411,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6019,
+                  0.7671
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5721
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_11.pdf?download=true",
+        "mark_scheme_text": "4(a) A rotation, followed by a shear. B2 Award B1 if given in the wrong order.\n[anticlockwise, centred at the origin, through an\nangle], [x-axis fixed, with\n(0,1)\nmapped to\n(2,1).]\n2\n© Cambridge University Press & Assessment 2025 Page 11 of 18\n\n4(b) cos+2sin 2cos−sin B1\nM= \n sin cos \ncos+2sin 2cos−sinx xcos+2xsin−ysin+2ycos B1 x X\n  =  Transforms   to  .\n sin cos y  xsin+ ycos  y Y \nxsin+ ycos= y AND xcos+2xsin− ysin+2ycos=x M1* Uses X =x and Y = y.\nxsin\nxcos+2xsin+ (2cos−sin)=x\n1−cos A1 Combines equations correctly to eliminate y or\nx.\n(cos+2sin)(1−cos)+2sincos−sin2=1−cos DM1 Simplifies.\nA1\ncos−cos2+2sin−sin2=1−cossin+cos=1\n= 1π A1\n2\n7\n© Cambridge University Press & Assessment 2025 Page 12 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-12-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-mj-12-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-mj-12-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-11-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_12-p11.png",
+          "/9231/answer-assets/9231_s25_ms_12-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.411
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.411,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6019,
+                  0.7671
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5721
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_12.pdf?download=true",
+        "mark_scheme_text": "4(a) A rotation, followed by a shear. B2 Award B1 if given in the wrong order.\n[anticlockwise, centred at the origin, through an\nangle], [x-axis fixed, with\n(0,1)\nmapped to\n(2,1).]\n2\n© Cambridge University Press & Assessment 2025 Page 11 of 18\n\n4(b) cos+2sin 2cos−sin B1\nM= \n sin cos \ncos+2sin 2cos−sinx xcos+2xsin−ysin+2ycos B1 x X\n  =  Transforms   to  .\n sin cos y  xsin+ ycos  y Y \nxsin+ ycos= y AND xcos+2xsin− ysin+2ycos=x M1* Uses X =x and Y = y.\nxsin\nxcos+2xsin+ (2cos−sin)=x\n1−cos A1 Combines equations correctly to eliminate y or\nx.\n(cos+2sin)(1−cos)+2sincos−sin2=1−cos DM1 Simplifies.\nA1\ncos−cos2+2sin−sin2=1−cossin+cos=1\n= 1π A1\n2\n7\n© Cambridge University Press & Assessment 2025 Page 12 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-13-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 1,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-mj-13-q01-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-mj-13-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_13-p09.png",
+          "/9231/answer-assets/9231_s25_ms_13-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5109
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5375
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5375,
+                  0.6583
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_13.pdf?download=true",
+        "mark_scheme_text": "1(a) 14 0 B1 Stretch parallel to the x-axis, scale factor k\n  (k 0).\n 0 1\n 1 − 3 B1 Rotation anticlockwise about the origin through\n 2 2  1π.\nangle\n 3 1  3\n \n2 2\n 1 − 3 14 0  7 − 3 M1 Correct order.\nM= 2 2 \n\n= 2 \n 3 1   0 1  7 3 1 \n 2 2   2 \n 14 − 3 A1 AG\n2M= .\n \n14 3 1 \n4\n© Cambridge University Press & Assessment 2025 Page 9 of 19\n\n1(b)  7 − 3 x  7x− 3 y  B1 x X\n\n 7 3 1\n2 \n  y  \n=\n 7 3x+\n2\n1 y\n\n\nTransforms \ny\n\n\nto \nY\n\n\n 2   2 \n7 3x+1mx=m ( 7x− 3mx ) M1 Uses y =mx and Y =mX .\n2 2\n3\n7 3+1m=7m− m2\n2 2\n3m2 −13m+14 3=0 A1 Correct quadratic AEF\n7 A1 Correct solutions to the quadratic\nm=2 3 m=\n3\nA1 Correct invariant lines. If M0 then SCB1 for two\ny=2 3x y= 7 x\n3 correct lines.\n5\n\n1(c)  1 3  1 3 M1 A1 SCB1 for finding the inverse of 2M\nM−1 = 1  2 2 = 1 14 14 \n14  2 \n−7 3 7  − 3 1 \n2\n© Cambridge University Press & Assessment 2025 Page 10 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-mj-14-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 5,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-mj-14-q05-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-mj-14-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_14.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_14-p12.png",
+          "/9231/answer-assets/9231_s25_ms_14-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2313
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2313,
+                  0.2812
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2812,
+                  0.3223
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3223,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3755,
+                  0.4247
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4247,
+                  0.4706
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4706,
+                  0.5117
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5818,
+                  0.6567
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6567,
+                  0.7333
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7333,
+                  0.8082
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8082,
+                  0.8493
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2474,
+                  0.2885
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2885,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.4432
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4432,
+                  0.4843
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4843,
+                  0.56
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.56,
+                  0.606
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.606,
+                  0.6551
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6551,
+                  0.7236
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7236,
+                  0.7736
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7736,
+                  0.8147
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_14.pdf?download=true",
+        "mark_scheme_text": "5(a) 3 0 B1 One-way stretch in the x-direction, scale factor 3.\n \n0 1\n0 1 B1 Reflection in the line y= x.\n \n1 0\n0 13 0 0 1 B1 Correct order and final answer.\nM=  = \n1 00 1 3 0\n3\n© Cambridge University Press & Assessment 2025 Page 12 of 18\n\n5(b) Reflection in the line y= x B1\nfollowed by\nB1\na [one-way] stretch in the x-direction, scale factor1.\n3\nB1 Allow scale or factor.\n3\n\n5(c) 0 1 B1FT Inverse of their M.\nM−1 = 3  This may be seen in part (b)\n1 0\n1 2 0 11 2 1 2 M1 A1 Multiplies on the left by the inverse of their M.\nN=M−1  = 3  = 3  May also use simultaneous equations.\n3 2 1 03 2 1 2\n3\n\n5(d) 1 2x  x+2y  B1 x X \n  =  Transforms   to  .\n3 2y 3x+2y y Y \n3x+2mx=m(x+2mx) M1 Uses y=mx and Y =mX .\n3+2m=m(1+2m)2m2 −m−3=0 A1 Forms quadratic in m.\n3 A1\nm= m=−1\n2\ny= 3x and y=−x A1\n2\n5\n© Cambridge University Press & Assessment 2025 Page 13 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-on-11-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 2,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-on-11-q02-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-on-11-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_11-p09.png",
+          "/9231/answer-assets/9231_w25_ms_11-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2635,
+                  0.5947
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5947,
+                  0.6785
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.747,
+                  0.8832
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2611
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2611,
+                  0.4279
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4279,
+                  0.7091
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_11.pdf?download=true",
+        "mark_scheme_text": "2(a) Shear, [x-axis fixed] B1\nWith (0,1) mapped to (3,1 ) . B1 Or other suitable example/description.\n2\n2\n© Cambridge University Press & Assessment 2025 Page 9 of 17\n\n2(b) Shear, [y-axis fixed], B1\nwith (1,0) mapped to ( 1,3) . B1 Or other suitable example/description.\n2\n2\n\n2(c) 13 3 M1 Finds AB or uses product of\nAB= 4 2  or detAB=detAdetB determinants. Or suitable reasoning that\n3 1\n 2  area does not change.\ndetAB=1 A1\n2\n\n2(d) 13 3x 13x+ 3 y B1 x X\n 4 2  = 4 2  Transforms   to   .\n 3 2 1 y   3 2 x+ y   y Y \n3x+mx=m (13x+3mx ) M1A1 Uses Y =mX .\n2 4 2\n3+m=13m+3m2m2+3m−1=0 A1\n2 4 2 2\ny=−2x and y= 1 x. A1 If only values of m are given, A1 A0.\n2\n5\n© Cambridge University Press & Assessment 2025 Page 10 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-12-q04",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-on-12-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-on-12-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_12-p11.png",
+          "/9231/answer-assets/9231_w25_ms_12-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0667,
+              0.138,
+              0.9333
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4504
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4504,
+                  0.6688
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7389,
+                  0.8614
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0667,
+              0.138,
+              0.9333
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2474,
+                  0.6865
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_12.pdf?download=true",
+        "mark_scheme_text": "4(a)(i) Stretch B1\nparallel to the x-axis, scale factor k. B1 Allow in the x direction, x axis\n2\n© Cambridge University Press & Assessment 2025 Page 11 of 19\n\n4(a)(ii) Enlargement, B1\ncentre the origin, scale factor k. B1\n2\n\n4(b)  0 1  0 m M1 A1 Multiplies two matrices correctly.\n k 02 −1 1  2 −1 1 Allow one error for the M mark.\n −1 1   =  −k m  \n\n0 m1 1 2\n\n1 1 2\n 1 1  k m\n m m 2m  A1\n \n−2k+m k+m −k+2m\n \n \n 2k+m −k+m k+2m \nk+m −k+2m −2k+m −k+2m −2k+m k+m M1 A1 Finds determinant. Allow two errors for\nm −m +2m the M mark\n−k+m k+2m 2k+m k+2m 2k+m −k+m\n=m(k+m)(k+2m)−m(−k+m)(−k+2m)−m(−2k+m)(k+2m) A1 AG.\nThere must be evidence to show that\n+m(2k+m)(−k+2m)+2m(−2k+m)(−k+m)−2m(2k+m)(k+m)\nthe determinant is equal to zero\n=6m2k+6m2k−12m2k =0\n6\n© Cambridge University Press & Assessment 2025 Page 12 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-13-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 2,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-on-13-q02-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-on-13-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2025-on-11-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_13-p09.png",
+          "/9231/answer-assets/9231_w25_ms_13-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2635,
+                  0.5947
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5947,
+                  0.6785
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.747,
+                  0.8832
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2611
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2611,
+                  0.4279
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4279,
+                  0.7091
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_13.pdf?download=true",
+        "mark_scheme_text": "2(a) Shear, [x-axis fixed] B1\nWith (0,1) mapped to (3,1 ) . B1 Or other suitable example/description.\n2\n2\n© Cambridge University Press & Assessment 2025 Page 9 of 17\n\n2(b) Shear, [y-axis fixed], B1\nwith (1,0) mapped to ( 1,3) . B1 Or other suitable example/description.\n2\n2\n\n2(c) 13 3 M1 Finds AB or uses product of\nAB= 4 2  or detAB=detAdetB determinants. Or suitable reasoning that\n3 1\n 2  area does not change.\ndetAB=1 A1\n2\n\n2(d) 13 3x 13x+ 3 y B1 x X\n 4 2  = 4 2  Transforms   to   .\n 3 2 1 y   3 2 x+ y   y Y \n3x+mx=m (13x+3mx ) M1A1 Uses Y =mX .\n2 4 2\n3+m=13m+3m2m2+3m−1=0 A1\n2 4 2 2\ny=−2x and y= 1 x. A1 If only values of m are given, A1 A0.\n2\n5\n© Cambridge University Press & Assessment 2025 Page 10 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-14-q05",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 5,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-on-14-q05-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2025-on-14-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_14.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_14-p13.png",
+          "/9231/answer-assets/9231_w25_ms_14-p14.png",
+          "/9231/answer-assets/9231_w25_ms_14-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2595
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2595,
+                  0.394
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.394,
+                  0.6132
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5036
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6583
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_14.pdf?download=true",
+        "mark_scheme_text": "5(a)(i)\ncos\n(1π−1π )\n=cos\n(1π )\ncos\n(1π )\n+sin\n(1π )\nsin\n(1π ) B1 Uses cos(A−B)=cosAcosB+sinAsinB ,\n4 6 4 6 4 6\nEvery step must be seen because AG.\n( )\n= 1 2 3+1 2 = 1 6+ 2\n4 4 4\n1\n\n5(a)(ii) sin (1π−1π ) =sin (1π ) cos (1π ) −cos (1π ) sin (1π ) B1 Uses sin(A−B)=sinAcosB−cosAsinB ,\n4 6 4 6 4 6\nEvery step must be seen because AG.\n( )\n= 1 2 3−1 2= 1 6− 2\n4 4 4\n1\n\n5(b) Reflection and rotation. B1\nCorrect order. B1 Reflection then rotation.\nReflection in the x-axis. B1 Accept reflection in y=0.\nA rotation, 1 π [anticlockwise] about the origin. B1 Accept 15°.\n12\n4\n© Cambridge University Press & Assessment 2025 Page 13 of 20\n\n5(c) 1 ( 6+ 2 ) 1 ( 2− 6 ) −1 1 ( 6+ 2 ) 1 ( 6− 2 ) B1 Both correct inverses required.\n4 4  4 4 \n= ,\n 1 ( 6− 2 ) 1 ( 6+ 2 )   1 ( 2− 6 ) 1 ( 6+ 2 )   cos ( π ) sin ( π )\n4 4  4 4   12 12 \n−sin ( π ) cos ( π )\n1 0  −1 1 0   12 12 \n  = \n0 −1 0 −1\n1 ( 6+ 2 ) 1 ( 6− 2 ) B1 Correct order of their inverses.\nM−1 =   1 0   4 4  1 0  cos ( π ) sin ( π )\n0 −1  1 ( 2− 6 ) 1 ( 6+ 2 )  M−1 =  12 12 \n4 4  0 −1 \n\n−sin (\n1\nπ\n2\n) cos (\n1\nπ\n2\n)\n\n1 0  6+ 2 6− 2\nOr M−1 = 4  \n 0 −1 4    2− 6 6+ 2  \n2\n© Cambridge University Press & Assessment 2025 Page 14 of 20\n\n5(d) cos ( π ) sin ( π )  B1\nM= 12 12 \nsin ( π ) −cos ( π )\n 12 12 \ncos ( π) sin ( π) x cos ( π) x+sin ( π) y B1 FT their M\n 12 12   = 12 12  x X\n  sin ( 1 π 2 ) −cos ( 1 π 2 ) y   sin ( 1 π 2 ) x−cos ( 1 π 2 ) y  Transforms  y   to  Y  \nsin\n(π)\nx−mcos\n(π)\nx=m\n(\ncos\n(π)\nx+sin\n(π)\nmx\n) M1 Uses y=mx and Y =mX .\n12 12 12 12\nsin (π) m2 +2mcos (π) −sin (π) =0 A1 AG.\n12 12 12 ( ) ( ) ( )\n6− 2 m2 +2 6+ 2 m− 6− 2 =0\n−2cos( π ) 4cos2( π )+4sin2( π ) M1 Applies quadratic formula andcos2(π) +sin2(π) =1.\nm= 12 12 12 12 12\n2sin( π ) OE.\n12 ( ) ( )\nMay see m=− 2+ 3  6+ 2 .\nm=−cot (π) cosec (π) A1 Or a=−1, b=1\n12 12\n6\n© Cambridge University Press & Assessment 2025 Page 15 of 20"
+      }
+    },
+    {
+      "id": "9231-2026-mj-11-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2026-mj-11-q03-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2026-mj-11-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-11.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_11-p11.png",
+          "/9231/answer-assets/9231_s26_ms_11-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2973,
+                  0.3739
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3739,
+                  0.4504
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4504,
+                  0.527
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.527,
+                  0.6519
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2216
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2216,
+                  0.3199
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3199,
+                  0.411
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.411,
+                  0.4746
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4746,
+                  0.5568
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-11.pdf?download=1",
+        "mark_scheme_text": "3(a)  k\n0\n0\n1\n B1 Stretch parallel to the x-axis, scale factor\nk.\n 1\n0\n2\n1\n B1 Shear, x-axis fixed, with (0,1) mapped to\n( 2 ,1 ) .\nM =\n 1\n0\n2\n1\n  k\n0\n0\n1\n M1 Correct order.\nM =\n 1\n0\n\n\nk\nk\n+\n+\n2\n1\n\n\n0\n0\n1\n0\n\n\n0\n0\n+\n+\n2\n1\n\n\n1\n1\n\n=\n k\n0\n2\n1\n\n.\nA1 AG Some intermediate step must be\nshown. At least one element not in final\nform.\n4\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(b)\n© Cambridge University Press & Assessment 2026 Page 12 of 23\n k\n0\n2\n1\n  x\ny\n\n=\n k x +\ny\n2 y  B1\nTransforms\n x\ny\n\nMust see matrix applied\nto both coordinates.\nkx+2y=x M1 x x\nUses M =  . Must be considering a\ny y\nfixed point.\ny = 12 ( 1 − k ) x A1\n3\n\n3(c) Area of P = d e t M  Area of S 1= 1|k| M1 Uses\n2\nd e t M = k with P and S the correct\nway round.\nk =  2 A1 CAO\n2\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-12-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2026-mj-12-q03-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2026-mj-12-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-12.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_12-p11.png",
+          "/9231/answer-assets/9231_s26_ms_12-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2973,
+                  0.3739
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3739,
+                  0.4504
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4504,
+                  0.527
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.527,
+                  0.6519
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2216
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2216,
+                  0.3199
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3199,
+                  0.411
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.411,
+                  0.4746
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4746,
+                  0.5568
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-12.pdf?download=1",
+        "mark_scheme_text": "3(a)  k\n0\n0\n1\n B1 Stretch parallel to the x-axis, scale factor\nk.\n 1\n0\n2\n1\n B1 Shear, x-axis fixed, with (0,1) mapped to\n( 2 ,1 ) .\nM =\n 1\n0\n2\n1\n  k\n0\n0\n1\n M1 Correct order.\nM =\n 1\n0\n\n\nk\nk\n+\n+\n2\n1\n\n\n0\n0\n1\n0\n\n\n0\n0\n+\n+\n2\n1\n\n\n1\n1\n\n=\n k\n0\n2\n1\n\n.\nA1 AG Some intermediate step must be\nshown. At least one element not in final\nform.\n4\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(b)\n© Cambridge University Press & Assessment 2026 Page 12 of 23\n k\n0\n2\n1\n  x\ny\n\n=\n k x +\ny\n2 y  B1\nTransforms\n x\ny\n\nMust see matrix applied\nto both coordinates.\nkx+2y=x M1 x x\nUses M =  . Must be considering a\ny y\nfixed point.\ny = 12 ( 1 − k ) x A1\n3\n\n3(c) Area of P = d e t M  Area of S 1= 1|k| M1 Uses\n2\nd e t M = k with P and S the correct\nway round.\nk =  2 A1 CAO\n2\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-13-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2026-mj-13-q02-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2026-mj-13-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-13.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_13-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1003,
+              0.6328,
+              0.9692
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.311,
+                  0.4029
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4029,
+                  0.4843
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4843,
+                  0.5874
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5874,
+                  0.6422
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6422,
+                  0.6962
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6962,
+                  0.8211
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-13.pdf?download=1",
+        "mark_scheme_text": "2(a) Shear, rotation. B1 Both words.\nCorrect order. B1 Two transformations in the correct order with at\nleast one correct and not both the same\ntransformation.\n[x-axis fixed], with\n© Cambridge University Press & Assessment 2026 Page 10 of 20\n( 0 , 1 ) mapped to ( 2 , 1 ) . B1 For the description of the shear. Ignore any\ncomment relating to scale or shear factor\n14 π [anticlockwise] about the origin. B1 For rotation. Allow 45°\n4\n\n2(b)\nM = 12 2\n 1\n1\n1\n3\n B1 OE and must have a scalar multiple of 1 2.\n2\n12 2\n 1\n1\n1\n3\n  x\ny\n\n= 12 2\n x\nx\n+\n+ 3\ny\ny\n B1FT\nTransforms\n x\ny\n\nto\n X\nY\n\n. Follow through for\ntheir M\n12 2 ( x + 3 m x ) = m2 2 ( x + m x ) M1 Uses y=mx and Y = m X .\nx + 3 m x = m ( x + m x )  1 + 3 m = m + m 2  m 2 − 2 m − 1 = 0 A1 OE.\ny =\n(\n1 + 2\n)\nx and y =\n(\n1 − 2\n)\nx\nA1 If ambiguity over invariant points instead of\ninvariant lines, then M0 but SCB1 for the\ncorrect equations.\n5\nTrace ID: PC-39A0636DD7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/13 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-14-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 4,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2026-mj-14-q04-p01.png",
+        "/9231/9231-topic-14-matrices-further-pure-1/assets/9231-2026-mj-14-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-14.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_14-p15.png",
+          "/9231/answer-assets/9231_s26_ms_14-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3344
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3344,
+                  0.6503
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4601
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5302,
+                  0.8824
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-14.pdf?download=1",
+        "mark_scheme_text": "4(a) 1 k 3 k 3 1 M1 Finds determinant and\n−k − =−1−k−k(−3−3k)\n1 −1 3 −1 3 1\nA1 forms correct quadratic equation.\n=3k2 +2k−1=0\n© Cambridge University Press & Assessment 2026 Page 15 of 25\nk = 13 , − 1 A1 No method need be seen for solving\nquadratic equation.\n3\n\n4(b) 1 k −11 0  1 0  M1 A1 Multiplies two matrices correctly.\n0 1 0   3 1 k   Could see\n  3 1 k  0 −1  =  0 −1 \n1 0 1\n \n4 k+1 −2\n\n3 1 −11 0  1 0   0\n1\n1\n0\n0\n1\n\n\n3\n0\n+\n2\nk\n−\n−\n−\nk\n1\n1\n\n.\n=\n k +\n2\n3\n−\n−\nk\n1\n− 1\n A1 AG. Some intermediate working must\nbe shown.\nFor first pairing of matrices must see 4\n- 2\nFor second pairing must see 0 + 2\n3\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(c)\n© Cambridge University Press & Assessment 2026 Page 16 of 25\n 1\n2\n−\n1\n1   x\ny\n\n=\n\n2\nx\nx\n−\n+\ny\ny\n B1FT\nTransforms\n x\ny\n\nto\n X\nY\n\n.\nAllow FT if left in terms of k.\n2 x + m x + c = m ( x − m x − c ) + c M1 A1 Uses y = m x + c and Y =mX +c.\nM1 A0 if c = 0 throughout.\n( m 2 + 2 ) x + m c = 0 A1 c must be present here.\nm2 +2=0 no real values of m. A1 Allow if c missing above.\nAccept ‘no solutions’.\n5\nQuestion Answer Marks Guidance"
+      }
+    }
+  ]
+}

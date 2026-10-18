@@ -16,7 +16,7 @@ import { PRACTICE_SUBJECTS, practiceIndex } from '../build/practice-index.mjs'
 const repo = fileURLToPath(new URL('../..', import.meta.url))
 const site = fileURLToPath(new URL('../site', import.meta.url))
 // Top-level entries that are published, and the file types published inside them.
-const PUBLISH = new Set(['index.html', 'favicon.ico', 'content', '9618', '9702', '9990'])
+const PUBLISH = new Set(['index.html', 'favicon.ico', 'content', '9618', '9702', '9990', '9231', '9700', '9701'])
 const PUBLIC_TYPES = new Set(['.html', '.png', '.json', '.pdf', '.ico'])
 
 if (!statSync(path.join(site, 'app', 'index.html'), { throwIfNoEntry: false })) {

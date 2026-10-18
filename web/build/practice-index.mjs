@@ -7,7 +7,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 
 export const PRACTICE_SCHEMA = 'topicalpaper-practice/v1'
-export const PRACTICE_SUBJECTS = ['9702', '9618', '9990']
+export const PRACTICE_SUBJECTS = ['9702', '9618', '9990', '9231', '9700', '9701']
 
 const read = (file) => JSON.parse(readFileSync(file, 'utf8'))
 

@@ -44,7 +44,7 @@ from figure_fit import fit_box
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 CACHE = Path(__file__).resolve().parent / ".cache" / "extract"
-SUBJECTS = ("9702", "9618", "9990")
+SUBJECTS = ("9702", "9618", "9990", "9231", "9700", "9701")
 PROMPT_VERSION = "q-extract-5"
 PILOTS = {
     "1": {

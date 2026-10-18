@@ -21,7 +21,7 @@ export function ModeToggle({ value, onChange }: { value: Mode; onChange: (mode: 
         Browse
       </ToggleGroup.Item>
       <ToggleGroup.Item value="practice" className={segment}>
-        Practice
+        Practise
       </ToggleGroup.Item>
     </ToggleGroup.Root>
   )

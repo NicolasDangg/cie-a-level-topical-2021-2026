@@ -1,0 +1,4012 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9701",
+  "topic": {
+    "number": 26,
+    "label": "Reaction kinetics",
+    "slug": "9701-topic-26-reaction-kinetics"
+  },
+  "questions": [
+    {
+      "id": "9701-2021-m-42-q03",
+      "year": 2021,
+      "session": "March",
+      "session_code": "m",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 18,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-m-42-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-m-42-q03-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-m-42-q03-p03.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-m-42-q03-p04.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-m-42-q03-p05.png"
+      ],
+      "source_pages": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-march/9701_m21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_m21_ms_42-p06.png",
+          "/9701/answer-assets/9701_m21_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2103
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2103,
+                  0.2514
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2514,
+                  0.5109
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5109,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.635,
+                  0.6761
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7462,
+                  0.7873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7873,
+                  0.8292
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2111
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2111,
+                  0.2522
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2522,
+                  0.3392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.3811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3811,
+                  0.4448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4448,
+                  0.4867
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4867,
+                  0.552
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.552,
+                  0.6156
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6156,
+                  0.7035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7736,
+                  0.8147
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8147,
+                  0.8888
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-march/9701_m21_ms_42.pdf?download=true",
+        "mark_scheme_text": "3(a) 3 bonding-pair centres and one lone pair (on iodine) 1\n\n3(b) 3I + 6NaOH → NaIO + 5NaI + 3H O 1\n2 3 2\n© UCLES 2021 Page 6 of 13\n\n3(c)(i) M1: E⦵ for IO – / H O = –0.68 + 1.19 = +0.51 (∴ feasible) 3\ncell 3 2 2\nM2: E⦵ for H O / I = +1.77 – 1.19 = +0.58 (∴ feasible)\ncell 2 2 2\nM3: 5H O + I → 4H O + 2IO – + 2H+\n2 2 2 2 3\n\n3(c)(ii) 2H O → 2H O + O 1\n2 2 2 2\n\n3(d)(i) M1: first order w.r.t. H O AND change in conc. × 1.5 gives increase rate × 1.5 (expts 3 / 4) 3\n2 2\nM2: first order w.r.t. IO – AND change in conc. × 2 gives increase rate × 2 (as reaction first order w.r.t. H O ) (expts 1 / 3)\n3 2 2\nM3: zeroth order w.r.t. H+ AND change in conc. has no effect on rate (expts 1 / 3 / 4 and 2)\n\n3(d)(ii) rate = k[H O ][IO –] ecf 1\n2 2 3\n\n3(d)(iii) M1: k = 8.82 × 10–5 ÷ (0.150 × 0.140) = 4.20 × 10–3 min 2sf ecf 2\nM2: mol–1 dm3 s–1 ecf\n\n3(e)(i) K = [Pb2+][IO –]2 1\nsp 3\n\n3(e)(ii) M1: 3.69 × 10–13 = x(2x)2 OR x = ∛(3.69 × 10–13 ÷ 4) 2\nM2: = 4.5(2) × 10–5 (mol dm–3) min 2sf ecf\n\n3(f)(i) M1: ΔS = ½(192) + ½(205) + ½(261) + 2(70) – 42 2\nM2: (+)427 (J K–1 mol–1) ecf\n\n3(f)(ii) ΔG (always) negative because 1\n• ΔH < 0 / negative OR exothermic AND\n• ΔS > 0 / positive OR –TΔS < 0 for all T\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2021-mj-41-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-mj-41-q05-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-mj-41-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s21_ms_41-p11.png",
+          "/9701/answer-assets/9701_s21_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2957
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2957,
+                  0.4214
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4214,
+                  0.5262
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5866,
+                  0.6704
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6704,
+                  0.7325
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7325,
+                  0.7945
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7945,
+                  0.8356
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8356,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2514
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3118,
+                  0.6076
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6076,
+                  0.8807
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) measure volume / amount of oxygen formed / mass lost / and time / against time / per unit time 1\nOR\nmeasure absorbance / transmission against time / per unit time\n\n5(b)(i) time taken for the concentration / mass / amount 1\nof a reactant to fall to half (its original value) / to halve\n\n5(b)(ii) t = 150 s 1\n1 / 2\nAND evidence on graph / paper of one half-life\n\n5(b)(iii) no change 1\n\n5(c)(i) M1: evidence on graph of tangent AND 4 to 5 × 10–4 2\nM2: mol dm–3 s–1\n© UCLES 2021 Page 11 of 17\n\n5(c)(ii) (c)(i) / 0.10 AND s–1 1\n\n5(d) M1: NO + O → NO + O 2\n2 3 3 2\nM2: NO + NO → N O\n2 3 2 5\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2021-mj-42-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-mj-42-q07-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-mj-42-q07-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-mj-42-q07-p03.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-mj-42-q07-p04.png"
+      ],
+      "source_pages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s21_ms_42-p13.png",
+          "/9701/answer-assets/9701_s21_ms_42-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0672,
+              0.143,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1869
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1869,
+                  0.527
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5874,
+                  0.6285
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6285,
+                  0.7147
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7147,
+                  0.7566
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7566,
+                  0.9057
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0672,
+              0.143,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2321
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2321,
+                  0.2957
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2957,
+                  0.4964
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_ms_42.pdf?download=true",
+        "mark_scheme_text": "7(a)(i) the power to which a concentration of a reactant is raised in the rate equation / law 1\n\n7(a)(ii) M1: (using expt 1 and 3) as [ClO ] × 2.5 rate × 6.25 so 2nd order 2\n2\nM2: (using expt 1 and 2) as [OH–] × 4 rate × 4 so 1st order\n\n7(a)(iii) rate = k[ClO ]2[OH–] 1\n2\n\n7(a)(iv) M1: 2\nk = rate / [ClO ]2[OH–]\n2\nk = 7.20 × 10-4 / (0.02)2(0.03)\nk = 60\nM2: mol–2 dm6 min–1\n© UCLES 2021 Page 13 of 16\n\n7(b)(i) 1\nstructure of phenol: C H OH OR\n6 5\n\n7(b)(ii) tangent drawn correctly AND rate = 0.015 / 260 = 5.8 × 10–5 1\nALLOW values consistent with tangent drawn at 100 sec\n\n7(c) 1\nAND half-life decreases (1st box)\n© UCLES 2021 Page 14 of 16"
+      }
+    },
+    {
+      "id": "9701-2021-mj-43-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-mj-43-q05-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2021-mj-43-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2021-mj-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s21_ms_43-p11.png",
+          "/9701/answer-assets/9701_s21_ms_43-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2957
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2957,
+                  0.4214
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4214,
+                  0.5262
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5866,
+                  0.6704
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6704,
+                  0.7325
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7325,
+                  0.7945
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7945,
+                  0.8356
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8356,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2514
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3118,
+                  0.6076
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6076,
+                  0.8807
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_ms_43.pdf?download=true",
+        "mark_scheme_text": "5(a) measure volume / amount of oxygen formed / mass lost / and time / against time / per unit time 1\nOR\nmeasure absorbance / transmission against time / per unit time\n\n5(b)(i) time taken for the concentration / mass / amount 1\nof a reactant to fall to half (its original value) / to halve\n\n5(b)(ii) t = 150 s 1\n1 / 2\nAND evidence on graph / paper of one half-life\n\n5(b)(iii) no change 1\n\n5(c)(i) M1: evidence on graph of tangent AND 4 to 5 × 10–4 2\nM2: mol dm–3 s–1\n© UCLES 2021 Page 11 of 17\n\n5(c)(ii) (c)(i) / 0.10 AND s–1 1\n\n5(d) M1: NO + O → NO + O 2\n2 3 3 2\nM2: NO + NO → N O\n2 3 2 5\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2022-m-42-q05",
+      "year": 2022,
+      "session": "March",
+      "session_code": "m",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 21,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-m-42-q05-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-m-42-q05-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-m-42-q05-p03.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-m-42-q05-p04.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-m-42-q05-p05.png"
+      ],
+      "source_pages": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-feb-march/9701_m22_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_m22_ms_42-p10.png",
+          "/9701/answer-assets/9701_m22_ms_42-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1407,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2087
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2788,
+                  0.3425
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3425,
+                  0.448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.5117
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5117,
+                  0.5528
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5528,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.7172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7172,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1407,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2063
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2063,
+                  0.2691
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2691,
+                  0.3312
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3312,
+                  0.3723
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3723,
+                  0.4786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4786,
+                  0.5624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5624,
+                  0.6817
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7518,
+                  0.7929
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7929,
+                  0.8775
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-feb-march/9701_m22_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a)(i) CH CHClCOOH + H O ⇌ CH CHClCOO– + H O+ 1\n3 2 3 3\nOR CH CHClCOOH ⇌ CH CHClCOO– + H+\n3 3\n\n5(a)(ii) M1: [H+] = 10–1.51 = 0.0309 (mol dm– 3) 2\nM2: K = 0.03092/0.60 = 1.592 × 10–3 ecf\na\npK = –log 1.592 × 10–3 = 2.80 ecf\na\n\n5(a)(iii) CH CHCl COOH is a stronger acid (than propanoic acid, owing to higher [H+] [1] 2\n3\nbecause electron-withdrawing effect of Cl (substituent) AND weakens O—H / carboxylate anion stabilised [1]\n\n5(b)(i) pH at which a molecule has no overall charge / is neutral OR pH at which it exists as a zwitterion / dipolar ion 1\n\n5(b)(ii) CH CH(N+H )COOH 1\n3 3\n\n5(b)(iii) 1\n\n5(b)(iv) 2\nmiddle amide group shown displayed [1]\nrest of structure correct [1]\n© UCLES 2022 Page 10 of 12\n\n5(b)(v) condensation 1\n\n5(b)(vi) C is biodegradable / easily hydrolysed 1\n\n5(c)(i) pair I = CH CHCl COOH (acid) and CH CHCl COO– (c.base) 1\n3 3\npair II = NH (base) and NH + (c.acid)\n3 4\n\n5(c)(ii) evidence on graph / paper of one half-life (use of data) / t = 500 s [1] 2\n1/2\nconstant half-life (= first order) [1]\n\n5(c)(iii) so that [NH ] is (effectively) constant AND doesn’t affect the rate / zero order 1\n3\n\n5(c)(iv) M1: when [NH ] increases ×1.5, rate increase ×1.5 AND first order (w.r.t. [NH ]) / rate is proportional to [NH ] 2\n3 3 3\nM2: S 2 DEP on M1\nN\n(because rate is first order w.r.t. to [2-chloropropanoate] and [NH ])\n3\n\n5(c)(v) greater proportion of particles have E ⩾ E [1] 2\nA\nfrequency of (effective) collisions increases AND rate increases\nOR rate of collisions increases AND rate increases [1]\n\n5(c)(vi) 1\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2022-on-41-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-on-41-q02-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-on-41-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w22_ms_41-p06.png",
+          "/9701/answer-assets/9701_w22_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.87,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2998,
+                  0.4085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4786,
+                  0.5407
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5407,
+                  0.606
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.606,
+                  0.668
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.668,
+                  0.7107
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7107,
+                  0.776
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.776,
+                  0.838
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.838,
+                  0.9033
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.87,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2313
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3014,
+                  0.365
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.365,
+                  0.5197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5197,
+                  0.6471
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6471,
+                  0.7333
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7333,
+                  0.8396
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_ms_41.pdf?download=true",
+        "mark_scheme_text": "2(a)(i) (homogeneous is in the) same phase / state as reactants 1\nAND (heterogeneous is in a) different phase / state to reactants\n\n2(a)(ii) 1 S O 2– + 2Fe2+ → 2Fe3+ + 2SO 2– [1] 2\n2 8 4\n2 2I– + 2Fe3+ → 2Fe2+ + I [1]\n2\n\n2(a)(iii) reactants are both anions / negatively charged 1\nAND so they repel each other OWTTE\n\n2(b)(i) rate = k[NO]2[O ] OR rate = 8.6  106 [NO]2[O ] 1\n2 2\n\n2(b)(ii) rate = 8.6  106  (7.2  10–4)2  1.9  10–3 1\nrate = 8.47  10–3 (mol dm–3 s–1) min 2sf\n\n2(c)(i) (reaction is) first order wrt cisplatin / overall 1\nOR rate is directly proportional to concentration of cisplatin\n\n2(c)(ii) 0.693 / 2.50  10–5 = (2.77  104 s) 1\nOR In 2 / 2.50  10–5 = (2.77  104 s)\n© UCLES 2022 Page 6 of 16\n\n2(c)(iii) initial concentration is 8.0  10–5 mol dm–3 2\n– five half-life periods have elapsed [1]\ntime = 5  27720 = 1.39  105 s [1] min 2 sf\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2022-on-42-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-on-42-q02-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-on-42-q02-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-on-42-q02-p03.png"
+      ],
+      "source_pages": [
+        5,
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w22_ms_42-p05.png",
+          "/9701/answer-assets/9701_w22_ms_42-p06.png"
+        ],
+        "tape": [
+          null,
+          null
+        ],
+        "source_pages": [
+          5,
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_ms_42.pdf?download=true",
+        "mark_scheme_text": "2(a)(i) rate = k[NO][O ] 1\n3\n\n2(a)(ii) 1.66  10–8 [1] 2\nmol dm–3 s–1 [1]\n\n2(a)(iii) not constant 1\nAND\noverall second order / not overall first order\n\n2(b)(i) graph is straight line clearly parallel to x-axis 1\n\n2(b)(ii) graph is straight line with negative gradient 1\n© UCLES 2022 Page 5 of 11\n\n2(b)(iii) adsorption of reactants onto catalyst surface [1] 3\nbonds in reactants weaken [1]\nreaction occurs followed by desorption of products [1]\n\n2(b)(iv) all active sites on catalyst surface are occupied 1\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2022-on-43-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-on-43-q02-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2022-on-43-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2022-on-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w22_ms_43-p06.png",
+          "/9701/answer-assets/9701_w22_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.87,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2998,
+                  0.4085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4786,
+                  0.5407
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5407,
+                  0.606
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.606,
+                  0.668
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.668,
+                  0.7107
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7107,
+                  0.776
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.776,
+                  0.838
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.838,
+                  0.9033
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.87,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2313
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3014,
+                  0.365
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.365,
+                  0.5197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5197,
+                  0.6471
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6471,
+                  0.7333
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7333,
+                  0.8396
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_ms_43.pdf?download=true",
+        "mark_scheme_text": "2(a)(i) (homogeneous is in the) same phase / state as reactants 1\nAND (heterogeneous is in a) different phase / state to reactants\n\n2(a)(ii) 1 S O 2– + 2Fe2+ → 2Fe3+ + 2SO 2– [1] 2\n2 8 4\n2 2I– + 2Fe3+ → 2Fe2+ + I [1]\n2\n\n2(a)(iii) reactants are both anions / negatively charged 1\nAND so they repel each other OWTTE\n\n2(b)(i) rate = k[NO]2[O ] OR rate = 8.6  106 [NO]2[O ] 1\n2 2\n\n2(b)(ii) rate = 8.6  106  (7.2  10–4)2  1.9  10–3 1\nrate = 8.47  10–3 (mol dm–3 s–1) min 2sf\n\n2(c)(i) (reaction is) first order wrt cisplatin / overall 1\nOR rate is directly proportional to concentration of cisplatin\n\n2(c)(ii) 0.693 / 2.50  10–5 = (2.77  104 s) 1\nOR In 2 / 2.50  10–5 = (2.77  104 s)\n© UCLES 2022 Page 6 of 16\n\n2(c)(iii) initial concentration is 8.0  10–5 mol dm–3 2\n– five half-life periods have elapsed [1]\ntime = 5  27720 = 1.39  105 s [1] min 2 sf\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2023-mj-41-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-mj-41-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-mj-41-q03-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s23_ms_41-p09.png",
+          "/9701/answer-assets/9701_s23_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4013,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.6027
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.672,
+                  0.7131
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3328
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3328,
+                  0.6358
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6358,
+                  0.6994
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6994,
+                  0.7647
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7647,
+                  0.8058
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8058,
+                  0.8936
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a)(i) the power to which the concentration of a reactant is raised in the rate equation 1\n© UCLES 2023 Page 9 of 17\n\n3(a)(ii) 1\nthe order of reaction with respect to [IO –] 1\n3\nthe order of reaction with respect to [H+] 2\nthe order of reaction with respect to [I–] 2\nthe overall order of reaction 5\nAll correct for one mark\n\n3(a)(iii) 1\n\n3(a)(iv) M1 k = rate / [I–]2[IO –][H+]2 = (4.20  10-2)/(0.0252  0.04x0.0152) = 7.47  106 2\n3\nM2 units = mol–4 dm12 min–1\n\n3(a)(v) 0.0709 = k  0.12  [H+]2  0.01252 1\n[H+] = 2.25  10-2\n\n3(a)(vi) x = 102 / 1 = 100 1\n\n3(b) M1 step 1 Fe3+ + I–  FeI2+ 3\nM2 step 2 FeI2+ + I–  Fe2+ + I – OR FeI2+ + I–  FeI + AND slowest step = step 2\n2 2\nM3 step 3 Fe3+ + I –  Fe2+ + I OR FeI + + Fe3+  2Fe2+ + I\n2 2 2 2\n© UCLES 2023 Page 10 of 17"
+      }
+    },
+    {
+      "id": "9701-2023-mj-42-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-mj-42-q04-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-mj-42-q04-p02.png"
+      ],
+      "source_pages": [
+        9,
+        10
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s23_ms_42-p11.png",
+          "/9701/answer-assets/9701_s23_ms_42-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1894
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1894,
+                  0.3844
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4537,
+                  0.4948
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4948,
+                  0.6463
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6463,
+                  0.689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.689,
+                  0.7736
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7736,
+                  0.8147
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2522
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2522,
+                  0.3392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.4029
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4722,
+                  0.7317
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7317,
+                  0.7937
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7937,
+                  0.9009
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_ms_42.pdf?download=true",
+        "mark_scheme_text": "4(a)(i) the sum/total of the power / exponent to which a concentration of a reactant is raised in the rate equation / law 1\n\n4(a)(ii) M1 (expt 1 and 2) when [Fe3+]  3, rate  3 so first order w.r.t. Fe3+ 2\nM2\n(expt 1 and 3) when [Fe3+]  2, [I–]  2, rate  8 so second order w.r.t. I–\nOR\n(expt 2 and 3) when [Fe3+] ÷ 1.5, [I–]  2, rate  2.7 so second order w.r.t. I–\n\n4(a)(iii) (rate =) k[Fe3+][I–]2 [1] ecf (a)(ii) 1\n\n4(a)(iv) k = rate / [Fe3+][I–]2 = (2.64  10–4) / (0.04  0.022) 2\nk = 16.5 min 2sf ecf\nunits = mol-2 dm6 s–1 ecf\n\n4(a)(v) (k and rate of reaction) both increase 1\n© UCLES 2023 Page 11 of 19\n\n4(b)(i) step 1 as this has one mole of H O and one mole of I– 1\n2 2\nOR\nstep 1 as correct stoichiometry / coefficients of 1 H O and 1 I–\n2 2\nOR\nstep 1 as number of moles of each reactant are consistent with rate equation / their orders\n\n4(b)(ii) step 1 I oxid no –1  +1 AND O oxid no –1  –2 1\nOR\nstep 3 I oxid no –1  0 AND I oxid no +1  0\n\n4(b)(iii) intermediate AND formed (in step 2) and used up (in step 3) 1\nALLOW oxidising agent (in step 3) AND oxidises I– (to I )\n2\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2023-mj-43-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-mj-43-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-mj-43-q03-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2023-mj-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s23_ms_43-p09.png",
+          "/9701/answer-assets/9701_s23_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4013,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.6027
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.672,
+                  0.7131
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3328
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3328,
+                  0.6358
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6358,
+                  0.6994
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6994,
+                  0.7647
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7647,
+                  0.8058
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8058,
+                  0.8936
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a)(i) the power to which the concentration of a reactant is raised in the rate equation 1\n© UCLES 2023 Page 9 of 17\n\n3(a)(ii) 1\nthe order of reaction with respect to [IO –] 1\n3\nthe order of reaction with respect to [H+] 2\nthe order of reaction with respect to [I–] 2\nthe overall order of reaction 5\nAll correct for one mark\n\n3(a)(iii) 1\n\n3(a)(iv) M1 k = rate / [I–]2[IO –][H+]2 = (4.20  10-2)/(0.0252  0.04x0.0152) = 7.47  106 2\n3\nM2 units = mol–4 dm12 min–1\n\n3(a)(v) 0.0709 = k  0.12  [H+]2  0.01252 1\n[H+] = 2.25  10-2\n\n3(a)(vi) x = 102 / 1 = 100 1\n\n3(b) M1 step 1 Fe3+ + I–  FeI2+ 3\nM2 step 2 FeI2+ + I–  Fe2+ + I – OR FeI2+ + I–  FeI + AND slowest step = step 2\n2 2\nM3 step 3 Fe3+ + I –  Fe2+ + I OR FeI + + Fe3+  2Fe2+ + I\n2 2 2 2\n© UCLES 2023 Page 10 of 17"
+      }
+    },
+    {
+      "id": "9701-2023-on-41-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-on-41-q01-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-on-41-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w23_ms_41-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3159
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3159,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3989,
+                  0.4617
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4617,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5254,
+                  0.6108
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6108,
+                  0.7365
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7365,
+                  0.8429
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_ms_41.pdf?download=true",
+        "mark_scheme_text": "1(a)(i) M1:F + ClO → FClO + F [1] 2\n2 2 2\nM2:ClO + F → FClO [1]\n2 2\nOR\nM1: F + ClO → F ClO\n2 2 2 2\nM2: F ClO + ClO → 2FClO\n2 2 2 2\ntwo balanced equations MUST add to give the overall equation\n\n1(a)(ii) first step AND 1\nhas one mole / molecule of F and ClO [1]\n2 2\nOR same moles of reactants as orders in rate equation\n\n1(b)(i) rate = k [F ][Cl O ] / rate = 1.22 [F ][Cl O ] 1\n2 2 2 2\nAND second / 2 BOTH[1]\n\n1(b)(ii) rate = 1.22  2  10-3  2  10-3 = 4.88 x 10-6 [1] 1\nmin 2sfecf 1(b)(i)\n\n1(c)(i) k = (0.693 / 4) = 0.173 OR 1.73  10–1[1] 2\n1\nMUST BE 3SF\ns–1 [1]\n\n1(c)(ii) at 4 s = 0.001 1\nat 8 s = 0.0005\nat 12 s = 0.00025\nsmooth curve\nALL correct [1]\n\n1(c)(iii) tangent drawn at 0.00100 mol dm–3 1\nAND\ngradient dependent on their rate = Y / X in the range = 1.5–2.0 10–4 [1]\nIGNORE sign\n© UCLES 2023 Page 5 of 18"
+      }
+    },
+    {
+      "id": "9701-2023-on-42-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-on-42-q01-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-on-42-q01-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-on-42-q01-p03.png"
+      ],
+      "source_pages": [
+        2,
+        3,
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w23_ms_42-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2288
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2288,
+                  0.2716
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2716,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3127,
+                  0.3546
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3546,
+                  0.3956
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3956,
+                  0.4367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4367,
+                  0.4795
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4795,
+                  0.5205
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5205,
+                  0.6044
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6737,
+                  0.7147
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7147,
+                  0.7575
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7575,
+                  0.8002
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8002,
+                  0.8872
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_ms_42.pdf?download=true",
+        "mark_scheme_text": "1(a) 1 2\n0 [1]\n1\n2 [1]\n\n1(b)(i) The line should start at 1  10–5 and decrease to 0.773  10–5 / 7.73  10–6 and be straight for 10 s [1] 1\n\n1(b)(ii) its not possible AND the concentrations in the rate law are not known [1] 1\n\n1(c) 9.24  10–7 [1] 1\n\n1(d)(i) 630 [1] 1\n\n1(d)(ii) Three halvings taking equal times, these times to agree with their answer to di.[1] 1\n\n1(e)(i) CH COH=CH + I → CH C+(OH)CH I + I– [1] 1\n3 2 2 3 2\n\n1(e)(ii) step 1 AND has (both) substances in rate law.[1] 1\n\n1(e)(iii) CH C+OHCH and CH COCH OR 1\n3 3 3 3\nCH C+(OH)CH and CH C(OH)=CH OR\n3 3 3 2\nCH C+(OH)CH I and CH COCH I [1]\n3 2 3 2\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2023-on-43-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-on-43-q01-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2023-on-43-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2023-on-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w23_ms_43-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3159
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3159,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3989,
+                  0.4617
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4617,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5254,
+                  0.6108
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6108,
+                  0.7365
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7365,
+                  0.8429
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_ms_43.pdf?download=true",
+        "mark_scheme_text": "1(a)(i) M1:F + ClO → FClO + F [1] 2\n2 2 2\nM2:ClO + F → FClO [1]\n2 2\nOR\nM1: F + ClO → F ClO\n2 2 2 2\nM2: F ClO + ClO → 2FClO\n2 2 2 2\ntwo balanced equations MUST add to give the overall equation\n\n1(a)(ii) first step AND 1\nhas one mole / molecule of F and ClO [1]\n2 2\nOR same moles of reactants as orders in rate equation\n\n1(b)(i) rate = k [F ][Cl O ] / rate = 1.22 [F ][Cl O ] 1\n2 2 2 2\nAND second / 2 BOTH[1]\n\n1(b)(ii) rate = 1.22  2  10-3  2  10-3 = 4.88 x 10-6 [1] 1\nmin 2sfecf 1(b)(i)\n\n1(c)(i) k = (0.693 / 4) = 0.173 OR 1.73  10–1[1] 2\n1\nMUST BE 3SF\ns–1 [1]\n\n1(c)(ii) at 4 s = 0.001 1\nat 8 s = 0.0005\nat 12 s = 0.00025\nsmooth curve\nALL correct [1]\n\n1(c)(iii) tangent drawn at 0.00100 mol dm–3 1\nAND\ngradient dependent on their rate = Y / X in the range = 1.5–2.0 10–4 [1]\nIGNORE sign\n© UCLES 2023 Page 5 of 18"
+      }
+    },
+    {
+      "id": "9701-2024-mj-41-q05",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-mj-41-q05-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-mj-41-q05-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s24_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1668
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1668,
+                  0.3135
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.4456
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4456,
+                  0.5093
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5093,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.614
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.614,
+                  0.6761
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6761,
+                  0.8026
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a)(i) tangent drawn at t = 0 AND gradient of tangent calculated at t = 0 1\nanswer between 0.016 to 0.040\n\n5(a)(ii) [I–] stays constant / [I–] does not change 1\nOR the overall order is one under these conditions\n\n5(b) M1 equation 1: 2Fe2+ + S O 2– → 2Fe3+ + 2SO 2– 2\n2 8 4\nM2 equation 2: 2Fe3+ + 2I– → 2Fe2+ + I\n2\n\n5(c) the rate constant and rate of reaction 1 will both increase 1\n\n5(d) k = 0.693 ÷ t 1\n½\nt = 0.693 ÷ 0.0158 = 43.9 s\n½\n\n5(e) NO + Br → NOBr OR NO + Br → NOBr + Br 2\n2 2 2\nNOBr + NO → 2NOBr OR Br + NO → NOBr\n2\nM1 two equations adding up to the overall equation\nM2 step 1 has one NO and one Br only and is identified as slow step\n2\n© Cambridge University Press & Assessment 2024 Page 9 of 18"
+      }
+    },
+    {
+      "id": "9701-2024-mj-42-q05",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-mj-42-q05-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-mj-42-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s24_ms_42-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2764
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2764,
+                  0.3828
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3828,
+                  0.5705
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5705,
+                  0.6334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7027,
+                  0.7438
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7438,
+                  0.7921
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7921,
+                  0.8727
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a)(i) M1 (using exp 1 and 2) [NO]  3, rate  9 so 2nd order to NO 3\nM2 (using exp 1 and 3) [NO]  2, [Cl ]  4, rate  16 so 1st order to Cl\n2 2\nOR (using exp 2 and 3) [NO]  2 / 3, [Cl ]  4, rate  1.8 so 1st order to Cl\n2 2\nM3 (rate =) k [NO]2 [Cl ] ecf\n2\n\n5(a)(ii) M1 rate = k [NO]2[Cl ] 2\n2\nk = (3.68  10–2) ÷ (0.0252  0.015) = 3925.33 ecf (a)(i) min 2sf\nM2 dm6 mol–2 min–1 ecf (a)(i)\n\n5(b) 2\nAny two [1] all three [2]\n\n5(c) M1 O + NO → NO + O ALLOW O + NO → NO 2\n3 2 3 2 3 2 5\nM2 NO + NO → N O ALLOW NO + NO → N O + O\n3 2 2 5 5 2 2 5 2\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2024-mj-43-q05",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-mj-43-q05-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-mj-43-q05-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2024-mj-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s24_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1668
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1668,
+                  0.3135
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.4456
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4456,
+                  0.5093
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5093,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.614
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.614,
+                  0.6761
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6761,
+                  0.8026
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_ms_43.pdf?download=true",
+        "mark_scheme_text": "5(a)(i) tangent drawn at t = 0 AND gradient of tangent calculated at t = 0 1\nanswer between 0.016 to 0.040\n\n5(a)(ii) [I–] stays constant / [I–] does not change 1\nOR the overall order is one under these conditions\n\n5(b) M1 equation 1: 2Fe2+ + S O 2– → 2Fe3+ + 2SO 2– 2\n2 8 4\nM2 equation 2: 2Fe3+ + 2I– → 2Fe2+ + I\n2\n\n5(c) the rate constant and rate of reaction 1 will both increase 1\n\n5(d) k = 0.693 ÷ t 1\n½\nt = 0.693 ÷ 0.0158 = 43.9 s\n½\n\n5(e) NO + Br → NOBr OR NO + Br → NOBr + Br 2\n2 2 2\nNOBr + NO → 2NOBr OR Br + NO → NOBr\n2\nM1 two equations adding up to the overall equation\nM2 step 1 has one NO and one Br only and is identified as slow step\n2\n© Cambridge University Press & Assessment 2024 Page 9 of 18"
+      }
+    },
+    {
+      "id": "9701-2024-on-41-q03",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 16,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-on-41-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-on-41-q03-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-on-41-q03-p03.png"
+      ],
+      "source_pages": [
+        7,
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w24_ms_41-p08.png",
+          "/9701/answer-assets/9701_w24_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1448,
+              0.8717,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.2909
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2909,
+                  0.3956
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3956,
+                  0.4367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4367,
+                  0.5882
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5882,
+                  0.6728
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6728,
+                  0.7566
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7566,
+                  0.7977
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1448,
+              0.8717,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4327,
+                  0.5157
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5157,
+                  0.6672
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6672,
+                  0.7293
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7293,
+                  0.8139
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a)(i) rate = k[A][B] [1] 2\nrate = k[A]2 / k[A]2[B]0 AND rate = k[B]2 / k[A]0[B]2 [1] BOTH\n\n3(a)(ii) k = 7.62 / 7.625 / 7.63 [1] ecf from 3a(i) min 3sf 2\nmol–1 dm3 s–1 [1] ecf from 3a(i)\n\n3(a)(iii) reaction is 2nd order 1\nOR reaction is not 1st order\nOR reaction does not have constant half-life\n[1]\n\n3(b)(i) Pt, Pd, Rh any two [1] 1\n\n3(b)(ii) • adsorption (of reactants) 2\n/ bond forms between the surface/catalyst and reactants\n• bond weakening (in reactants)\n• desorption (of reactants / products)\n/ bond breaks between the surface/catalyst and products\nany two [1] all three [2]\n\n3(b)(iii) S O 2– + 2Fe2+ → 2SO 2– + 2Fe3+ [1] any multiple 2\n2 8 4\n2Fe3+ + 2I– → 2Fe2+ + I [1] any multiple\n2\n\n3(b)(iv) (heterogeneous) catalyst and reactants in different states / phases 1\nAND\n(homogeneous) catalyst and reactants in same states / phases [1] BOTH\n\n3(c)(i) similar energy of the (3)d and (4)s subshells / orbitals [1] 1\n© Cambridge University Press & Assessment 2024 Page 8 of 14\n\n3(c)(ii) M1M2: 4\n• Cl O– chosen\n• O chosen\n2\n• E⦵ values 1.45 (with Cl O–)\ncell\n• E⦵ values 0.96 (with O )\ncell 2\nany two [1] all four [2]\nM3: 2Fe(OH) + Cl O– + H O → Cl– + 2Fe(OH) [1]\n2 2 3\nM4: 4Fe(OH) + O + 2H O → 4Fe(OH) [1]\n2 2 2 3\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2024-on-42-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 14,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-on-42-q01-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-on-42-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w24_ms_42-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1448,
+              0.8717,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1878
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1878,
+                  0.2288
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2288,
+                  0.2699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2699,
+                  0.3336
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3336,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5254,
+                  0.6342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6342,
+                  0.697
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.697,
+                  0.78
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_ms_42.pdf?download=true",
+        "mark_scheme_text": "1(a)(i) Change in concentration = 0.135 [1] 2\n0.135 / 1800 = 7.5  10–5 [1]\n\n1(a)(ii) Rate = k[X] [1] 1\n\n1(a)(iii) k = 0.693 / t / k = 0.693 / 900 / k = ln2 / t / k = ln2 / 900 / t = ln2 / k [1] 1\n½ ½ ½\n\n1(a)(iv) 1.16  10–4 [1] 2\nmol dm–3 s–1 [1]\n\n1(b)(i) Any two from: 1\n• variable oxidation state\n• vacant / empty / unfilled d orbitals [1]\n• can form dative bonds / can accept electrons\n\n1(b)(ii) Iron AND 1\niron is solid, reactants are gases OR\ncatalyst and reactants are in different phases / states [1]\n\n1(b)(iii) Two for one mark, three for two marks: 2\n• adsorption of reactants by Pt\n• bonds of reactants weaken [1]\n• desorption of products [1]\n\n1(b)(iv) NO + SO → NO + SO AND 1\n2 2 3\n2NO + O → 2NO [1]\n2 2\n\n1(c) BiO+ [1] 3\n3H SO + 2BiO+ + H O → 3SO 2- + 8H+ + 2Bi [1]\n2 3 2 4\n0.11 V [1]\n© Cambridge University Press & Assessment 2024 Page 5 of 12"
+      }
+    },
+    {
+      "id": "9701-2024-on-43-q03",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 16,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-on-43-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-on-43-q03-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2024-on-43-q03-p03.png"
+      ],
+      "source_pages": [
+        7,
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2024-on-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w24_ms_43-p08.png",
+          "/9701/answer-assets/9701_w24_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1448,
+              0.8717,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.2909
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2909,
+                  0.3956
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3956,
+                  0.4367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4367,
+                  0.5882
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5882,
+                  0.6728
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6728,
+                  0.7566
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7566,
+                  0.7977
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1448,
+              0.8717,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4327,
+                  0.5157
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5157,
+                  0.6672
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6672,
+                  0.7293
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7293,
+                  0.8139
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a)(i) rate = k[A][B] [1] 2\nrate = k[A]2 / k[A]2[B]0 AND rate = k[B]2 / k[A]0[B]2 [1] BOTH\n\n3(a)(ii) k = 7.62 / 7.625 / 7.63 [1] ecf from 3a(i) min 3sf 2\nmol–1 dm3 s–1 [1] ecf from 3a(i)\n\n3(a)(iii) reaction is 2nd order 1\nOR reaction is not 1st order\nOR reaction does not have constant half-life\n[1]\n\n3(b)(i) Pt, Pd, Rh any two [1] 1\n\n3(b)(ii) • adsorption (of reactants) 2\n/ bond forms between the surface/catalyst and reactants\n• bond weakening (in reactants)\n• desorption (of reactants / products)\n/ bond breaks between the surface/catalyst and products\nany two [1] all three [2]\n\n3(b)(iii) S O 2– + 2Fe2+ → 2SO 2– + 2Fe3+ [1] any multiple 2\n2 8 4\n2Fe3+ + 2I– → 2Fe2+ + I [1] any multiple\n2\n\n3(b)(iv) (heterogeneous) catalyst and reactants in different states / phases 1\nAND\n(homogeneous) catalyst and reactants in same states / phases [1] BOTH\n\n3(c)(i) similar energy of the (3)d and (4)s subshells / orbitals [1] 1\n© Cambridge University Press & Assessment 2024 Page 8 of 14\n\n3(c)(ii) M1M2: 4\n• Cl O– chosen\n• O chosen\n2\n• E⦵ values 1.45 (with Cl O–)\ncell\n• E⦵ values 0.96 (with O )\ncell 2\nany two [1] all four [2]\nM3: 2Fe(OH) + Cl O– + H O → Cl– + 2Fe(OH) [1]\n2 2 3\nM4: 4Fe(OH) + O + 2H O → 4Fe(OH) [1]\n2 2 2 3\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2025-mj-41-q02",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-mj-41-q02-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-mj-41-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s25_ms_41-p07.png",
+          "/9701/answer-assets/9701_s25_ms_41-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.2901
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2901,
+                  0.4198
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4899,
+                  0.531
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.531,
+                  0.6172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6172,
+                  0.6591
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6591,
+                  0.7228
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7228,
+                  0.7631
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7631,
+                  0.8058
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2498
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3199,
+                  0.4029
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4029,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.6583
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6583,
+                  0.6994
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6994,
+                  0.7832
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7832,
+                  0.8662
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_ms_41.pdf?download=true",
+        "mark_scheme_text": "2(a)(i) mol–2 dm6 s–1 1\n\n2(a)(ii) M1: 2.57  10–6 = 26.4  [concentration]3 2\nM2: [concentration] = 4.60  10–3\n\n2(a)(iii) 2.57  10–3 1\n\n2(b)(i) overall 1st order / pseudo 1st order 1\nOR 1st order with respect to Cl AND concentration of NO doesn’t change\n2\n\n2(b)(ii) ln2 / 105.6 or 0.693 / 105.6 1\n\n2(b)(iii) 0.0262 / 2.62  10–2 1\n© Cambridge University Press & Assessment 2025 Page 7 of 16\n\n2(c) M1: homogeneous catalyst OR catalyst because it is regenerated 3\nM2: 2NO + O → 2NO\n2 2\nM3: NO + SO → NO + SO\n2 2 3\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2025-mj-42-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-mj-42-q04-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-mj-42-q04-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-mj-42-q04-p03.png"
+      ],
+      "source_pages": [
+        8,
+        9,
+        10
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s25_ms_42-p09.png",
+          "/9701/answer-assets/9701_s25_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.311,
+                  0.4609
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4609,
+                  0.5697
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6398,
+                  0.6801
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6801,
+                  0.9017
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3546
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3546,
+                  0.3973
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3973,
+                  0.4384
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4384,
+                  0.5222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5222,
+                  0.5641
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5641,
+                  0.6269
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6962,
+                  0.7591
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7591,
+                  0.8453
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8453,
+                  0.8872
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_ms_42.pdf?download=true",
+        "mark_scheme_text": "4(a)(i) the power/exponent to which a concentration AND of a reactant is raised in the rate equation 1\n\n4(a)(ii) 2\nAny two [1] all three [2]\n© Cambridge University Press & Assessment 2025 Page 9 of 17\n\n4(a)(iii) 1\nnegative gradient curve\n\n4(b)(i) rate = 4  4 = 16 times 1\n\n4(b)(ii) slowest step / slow step in the mechanism / multi-step reaction 1\n\n4(b)(iii) M1: step 1 O + NO → NO + O 2\n3 2 3 2\nM2: step 2 NO + NO → N O AND sum of step 1 and 2 is consistent with equation for reaction 2\n3 2 2 5\n\n4(c)(i) Use of graph k = 12  10–4 / 0.04 = 0.03 1\n\n4(c)(ii) k = 0.693 / t 1\n1/2\nt = 0.693 / 0.030 = 23.1 (s) min 2sf\n1/2\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2025-mj-43-q02",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-mj-43-q02-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-mj-43-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2025-mj-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s25_ms_43-p07.png",
+          "/9701/answer-assets/9701_s25_ms_43-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.2901
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2901,
+                  0.4198
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4899,
+                  0.531
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.531,
+                  0.6172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6172,
+                  0.6591
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6591,
+                  0.7228
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7228,
+                  0.7631
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7631,
+                  0.8058
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2498
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3199,
+                  0.4029
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4029,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.6583
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6583,
+                  0.6994
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6994,
+                  0.7832
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7832,
+                  0.8662
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_ms_43.pdf?download=true",
+        "mark_scheme_text": "2(a)(i) mol–2 dm6 s–1 1\n\n2(a)(ii) M1: 2.57  10–6 = 26.4  [concentration]3 2\nM2: [concentration] = 4.60  10–3\n\n2(a)(iii) 2.57  10–3 1\n\n2(b)(i) overall 1st order / pseudo 1st order 1\nOR 1st order with respect to Cl AND concentration of NO doesn’t change\n2\n\n2(b)(ii) ln2 / 105.6 or 0.693 / 105.6 1\n\n2(b)(iii) 0.0262 / 2.62  10–2 1\n© Cambridge University Press & Assessment 2025 Page 7 of 16\n\n2(c) M1: homogeneous catalyst OR catalyst because it is regenerated 3\nM2: 2NO + O → 2NO\n2 2\nM3: NO + SO → NO + SO\n2 2 3\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2025-on-41-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 11,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-on-41-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-on-41-q03-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w25_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1437,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5157
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5157,
+                  0.5987
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5987,
+                  0.6406
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6406,
+                  0.6809
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6809,
+                  0.7647
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a) heterogeneous AND MnO is in a different state / phase to the reactants / H O 1\n2 2 2\n\n3(b)(i) M1: (expt 2 and 3) [I–]  2 initial rate  2 so 1st order wrt [I–] 4\nM2: (expt 1 and 2) [I–]  2, [H O ]  0.5 initial rate  1 so 1st order wrt [H O ]\n2 2 2 2\nOR (expt 1 and 4) [I–]  4 initial rate  4 AND [H+]  4 so zero order wrt [H+]\nOR (expt 1 and 3) [I–]  4, [H O ]  0.5 initial rate  2 so 1st order wrt [H O ]\n2 2 2 2\nM3: (expt 1 and 4) [I–] x 4 , [H+]  4 initial rate  4 so zero order wrt [H+]\nOR (expt 3 and 4) [H O ]  2 initial rate  2AND [H+] x 4 so zero order wrt [H+]\n2 2\nOR (expt 3 and 4) [H O ]  2, [H+]  4 initial rate  2 so 1st order wrt [H O ]\n2 2 2 2\nM4: rate = k [H O ] [I–] OR rate = k [H O ] [I–] [H+]0\n2 2 2 2\n\n3(b)(ii) M1: k = 2.42  10–3 ÷ (0.045  0.030) = 1.79 min 2sf 2\nM2: units = dm3 mol-1 s-1\n\n3(c)(i) M1: calculation of one t = 60 s ± 5 s 2\n1/2\nM2: two t calculated that are constant\n1/2\n\n3(c)(ii) k = In2 ÷ 60 = 0.0116 OR k = 0.693 ÷ 60 = 0.0116 min 2sf 1\n\n3(d) increases k and increases the rate of reaction 1"
+      }
+    },
+    {
+      "id": "9701-2025-on-42-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-on-42-q02-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-on-42-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w25_ms_42-p07.png",
+          "/9701/answer-assets/9701_w25_ms_42-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2917
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2917,
+                  0.332
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.332,
+                  0.4214
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4907,
+                  0.5318
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5318,
+                  0.5987
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5987,
+                  0.639
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.639,
+                  0.7236
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7236,
+                  0.7655
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2957
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.4061
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4061,
+                  0.448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.5342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5342,
+                  0.5761
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5761,
+                  0.6189
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6189,
+                  0.7454
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7454,
+                  0.7873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7873,
+                  0.8276
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8276,
+                  0.8695
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_ms_42.pdf?download=true",
+        "mark_scheme_text": "2(a)(i) homolytic fission 1\n\n2(a)(ii) 1\n\n2(a)(iii) 115–120o 1\n\n2(b) M1: 3.825  10–3 / 0.003825 / 0.00383 / 0.0038 / 3.8  10–3 2\nM2: units = mol–1 dm3 s–1\n\n2(c) not constant half-life because overall second order 1\n© Cambridge University Press & Assessment 2025 Page 7 of 15\n\n2(d) 8.17 / 8.2 1\n\n2(e) • reactants are adsorbed onto the catalyst surface 2\n• bonds within reactant molecules are weakened\n• products are desorbed from catalyst surface\nAny two [1], all three [2]\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2025-on-43-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 11,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-on-43-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-on-43-q03-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2025-on-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w25_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1437,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5157
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5157,
+                  0.5987
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5987,
+                  0.6406
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6406,
+                  0.6809
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6809,
+                  0.7647
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a) heterogeneous AND MnO is in a different state / phase to the reactants / H O 1\n2 2 2\n\n3(b)(i) M1: (expt 2 and 3) [I–]  2 initial rate  2 so 1st order wrt [I–] 4\nM2: (expt 1 and 2) [I–]  2, [H O ]  0.5 initial rate  1 so 1st order wrt [H O ]\n2 2 2 2\nOR (expt 1 and 4) [I–]  4 initial rate  4 AND [H+]  4 so zero order wrt [H+]\nOR (expt 1 and 3) [I–]  4, [H O ]  0.5 initial rate  2 so 1st order wrt [H O ]\n2 2 2 2\nM3: (expt 1 and 4) [I–] x 4 , [H+]  4 initial rate  4 so zero order wrt [H+]\nOR (expt 3 and 4) [H O ]  2 initial rate  2AND [H+] x 4 so zero order wrt [H+]\n2 2\nOR (expt 3 and 4) [H O ]  2, [H+]  4 initial rate  2 so 1st order wrt [H O ]\n2 2 2 2\nM4: rate = k [H O ] [I–] OR rate = k [H O ] [I–] [H+]0\n2 2 2 2\n\n3(b)(ii) M1: k = 2.42  10–3 ÷ (0.045  0.030) = 1.79 min 2sf 2\nM2: units = dm3 mol-1 s-1\n\n3(c)(i) M1: calculation of one t = 60 s ± 5 s 2\n1/2\nM2: two t calculated that are constant\n1/2\n\n3(c)(ii) k = In2 ÷ 60 = 0.0116 OR k = 0.693 ÷ 60 = 0.0116 min 2sf 1\n\n3(d) increases k and increases the rate of reaction 1"
+      }
+    },
+    {
+      "id": "9701-2025-on-44-q04",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 4,
+      "marks": 12,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-on-44-q04-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2025-on-44-q04-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w25_ms_44-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9561
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2756
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2756,
+                  0.3457
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3457,
+                  0.3892
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3892,
+                  0.4295
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4295,
+                  0.556
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.556,
+                  0.5971
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5971,
+                  0.6608
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6608,
+                  0.7228
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7228,
+                  0.8074
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8074,
+                  0.8493
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_ms_44.pdf?download=true",
+        "mark_scheme_text": "4(a)(i) 1\nthe order of reaction with respect to [H ] 1\n2\nthe order of reaction with respect to [NO] 2\noverall order of the reaction 3\n\n4(a)(ii) 1 1\nrate \n4\n\n4(a)(iii) rate  27 1\n\n4(a)(iv) a four-particle collision is unlikely 1\n\n4(a)(v) step 1 2NO → N O 2\n2 2\nstep 2 N O + H → N O + H O\n2 2 2 2 2\nstep 3 N O + H → N + H O\n2 2 2 2\n\n4(a)(vi) intermediate formed (step 2) then used up later (step 3) 1\n\n4(b) k = 0.693 / 720 = 9.625  10–4 min 2sf 1\nAND units: s–1\n\n4(c)(i) homogeneous 1\nAND Co3+ / catalyst / it is in the same phase / same state as the reactants\n\n4(c)(ii) M1: (equation 1) 2Co3+ + 2I– → 2Co2+ + I 2\n2\nM2: (equation 2) 2Co2+ + S O 2– → 2Co3+ + 2SO 2–\n2 8 4\n\n4(c)(iii) repulsion of two negative / same charge ions slows the reaction / raises E 1\nA\n© Cambridge University Press & Assessment 2025 Page 11 of 16"
+      }
+    },
+    {
+      "id": "9701-2026-mj-41-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-41-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-41-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-question-paper-41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s26_ms_41-p10.png",
+          "/9701/answer-assets/9701_s26_ms_41-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1442,
+              0.9196
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2716
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3344,
+                  0.4182
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4182,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.6277
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6277,
+                  0.7139
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7139,
+                  0.7768
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1442,
+              0.9196
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2925
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3529,
+                  0.3948
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3948,
+                  0.5004
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5004,
+                  0.5624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5624,
+                  0.6672
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6672,
+                  0.7083
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-mark-scheme-41.pdf?download=true",
+        "mark_scheme_text": "3(a) 2 1\n1\n3\n\n3(b) M1 1.4x10–6 2\nM2 mol–2dm6s–1 I mol–2dm6s– .\n\n3(c)(i) (overall) first order and 1 I ‘[H ] first order’.\n2\n[NO] is (almost) constant I [NO] zero order.\nI [NO] not a limiting factor.\nI [H ] is a limiting factor.\n2\nA [NO] pseudo zero order.\n\n3(c)(ii) M1 33 000 / 32 500 / 32 542 / 32 540 / 32 535 / 3.25  104, etc.\nM2 130 000 / 130 141 / 1.3  105 / 1.32  105, etc. ecf\n© Cambridge University Press & Assessment 2026 Page 10 of 21\nt\n12\n2 32 542 if ln2 used.\nanswer = t\n12\n 4\n\n3(d)(i) M1 one N O and one H on L or one N O and one H O on R 2 (M1 is for either correct LHS or RHS).\n2 2 2 2 2\nM2 N O + H → N O + H O\n2 2 2 2 2\nTrace ID: PC-F9EA0E463D\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP97a01p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9701/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(d)(ii) no H involved in step one (and H in rate equation) or 1 I ‘does not agree with rate equation’.\n2 2\nonly one species from rate equation or I reference to NO without reference to\ndoes not contain species in the same molar proportion as rate equation or order of reaction.\nif step 1 is RDS then order wrt [H ] = 0 or I N O not in the rate equation.\n2 2 2\nstep 1 does not include all species in rate equation or\nrate would be second order wrt NO only or\nreaction would be overall second order\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9701-2026-mj-42-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-42-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-42-q03-p02.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-42-q03-p03.png"
+      ],
+      "source_pages": [
+        8,
+        9,
+        10
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-question-paper-42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s26_ms_42-p12.png",
+          "/9701/answer-assets/9701_s26_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.556
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.556,
+                  0.5971
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5971,
+                  0.6382
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6382,
+                  0.9911
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3562
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-mark-scheme-42.pdf?download=true",
+        "mark_scheme_text": "3(a)(i) M1 Exp 1 & 2 [CH OH]  1.5 rate  1.5 or [CH OH]  2 / 3 rate  2 / 3 4 Reasoning must be linked to correct expts –\n3 3\nand so first order to [CH OH] [1] u / c CON once only for M1-M3.\n3\nM2 Exp 3 & 4 [H+]  1.33 rate  1.33 or [H+]  3 / 4 rate  3 / 4 A any viable mathematical approach.\nand so first order to [H+] [1] u / c\nM3 Exp 2 & 3 [CH CHO]  0.5, [CH OH]  2 and [H+]  3 rate  3 A any correct alternates to M3.\n3 3\nand so first order to [CH CHO] [1] ecf –all conditional of orders in M1M2 e.g.\n3\nExp 2 & 4 M3 [CH\n3\nCHO]  2, [CH\n3\nOH]  0.5\nA second part of M1 M2 M3 and [H+]  1 / 4 rate  1 / 4\n‘and first order’ can be read in from their rate equation and so first order to [CH CHO].\n3\nM4 Rate = k[CH OH][H+][CH CHO] [1] u / c ecf Exp 1 & 3 M3 [CH CHO]  0.5, [CH OH]  3\n3 3 3 3\nor rate = 1.25 [CH OH][H+][CH CHO] and [H+]  3 rate  9 / 2\n3 3\nand so first order to [CH CHO].\n3\nI any annotations on the table unless directed by the candidates Exp 1 & 4 M3 [CH CHO]  0.5, [CH OH]  3\n3 3\nand [H+]  4 rate  6\nand so first order to [CH CHO].\n3\n\n3(a)(ii) mol–2dm6s–1 u / c ecf from 3(a)(i) 1\n\n3(a)(iii) initial rate = 0.0195 u / c ecf from 3(a)(i) min 2sf 1 A methods with calculations of k first then rate.\n\n3(b) 2 I any curly arrows even if incorrect.\nA H+ + Br- for HBr.\neach step 2 x [1]\n© Cambridge University Press & Assessment 2026 Page 12 of 25\nTrace ID: PC-9D76E91B48\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP97a01p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9701/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(c) • (reactants) adsorb (to surface of catalyst) 2\nI absorbed.\n• bonds (in reactant) weaken A bullet 1 ‘binds to the surface of the catalyst’\nfor ‘adsorbed’.\n• (reaction occurs and the) product(s) are desorbed\nor reaction occurs and substances are desorbed I lowers E a .\nA product(s) deadsorbed\n● ✓ ✓ I bonds between reactants.\nI ‘bonds are broken’ (happens in all reactions).\n© Cambridge University Press & Assessment 2026 Page 13 of 25\nTrace ID: PC-9D76E91B48\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP97a01p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9701/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9701-2026-mj-43-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-43-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-43-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-question-paper-43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s26_ms_43-p10.png",
+          "/9701/answer-assets/9701_s26_ms_43-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1442,
+              0.9196
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2716
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3344,
+                  0.4182
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4182,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.6277
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6277,
+                  0.7139
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7139,
+                  0.7768
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1442,
+              0.9196
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2925
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3529,
+                  0.3948
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3948,
+                  0.5004
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5004,
+                  0.5624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5624,
+                  0.6672
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6672,
+                  0.7083
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-mark-scheme-43.pdf?download=true",
+        "mark_scheme_text": "3(a) 2 1\n1\n3\n\n3(b) M1 1.4x10–6 2\nM2 mol–2dm6s–1 I mol–2dm6s– .\n\n3(c)(i) (overall) first order and 1 I ‘[H ] first order’.\n2\n[NO] is (almost) constant I [NO] zero order.\nI [NO] not a limiting factor.\nI [H ] is a limiting factor.\n2\nA [NO] pseudo zero order.\n\n3(c)(ii) M1 33 000 / 32 500 / 32 542 / 32 540 / 32 535 / 3.25  104, etc.\nM2 130 000 / 130 141 / 1.3  105 / 1.32  105, etc. ecf\n© Cambridge University Press & Assessment 2026 Page 10 of 21\nt\n12\n2 32 542 if ln2 used.\nanswer = t\n12\n 4\n\n3(d)(i) M1 one N O and one H on L or one N O and one H O on R 2 (M1 is for either correct LHS or RHS).\n2 2 2 2 2\nM2 N O + H → N O + H O\n2 2 2 2 2\nTrace ID: PC-F2CDA313A1\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP97a01p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9701/43 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(d)(ii) no H involved in step one (and H in rate equation) or 1 I ‘does not agree with rate equation’.\n2 2\nonly one species from rate equation or I reference to NO without reference to\ndoes not contain species in the same molar proportion as rate equation or order of reaction.\nif step 1 is RDS then order wrt [H ] = 0 or I N O not in the rate equation.\n2 2 2\nstep 1 does not include all species in rate equation or\nrate would be second order wrt NO only or\nreaction would be overall second order\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9701-2026-mj-44-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-44-q03-p01.png",
+        "/9701/9701-topic-26-reaction-kinetics/assets/9701-2026-mj-44-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-question-paper-44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s26_ms_44-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.2925
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2925,
+                  0.4182
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4182,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4811,
+                  0.6737
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-mark-scheme-44.pdf?download=true",
+        "mark_scheme_text": "3(a) 1 / first 1 Only answer.\n1 / first\n2 / second\n\n3(b)(i) M1 … 0.120 … unc 2 No efc from 3(a).\nM2 … … 6.90  10–6 unc\nmin 2sf\n\n3(b)(ii) M1 0.0046 / 4.6  10–3 min 2sf unc 2 No ecf.\nM2 mol–1 dm3 s–1 unc Any order, but no work left for examiner to\ndo so I s–1 / mol1 dm–3 or mol–1 dm3 / s CON\nmol– or s–\n\n3(c) 69 / 68.6 / 68.61 / 68.63 min 2sf 1 68.63 if ln2 used rather than 0.693.\nA any answer between 68.61–68.63.\n\n3(d) M1 e.g. NO + F → NO F or NO + F → NO F + F 2 Equations must be balanced for charge as\n2 2 2 2 2 2 2\nNO + NO F → 2NO F F + NO → NO F well as species for M2.\n2 2 2 2 2 2\nstep 1 step 1 I radical dots.\nI equations with cancellable species.\nfirst step has one NO and one F only as reactants (ignore products) and step\n2 2\n1 / their equation for step 1 is slowest\nM2 two steps add up to equation\n© Cambridge University Press & Assessment 2026 Page 11 of 21\nTrace ID: PC-0F078E40FE\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP97a01p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9701/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

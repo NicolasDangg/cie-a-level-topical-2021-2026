@@ -1,0 +1,2823 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 44,
+    "label": "Non-parametric tests",
+    "slug": "9231-topic-44-non-parametric-tests"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-41-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-mj-41-q05-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-mj-41-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.249
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.249,
+                  0.6672
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) Underlying distribution or population of differences is unknown B1 Not known to be normal.\nUnderlying distributions or population of scores for both X and Y Condone ‘scores for X and Y cannot be assumed to be normally\nare unknown distributed’.\n1\n\n5(b) H :difference of population medians=0 B1 Correct hypotheses, allow m but not μ or mean.\n0\nH :difference of population median≠0 B1 ‘population’ included.\n1\nDiff: 4 −1 −21 3 −7 −9 −5 8 −10 −12 −11 M1 Differences, allow one error.\nRank: 3 −1 −11 2 −5 −7 −4 6 −8 −10 −9 M1 Signed ranks, allow one sign error.\n[ ]\nQ= −55, P=11 A1 P = 11\nCritical tabular value = 13 M1 Comparison with 13 and correct ft conclusion.\n‘11’ < 13 so reject H\n0\nSufficient evidence of a preference for one of the uniforms OE A1 Correct conclusion, in context, following correct work, except\npossibly second B1.\nLevel of uncertainty in language is used.\n7\n© UCLES 2021 Page 10 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-42-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-mj-42-q05-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-mj-42-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.249
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.249,
+                  0.6672
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) Underlying distribution or population of differences is unknown B1 Not known to be normal.\nUnderlying distributions or population of scores for both X and Y Condone ‘scores for X and Y cannot be assumed to be normally\nare unknown distributed’.\n1\n\n5(b) H :difference of population medians=0 B1 Correct hypotheses, allow m but not μ or mean.\n0\nH :difference of population median≠0 B1 ‘population’ included.\n1\nDiff: 4 −1 −21 3 −7 −9 −5 8 −10 −12 −11 M1 Differences, allow one error.\nRank: 3 −1 −11 2 −5 −7 −4 6 −8 −10 −9 M1 Signed ranks, allow one sign error.\n[ ]\nQ= −55, P=11 A1 P = 11\nCritical tabular value = 13 M1 Comparison with 13 and correct ft conclusion.\n‘11’ < 13 so reject H\n0\nSufficient evidence of a preference for one of the uniforms OE A1 Correct conclusion, in context, following correct work, except\npossibly second B1.\nLevel of uncertainty in language is used.\n7\n© UCLES 2021 Page 10 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-43-q02",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-mj-43-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0729,
+              0.1487,
+              0.9248
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5181
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_43.pdf?download=true",
+        "mark_scheme_text": "2 H : difference in population medians = 0 (m = m ) B1 Correct hypotheses, allow m . Do not allow μ or mean.\n0 a b d\nH : difference in population medians ≠ 0 (m ≠ m ) B1 ‘population’ included.\n1 a b\nDiff: 12 −14 −1 3 −13 8 −5 15 6 M1 Allow one error.\nRank: 6 −8 −1 2 −7 5 −3 9 4 M1 Allow one error.\nSmaller sum 19 A1 (Other sum is 26.)\nCritical tabular value = 8 M1 Comparison with 8 and correct FT conclusion.\n‘19’ > 8 so accept H\n0\nThere is insufficient evidence that marks differ A1 Correct conclusion, in context, following correct work, except\npossibly the hypotheses. Level of uncertainty in language is\nused.\n7\n© UCLES 2021 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-41-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-on-41-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-on-41-q06-p02.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-on-41-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_41-p13.png",
+          "/9231/answer-assets/9231_w21_ms_41-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.884
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3521
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_41.pdf?download=true",
+        "mark_scheme_text": "6 M1 Attempt at ranking.\n51 1 72 3\n55 2 86 5\n75 4 170 10\n98 6 175 11\n137 7 220 12\n152 8 260 17\n167 9 262 18\n235 13 302 19\n238 14 311 20\n242 15 320 21\n256 16 333 22\n351 23\nTotal ranks: 95 A1\nH :m =m and H :m ≠m B1 Allow words, must include ‘population’ median.\n0 x y 1 x y\nUse normal approximation with attempts at mean and variance. M1\nMean =132, variance = 264 A1\n95.5−132 M1 Allow no or wrong continuity correction for M1 only.\n264\n© UCLES 2021 Page 13 of 14\n\n6 – 2.246 A1 CAO\nCritical value is – 1.96. M1 Compare their value with – 1.96.\n– 2.246 < – 1.96 reject H . Or area comparison 0.0123 or 0.0124 with 0.025 and FT\n0\nconclusion.\nThere is sufficient evidence of a difference in levels. A1 Correct conclusion, in context, following correct work.\nLevel of uncertainty in language is used.\n9\n© UCLES 2021 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-42-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-on-42-q04-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-on-42-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6914
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.8356
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_42.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Attempt at ranking.\n12 1 28 4\n18 2 31 6\n25 3 35 9\n29 5 36 10\n32 7 37 11\n33 8 41 13\n40 12 48 15\n46 14 49 16\nTest statistic: 52 A1\nH :m =m and H :m ≠m B1 Allow in words but ‘population’ must be included.\n0 x y 1 x y\nCritical value for (8, 8) is 49. *B1 Allow 51 if clearly one-tail test in hypotheses.\n52 > 49 DM1 Compare their calculated value with 49 and correct FT conclusion.\nAccept H\n0\nInsufficient evidence of difference in medians. A1 Correct conclusion, in context, following correct work. Level of\nuncertainty in language is used.\n6\n\n4(b) Not a paired sample. B1\nUnderlying distribution/population not (known to be) normal B1 B0 for ‘data is not normally distributed’\nUnderlying distribution/population unknown B0 for ‘marks are not normally distributed’\n2\n© UCLES 2021 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-43-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-on-43-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-on-43-q06-p02.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2021-on-43-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2021-on-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_43-p13.png",
+          "/9231/answer-assets/9231_w21_ms_43-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.884
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3521
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_43.pdf?download=true",
+        "mark_scheme_text": "6 M1 Attempt at ranking.\n51 1 72 3\n55 2 86 5\n75 4 170 10\n98 6 175 11\n137 7 220 12\n152 8 260 17\n167 9 262 18\n235 13 302 19\n238 14 311 20\n242 15 320 21\n256 16 333 22\n351 23\nTotal ranks: 95 A1\nH :m =m and H :m ≠m B1 Allow words, must include ‘population’ median.\n0 x y 1 x y\nUse normal approximation with attempts at mean and variance. M1\nMean =132, variance = 264 A1\n95.5−132 M1 Allow no or wrong continuity correction for M1 only.\n264\n© UCLES 2021 Page 13 of 14\n\n6 – 2.246 A1 CAO\nCritical value is – 1.96. M1 Compare their value with – 1.96.\n– 2.246 < – 1.96 reject H . Or area comparison 0.0123 or 0.0124 with 0.025 and FT\n0\nconclusion.\nThere is sufficient evidence of a difference in levels. A1 Correct conclusion, in context, following correct work.\nLevel of uncertainty in language is used.\n9\n© UCLES 2021 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-41-q06",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-mj-41-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-mj-41-q06-p02.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-mj-41-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_41-p12.png",
+          "/9231/answer-assets/9231_s22_ms_41-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7566
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2925
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_41.pdf?download=true",
+        "mark_scheme_text": "6 Differences/rank: M1 A1 Attempt at differences, allow 4 errors.\n0.2 – 0.5 –1.6 –2.9 2.5 8.5 1.2 5.2\n2 –5 –11 –18 17 24 9 21\n–0.1 0.8 7.8 1.9 –0.3 –1.8 –0.7 –1.4\n–1 7 23 13 –3 –12 –6 –10\n–0.9 2.1 2.3 –5.4 –2.0 3.4 4.7 0.4\n–8 15 16 –22 –14 19 20 4\nQ = 110 P = 190 A1 Either sum correct.\nH : population median =18.0 and H : population median 18.0 B1 Must be ‘population’, allow m.\n0 1\n1 1 B1 Normal approximation: mean.\nMean = nn1 2425150\n4 4\n1 1 B1\nVariance = nn12n1 2425491225\n24 24\n110.5150 M1 Attempt at test statistic, allow incorrect or missing cc, FT their\n110.\n1225\n1.129 A1\n© UCLES 2022 Page 12 of 13\n\n6 10% 2-tail, critical value is 1.645 M1 Compare with 1.645, correct FT conclusion.\n1.1291.645 or 0.1296 > 0.05, accept H .\n0\nInsufficient evidence to suggest that median is not 18.0/ A1 Correct conclusion, in context.\nInsufficient evidence to reject teacher’s claim. Level of uncertainty in language is used.\n10\n© UCLES 2022 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-42-q06",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-mj-42-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-mj-42-q06-p02.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-mj-42-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_42-p12.png",
+          "/9231/answer-assets/9231_s22_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7566
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2925
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_42.pdf?download=true",
+        "mark_scheme_text": "6 Differences/rank: M1 A1 Attempt at differences, allow 4 errors.\n0.2 – 0.5 –1.6 –2.9 2.5 8.5 1.2 5.2\n2 –5 –11 –18 17 24 9 21\n–0.1 0.8 7.8 1.9 –0.3 –1.8 –0.7 –1.4\n–1 7 23 13 –3 –12 –6 –10\n–0.9 2.1 2.3 –5.4 –2.0 3.4 4.7 0.4\n–8 15 16 –22 –14 19 20 4\nQ = 110 P = 190 A1 Either sum correct.\nH : population median =18.0 and H : population median 18.0 B1 Must be ‘population’, allow m.\n0 1\n1 1 B1 Normal approximation: mean.\nMean = nn1 2425150\n4 4\n1 1 B1\nVariance = nn12n1 2425491225\n24 24\n110.5150 M1 Attempt at test statistic, allow incorrect or missing cc, FT their\n110.\n1225\n1.129 A1\n© UCLES 2022 Page 12 of 13\n\n6 10% 2-tail, critical value is 1.645 M1 Compare with 1.645, correct FT conclusion.\n1.1291.645 or 0.1296 > 0.05, accept H .\n0\nInsufficient evidence to suggest that median is not 18.0/ A1 Correct conclusion, in context.\nInsufficient evidence to reject teacher’s claim. Level of uncertainty in language is used.\n10\n© UCLES 2022 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-43-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-mj-43-q05-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-mj-43-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_43-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6591
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_43.pdf?download=true",
+        "mark_scheme_text": "5 Signs: + – – + + + + – + + + and use Binomial M1 11 signs (values not needed) allow one error.\nConsider B(11, 0.5) with P(X 8) or P(X 3) M1 Use of correct binomial.\nCompare 0.227 with 0.1 or 0.113 with 0.05 A1\nDifferences: M1 Allow one error.\n0.06 –0.05 –0.03 0.08 0.04 0.02\n0.10 –0.15 0.09 0.01 0.12\nSigned Ranks: M1 Allow one swap.\n6 -5 -3 7 4 2\n9 -11 8 1 10\n(P = 47) Q = 19 A1\nCritical value from table = 13 B1\n19 > 13 M1 FT their (19) compared with 13 and correct FT conclusion\nAccept H\n0\nInsufficient evidence to support median not being 5.50 A1 BOTH conclusions correct from correct working, in context.\nLevel of uncertainty in language.\n9\n© UCLES 2022 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-41-q03",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-on-41-q03-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-on-41-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_41-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1861,
+                  0.249
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.249,
+                  0.2901
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2901,
+                  0.3521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3521,
+                  0.3932
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3932,
+                  0.4553
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4553,
+                  0.5391
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5391,
+                  0.5802
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5802,
+                  0.6422
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6422,
+                  0.6833
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a) Differences: M1\n4 -8 3 1 –7 11 19 6 10 –13 14 5 –9 12 Attempt at signed differences, allow 2 errors.\nSigned Ranks: M1\n3 –7 2 1 –6 10 14 5 9 –12 13 4 –8 11 Ranks, allow 4 errors.\n[P = 72, Q = 33] T = 33 A1 33 clearly identified.\nH : difference in population medians = 0 B1\n0\nH : difference in population medians > 0 Correct, allow m for this mark.\n1\nCritical tabular value = 25 B1\n33 > 25 M1 Compares their value of sum of ranks with their 25 and\naccept H conclusion.\n0\nInsufficient evidence to support claim A1 All correct except possibly first B1, in context, level of\nuncertainty in language.\n‘Prove’ scores A0.\n7\n\n3(b) Underlying/population distribution of differences is unknown (not B1\nknown to be normal)\n1\n© UCLES 2022 Page 8 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-on-42-q06",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-on-42-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-on-42-q06-p02.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-on-42-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_42-p12.png",
+          "/9231/answer-assets/9231_w22_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6398
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6398,
+                  0.6809
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6809,
+                  0.7639
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7639,
+                  0.8332
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8332,
+                  0.9025
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1958
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1958,
+                  0.2369
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2369,
+                  0.2998
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2998,
+                  0.3836
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.4247
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4247,
+                  0.5085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5085,
+                  0.5496
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_42.pdf?download=true",
+        "mark_scheme_text": "6(a) M1 Wrong test: max B1 for hypotheses, B1B1 for correct mean and\n359 3 342 1\nvariance\n374 5 355 2\n398 7 361 4\nAttempt at rankings (allow up to 4 errors)\n415 10 384 6\n427 11 401 8\n452 14 414 9\n461 16 437 12\n482 18 443 13\n502 20 454 15\n512 22 472 17\n545 23 491 19\n612 24 506 21\nTest statistic = 127 A1 Clearly identified\nH : population medians are equal B1\n0\nH : population median for X is greater than population median for\n1\nY\n1 B1\nMean = 1225=150\n2\n1 B1\nVariance = 121225=300\n12\n© UCLES 2022 Page 12 of 13\n\n6(a) 127.5−150 M1 Allow incorrect or no continuity correction.\n300\n−1.299 A1\nCompare with −1.645: −1.299−1.645, or 0.097 > 0.05 M1 Valid comparison with 1.645 or 0.05 and reach correct ft\nAccept H conclusion.\n0\nInsufficient evidence to support manager’s claim A1 Correct conclusion in context, following correct work, level of\nuncertainty in language.\n‘Prove’ is A0.\n9\n\n6(b) Not appropriate/no, not the same people B1 OE\nNo and reason needed, e.g. individuals in the samples cannot be\npaired up.\n1\n© UCLES 2022 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-43-q03",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-on-43-q03-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2022-on-43-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2022-on-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_43-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1861,
+                  0.249
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.249,
+                  0.2901
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2901,
+                  0.3521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3521,
+                  0.3932
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3932,
+                  0.4553
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4553,
+                  0.5391
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5391,
+                  0.5802
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5802,
+                  0.6422
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6422,
+                  0.6833
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a) Differences: M1\n4 -8 3 1 –7 11 19 6 10 –13 14 5 –9 12 Attempt at signed differences, allow 2 errors.\nSigned Ranks: M1\n3 –7 2 1 –6 10 14 5 9 –12 13 4 –8 11 Ranks, allow 4 errors.\n[P = 72, Q = 33] T = 33 A1 33 clearly identified.\nH : difference in population medians = 0 B1\n0\nH : difference in population medians > 0 Correct, allow m for this mark.\n1\nCritical tabular value = 25 B1\n33 > 25 M1 Compares their value of sum of ranks with their 25 and\naccept H conclusion.\n0\nInsufficient evidence to support claim A1 All correct except possibly first B1, in context, level of\nuncertainty in language.\n‘Prove’ scores A0.\n7\n\n3(b) Underlying/population distribution of differences is unknown (not B1\nknown to be normal)\n1\n© UCLES 2022 Page 8 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-41-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-mj-41-q04-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-mj-41-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6148
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6148,
+                  0.7808
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_41.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Differences (allow up to 3 errors)\n2 5 1 –6 42 11 –3 7 20 12 –8 –10 50\nA1 Correct rank order, ignore signs\n2 4 1 –5 12 9 –3 6 11 10 –7 –8 13\nP68, Q23 A1 CWO\nH : difference in population medians = 0 B1 ‘Population’ required. Accept use of m, not .\n0\nH 1 : population median in 2022 > population median in 2018 Do not accept ‘difference between population\nmedians > 0’ without 2022, 2018 OE specified\nCritical value 21 B1\n‘23’ > ‘21’ and accept H M1 Compare their 23 with their 21 and FT conclusion.\n0\nTheir 23 must be less than 46.\nInsufficient evidence to support researcher’s belief / insufficient evidence that A1 Correct conclusion in context, following correct\nthe (median) number of employees in 2022 is greater than the (median) number work, level of uncertainty in language (not ‘prove’,\nof employees in 2018 not ‘there is no evidence’), no contradictions.\nA0 if hypotheses reversed\n7\n\n4(b) Rank for G will now be +3, giving Q = 20 which is < 21 M1 Must include numbers, ft their 21 from part (a) and\nft their 20 (23 – 3)\nChange in conclusion A1 CWO\nCondone ‘reject H ’ OE.\n0\n2\n© UCLES 2023 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-42-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-mj-42-q04-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-mj-42-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-41-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_42-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6148
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6148,
+                  0.7808
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_42.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Differences (allow up to 3 errors)\n2 5 1 –6 42 11 –3 7 20 12 –8 –10 50\nA1 Correct rank order, ignore signs\n2 4 1 –5 12 9 –3 6 11 10 –7 –8 13\nP68, Q23 A1 CWO\nH : difference in population medians = 0 B1 ‘Population’ required. Accept use of m, not .\n0\nH 1 : population median in 2022 > population median in 2018 Do not accept ‘difference between population\nmedians > 0’ without 2022, 2018 OE specified\nCritical value 21 B1\n‘23’ > ‘21’ and accept H M1 Compare their 23 with their 21 and FT conclusion.\n0\nTheir 23 must be less than 46.\nInsufficient evidence to support researcher’s belief / insufficient evidence that A1 Correct conclusion in context, following correct\nthe (median) number of employees in 2022 is greater than the (median) number work, level of uncertainty in language (not ‘prove’,\nof employees in 2018 not ‘there is no evidence’), no contradictions.\nA0 if hypotheses reversed\n7\n\n4(b) Rank for G will now be +3, giving Q = 20 which is < 21 M1 Must include numbers, ft their 21 from part (a) and\nft their 20 (23 – 3)\nChange in conclusion A1 CWO\nCondone ‘reject H ’ OE.\n0\n2\n© UCLES 2023 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-43-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-mj-43-q03-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-mj-43-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_43-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.668
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.668,
+                  0.7712
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a) M1 Differences, allow at most 2 errors.\n5 7 -6 1 –4 2 8 26 –10\n4 6 -5 1 –3 2 7 9 –8\nA1 Correct rank order, ignore signs.\n[P = 29] Q = 16 A1 Condone P not excluded.\nH : population medians equal or m m B1 ‘Population’ required. Accept use of m, not .\n0 1 2\nDo not accept ‘difference between population medians > 0’\nH : population median X > population median Y or m m\n1 1 2 without X, Y OE specified.\nCritical value = 8 B1\n16 > 8 and accept H / not significant M1 Compare their ‘16’ with their ‘8’ and conclusion.\no\nTheir ‘16’ must be less than 23. Ignore their hypotheses.\nCondone ‘reject H ’.\n1\nInsufficient evidence to support teacher’s belief A1 Correct conclusion in context, following correct work, level of\nor uncertainty in language (not ‘prove’, not ‘there is no evidence’),\ninsufficient evidence that the marks/median in Paper 1 are/is no contradictions.\nhigher than the marks/median in Paper 2 e.g. Proves that the teacher is incorrect scores A0. A0 if\nhypotheses wrong way round.\n7\n\n3(b) The population differences are symmetrical (about the median B1 Words in bold, or their equivalent, are required.\ndifference)\n1\n© UCLES 2023 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-41-q06",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-on-41-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-on-41-q06-p02.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-on-41-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_41-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.8219
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_41.pdf?download=true",
+        "mark_scheme_text": "6 H : population medians are equal B1 Do not accept ‘differences between population medians <\n0\nH : population median after > population median before 0’ unless difference defined.\n1\nAllow H :m=22, H :m22.0\n0 1\nM1 Signed differences, allow at most 4 errors\n–0.8 -7 1.5 12 0.9 8 –3.4 –19 –2.6 –18\n0.1 1 4.5 21 –1.8 –14 3.7 20 –1.4 –11 M1 Attempt at ranks (ignore signs).\n0.3 3 –4.6 –22 0.2 2 5 23 1.9 15\n6.2 25 0.6 5 5.2 24 1 9 1.7 13\n–2.2 -16 0.7 6 1.3 10 –0.5 –4 2.3 17\n(W = 214) W = 111 A1 Cao identified, or used, as test statistic.\n+ −\n1 1 B1\nNormal: mean = n(n+1)= 2526=162.5\n4 4\n1 1 B1\nVariance = n(n+1)(2n+1)= 252651=1381.25\n24 24\n111.5−162.5 M1 Allow missing or incorrect continuity correction.\nz- value:\nTheir 111 must come from ranks.\n1381.25\n−1.37 A1 CAO\nTabular value is −1.645: ‘−1.37'−1.645, or 0.915<0.95 oe, accept H , M1 Consistent signs. Allow ‘not significant’.\n0\nInsufficient evidence to support the teacher’s claim A1 All correct. Correct conclusion in context, following\nInsufficient evidence to suggest that the distances thrown are further when it correct work, level of uncertainty in language.\nis hot\nA0 if hypotheses wrong way round or missing\n10\n© UCLES 2023 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-43-q06",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-on-43-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-on-43-q06-p02.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2023-on-43-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2023-on-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_43-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.8219
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_43.pdf?download=true",
+        "mark_scheme_text": "6 H : population medians are equal B1 Do not accept ‘differences between population medians <\n0\nH : population median after > population median before 0’ unless difference defined.\n1\nAllow H :m=22, H :m22.0\n0 1\nM1 Signed differences, allow at most 4 errors\n–0.8 -7 1.5 12 0.9 8 –3.4 –19 –2.6 –18\n0.1 1 4.5 21 –1.8 –14 3.7 20 –1.4 –11 M1 Attempt at ranks (ignore signs).\n0.3 3 –4.6 –22 0.2 2 5 23 1.9 15\n6.2 25 0.6 5 5.2 24 1 9 1.7 13\n–2.2 -16 0.7 6 1.3 10 –0.5 –4 2.3 17\n(W = 214) W = 111 A1 Cao identified, or used, as test statistic.\n+ −\n1 1 B1\nNormal: mean = n(n+1)= 2526=162.5\n4 4\n1 1 B1\nVariance = n(n+1)(2n+1)= 252651=1381.25\n24 24\n111.5−162.5 M1 Allow missing or incorrect continuity correction.\nz- value:\nTheir 111 must come from ranks.\n1381.25\n−1.37 A1 CAO\nTabular value is −1.645: ‘−1.37'−1.645, or 0.915<0.95 oe, accept H , M1 Consistent signs. Allow ‘not significant’.\n0\nInsufficient evidence to support the teacher’s claim A1 All correct. Correct conclusion in context, following\nInsufficient evidence to suggest that the distances thrown are further when it correct work, level of uncertainty in language.\nis hot\nA0 if hypotheses wrong way round or missing\n10\n© UCLES 2023 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-41-q02",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-mj-41-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5995
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_41.pdf?download=true",
+        "mark_scheme_text": "2 H 0 : practical results and written results are equal B1 Or H 0 : m P m W 0, H 1 : m P m W 0, oe\nH : practical results are greater than written results\n1 (m is population median).\nThere are 10 + signs; B(15, 0.5) soi M1\n(P(X 10)1PX 9 =) 1 – 0.849 = 0.151 A1 P(X ⩽ 5) = 0.151 (implies M1)\nCompare with 0.1: ‘0.151’ > 0.1 accept H M1 ‘0.151’ must come from a valid binomial\n0\ncalculation Correct ft conclusion for their 0.151\nand 0.1 Condone Reject H\n1\n‘Accept H ’ can be implied by a conclusion that is\n0\nconsistent with their 0.151 and 0.1\nInsufficient evidence to suggest that practical results are greater than written results A1 Correct work only, ignoring their hypotheses,\nconclusion in context with level of uncertainty in\nlanguage. Not ‘prove’.\nCondone ‘no sufficient’ ‘not enough’.\nDo not accept statements such as ‘there is\nsufficient evidence to suggest…..’.\n5\n© Cambridge University Press & Assessment 2024 Page 7 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-41-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-mj-41-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_41-p08.png",
+          "/9231/answer-assets/9231_s24_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7317
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.382,
+                  0.6326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6326,
+                  0.7526
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a) Signed differences M1 Allow one error.\n0.4 1.1 0.8 0.5 1 .2 0.9 1 .9 0.3 2.2 1 .6 0.6 1 .0\nRanks: 2 8 5 3 9 6 1 1 1 12 1 0 4 7 M1 Attempt at ranking.\n(P = 54) P = 24 A1 All ranks must be correct.\n+ -\nH : population median = 22.0 B1 Accept m used as ‘population median’\n0\nH : population median  22.0\n1\nCritical value from table = 17 B1\n‘24’ > ‘17’ Accept H M1 ‘24’ must come from a ranking of signed\n0\ndifferences, ‘17’ must be critical value from tables\n(7, 9, 10, 13, 17 or 21).\nCorrect ft conclusion for their 24 and their 17.\nCondone Reject H .\n1\n‘Accept H ’ can be implied by a conclusion that is\n0\nconsistent with their 24 and their 17.\nInsufficient evidence to support (population) median not being 22.0 A1 Correct work only, ignoring their hypotheses,\nconclusion in context with level of uncertainty in\nInsufficient evidence against the manager’s claim language. Not ‘prove’.\nCondone ‘no sufficient’ ‘not enough’.\nDo not accept statements such as ‘there is\nsufficient evidence to suggest…..’.\n7\n© Cambridge University Press & Assessment 2024 Page 8 of 15\n\n3(b) Distribution is symmetric about the population median B1 Need to see population or underlying distribution\nUnderlying/population distribution is symmetric about the median mentioned.\nUnderlying distribution is symmetric B0.\nPopulation distribution is symmetric B0.\n‘data’ implies B0 but condone ‘population data’\n‘mean’ implies B0.\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-42-q02",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-mj-42-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5995
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_42.pdf?download=true",
+        "mark_scheme_text": "2 H 0 : practical results and written results are equal B1 Or H 0 : m P m W 0, H 1 : m P m W 0, oe\nH : practical results are greater than written results\n1 (m is population median).\nThere are 10 + signs; B(15, 0.5) soi M1\n(P(X 10)1PX 9 =) 1 – 0.849 = 0.151 A1 P(X ⩽ 5) = 0.151 (implies M1)\nCompare with 0.1: ‘0.151’ > 0.1 accept H M1 ‘0.151’ must come from a valid binomial\n0\ncalculation Correct ft conclusion for their 0.151\nand 0.1 Condone Reject H\n1\n‘Accept H ’ can be implied by a conclusion that is\n0\nconsistent with their 0.151 and 0.1\nInsufficient evidence to suggest that practical results are greater than written results A1 Correct work only, ignoring their hypotheses,\nconclusion in context with level of uncertainty in\nlanguage. Not ‘prove’.\nCondone ‘no sufficient’ ‘not enough’.\nDo not accept statements such as ‘there is\nsufficient evidence to suggest…..’.\n5\n© Cambridge University Press & Assessment 2024 Page 7 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-42-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-mj-42-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_42-p08.png",
+          "/9231/answer-assets/9231_s24_ms_42-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7317
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.382,
+                  0.6326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6326,
+                  0.7526
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_42.pdf?download=true",
+        "mark_scheme_text": "3(a) Signed differences M1 Allow one error.\n0.4 1.1 0.8 0.5 1 .2 0.9 1 .9 0.3 2.2 1 .6 0.6 1 .0\nRanks: 2 8 5 3 9 6 1 1 1 12 1 0 4 7 M1 Attempt at ranking.\n(P = 54) P = 24 A1 All ranks must be correct.\n+ -\nH : population median = 22.0 B1 Accept m used as ‘population median’\n0\nH : population median  22.0\n1\nCritical value from table = 17 B1\n‘24’ > ‘17’ Accept H M1 ‘24’ must come from a ranking of signed\n0\ndifferences, ‘17’ must be critical value from tables\n(7, 9, 10, 13, 17 or 21).\nCorrect ft conclusion for their 24 and their 17.\nCondone Reject H .\n1\n‘Accept H ’ can be implied by a conclusion that is\n0\nconsistent with their 24 and their 17.\nInsufficient evidence to support (population) median not being 22.0 A1 Correct work only, ignoring their hypotheses,\nconclusion in context with level of uncertainty in\nInsufficient evidence against the manager’s claim language. Not ‘prove’.\nCondone ‘no sufficient’ ‘not enough’.\nDo not accept statements such as ‘there is\nsufficient evidence to suggest…..’.\n7\n© Cambridge University Press & Assessment 2024 Page 8 of 15\n\n3(b) Distribution is symmetric about the population median B1 Need to see population or underlying distribution\nUnderlying/population distribution is symmetric about the median mentioned.\nUnderlying distribution is symmetric B0.\nPopulation distribution is symmetric B0.\n‘data’ implies B0 but condone ‘population data’\n‘mean’ implies B0.\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-43-q01",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-mj-43-q01-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-mj-43-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_43-p06.png",
+          "/9231/answer-assets/9231_s24_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7421
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.502
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_43.pdf?download=true",
+        "mark_scheme_text": "1 M1 A1 Attempt at ranking from 1 to 19.\n21.4 4 20.9 2\nA1 for all correct.\n24.6 15 23.5 11\n25.3 18 24.8 16\n22.7 8 21.9 6\n20.8 1 23.4 10\n21.5 5 24.0 13\n22.9 9 23.8 12\n21.3 3 24.1 14\n22.3 7 25.1 17\n25.8 19\nTest statistic: 70 A1 If ranks reversed, then sum of ranks = 110, and then 9(9 + 10 + 1) – 110 = 70.\nH 0 : population median of X = population median of B1 Accept H 0 : m X m Y H 1 : m X m Y .\nY\nDo not accept any other notation.\nH population median of X < population median of\n1:\nY\nCritical value for m = 9, n = 10 is 61 B1 Using normal approximation implies last 3 marks are B0M0A0, max 4 out of 7.\n© Cambridge University Press & Assessment 2024 Page 6 of 15\n\n1 ‘70’ > ‘61’ accept H M1 ‘70’ must come from ranks 1 – 19, ‘61’ must be a critical value from the correct\n0\ntable.\nft conclusion for their 70 and their 61.\nCondone Reject H .\n1\n‘Accept H ’ can be implied by a conclusion in context that is consistent with their\n0\n70 and their 61.\nInsufficient evidence to suggest that population A1 Correct work only, ignoring their hypotheses, conclusion in context with level of\nmedians of X and Y are not equal uncertainty in language. Not ‘prove’ or equivalent.\nor Condone ‘no sufficient’ ‘not enough’.\nInsufficient evidence to suggest that population Do not accept statements such as ‘there is sufficient evidence to suggest…..’.\nmedian of X is less than median of Y\nor\nInsufficient evidence to support the interviewer’s\nbelief\n7\n© Cambridge University Press & Assessment 2024 Page 7 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-on-41-q02",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-on-41-q02-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-on-41-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_41-p06.png",
+          "/9231/answer-assets/9231_w24_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2047
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2047,
+                  0.2732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2732,
+                  0.3554
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3554,
+                  0.4464
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5157,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.5995
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5995,
+                  0.6406
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6406,
+                  0.7035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7035,
+                  0.7446
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7446,
+                  0.7857
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7857,
+                  0.8888
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3167,
+                  0.44
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.44,
+                  0.5858
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5858,
+                  0.6479
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6479,
+                  0.689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.689,
+                  0.7518
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7518,
+                  0.7929
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7929,
+                  0.8961
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_41.pdf?download=true",
+        "mark_scheme_text": "2(a) 2 4 −8 5 1 0 7 −3 6 −12 9 1 4 1 1 M1 Signed differences, allow one error.\n1 3 −7 4 9 6 −2 5 −11 8 1 2 1 0 M1 Attempt at ranking.\n(Sum of + ranks = 58) Test statistic = 20 A1\nH : population median for teacher 2 = population median for teacher 1 B1\n0\nH : population median for teacher 2 > population median for teacher 1 Allow use of m for population median.\n1\nCritical value, from tables, is 17 B1\n‘20’ > 17, accept H M1\n0\nInsufficient evidence to support the claim A1 Correct work only except possibly hypotheses, in\nInsufficient evidence that the scores of Teacher 2 are higher than those of Teacher 1 context, level of uncertainty in language.\n7\n© Cambridge University Press & Assessment 2024 Page 6 of 11\n\n2(b) New test statistic is ‘13’ B1 FT Their 20 minus 7.\n13 < 17, so conclusion is now ‘reject H ’, (sufficient evidence to support claim) B1 Must be 13 and 17.\n0\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-42-q06",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-on-42-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-on-42-q06-p02.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-on-42-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_42-p12.png",
+          "/9231/answer-assets/9231_w24_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2893
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2893,
+                  0.4327
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4327,
+                  0.4738
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4738,
+                  0.5367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.5987
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5987,
+                  0.6712
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6712,
+                  0.776
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.776,
+                  0.8227
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.249
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_42.pdf?download=true",
+        "mark_scheme_text": "6 Signed differences from 51.0 M1 Allow up to 2 errors.\n0.3 1.0 2.4 - 1.8 - 1.7 0.1 1.2 - 3.8\n2.0 - 2.5 - 1.6 - 0.7 - 0.2 0.6 - 1.9 1.3\n0.8 1.4 - 3.1 - 2.1 - 0.4 0.9\nM1 Attempt at ranking of signed differences from\n3 9 19 -15 -14 1 10 -22\n51.0.\n17 -20 -13 -6 -2 5 -16 11\n7 12 -21 -18 -4 8\nSmaller sum is 102 A1 151\nH : population median is 51.0 (seconds) B1 Allow m.\n0\nH population median is less than 51.0 (seconds)\n1:\nNormal approximation: mean =126.5 B1 Both.\nvariance = 948.75\n'102'+0.5−126.5 M1 Allow no continuity correction.\n948.75\n−0.779 A1 Accept 0.779.\nAccept p-value = 0.218.\n(A0 for z = – 0.795 or p = 0.213 from no\ncontinuity correction).\n'−0.779' −1.645 accept H M1 Or ‘0.218’ > 0.05 or ‘0.782’ < 0.95\n0\n© Cambridge University Press & Assessment 2024 Page 12 of 13\n\n6 Insufficient evidence to suggest that (population) median is less than 51.0 seconds/ A1 Correct work only, except possibly hypotheses, in\nInsufficient evidence to support the claim context, level of uncertainty in language.\nAlternative approach using critical values.\n9\n© Cambridge University Press & Assessment 2024 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-on-43-q02",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-on-43-q02-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2024-on-43-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2024-on-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_43-p06.png",
+          "/9231/answer-assets/9231_w24_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2047
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2047,
+                  0.2732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2732,
+                  0.3554
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3554,
+                  0.4464
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5157,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.5995
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5995,
+                  0.6406
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6406,
+                  0.7035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7035,
+                  0.7446
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7446,
+                  0.7857
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7857,
+                  0.8888
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3167,
+                  0.44
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.44,
+                  0.5858
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5858,
+                  0.6479
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6479,
+                  0.689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.689,
+                  0.7518
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7518,
+                  0.7929
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7929,
+                  0.8961
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_43.pdf?download=true",
+        "mark_scheme_text": "2(a) 2 4 −8 5 1 0 7 −3 6 −12 9 1 4 1 1 M1 Signed differences, allow one error.\n1 3 −7 4 9 6 −2 5 −11 8 1 2 1 0 M1 Attempt at ranking.\n(Sum of + ranks = 58) Test statistic = 20 A1\nH : population median for teacher 2 = population median for teacher 1 B1\n0\nH : population median for teacher 2 > population median for teacher 1 Allow use of m for population median.\n1\nCritical value, from tables, is 17 B1\n‘20’ > 17, accept H M1\n0\nInsufficient evidence to support the claim A1 Correct work only except possibly hypotheses, in\nInsufficient evidence that the scores of Teacher 2 are higher than those of Teacher 1 context, level of uncertainty in language.\n7\n© Cambridge University Press & Assessment 2024 Page 6 of 11\n\n2(b) New test statistic is ‘13’ B1 FT Their 20 minus 7.\n13 < 17, so conclusion is now ‘reject H ’, (sufficient evidence to support claim) B1 Must be 13 and 17.\n0\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-41-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-mj-41-q05-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-mj-41-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_41-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6092
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6092,
+                  0.809
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.809,
+                  0.9122
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) H :m =m B1 If in words, must contain ‘population median’.\n0 s c\nAllow H : m = 0, H : m > 0 (or < 0) if defined\nH :m m 0 d 1 d\n1 s c or consistent with working.\nd 21 19 –2 22 –10 4 16 27 35 29 M1 Attempt at differences.\nRank 6 5 –1 7 –3 2 4 8 10 9\nM1 Attempt at (signed) ranks.\n(P=51, Q=4) T =4 A1 Allow errors in positive ranks.\n'4'≤10, reject H (significant). M1 Compare their 4 (from rank sum only) with 10\n0\n& appropriate conclusion (allow in terms of H ).\n1\nReject H can be implied by an attempt at an\n0\nappropriate conclusion in context.\nAllow M1 for comparison of their 4 (from rank\nsum only) with 8 and appropriate conclusion.\nSufficient evidence to suggest that children, on average, complete the cartoon puzzle A1 CWO ignoring hypotheses.\nmore quickly than the seaside puzzle. In context, level of uncertainty in language.\nOR Sufficient evidence to support the researcher’s belief. A0 for T =4 from incorrect ranks/differences.\n6\n\n5(b) \n\nX ~B(10, 0.5)\n\nP(X ≤2)=0.0547 B1 OR P(X ≥8)=0.0547.\n'0.0547'0.05, accept H (not significant). M1 Compare their 0.0547 with 0.05 and appropriate\n0\nconclusion (may be in terms of H ).\n1\nIn part 5(a) H is rejected, in part 5(b) H is accepted, so opposite conclusion reached. A1 CWO, compares with test result in part 5(a).\n0 0\n3\n\n5(c) The order of the tests means that children may do the second test quicker (or slower) B1 Credit any valid comment in context.\nbecause, for example, they have had practice (or are tired).\n1\n© Cambridge University Press & Assessment 2025 Page 14 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-42-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-mj-42-q05-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-mj-42-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_42-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6076
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6076,
+                  0.8066
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8066,
+                  0.9106
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) H :m =m B1 If in words, must contain ‘population median’.\n0 s c\nAllow H : m = 0, H : m > 0 (or < 0) if defined\nH :m m 0 d 1 d\n1 s c or consistent with working.\nd 21 19 –2 22 –10 4 16 27 35 29 M1 Attempt at differences.\nRank 6 5 –1 7 –3 2 4 8 10 9\nM1 Attempt at (signed) ranks.\n(P=51, Q=4) T =4 A1 Allow errors in positive ranks.\n'4'≤10, reject H (significant). M1 Compare their 4 (from rank sum only) with 10\n0\n& appropriate conclusion (allow in terms of H ).\n1\nReject H can be implied by an attempt at an\n0\nappropriate conclusion in context.\nAllow M1 for comparison of their 4 (from rank\nsum only) with 8 and appropriate conclusion.\nSufficient evidence to suggest that children, on average, complete the cartoon puzzle A1 CWO ignoring hypotheses.\nmore quickly than the seaside puzzle. In context, level of uncertainty in language.\nOR Sufficient evidence to support the researcher’s belief. A0 for T =4 from incorrect ranks/differences.\n6\n\n5(b) \n\nX ~B(10, 0.5)\n\nP(X ≤2)=0.0547 B1 OR P(X ≥8)=0.0547.\n'0.0547'0.05, accept H (not significant). M1 Compare their 0.0547 with 0.05 and appropriate\n0\nconclusion (may be in terms of H ).\n1\nIn part 5(a) H is rejected, in part 5(b) H is accepted, so opposite conclusion reached. A1 CWO, compares with test result in part 5(a).\n0 0\n3\n\n5(c) The order of the tests means that children may do the second test quicker (or slower) B1 Credit any valid comment in context.\nbecause, for example, they have had practice (or are tired).\n1\n© Cambridge University Press & Assessment 2025 Page 14 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-mj-43-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-mj-43-q04-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-mj-43-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_43-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9379
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8961
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_43.pdf?download=true",
+        "mark_scheme_text": "4 H : population medians are equal for under 25s and over 50s (or m =m ). B1 B0 for defining m as median, not population\n0 25 50\nmedian.\nH : population median for under 25s < population median time for over 50s\n1\n(or m m ).\n25 50\nM1 Attempt at ranks using the integers 1 to 14\n198 5 178 1\n(ranks may be reversed).\n212 8 181 2\n217 9 183 3\n229 11 192 4\n235 13 203 6\n242 14 209 7\n223 10\n231 12\nSum of ranks for sample of size 6: R =60 A1 Note: R =30 from reverse ranks.\n6 6\n6 ( 6+8+1 ) −'R ' [=30] M1 Note:6(6+8+1)−'R '=60 from reverse ranks.\n6 6\n[W =min(60,30)=] 30 A1\nCritical value for n=6, m=8 is 31. B1\n'30'≤31, reject H\n0\n(significant). M1 Compare their W with 31 and appropriate\nconclusion (may be in terms of H ).\n1\nReject H may be implied by attempt at\n0\nappropriate conclusion in context.\nSufficient evidence to suggest that older people take longer to react. A1 Correct conclusion in context from correct\nOR Sufficient evidence to support researcher’s claim. working ignoring hypotheses.\nLevel of uncertainty in language used (for\nexample, not ‘prove’).\n8\n© Cambridge University Press & Assessment 2025 Page 13 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-44-q02",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-mj-44-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_44-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6197,
+                  0.7446
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_44.pdf?download=true",
+        "mark_scheme_text": "2(a) H : population median=8.00 B1 Allow m, but not . If m defined, must see population.\n0\nH : population median8.00\n1\n–0.34, 0.48, 0.21, –0.02, 0.01, –0.23, 0.25, 0.11, 0.03, 0.16, –0.08 M1 Attempt at (signed) differences.\n–10, 11, 7, –2, 1, –8, 9, 5, 3, 6, –4 M1 Attempt at (signed) ranks, ranks may be reversed.\n(P=42, Q=24) T =24 A1\n'24' > 13, accept H (not significant). M1 Compare their 24 (from rank sum only) with 13 and appropriate\n0\nconclusion (may be in terms of H ).\n1\nAccept H can be implied by an attempt at an appropriate\n0\nconclusion in context.\nAllow M1 for comparison of their 24 (from rank sum only) with\n10 and appropriate conclusion.\nInsufficient evidence to support/suggest that the average sound A1 Correct conclusion in context from correct working ignoring\nlevel is more than 8.00. hypotheses.\nLevel of uncertainty in language used (for example, not ‘prove’).\nMust refer to average/median sound (level).\n6\n\n2(b) It is not known if the population is normal. B1 Must refer to population and/or distribution.\nIt is not known if the (underlying) distribution is normal. B0 for data is normal.\nB0 for (population) differences are normal.\n1\n© Cambridge University Press & Assessment 2025 Page 10 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-41-q04",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 4,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-on-41-q04-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_41-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4706,
+                  0.8421
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_41.pdf?download=true",
+        "mark_scheme_text": "4 128(28+1) =203 B1 Both expressions correct. Implied by 203 and 1928.5 seen.\n4\n1 28(28+1)(56+1) =1928.5\n24\nT +0.5−'203' M1 Correct form or expression for CI with any z-value.\nz=\nCondone T or T−0.5 instead of T+0.5 for M1.\n'1928.5'\nT +0.5−'203' M1 Compares their z with 2.576.\n−2.576\n'1928.5' Condone T or T−0.5 instead of T+0.5 for M1.\nT 89.4 A1 Allow T =89.4.\nT =90 A1 All correct with no errors seen, including correct continuity\ncorrection.\n5\n© Cambridge University Press & Assessment 2025 Page 11 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-42-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-on-42-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_42-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1505,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.249
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.249,
+                  0.8719
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_42.pdf?download=true",
+        "mark_scheme_text": "1(a) Data has outliers / is skewed / lacks symmetry, suggesting B1 Must be in context.\npopulation/distribution may not be symmetrical. Condone no explicit mention of population/distribution or a definite\nstatement relating to population.\n1\n\n1(b) H : population median is [$]32,500. B1 Allow m, but not . If m defined, must see population.\n0\nH 1 : population median is not [$]32,500. Median not mean or average.\nTest statistic = 4 (or 11) B1 Can be implied by P(X ≤4) or P(X 4).\n(For use of Normal approximation, the value of the test statistic can be\nimplied by 4.5 or 3.5 for 4 and 10.5 or 11.5 for 11).\n[ X ~B(15,0.5)] B1 AWRT 0.0592.\nMight see 0.1184/0.1185/0.118/0.119 from2P(X ≤4) or 2P(X≥11).\nP(X≤4)=0.0592 OR P(X≥11)=0.0592\nUse of N(7.5,3.75) scores B1 for ±1.549.\n'0.0592'0.05 , accept H / do not reject H / not significant. M1 Compare their 0.0592 (must be a tail probability) with 0.05 (or 0.1 if\n0 0\n1-tail test used) OE and appropriate result (may be in terms of H ).\n1\nResult may be implied by an attempt at an appropriate conclusion in\ncontext ignoring hypotheses.\nUse of Normal: compare their ±1.549 with ±1.645, signs must be\nconsistent (1.282 for 1-tail test).\nInsufficient evidence to reject [company’s] claim. A1 Correct conclusion from correct working ignoring hypotheses.\nOR In context.\nInsufficient evidence to suggest that median [salary] is not Level of uncertainty in language is used (for example, not ‘prove’).\n[$]32,500. Allow “Not enough evidence / no sufficient evidence that / to show /\nconclude that…”.\nDo not accept “No evidence…”.\nDo not accept statements such as “there is sufficient evidence to\nsuggest…”.\n5\n© Cambridge University Press & Assessment 2025 Page 9 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-43-q04",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 4,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-on-43-q04-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2025-on-41-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_43-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4706,
+                  0.8421
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_43.pdf?download=true",
+        "mark_scheme_text": "4 128(28+1) =203 B1 Both expressions correct. Implied by 203 and 1928.5 seen.\n4\n1 28(28+1)(56+1) =1928.5\n24\nT +0.5−'203' M1 Correct form or expression for CI with any z-value.\nz=\nCondone T or T−0.5 instead of T+0.5 for M1.\n'1928.5'\nT +0.5−'203' M1 Compares their z with 2.576.\n−2.576\n'1928.5' Condone T or T−0.5 instead of T+0.5 for M1.\nT 89.4 A1 Allow T =89.4.\nT =90 A1 All correct with no errors seen, including correct continuity\ncorrection.\n5\n© Cambridge University Press & Assessment 2025 Page 11 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-44-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 6,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-on-44-q06-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2025-on-44-q06-p02.png"
+      ],
+      "source_pages": [
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_44-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.7849
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7849,
+                  0.9098
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_44.pdf?download=true",
+        "mark_scheme_text": "6(a) H : population median mark for school A is equal to population B1 Allow m, but not . If m defined, must see population.\n0\nmedian mark for school B.\nH : population median mark for school A is not equal to\n1\npopulation median mark for school B.\n1123(123+147+1) =16666.5 B1 Both expressions correct.\n2\nImplied by 16666.5 and 408329.25 seen.\n1 123147(123+147+1) =408329.25\n12\n15355+0.5−'16666.5' M1 OR attempts to find critical value or p-value using their mean and\nvariance. Condone continuity correction omitted or incorrect.\n'408329.25'\n−2.05 A1 AWRT −2.05 or CV = 15414 or p=0.0201.\nCondone continuity correction omitted or incorrect.\n−2.05−1.96 OR 0.9800.975 OR 0.0200.025 OR M1 Compare their 2.05 with 1.96 (consistent signs) or their 0.980\n15355+0.515414, reject H / significant. with 0.975, or their 0.020/0.040 with 0.025/0.05 or their 15355.5\n0\nwith 15414 (condone continuity correction omitted or incorrect).\nConsistent signs and appropriate result (may be in terms of H ).\n1\nTest result can be implied by an attempt at an appropriate\nconclusion in context.\nSufficient evidence to suggest that there is a difference in average A1 Correct conclusion from correct working, ignoring hypotheses.\nmarks between the students in school A and B. Must consider continuity correction e.g. 15355.5 seen.\nOR In context.\nSufficient evidence to suggest that, on average, the test scores for Level of uncertainty in language is used (for example, not ‘prove’).\nstudents at the two schools are not equal. Do not accept statements such as ‘there is insufficient evidence to\nsuggest…’.\n6\n\n6(b) The (underlying) distributions are symmetrical/similar shape. B1\nOR The populations are symmetrical/similar shape.\nOR No repeated marks.\n1\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2026-mj-41-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2026-mj-41-q01-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2026-mj-41-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-41.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_41-p07.png",
+          "/9231/answer-assets/9231_s26_ms_41-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2699
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8856
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-41.pdf?download=1",
+        "mark_scheme_text": "1(a) Data has outliers / is skewed / lacks symmetry, suggesting population / distribution may B1 Condone no explicit mention of\nnot be symmetrical. population/distribution or a definite statement\nrelating to population.\nAllow comment about tied ranks.\n1\n© Cambridge University Press & Assessment 2026 Page 7 of 17\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n1(b) H : population median is 8. B1 Allow m, but not .\n0\nH 1 : population median is greater than 8. If m defined, must see population.\nMedian, not mean or average.\n© Cambridge University Press & Assessment 2026 Page 8 of 17\nX ~ B ( 1 5 , 0 .5 ) B1 SOI, may be implied by N ( 7 .5 , 3 .7 5 ) .\n15 15 15\nP(X ≤3)=(0.5)15 +  (0.5)15 +  (0.5)15 +  (0.5)15\n 1   2  3\nOR\n\n 3 (  0 .5\n3\n)\n.7\n−\n5\n7 .5 \nM1 Attempt at using binomial distribution with 4\nterms. May calculate P(X ≥12).\nImplied by AWRT 0.018.\nOR Attempt to use correct normal approximation,\nignoring continuity correction.\nImplied by AWRT  2 .0 7 ,  2 .3 2 o r  2.58.\n0 .0 1 7 6 A1 AWRT 0.018\nOR M1A1 for unsupported 0.018 or 2.07 from\n2.07 normal approximation.\n‘0.0176’ < 0.05, reject H / significant. M1 Compare their 0.0176 with 0.05 and appropriate\n0\nOR conclusion (may be in terms of H ).\n1\n2.07 > 1.645, reject H / significant. Their 0.0176 must come from use of binomial.\n0\nTest result can be implied by an attempt at an\nappropriate conclusion in context.\nFor normal approximation, compare their  2 .0 7\n(must come from attempt at standardising) with\n1.645 or 1.64 or 1.65, signs must be consistent.\nSufficient evidence to support the manager’s belief. A1 Correct conclusion from correct working, ignoring\nhypotheses.\nIn context. Level of uncertainty in language is\nused (for example, not ‘prove’).\nDo not accept statements such as ‘there is\ninsufficient evidence to suggest…’.\n6\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-42-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2026-mj-42-q01-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2026-mj-42-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-42.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_42-p07.png",
+          "/9231/answer-assets/9231_s26_ms_42-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2699
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8864
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-42.pdf?download=1",
+        "mark_scheme_text": "1(a) Data has outliers / is skewed / lacks symmetry, suggesting population / distribution may B1 Condone no explicit mention of\nnot be symmetrical. population/distribution or a definite statement\nrelating to population.\nAllow comment about tied ranks.\n1\n© Cambridge University Press & Assessment 2026 Page 7 of 17\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n1(b) H : population median is 8. B1 Allow m, but not .\n0\nH 1 : population median is greater than 8. If m defined, must see population.\nMedian, not mean or average.\n© Cambridge University Press & Assessment 2026 Page 8 of 17\nX ~ B ( 1 5 , 0 .5 ) B1 SOI, may be implied by N ( 7 .5 , 3 .7 5 ) .\n15 15 15\nP(X ≤3)=(0.5)15 +  (0.5)15 +  (0.5)15 +  (0.5)15\n 1   2  3\nOR\n\n 3 (  0 .5\n3\n)\n.7\n−\n5\n7 .5 \nM1 Attempt at using binomial distribution with 4\nterms. May calculate P(X ≥12).\nImplied by AWRT 0.018.\nOR Attempt to use correct normal approximation,\nignoring continuity correction.\nImplied by AWRT 2.07, 2.32 or 2.58.\n0 .0 1 7 6 A1 AWRT 0.018\nOR M1A1 for unsupported 0.018 or 2.07 from\n2.07 normal approximation.\n‘0.0176’ < 0.05, reject H / significant. M1 Compare their 0.0176 with 0.05 and appropriate\n0\nOR conclusion (may be in terms of H ).\n1\n2.07 > 1.645, reject H / significant. Their 0.0176 must come from use of binomial.\n0\nTest result can be implied by an attempt at an\nappropriate conclusion in context.\nFor normal approximation, compare their  2 .0 7\n(must come from attempt at standardising) with\n1.645 or 1.64 or 1.65, signs must be consistent.\nSufficient evidence to support the manager’s belief. A1 Correct conclusion from correct working, ignoring\nhypotheses.\nIn context. Level of uncertainty in language is\nused (for example, not ‘prove’).\nDo not accept statements such as ‘there is\ninsufficient evidence to suggest…’.\n6\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-43-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2026-mj-43-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-43.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.8082
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-43.pdf?download=1",
+        "mark_scheme_text": "2(a) Population of differences may not be normally distributed. B1 Allow underlying/parent distribution for population.\nB0 for population mean may not be normal.\nB0 for (underlying) data may not be normal.\n1\n\n2(b) H : difference in population medians =0\n0\nH : difference in population medians\n1\n© Cambridge University Press & Assessment 2026 Page 10 of 15\n 0\nB1 Allow use of m\nd\nor m\n1\n− m\n2\nOE. If m defined, must include\nreference to population. Median not mean or average.\nDifferences: 4, 8, 15, 3, –1, –2, 5, –7, 11, 6 M1 Attempt at differences (at most 2 errors).\nSigned ranks: 4, 8, 10, 3, –1, –2, 5, –7, 9, 6 M1 Attempt at signed ranks from an attempt at differences.\n P = 4 5 , Q = 1 0  T=10 A1\nCritical value = 8 B1\n'1 0 '  '8 ' , accept H / do not reject H / not significant. M1 Compare their 10 with their 8 (their 8 may be 13, 10, 8, 5 or 3)\n0 0\nand appropriate conclusion (may be in terms of H ).\n1\nTheir 10 must come from a valid attempt at ranking.\nTest result can be implied by an attempt at an appropriate\nconclusion in context.\nInsufficient evidence to support that there is (on average) a A1 Correct conclusion from correct working ignoring hypotheses.\ndifference between the marks (awarded by the teachers). In context.\nLevel of uncertainty in language used (for example, not ‘prove’).\nDo not accept ‘No evidence…’.\nDo not accept statements such as ‘there is sufficient evidence to\nsuggest…’.\n7\nTrace ID: PC-1E62B2C2D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/43 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-44-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2026-mj-44-q04-p01.png",
+        "/9231/9231-topic-44-non-parametric-tests/assets/9231-2026-mj-44-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-44.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_44-p13.png",
+          "/9231/answer-assets/9231_s26_ms_44-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3779,
+                  0.419
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4883,
+                  0.614
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.614,
+                  0.6551
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2127,
+                  0.2748
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2748,
+                  0.3376
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3376,
+                  0.3828
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3828,
+                  0.5512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5512,
+                  0.7671
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7671,
+                  0.8082
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8082,
+                  0.8703
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8703,
+                  0.9114
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-44.pdf?download=1",
+        "mark_scheme_text": "4(a) Reduces the uncertainty/variability from choosing cyclists of different abilities. B1 Allow for an attempt at an explanation that\npairing/differences/matching leads to improved\nOR accuracy/precision/clarity/sensitivity/certainty.\nControls for differences between different cyclists.\n1\n© Cambridge University Press & Assessment 2026 Page 13 of 18\nTrace ID: PC-1430F78DC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b) H : population median difference= 0 B1 Allow\n0\nH : population median difference > 0 1\n© Cambridge University Press & Assessment 2026 Page 14 of 18\nm , m\nd\n, m\na\n− m\nc\nOE but not .\nIf m defined, must see population.\nMedian not mean or average.\n3.9 3 8 –1.4 1.8 3.7 0.1 0.2 –0.3 2.9 M1 Attempt at (signed) differences. At most 2\nerrors. May be seen with table before 4(a).\n9 7 10 –4 5 8 1 2 –3 6 M1 Attempt at (signed) ranks, ranks may be\nreversed. May be seen with table before 4(a).\n[P=48] Q = 7 A1 Ignore any errors in positive ranks.\n'7' < 10, reject H / significant. M1 Compare their 7 with 10 and appropriate\n0\nconclusion (may be in terms of H ). Note that if\n1\ntheir 7 is 10, they should still reject H .\n0\nTheir 7 must come from attempt at ranks and be\nthe smaller of their P and Q. Test result can be\nimplied by an attempt at an appropriate\nconclusion in context ignoring hypotheses.\nSufficient evidence to support the club captains’ belief. A1 Correct conclusion from correct working\nignoring hypotheses.\nOR A0 for Q=7 from incorrect ranks.\nIn context. Level of uncertainty in language used\nSufficient evidence to suggest that the anticlockwise route takes longer (to complete (for example, not ‘prove’).\non average than the clockwise route). Allow ‘(Some/enough) evidence that/to\nshow/conclude that…’.\nDo not accept statements such as ‘there is\ninsufficient evidence to suggest…’.\n6\n\n4(c) The population of differences is symmetrical. B1 Allow underlying/parent distribution for\npopulation.\n1\nTrace ID: PC-1430F78DC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

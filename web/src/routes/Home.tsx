@@ -28,7 +28,7 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <p className="m-0 text-[13px] text-ink-muted">A2 topics, plus AS Psychology. 2026 sessions show as unavailable where they were unpublished at collection time.</p>
+          <p className="m-0 text-[13px] text-ink-muted">A-Level topics, plus AS Psychology and Further Mathematics. Sessions show as unavailable where the download source did not provide them.</p>
         </main>
 
         <aside className="flex flex-col gap-7">

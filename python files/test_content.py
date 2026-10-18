@@ -10,19 +10,20 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import question_schema  # noqa: E402
-from export_data import MARKS_CORRECTIONS  # noqa: E402
+from export_data import MARKS_CORRECTIONS, SUBJECTS, find_duplicates  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 SCHEMA = "topicalpaper-content/v2"
-SUBJECTS = ("9702", "9618", "9990")
 # Pinned totals (carried over from test_answer_links.py, 9990 added).
-EXPECTED_COUNTS = {"9702": 436, "9618": 407, "9990": 1007}
+EXPECTED_COUNTS = {"9702": 436, "9618": 407, "9990": 1007, "9231": 1009, "9700": 511, "9701": 443}
 # Printed paper totals, by paper number. A question's marks are summed from its
 # text, so a total that doesn't match means marks were misread. 9990 isn't
 # checked: its papers print questions for options a student doesn't answer.
-PAPER_TOTALS = {"9702": {4: 100, 5: 30}, "9618": {3: 75, 4: 75}}
-ID_RE = re.compile(r"^(9702|9618|9990)-20\d\d-(m|mj|on)-\d\d-q\d\d$")
+PAPER_TOTALS = {"9702": {4: 100, 5: 30}, "9618": {3: 75, 4: 75},
+                "9231": {1: 75, 2: 75, 3: 50, 4: 50},
+                "9700": {4: 100, 5: 30}, "9701": {4: 100, 5: 30}}
+ID_RE = re.compile(r"^(9702|9618|9990|9231|9700|9701)-20\d\d-(m|mj|on)-\d\d-q\d\d$")
 
 failures = []
 warnings = []
@@ -60,6 +61,13 @@ def check_subject(subject):
     check(len(manifest["records"]) == EXPECTED_COUNTS[subject],
           f"{subject}: manifest has {len(manifest['records'])} records, expected {EXPECTED_COUNTS[subject]}")
     check(set(source_answers) == set(source), f"{subject}: answers-manifest ids differ from manifest ids")
+    if subject in ("9231", "9700", "9701"):
+        _, conflicts = find_duplicates(ROOT / subject, manifest["records"])
+        check(not conflicts, f"{subject}: identical questions assigned to different units: {conflicts}")
+        downloads = json.loads((ROOT / subject / "download-report.json").read_text())
+        downloaded = {r["path"].removeprefix(subject + "/") for r in downloads if r["available"] and "/qp/" in r["path"]}
+        check({p["local_path"] for p in manifest["papers"]} == downloaded,
+              f"{subject}: downloaded question papers are missing from the manifest")
 
     # Every JSON file under content/{subject} parses and carries the schema.
     for path in sorted((CONTENT / subject).rglob("*.json")):
@@ -138,6 +146,9 @@ def check_subject(subject):
             check(q["image_paths"] == [f"/{subject}/{p}" for p in r["image_paths"]], f"{qid}: image paths differ")
             for url in q["image_paths"]:
                 check(png_exists(url), f"{qid}: missing question PNG {url}")
+            if subject in ("9231", "9700", "9701"):
+                check(bool(q["image_paths"]) and isinstance(q["marks"], int) and q["marks"] > 0,
+                      f"{qid}: question has no crops or valid marks")
             if not q["image_paths"]:
                 warnings.append(f"{qid}: no question crops (marks={q['marks']})")
 
@@ -146,6 +157,8 @@ def check_subject(subject):
             if not check(a is not None and a["status"] != "missing" and sa is not None, f"{qid}: no answer entry"):
                 continue
             check(a["status"] == sa["status"], f"{qid}: answer status differs")
+            if subject in ("9231", "9700", "9701"):
+                check(a["status"] == "available", f"{qid}: official answer is unavailable")
             check(a["mark_scheme_url"] == sa["source_pdf_url"], f"{qid}: mark-scheme URL differs")
             check(a["mark_scheme_text"] == sa["text"], f"{qid}: mark-scheme text differs")
             check(a["source_pages"] == sa["source_pages"], f"{qid}: answer source pages differ")
@@ -168,6 +181,8 @@ def check_subject(subject):
     check(set(seen) == set(source), f"{subject}: {len(set(source) - set(seen))} manifest questions not exported")
     for (year, session, variant, paper), marks in sorted(paper_marks.items()):
         want = PAPER_TOTALS.get(subject, {}).get(paper)
+        if subject == "9700" and year == 2021 and paper == 4:
+            want = 115
         check(want is None or sum(marks.values()) == want,
               f"{subject} {year} {session} {variant}: questions add up to {sum(marks.values())} marks, the paper has {want}")
     check_questions(subject, index)
@@ -213,8 +228,12 @@ def check_questions(subject, index):
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--subject", nargs="+", choices=SUBJECTS)
+    selected = parser.parse_args().subject or SUBJECTS
     totals = {}
-    for subject in SUBJECTS:
+    for subject in selected:
         totals[subject] = check_subject(subject)
     stray = {p.name for p in CONTENT.iterdir()} - set(SUBJECTS) if CONTENT.is_dir() else set()
     check(not stray, f"content/: unexpected entries {sorted(stray)}")

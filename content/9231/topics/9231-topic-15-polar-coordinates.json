@@ -1,0 +1,4016 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 15,
+    "label": "Polar coordinates",
+    "slug": "9231-topic-15-polar-coordinates"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-11-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-mj-11-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-mj-11-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_11-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4222,
+                  0.6519
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6519,
+                  0.9049
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_11.pdf?download=true",
+        "mark_scheme_text": "5(a) θ=0 B1 B1 Initial line with correct position and shape of curve.\nSCB1 if correct shape with wrong starting position.\nPole position must be clear.\nacot1π=2 3a=2 B1 Substitutes θ= 1π. AG.\n6 6\n3\n\n5(b) 1 1 6 π 4cot2 ( 1π−θ ) dθ M1 Uses 1r2dθ with correct limits.\n2\n2 3\n0\n( ) ( )\n2 0 1 6 π cosec2 ( 1 3 π−θ ) −1dθ=2  cot ( 1 3 π−θ ) −θ  0 1 6 π M1 A1 Uses cot2 1 3 π−θ =cosec2 1 3 π−θ −1 and integrates.\n( )\n2 3−1π−1 3 = 4 3−1π A1 OE, must be exact.\n6 3 3 3\n4\n\n5(c) cosπcosθ+sinπsinθ M1 Uses the identities for cos(A−B) and sin(A−B). Or\nr =2 3 3\nsinπcosθ−cosπsinθ identity for tan (A – B).\n3 3\nx2 + y2 =2 rcosθ+ 3rsinθ M1 Applies r = x2 + y2,x=rcosθ and y=rsinθ.\n3rcosθ−rsinθ\n( ) ( )\n2 x+ y 3 = x 3−y x2 + y2 A1 AG.\n3\n© UCLES 2021 Page 10 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-mj-12-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-mj-12-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-mj-12-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-11-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_12-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4222,
+                  0.6519
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6519,
+                  0.9049
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_12.pdf?download=true",
+        "mark_scheme_text": "5(a) θ=0 B1 B1 Initial line with correct position and shape of curve.\nSCB1 if correct shape with wrong starting position.\nPole position must be clear.\nacot1π=2 3a=2 B1 Substitutes θ= 1π. AG.\n6 6\n3\n\n5(b) 1 1 6 π 4cot2 ( 1π−θ ) dθ M1 Uses 1r2dθ with correct limits.\n2\n2 3\n0\n( ) ( )\n2 0 1 6 π cosec2 ( 1 3 π−θ ) −1dθ=2  cot ( 1 3 π−θ ) −θ  0 1 6 π M1 A1 Uses cot2 1 3 π−θ =cosec2 1 3 π−θ −1 and integrates.\n( )\n2 3−1π−1 3 = 4 3−1π A1 OE, must be exact.\n6 3 3 3\n4\n\n5(c) cosπcosθ+sinπsinθ M1 Uses the identities for cos(A−B) and sin(A−B). Or\nr =2 3 3\nsinπcosθ−cosπsinθ identity for tan (A – B).\n3 3\nx2 + y2 =2 rcosθ+ 3rsinθ M1 Applies r = x2 + y2,x=rcosθ and y=rsinθ.\n3rcosθ−rsinθ\n( ) ( )\n2 x+ y 3 = x 3−y x2 + y2 A1 AG.\n3\n© UCLES 2021 Page 10 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-mj-13-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-mj-13-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-mj-13-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_13-p11.png",
+          "/9231/answer-assets/9231_s21_ms_13-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.473
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5334,
+                  0.8614
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5488
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6084,
+                  0.7816
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_13.pdf?download=true",
+        "mark_scheme_text": "5(a) B1 Approximately correct curve passing through the\npole, O, with correct domain.\nB1 r strictly increasing over the domain 0 to π .\n2\nB1 Correct form at O.\nApprox tangential to initial line at O.\n[O] [θ = 0]\n3\n© UCLES 2021 Page 11 of 16\n\n5(b) 1π 1 1 2 M1 Uses 1r2 dθ with correct limits.\n12\n\n−\n\ndθ 2\n2 0 π−θ π\n1π 1 2 1 M1 Expands.\n12 − + dθ\n2 0 ( π−θ)2 π ( π−θ) π2\n1 1 2 θ  1 2 π M1 A1 Integrates all terms to obtain correct form.\n+ ln(π−θ)+\n2  π−θ π π2 \n0\n12 2 π 1 1 2  1 3 2 1 M1 Substitute limits into an expression of the correct\n + ln + −  + lnπ  =  + ln  form and simplify the log terms.\n2π π 2 2π π π  22π π 2\n3−4ln2 A1 AG\n=\n4π\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-on-11-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-on-11-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-on-11-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_11-p11.png",
+          "/9231/answer-assets/9231_w21_ms_11-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3779,
+                  0.6422
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6422,
+                  0.8646
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5391,
+                  0.6688
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6688,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_11.pdf?download=true",
+        "mark_scheme_text": "6(a) 2 ( c(c)−(1+s)s )=0 M1 dr\nFinds and sets equal to 0.\ndθ\n1−s−2s2 =0 A1\nsinθ=−1, sinθ= 1 leading to θ=1π M1 A1 Solves quadratic in sinθ.\n2 6\n( ) ( )\n3 3, 1π A1 Allow 2.60, 1π 3sf\n2 6 6\n5\n\n6(b) B1 π\nCorrect shape. Tangential to θ= at pole, r strictly\n2\nπ\nincreasing to then decreasing.\n6\nB1 Correct position. All in first quadrant.\nθ=0\n2\n© UCLES 2021 Page 11 of 14\n\n6(c) 1 1 2 π 4c2(1+s)2 dθ=2 1 2 π c2 +2sc2 +s2c2 dθ M1 A1 Uses 1\n2\nr2 dθ with correct limits.\n2\n0 0\n2 1 2 π 1 ( cos2θ+1 )+2sinθcos2θ+1sin22θ dθ M1 Uses double angle formulae on first and last terms.\n2 4\n0\n1π A1 Obtains integrable form.\n2 cos2θ+1+4sinθcos2θ+ 1 −1cos4θ dθ\n4 4\n0\n5θ+1sin2θ−4cos3θ− 1 sin4θ 1 2 π M1 Integrates.\n4 2 3 16  0\n5π+4 A1\n8 3\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-on-12-q05",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-on-12-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-on-12-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_12-p10.png",
+          "/9231/answer-assets/9231_w21_ms_12-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4166
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4166,
+                  0.7043
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5882
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_12.pdf?download=true",
+        "mark_scheme_text": "5(a) B1 Correct symmetrical shape, closed loop.\n1\n\n5(b) Line l parallel to initial line and correct side of pole. B1\n2=3sinθ+2sin2θ M1\nForms quadratic in sinθ. Or in r r=3+\n4\nr\nsinθ= 1 M1 Solves for sinθ.\n2\n( )\n4,1π A1 SC1 For finding both angles correctly\n6\n( )\n4,5π\nA1\n6\n5\n© UCLES 2021 Page 10 of 16\n\n5(c) 2×1 π 6 ( 3+2sinθ)2 dθ M1 Finds the part of the required area enclosed by the\n2 −π curved outer edge and two line segments from the pole.\n2\nLimits must be correct.\n π 6 9+12sinθ+2 ( 1−cos2θ) dθ M1 Uses double angle formula and integrates.\n−π\n2\n[ 11θ−12cosθ−sin2θ ] 6 π = 22π−13 3 A1 A1\n−π 3 2\n2\n22π−13 3+(4cosπ)×2 M1 Adds area of triangle.\n3 2 6\n22π− 5 3 A1\n3 2\n6\n© UCLES 2021 Page 11 of 16"
+      }
+    },
+    {
+      "id": "9231-2021-on-13-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-on-13-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2021-on-13-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2021-on-11-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_13-p11.png",
+          "/9231/answer-assets/9231_w21_ms_13-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3779,
+                  0.6422
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6422,
+                  0.8646
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5391,
+                  0.6688
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6688,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_13.pdf?download=true",
+        "mark_scheme_text": "6(a) 2 ( c(c)−(1+s)s )=0 M1 dr\nFinds and sets equal to 0.\ndθ\n1−s−2s2 =0 A1\nsinθ=−1, sinθ= 1 leading to θ=1π M1 A1 Solves quadratic in sinθ.\n2 6\n( ) ( )\n3 3, 1π A1 Allow 2.60, 1π 3sf\n2 6 6\n5\n\n6(b) B1 π\nCorrect shape. Tangential to θ= at pole, r strictly\n2\nπ\nincreasing to then decreasing.\n6\nB1 Correct position. All in first quadrant.\nθ=0\n2\n© UCLES 2021 Page 11 of 14\n\n6(c) 1 1 2 π 4c2(1+s)2 dθ=2 1 2 π c2 +2sc2 +s2c2 dθ M1 A1 Uses 1\n2\nr2 dθ with correct limits.\n2\n0 0\n2 1 2 π 1 ( cos2θ+1 )+2sinθcos2θ+1sin22θ dθ M1 Uses double angle formulae on first and last terms.\n2 4\n0\n1π A1 Obtains integrable form.\n2 cos2θ+1+4sinθcos2θ+ 1 −1cos4θ dθ\n4 4\n0\n5θ+1sin2θ−4cos3θ− 1 sin4θ 1 2 π M1 Integrates.\n4 2 3 16  0\n5π+4 A1\n8 3\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-mj-11-q06",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-mj-11-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-mj-11-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_11-p12.png",
+          "/9231/answer-assets/9231_s22_ms_11-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4988
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4988,
+                  0.7865
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4464
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_11.pdf?download=true",
+        "mark_scheme_text": "6(a) B1 Correct domain, r strictly increasing.\nB1 Correct gradient when 0 and 2.\nMaximum distance of C from the pole is 1. B1 1\n4 Must be exact. π\n2\n3\n\n6(b) 1 2 tan11 d M1 Uses 1r2d with correct limits.\n2\n2 2\n0\n1tan11 2  2  d M1 A1 Applies integration by parts.\n2 2  0 02 4\n1tan11ln(2 4) 2 A1\n2 2  0\n11ln81ln4 11ln2 A1 Must be exact.\n4 2 2 4 2\n5\n© UCLES 2022 Page 12 of 15\n\n6(c)\nx\n tan111\n2 cos\nB1 Uses xrcos\n2\ndx   tan111 2sincos  tan111 2  2 4 1 0 M1 A1 Sets derivative equal to zero.\nd 2 2\n 2 4  tan11sincos0 A1 AG\n2\n 0.62 4  tan10.3sin0.6cos0.60.108 and B1 Shows sign change.\n 0.72 4  tan10.35sin0.7cos0.70.209\n5\n© UCLES 2022 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-mj-12-q06",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-mj-12-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-mj-12-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-11-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_12-p12.png",
+          "/9231/answer-assets/9231_s22_ms_12-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4988
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4988,
+                  0.7865
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4464
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_12.pdf?download=true",
+        "mark_scheme_text": "6(a) B1 Correct domain, r strictly increasing.\nB1 Correct gradient when 0 and 2.\nMaximum distance of C from the pole is 1. B1 1\n4 Must be exact. π\n2\n3\n\n6(b) 1 2 tan11 d M1 Uses 1r2d with correct limits.\n2\n2 2\n0\n1tan11 2  2  d M1 A1 Applies integration by parts.\n2 2  0 02 4\n1tan11ln(2 4) 2 A1\n2 2  0\n11ln81ln4 11ln2 A1 Must be exact.\n4 2 2 4 2\n5\n© UCLES 2022 Page 12 of 15\n\n6(c)\nx\n tan111\n2 cos\nB1 Uses xrcos\n2\ndx   tan111 2sincos  tan111 2  2 4 1 0 M1 A1 Sets derivative equal to zero.\nd 2 2\n 2 4  tan11sincos0 A1 AG\n2\n 0.62 4  tan10.3sin0.6cos0.60.108 and B1 Shows sign change.\n 0.72 4  tan10.35sin0.7cos0.70.209\n5\n© UCLES 2022 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-mj-13-q06",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-mj-13-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-mj-13-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_13-p14.png",
+          "/9231/answer-assets/9231_s22_ms_13-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3505
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3505,
+                  0.6624
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6753
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_13.pdf?download=true",
+        "mark_scheme_text": "6(a) xrcos yrsin x2  y2 r2 B1 SOI\nr21sincosr21 1sin2a M1 Eliminates both xand yand uses the double angle\n2\nformula.\n2a A1 AG\nr2 \n2sin2\n3\n\n6(b) B1 Polar graph with curve in correct domain.\nGraph needs gradient 0and r0 for all  in the\ndomain.\nB1 π\nr strictly decreasing such that r at  is greater than\n4\nhalf r at 0. Concave graph.\nπ\nGradient at 0 and must not be vertical or\n4\nhorizontal, respectively.\n2\n© UCLES 2022 Page 14 of 17\n\n6(c) 1π B1 AG\n1π 4 1tan2\nR 14 r2 da d\n2 0   2  1tan2  2tan\n0\ndt M1 Applies given substitution.\nt tan leading to sec2\nd\ndt M1 Applies sec21tan2\nsec21t2\nd\n 1 1 A1\nR 1a dt\n2  t2 t1\n0\nt2 t1(t 1)2  3 B1 Completes the square.\n2 4\n1 M1 A1 Applies formula.\nR 1a   1 dt  1 atan1  2 t 1  1\n2  (t 1)2  3 3  3 3  0\n0 2 4\nπa A1\n6 3\n8\n© UCLES 2022 Page 15 of 17"
+      }
+    },
+    {
+      "id": "9231-2022-on-11-q06",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-on-11-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-on-11-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_11-p12.png",
+          "/9231/answer-assets/9231_w22_ms_11-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3191
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3191,
+                  0.7792
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2764
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2764,
+                  0.6132
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_11.pdf?download=true",
+        "mark_scheme_text": "6(a) x2 + y2 =r2 x=rcos y=rsin B1 Used.\nr4 =36r2( cos2−sin2 ) =36r2cos2 M1 Substitutes and applies cos2=cos2−sin2 .\nr2 =36cos2 A1 AG.\n3\n\n6(b) B1 Closed curve.\nCorrect position and symmetrical about initial line.\nB1 Single correct loop.\n6 B1 States maximum distance or labels sketch.\n3\n© UCLES 2022 Page 12 of 15\n\n6(c) 18  4 cos2d=9sin2 4 M1 Forms 1 2 r2 d\n− 4 − 4\n18 A1\n2\n\n6(d) 1 B1\ny=6cos22sin\ncos 1 2 2cos−cos−1 2 2sin2sin=0 M1 A1 Sets dy =0.\nd\n2tan2 M1 Applies suitable trigonometric identity.\ncos2cos−sin2sin=0 leading to 1=\n1−tan2\n=1π A1\n6\n3 2 A1\n2\n6\n© UCLES 2022 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-12-q05",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-on-12-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-on-12-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_12-p10.png",
+          "/9231/answer-assets/9231_w22_ms_12-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.6174,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4762
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4762,
+                  0.5262
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5262,
+                  0.5673
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5673,
+                  0.6213
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6213,
+                  0.6672
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6672,
+                  0.7091
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.6174,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1894
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1894,
+                  0.2571
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2571,
+                  0.3207
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3207,
+                  0.3731
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3731,
+                  0.4142
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4142,
+                  0.4649
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4649,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.5818
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5818,
+                  0.6229
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_12.pdf?download=true",
+        "mark_scheme_text": "5(a) B1 Correct position and domain and r strictly\nincreasing.\nB1 Decreasing positive gradient.\n=0\n(a,0) (2a,1π) B1 Can be labelled on their sketch.\n4\n3\n\n5(b) y=(2a)sin (1π ) M1 Uses y=rsin\n4\na 2 A1\n2\n© UCLES 2022 Page 10 of 15\n\n5(c) 1a2 1 4 π sec4d M1 Forms 1\n2\nr2d with correct limits.\n2\n0\n=1a2 1 4 π sec2 ( tan2+1 ) d M1 Applies sec2=tan2+1 to obtain an\n2 0 integrable form.\n1π A1\n= 1a21tan3+tan4\n2 3  0\n= 2a2 A1\n3\n4\n\n5(d) x2 + y2 =r2 x=rcos M1 Substitutes to eliminate either r or .\nr2cos2=ar leading to x2 =a x2+y2 leading tox4 =a2( x2 +y2) M1 Completes substitution to eliminate both\nr and  and makes y or y2 the subject.\nA1 AEF\ny= a−2x4−x2 =x a−2x2−1\n3\n© UCLES 2022 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-13-q06",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-on-13-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2022-on-13-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2022-on-11-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_13-p12.png",
+          "/9231/answer-assets/9231_w22_ms_13-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3191
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3191,
+                  0.7792
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2764
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2764,
+                  0.6132
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_13.pdf?download=true",
+        "mark_scheme_text": "6(a) x2 + y2 =r2 x=rcos y=rsin B1 Used.\nr4 =36r2( cos2−sin2 ) =36r2cos2 M1 Substitutes and applies cos2=cos2−sin2 .\nr2 =36cos2 A1 AG.\n3\n\n6(b) B1 Closed curve.\nCorrect position and symmetrical about initial line.\nB1 Single correct loop.\n6 B1 States maximum distance or labels sketch.\n3\n© UCLES 2022 Page 12 of 15\n\n6(c) 18  4 cos2d=9sin2 4 M1 Forms 1 2 r2 d\n− 4 − 4\n18 A1\n2\n\n6(d) 1 B1\ny=6cos22sin\ncos 1 2 2cos−cos−1 2 2sin2sin=0 M1 A1 Sets dy =0.\nd\n2tan2 M1 Applies suitable trigonometric identity.\ncos2cos−sin2sin=0 leading to 1=\n1−tan2\n=1π A1\n6\n3 2 A1\n2\n6\n© UCLES 2022 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-11-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-mj-11-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-mj-11-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_11-p10.png",
+          "/9231/answer-assets/9231_s23_ms_11-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4601
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4601,
+                  0.6978
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5955,
+                  0.7293
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_11.pdf?download=true",
+        "mark_scheme_text": "5(a) 0 B1* Correct shape and domain, polar graph with r\nstrictly decreasing but condone if not strictly\ndecreasing close to π.\nDB1 Fully correct including\nshape at 0 correct\nshape at π correct\nl,0 B1 Identified as point furthest from the pole and\ngiven as coordinates.\n3\n\n5(b)  π 1 M1 Uses correct formula with correct limits.\n1 d\n2 2 1\n0\nπ M1 A1 1\n1 2   tan1  0 Integrates 2 1 .\n1tan1π0.631 A1\n2\n4\n© UCLES 2023 Page 10 of 16\n\n5(c) sin B1 Uses yrsin\ny\n2 1\ndy  2 1 1 2cos  2 1 1 2sin M1 A1 Sets derivative equal to zero.\n 0\nd 2 1\n 1 A1 AG.\n0 cot10\n \n 1  B1 Shows sign change (1sf or better).\n1.1 cot1.110.02…\n 1.1\n 1 \nand 1.2 cot1.210.209…\n 1.2\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-mj-12-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-mj-12-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-mj-12-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-11-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_12-p10.png",
+          "/9231/answer-assets/9231_s23_ms_12-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4601
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4601,
+                  0.6978
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5955,
+                  0.7293
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_12.pdf?download=true",
+        "mark_scheme_text": "5(a) 0 B1* Correct shape and domain, polar graph with r\nstrictly decreasing but condone if not strictly\ndecreasing close to π.\nDB1 Fully correct including\nshape at 0 correct\nshape at π correct\nl,0 B1 Identified as point furthest from the pole and\ngiven as coordinates.\n3\n\n5(b)  π 1 M1 Uses correct formula with correct limits.\n1 d\n2 2 1\n0\nπ M1 A1 1\n1 2   tan1  0 Integrates 2 1 .\n1tan1π0.631 A1\n2\n4\n© UCLES 2023 Page 10 of 16\n\n5(c) sin B1 Uses yrsin\ny\n2 1\ndy  2 1 1 2cos  2 1 1 2sin M1 A1 Sets derivative equal to zero.\n 0\nd 2 1\n 1 A1 AG.\n0 cot10\n \n 1  B1 Shows sign change (1sf or better).\n1.1 cot1.110.02…\n 1.1\n 1 \nand 1.2 cot1.210.209…\n 1.2\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-mj-13-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-mj-13-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-mj-13-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_13-p10.png",
+          "/9231/answer-assets/9231_s23_ms_13-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5399
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6092,
+                  0.801
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5737
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5737,
+                  0.7937
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_13.pdf?download=true",
+        "mark_scheme_text": "5(a) r2 cos2sin2  a B1 Uses xrcos and/or yrsin.\nr2cos2a M1 Applies relevant double angle formulae.\nr2 asec2 A1 AG.\n3\n© UCLES 2023 Page 10 of 16\n\n5(b) B1* Initial line drawn. Correct domain and position, r strictly\nincreasing.\ndB1 Also sloping to right, concave on opposite side to pole,\ncorrect gradient when 0 and  π/4 .\nO\na B1\n3\n\n5(c) 1a1 1 2  sec2d M1 Uses 1 2 r2d with correct limits.\n2\n0\n1alntan 1π1 1 2 π or 1alntan2sec21 1 2 π M1 A1 Integrates.\n4  4  0 4   0\n1aln 3 1aln3 A1\n4 8\n4\n© UCLES 2023 Page 11 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-on-11-q06",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-on-11-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-on-11-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_11-p11.png",
+          "/9231/answer-assets/9231_w23_ms_11-p12.png",
+          "/9231/answer-assets/9231_w23_ms_11-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5536
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.8187
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3167
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3167,
+                  0.7164
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.552
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6221,
+                  0.7518
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_11.pdf?download=true",
+        "mark_scheme_text": "6(a) x2−x+1+y2 =1r2−rcos+1 =1 B1 Uses x2 + y2 =r2 and x=rcos.\n4 4 4 4\nr(r−cos)=0 M1 Factorises.\nr 0r =cos A1 AG.\n3\n© UCLES 2023 Page 11 of 15\n\n6(b) sin2=cos2sincos=cos M1 Sets r values equal and uses sin2=2sincos.\ncos0sin= 1 A1 cos0 must be recognised.\n2\n( 1 3,1π ) A1\n2 6\n3\n\n6(c) B1 Initial line drawn and one curve correct.\nB1 Other curve correct.\nB1 Intersection marked in correct position and both\ncurves labelled.\nP\no\n=0\n3\n© UCLES 2023 Page 12 of 15\n\n6(d) 1 1 6  sin22d+1 1 2  cos2d M1 Uses 1\n2\nr2d with correct limits.\n2 0 2 1\n6\n1 1 M1 Integratessin22 using identity.\n16 sin22d=16 1−cos4d\n2 4\n0 0\n1 A1\n= 1−1sin46\n \n4 4 0\n1 1 M1 Integrates cos2 using identity.\n12 cos2d= 12 1+cos2d\n2 1 4 1\n6 6\n1 A1\n= 1+ 1sin22\n \n4 2 1\n6\n1 ( 1−1 3 ) +1 ( 1−1−1 3 ) =1 ( −3 3 ) A1\n4 6 8 4 2 6 4 8 4\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-12-q06",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-on-12-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-on-12-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_12-p12.png",
+          "/9231/answer-assets/9231_w23_ms_12-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.923
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3586
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3586,
+                  0.668
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.923
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4247
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4948,
+                  0.6946
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6946,
+                  0.8687
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_12.pdf?download=true",
+        "mark_scheme_text": "6(a) =0 B1 Initial line drawn. Correct shape, r\nstrictly decreasing.\nB1 Correct shape at extremities.\n1−e−1\n2\nπ B1 May be seen on their diagram.\n3\n\n6(b) 1 1 2 π( e−−e−1 2 π )2 d M1 Uses correct formula with correct\n2 limits.\n0\n1 1 2 π e−2−2e−−1 2 π +e−πd A1\n2\n0\n1π M1 A1 Integrates.\n1−1e−2+2e−−1\n2\nπ +e−π2\n2 2 \n0\n1 ( −1e−π +2e−π + 1πe−π + 1−2e−1 2 π ) = 3e−π + 1πe−π −e−1 2 π + 1 A1\n2 2 2 2 4 4 4\n5\n© UCLES 2023 Page 12 of 15\n\n6(c) y= ( e−−e−1 2 π ) sin B1 Uses y=rsin\ndy = ( e−−e−1 2 π ) cos+sin ( −e−) =0 M1 A1 Sets derivative equal to zero.\nd\n −e−  A1 AG.\n   1  1+ tan=01−e−1 2 π −tan=0\n2 e−−e−1\n2\nπ\n\n1−e0.56−1 2 π −tan0.56=0.00912 and1−e0.57−1 2 π −tan0.57=−0.00856 B1 Shows sign change.\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-13-q06",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-on-13-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2023-on-13-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2023-on-11-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_13-p11.png",
+          "/9231/answer-assets/9231_w23_ms_13-p12.png",
+          "/9231/answer-assets/9231_w23_ms_13-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5536
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.8187
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3167
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3167,
+                  0.7164
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.552
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6221,
+                  0.7518
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_13.pdf?download=true",
+        "mark_scheme_text": "6(a) x2−x+1+y2 =1r2−rcos+1 =1 B1 Uses x2 + y2 =r2 and x=rcos.\n4 4 4 4\nr(r−cos)=0 M1 Factorises.\nr 0r =cos A1 AG.\n3\n© UCLES 2023 Page 11 of 15\n\n6(b) sin2=cos2sincos=cos M1 Sets r values equal and uses sin2=2sincos.\ncos0sin= 1 A1 cos0 must be recognised.\n2\n( 1 3,1π ) A1\n2 6\n3\n\n6(c) B1 Initial line drawn and one curve correct.\nB1 Other curve correct.\nB1 Intersection marked in correct position and both\ncurves labelled.\nP\no\n=0\n3\n© UCLES 2023 Page 12 of 15\n\n6(d) 1 1 6  sin22d+1 1 2  cos2d M1 Uses 1\n2\nr2d with correct limits.\n2 0 2 1\n6\n1 1 M1 Integratessin22 using identity.\n16 sin22d=16 1−cos4d\n2 4\n0 0\n1 A1\n= 1−1sin46\n \n4 4 0\n1 1 M1 Integrates cos2 using identity.\n12 cos2d= 12 1+cos2d\n2 1 4 1\n6 6\n1 A1\n= 1+ 1sin22\n \n4 2 1\n6\n1 ( 1−1 3 ) +1 ( 1−1−1 3 ) =1 ( −3 3 ) A1\n4 6 8 4 2 6 4 8 4\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-11-q07",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-11-q07-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-11-q07-p02.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-11-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_11-p14.png",
+          "/9231/answer-assets/9231_s24_ms_11-p15.png",
+          "/9231/answer-assets/9231_s24_ms_11-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4093,
+                  0.7252
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4198
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4198,
+                  0.5834
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5367
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_11.pdf?download=true",
+        "mark_scheme_text": "7(a) B1 Correct shape.\nB1 Section 1ππ correct.\n2\n0\n  B1 May be seen on their diagram.\nπtan1π, 0 (1.99, 0)\n3\n© Cambridge University Press & Assessment 2024 Page 14 of 16\n\n7(b) π 0 M1 Uses correct formula.\nA 1 πtan1πd or A1 utan1udu\n2 2 \n0 π or A 1 utan1udu\n2\n0\n11u2 tan1u π 1 π u2 du M1 A1 Integrates by parts.\n22  0 4 0 1u2\nπ u2 π1u2 1 π 1 M1 Rearranges integral into form which can be\n du du  1 du integrated.\n0 1u2 0 1u2 0 1u2\nπ A1\nutan1u\n \n0\n. A 11u2 tan1u π 1utan1u π A1\n22 \n0\n4 \n0\nA 1π2tan1π1  πtan1π   1  π2 1  tan1π1π2.65 A1\n4 4 4 4\n7\n© Cambridge University Press & Assessment 2024 Page 15 of 16\n\n7(c) y πtan1πsin B1 Uses yrsin\nπ\n 1π21\ntan1π\nM1 A1 Finds derivative.\ndy\n πtan1πcos sin\nd 2 πtan1π\nπ A1 dy\n0,π2πtan1πcot tan1π0 Puts 0 and forms equation. AG.\n1π2 d\nπ1.2 B1 Shows sign change.\n2π1.2tan1π1.2cot1.2 tan1π1.20.151\n1π1.22\nπ1.3\nand 2π1.3tan1π1.3cot1.3 tan1π1.30.395\n1π1.32\n5\n© Cambridge University Press & Assessment 2024 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-mj-12-q07",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-12-q07-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-12-q07-p02.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-12-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-11-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_12-p14.png",
+          "/9231/answer-assets/9231_s24_ms_12-p15.png",
+          "/9231/answer-assets/9231_s24_ms_12-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3384
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4085,
+                  0.7252
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4182
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4182,
+                  0.5826
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5367
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_12.pdf?download=true",
+        "mark_scheme_text": "7(a) B1 Correct shape.\nB1 Section 1ππ correct.\n2\n0\n  B1 May be seen on their diagram.\nπtan1π, 0 (1.99, 0)\n3\n© Cambridge University Press & Assessment 2024 Page 14 of 16\n\n7(b) π 0 M1 Uses correct formula.\nA 1 πtan1πd or A1 utan1udu\n2 2 \n0 π or A 1 utan1udu\n2\n0\n11u2 tan1u π 1 π u2 du M1 A1 Integrates by parts.\n22  0 4 0 1u2\nπ u2 π1u2 1 π 1 M1 Rearranges integral into form which can be\n du du  1 du\nintegrated.\n0 1u2 0 1u2 0 1u2\nπ A1\nutan1u\n \n0\n. A 11u2 tan1u π 1utan1u π A1\n22 \n0\n4 \n0\nA 1π2tan1π1  πtan1π   1  π2 1  tan1π1π2.65 A1\n4 4 4 4\n7\n© Cambridge University Press & Assessment 2024 Page 15 of 16\n\n7(c) y πtan1πsin B1 Uses yrsin\nπ\n 1π21\ntan1π\nM1 A1 Finds derivative.\ndy\n πtan1πcos sin\nd 2 πtan1π\nπ A1 dy\n0,π2πtan1πcot tan1π0 Puts 0 and forms equation. AG.\n1π2 d\nπ1.2 B1 Shows sign change.\n2π1.2tan1π1.2cot1.2 tan1π1.20.151\n1π1.22\nπ1.3\nand 2π1.3tan1π1.3cot1.3 tan1π1.30.395\n1π1.32\n5\n© Cambridge University Press & Assessment 2024 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-mj-13-q07",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-13-q07-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-13-q07-p02.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-13-q07-p03.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-mj-13-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_13-p14.png",
+          "/9231/answer-assets/9231_s24_ms_13-p15.png",
+          "/9231/answer-assets/9231_s24_ms_13-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4674,
+                  0.6898
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4287
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4287,
+                  0.7784
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5576
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_13.pdf?download=true",
+        "mark_scheme_text": "7(a) B1 One loop correct with initial line.\nB1 Second loop correct with correct form at the\npole.\n0\n1π B1 May be seen on their diagram.\n2\n3\n\n7(b) r5 2(rsin)(rcos)2 M1 Use of sin22sincos, and xrcos\nor yrsin.\nr5 2yx2 A1\n x2  y25 2 2x2y A1 AEF\n3\n© Cambridge University Press & Assessment 2024 Page 14 of 16\n\n7(c) 1 π sin(2)cosd M1 Applies 1r2 d.\n2\n2\n0\n1 M1 Attempt to integrate in a valid way.\nsin2cos d\nMay apply sin(2)2sincos .\n2\n1 A1 Correct answer (there are alternative forms).\n sincos2d cos3  [c]\n3\nπ A1 CAO\n1cos3  2\n 3  0 3\n4\n\n7(d) dr  1sin2cos1 22cos2cossin2sin *M1 A1 Differentiates with respect to.\nd 2\n2cos2cossin2sin6cos34cos dM1 Correct use of relevant identities to express\nin terms of a single trig function.\n6cos34cos0cos2 2 dM1 A1 Sets derivative equal to 0 and solves to find\n3\n1 2\nsin2 , cos2 ,\n3 3\none of\n1\ntan2 = or =0.6155\n2\nA1\n4 4 3\nr   0.877\n3 3 9\n© Cambridge University Press & Assessment 2024 Page 15 of 16\n\n7(d) Alternative method for question 7(d)\n2r dr 2  2sin2coscos3  *M1 A1 Differentiates [RHS] with respect to.\nd\n2  2  1cos2  coscos3  6cos34cos dM1 Correct use of relevant identities in terms of\na single trig function\n6cos34cos0cos2 2 dM1 A1 Sets derivative equal to 0 and solves to find\n3\n1 2\nsin2 , cos2 ,\n3 3\none of\n1\ntan2 = or =0.6155\n2\nA1\n4 4 3\nr   0.877\n3 3 9\n6\n© Cambridge University Press & Assessment 2024 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-on-11-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 5,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-on-11-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-on-11-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_11-p10.png",
+          "/9231/answer-assets/9231_w24_ms_11-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.191
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.191,
+                  0.2377
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2377,
+                  0.2788
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2788,
+                  0.5004
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5004,
+                  0.581
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.581,
+                  0.6221
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6221,
+                  0.6882
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6882,
+                  0.7389
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7389,
+                  0.78
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1749
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1749,
+                  0.245
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.245,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.4827
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5528,
+                  0.6229
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.6672
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6672,
+                  0.7083
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_11.pdf?download=true",
+        "mark_scheme_text": "5(a) r4 =6r2sincos M1 Substitutes x=rcos, y=rsin and applies\nsin2=2sincos.\nr2 =3sin2 A1 AG.\n2\n\n5(b) B1 Correct position and symmetrical about = 1π.\n4\nB1 Single correct loop.\n=0\n3 B1 States maximum distance or labels sketch.\n( ) ( )\nAllow 3,1π but not 1π, 3 . Allow 3sf.\n4 4\n3\n\n5(c) 3 π 2sin2d= 3  −1cos2  π 2 M1 Forms 1 2 r2 d. (Allow with wrong limits.)\n2 0 2 2 0\n3 A1\n2\n2\n© Cambridge University Press & Assessment 2024 Page 10 of 15\n\n5(d) 1 1 B1\ny=32sin22sin\nsin 1 2 2cos+sin−1 2 2cos2sin=0 M1 A1 Sets dy =0.\nd\n2tan M1 Applies suitable trigonometric identity.\nsin2cos+cos2sin=0tan2=−tan =−tan\n1−tan2 Accept sin3=0.\n= 1π A1\n3\n5 A1 AEF.\n34\n=1.40\n3\n22\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-12-q07",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-on-12-q07-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-on-12-q07-p02.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-on-12-q07-p03.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-on-12-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_12-p13.png",
+          "/9231/answer-assets/9231_w24_ms_12-p14.png",
+          "/9231/answer-assets/9231_w24_ms_12-p15.png",
+          "/9231/answer-assets/9231_w24_ms_12-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.3231
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3231,
+                  0.3699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3699,
+                  0.4134
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4134,
+                  0.4537
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5238,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.6648
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6648,
+                  0.7236
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7236,
+                  0.7647
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4053
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4053,
+                  0.4545
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4545,
+                  0.4956
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4956,
+                  0.5423
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5423,
+                  0.6068
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6068,
+                  0.6479
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.191
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.191,
+                  0.2619
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2619,
+                  0.3296
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3296,
+                  0.3948
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3948,
+                  0.4786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4786,
+                  0.5488
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5488,
+                  0.6132
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": true
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2772
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2772,
+                  0.3449
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3449,
+                  0.4085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4085,
+                  0.4923
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4923,
+                  0.5633
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5633,
+                  0.6269
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6269,
+                  0.668
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_12.pdf?download=true",
+        "mark_scheme_text": "7(a) r =a ( x + y) r2 =ax+ay M1 Uses x=rcos and y =rsin to\nr r\neliminate \nx2 −ax+ y2 −ay =0 M1 A1 OE Obtains Cartesian equation.\n(using r2 = x2 + y2.)\n(x−a)2 +(y−a)2 = a2  Centre (a,a) and radius a B1\n2 2 2 2 2 2\n4\n© Cambridge University Press & Assessment 2024 Page 13 of 16\n\n7(b) B1 Circle\nB1 Correct position, passing throughO.\nO =0\na 2 B1 States maximum distance or labels sketch.\n3\n\n7(c) cos+sin−=0 M1\ncos1.25+sin1.25−1.25=0.01 cos1.26+sin1.26−1.26=−0.002 A1 Shows sign change.\n2\n© Cambridge University Press & Assessment 2024 Page 14 of 16\n\n7(d) a2   2d+a2 4 3π (cos+sin)2 d M1 Uses area formula on both curves.\n2 2\n0 \nA1 Forms area of smaller region enclosed by\nC and C with correct limits.\n1 2\n 3π M1 Applies relevant identities for the circle\na2  2d+ a2 4 1+2sincosd\n2 2 integral to produce integrable form.\n0 \n 3π A1 For correct integration of the circle part.\na2 13 +a2 +sin24\n2 3  0 2   \na23 + a2 ( 3π+ 1 −−sin2 ) = a2 ( 3 + 3π−+ 1cos2 ) A1 Integrates spiral and substitutes correct\n6 2 4 2 2 3 4 2 limits.\nAG.\na2 π− a2 ( 3 + 3π−+ 1cos2 ) M1 Forms area of larger region enclosed by\n2 2 3 4 2 C and C .\n1 2\na2 ( −3 + 1 π+− 1cos2 ) A1\n2 3 4 2\n© Cambridge University Press & Assessment 2024 Page 15 of 16\n\n7(d) Alternative method for question 7(d)\na2   (cos+sin)2 d−a2   2d M1 Uses area formula on both curves.\n2 −1π 2 0\n4\nA1 Forms area of larger region enclosed by\nC and C with correct limits.\n1 2\n  M1 Applies relevant identities for the circle\na2  1+sin2 d−a2  2d\n2 −1π 2 0 integral to produce integrable form.\n4\na2− 1cos2 − a2 13  A1 For correct integration of the circle part.\n2 2 −π 4 2 3  0\na2 (− 1cos2+ 1 π)− a23 = a2 ( −3 + 1 π+− 1cos2 ) A1 Integrates spiral and substitutes correct\n2 2 4 6 2 3 4 2 limits.\nAnswer not given.\na2 π− a2 ( −3 + 1π+− 1cos2 ) M1 Forms area of smaller region enclosed by\n2 2 3 4 2 C and C .\n1 2\na2 ( 3 + 3π−+ 1cos2 ) A1 AG\n2 3 4 2\n7\n© Cambridge University Press & Assessment 2024 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-on-13-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 5,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-on-13-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2024-on-13-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2024-on-11-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_13-p10.png",
+          "/9231/answer-assets/9231_w24_ms_13-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.191
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.191,
+                  0.2377
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2377,
+                  0.2796
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2796,
+                  0.5012
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5012,
+                  0.5818
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5818,
+                  0.6221
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6221,
+                  0.6882
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6882,
+                  0.7389
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7389,
+                  0.78
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1749
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1749,
+                  0.245
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.245,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.4835
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5528,
+                  0.6229
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.668
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.668,
+                  0.7091
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_13.pdf?download=true",
+        "mark_scheme_text": "5(a) r4 =6r2sincos M1 Substitutes x=rcos, y=rsin and applies\nsin2=2sincos.\nr2 =3sin2 A1 AG.\n2\n\n5(b) B1 Correct position and symmetrical about = 1π.\n4\nB1 Single correct loop.\n=0\n3 B1 States maximum distance or labels sketch.\n( ) ( )\nAllow 3,1π but not 1π, 3 . Allow 3sf.\n4 4\n3\n\n5(c) 3 π 2sin2d= 3  −1cos2  π 2 M1 Forms 1 2 r2 d. (Allow with wrong limits.)\n2 0 2 2 0\n3 A1\n2\n2\n© Cambridge University Press & Assessment 2024 Page 10 of 15\n\n5(d) 1 1 B1\ny=32sin22sin\nsin 1 2 2cos+sin−1 2 2cos2sin=0 M1 A1 Sets dy =0.\nd\n2tan M1 Applies suitable trigonometric identity.\nsin2cos+cos2sin=0tan2=−tan =−tan\n1−tan2 Accept sin3=0.\n= 1π A1\n3\n5 A1 AEF.\n34\n=1.40\n3\n22\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-11-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 5,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-11-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-11-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_11-p13.png",
+          "/9231/answer-assets/9231_s25_ms_11-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5351
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5351,
+                  0.8372
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4376
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5077,
+                  0.7534
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_11.pdf?download=true",
+        "mark_scheme_text": "5(a) B1 Spiral shape on [0, 2π], with correct orientation,\nstarting at pole and with one other point of\nintersection with the initial line.\n=0\nB1 r strictly increasing, correct gradient at points of\nintersection with the initial line.\n2\n\n5(b) 1 2π 2e 1 4 d B1 1 2π r2d\n2 2\n0 0\n= 142e 1 4  2π −1 2π 8e 1 4 d M1 A1 Integrates by parts.\n2  2\n0 0\n= 142e 1 4  2π −44e 1 4  2π +16 2π e 1 4 d=22e 1 4 −16e 1 4 +64e 1 4  2π M1 A1 Integrates by parts again.\n2     \n0 0 0 0\n= ( 8π2 −32π+64 ) e 1 2 π −64 A1\n6\n© Cambridge University Press & Assessment 2025 Page 13 of 18\n\n5(c) 1 B1 Uses y=rsin\ny=e8 sin\ndy =e 1 8 cos+sin ( 1e 1 8 +e 1 8  ) M1 A1 Differentiates.\nd 8\ne 1 8 0cos+ (1+1 ) sin=0 A1 AG.\n8\n5cos5+\n(5+1 )\nsin5=−0.1399\nB1 Shows sign change.\n8\nand 5.05cos5.05+\n(5.05+1 )\nsin5.05=0.1336\n8\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-12-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 5,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-12-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-12-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-11-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_12-p13.png",
+          "/9231/answer-assets/9231_s25_ms_12-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5351
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5351,
+                  0.8372
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4376
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5077,
+                  0.7534
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_12.pdf?download=true",
+        "mark_scheme_text": "5(a) B1 Spiral shape on [0, 2π], with correct orientation,\nstarting at pole and with one other point of\nintersection with the initial line.\n=0\nB1 r strictly increasing, correct gradient at points of\nintersection with the initial line.\n2\n\n5(b) 1 2π 2e 1 4 d B1 1 2π r2d\n2 2\n0 0\n= 142e 1 4  2π −1 2π 8e 1 4 d M1 A1 Integrates by parts.\n2  2\n0 0\n= 142e 1 4  2π −44e 1 4  2π +16 2π e 1 4 d=22e 1 4 −16e 1 4 +64e 1 4  2π M1 A1 Integrates by parts again.\n2     \n0 0 0 0\n= ( 8π2 −32π+64 ) e 1 2 π −64 A1\n6\n© Cambridge University Press & Assessment 2025 Page 13 of 18\n\n5(c) 1 B1 Uses y=rsin\ny=e8 sin\ndy =e 1 8 cos+sin ( 1e 1 8 +e 1 8  ) M1 A1 Differentiates.\nd 8\ne 1 8 0cos+ (1+1 ) sin=0 A1 AG.\n8\n5cos5+\n(5+1 )\nsin5=−0.1399\nB1 Shows sign change.\n8\nand 5.05cos5.05+\n(5.05+1 )\nsin5.05=0.1336\n8\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-13-q07",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-13-q07-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-13-q07-p02.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-13-q07-p03.png"
+      ],
+      "source_pages": [
+        16,
+        17,
+        18
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_13-p17.png",
+          "/9231/answer-assets/9231_s25_ms_13-p18.png",
+          "/9231/answer-assets/9231_s25_ms_13-p19.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4617
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4617,
+                  0.8332
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6986
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3586
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          19
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_13.pdf?download=true",
+        "mark_scheme_text": "7(a) −esinsin+esincos2=0 M1 dr\nFinds and sets equal to 0.\nd\ncos2−sin=0 A1\n1−sin2−sin=0 M1 Makes it a quadratic in sin and attempts to\nsolve\n1( ) A1 Correct solution. Condone 0.666\nsin= −1+ 5\n2\n(1.208,0.666) A1 Must be to 3 decimal places\n5\n\n7(b) x=e1 2 sincos2 3  M1 Uses x=rcos\ndx dx\n=−3e 1 2 sincos 1 2sin+ 1cos 5 2e 1 2 sin=0 Finds and sets equal to 0.\nd 2 2 d\n−3sin+cos2=0 A1\n−3sin+1−sin2=0 M1 Makes it a quadratic in sin and attempts to\nsolve.\n1( ) A1 Correct solution. Condone 0.308\nsin= −3+ 13\n2\n(1.136,0.308) A1 If already penalised for rounding to 3 decimal\nplaces in part (a) then allow to 3 s.f.\n5\n© Cambridge University Press & Assessment 2025 Page 17 of 19\n\n7(c) B1 Closed loop passing through O and one other\npoint on the initial line. Does not go into 2nd and\n3rd quadrants. More in the 1st than 4th quadrant.\nB1 −1π0.666correct. Tangent needs to\n2\nhave positive gradient at the intersection (1,0).\nB1 0.666 1πcorrect.\n2\n\nGraph should approach the line =\n2\nO =0\n3\n© Cambridge University Press & Assessment 2025 Page 18 of 19\n\n7(d) π B1 Condone absence of dθ but must include the\n12 esincosd\n2 −π limits.\n2\nπ M1 Recognises integral.\n= 1esin2\n2 \n−π\n2\n= 1\n( e−e−1) A1 Must be exact. ISW after correct answer seen.\n2\n3\n© Cambridge University Press & Assessment 2025 Page 19 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-mj-14-q06",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-14-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-mj-14-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_14.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_14-p14.png",
+          "/9231/answer-assets/9231_s25_ms_14-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3981
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3981,
+                  0.4392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4392,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.5447
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5447,
+                  0.6092
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6092,
+                  0.6608
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6608,
+                  0.7019
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1773
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1773,
+                  0.2458
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2458,
+                  0.299
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.299,
+                  0.3521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3521,
+                  0.4392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4392,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5504,
+                  0.5955
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5955,
+                  0.6366
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_14.pdf?download=true",
+        "mark_scheme_text": "6(a) B1 Spiral shape on [0, 2π], with correct orientation,\nstarting at pole and with one other point of intersection\nwith the initial line.\n=0\nB1 r increasing, correct gradient at points of intersection\nwith the initial line.\nMaximum distance of C from the pole is a. B1\n3\n\n6(b) 1a2 2π tan2(1 ) d M1 Uses 1r2d with correct limits.\n2 8 2\n0\n= 1a2 2π sec2(1 ) −1d= 1a28tan (1 ) − 2π M1 A1 Uses tan2 A=sec2 A−1.\n2 0 8 2  8  0\n= 1a2(8−2π)=a2(4−π) A1 Accept 0.858a2 if M1 A1 earned.\n2\n4\n© Cambridge University Press & Assessment 2025 Page 14 of 18\n\n6(c) y=atan (1 ) sin B1 Uses y=rsin seen or implied.\n8\ndy\n=a\n( tan(1)cos+1sinsec2(1))\n=0\nM1 A1 Sets derivative equal to zero.\nd 8 8 8\ncos (1 ) sin (1 ) cos+1sin=0sin (1 ) cos+1sin=0 M1 Uses sin2A=2sinAcosAin their derivative.\n8 8 8 4 4\n4sin (1 ) cos+sin=0 A1 AG.\n4\n4sin (1(4.95) ) cos4.95+sin4.95=−0.0822 and B1 Shows sign change.\n4\n4sin\n(1(5) )\ncos5+sin5=0.118\n4\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-11-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-on-11-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-on-11-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_11-p14.png",
+          "/9231/answer-assets/9231_w25_ms_11-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.589
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.589,
+                  0.9154
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_11.pdf?download=true",
+        "mark_scheme_text": "6(a) B1* Initial line drawn, pole clear and one\nloop in the first quadrant.\nDB1 Symmetrical with correct shape at\nextremities.\n= 1π. B1 States the equation of the line of\n6\nsymmetry.\n3\n\n6(b) 1 1 3 π sin23d M1 Uses 1\n2\nr2d with correct limits.\n2\n0\n=1 1 3 π 1−cos6d=1−1sin6 1 3 π M1 A1 Applies double angle formula correctly\n4 0 4  6  0 and integrates.\n= 1 π A1 CWO\n12\n4\n\n6(c) y=3sin2−4sin4 B1 Uses y=rsin.\n6sincos−16sin3cos=0 M1* Differentiates correct function and sets\nequal to 0. Might see completing the\nsquare.\nsincos06−16sin2=0 A1\nsin2=3 DM1 Solves quadratic in sin.\n8\ny= 9 . A1\n16\n5\n© Cambridge University Press & Assessment 2025 Page 14 of 17\n\n6(d) r4 =rsin ( 3r2 −4r2sin2 ) M1\n3y y3 Uses y=rsin\nr = −4\nr r3\n( x2 + y2)2 = y ( 3x2 −y2) M1 Uses r2 =x2 + y2\nA1 Rearranges to a form with no fractions.\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-12-q05",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-on-12-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-on-12-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_12-p13.png",
+          "/9231/answer-assets/9231_w25_ms_12-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0667,
+              0.138,
+              0.9333
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.386
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.386,
+                  0.6648
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0667,
+              0.138,
+              0.9333
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.6793
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7494,
+                  0.8654
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_12.pdf?download=true",
+        "mark_scheme_text": "5(a) B1 Initial line drawn and correct shape.\nMaximum distance of C from the pole is 1. B1\n2\n\n5(b) 1 1 8 π tan2d M1 Uses 1 2 r2d with correct limits.\n2\n0\n= 1 1 8 πsin2 d=−1lncos21 8 π M1 A1 Integrates a correct function to get\n2 0 cos2 4 0 −1lncos2 condoning the lack of\n2\n1\nlimits and factor of for M1A1.\n2\n=−1ln 2 =1ln2 A1 OE, must be exact. ISW\n4 2 8\n4\n© Cambridge University Press & Assessment 2025 Page 13 of 19\n\n5(c) 2tan M1 Uses relevant identity for tan2.\nr2 =\n1−tan2\n2\n(y) M1 For the M mark uses either\n2xy\nx2 + y2 = x = y\n1− y2 x2 −y2 r= x2 +y2 or tan= .\nx2 x\nA1 y\nUse both r= x2 +y2 and tan=\nx\ncorrectly.\n( x2 + y2)( x2 −y2) =2xy A1 At least one intermediate step before\nthe answer given.\nx4 −y4 =2xy Needs to be in this form as answer\ngiven.\nx4 −2xy− y4 =0.\n4\n\n5(d) 1( cos1π )( sin1π ) −1ln2 M1 Area of triangle minus their (b).\n2 8 8 8\n1 2−1ln2 A1 By double angle formula or otherwise.\n8 8\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-13-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-on-13-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-on-13-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2025-on-11-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_13-p14.png",
+          "/9231/answer-assets/9231_w25_ms_13-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.589
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.589,
+                  0.9154
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_13.pdf?download=true",
+        "mark_scheme_text": "6(a) B1* Initial line drawn, pole clear and one\nloop in the first quadrant.\nDB1 Symmetrical with correct shape at\nextremities.\n= 1π. B1 States the equation of the line of\n6\nsymmetry.\n3\n\n6(b) 1 1 3 π sin23d M1 Uses 1\n2\nr2d with correct limits.\n2\n0\n=1 1 3 π 1−cos6d=1−1sin6 1 3 π M1 A1 Applies double angle formula correctly\n4 0 4  6  0 and integrates.\n= 1 π A1 CWO\n12\n4\n\n6(c) y=3sin2−4sin4 B1 Uses y=rsin.\n6sincos−16sin3cos=0 M1* Differentiates correct function and sets\nequal to 0. Might see completing the\nsquare.\nsincos06−16sin2=0 A1\nsin2=3 DM1 Solves quadratic in sin.\n8\ny= 9 . A1\n16\n5\n© Cambridge University Press & Assessment 2025 Page 14 of 17\n\n6(d) r4 =rsin ( 3r2 −4r2sin2 ) M1\n3y y3 Uses y=rsin\nr = −4\nr r3\n( x2 + y2)2 = y ( 3x2 −y2) M1 Uses r2 =x2 + y2\nA1 Rearranges to a form with no fractions.\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-14-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 6,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-on-14-q06-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2025-on-14-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_14.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_14-p16.png",
+          "/9231/answer-assets/9231_w25_ms_14-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3811,
+                  0.6003
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6011
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6704,
+                  0.8719
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_14.pdf?download=true",
+        "mark_scheme_text": "6(a) B1* Initial line drawn and (1,0) joined to O by a single arc\nlying in both of the first two quadrants and no others.\nDB1 First B1 awarded and also correct shape at extremities\nand r decreasing.\n2\n\n6(b) 1 π cos2 1d M1 Uses 1r2d with correct limits.\n2 2 2\n0\n= 1 π cos+1d= 1sin+π M1 A1 Applies given identity and integrates.\n4 0 4 0\n= 1π A1\n4\n4\n© Cambridge University Press & Assessment 2025 Page 16 of 20\n\n6(c) y=cos1sin B1 Uses y=rsin.\n2\ncos1cos−1sinsin1=0 M1* Differentiates.\n2 2 2\nA1 Correct and equal to zero.\ncos1 ( 2cos2 1−1 ) −sin2 1cos1=0 DM1\n2 2 2 2\ncos102cos21−1−sin21=0\n2 2 2\n2cos2 1−1− ( 1−cos2 1 ) =03cos2 1−2=0 Forms an equation in one trig ratio using correct\n2 2 2 formulae. (May be in terms of sin or tan)\n2 A1 1\ncos2 1= Solving equation to find one of sin2 1=\n2 3 2 3\n1 2 2 1\ntan2 1= sin= cos=\n2 2 3 3\ny=2cos2 1sin1=2 (2) 1−2 = 4 1 A1 Accept 4 3.\n2 2 3 3 3 3 9\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-11-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 17,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-11-q07-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-11-q07-p02.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-11-q07-p03.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-11-q07-p04.png"
+      ],
+      "source_pages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-11.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_11-p21.png",
+          "/9231/answer-assets/9231_s26_ms_11-p22.png",
+          "/9231/answer-assets/9231_s26_ms_11-p23.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2232
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2232,
+                  0.3384
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3384,
+                  0.4488
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4488,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.6761
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6761,
+                  0.7389
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7389,
+                  0.8114
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8114,
+                  0.888
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2006,
+                  0.2828
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2828,
+                  0.469
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.469,
+                  0.755
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2006,
+                  0.2909
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2909,
+                  0.3674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3674,
+                  0.4569
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4569,
+                  0.5624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5624,
+                  0.635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.635,
+                  0.7808
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7808,
+                  0.9122
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          21,
+          22,
+          23
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-11.pdf?download=1",
+        "mark_scheme_text": "7(a) EITHER\n© Cambridge University Press & Assessment 2026 Page 21 of 23\ny\n1 t\na\na n 2\n12\ns i n \n\n=\n\n+\n\n(B1 Uses y r s i n  =\nd\nd\ny\n1 t\na\na n 2\n12\nc o s 12 s i n\n1 t\na\na n 2\n12 ( 2\n( 1\na s\nt\ne\na\nc\nn\n2\n2\n2\n)\n)2 \n \n   \n \n=\n\n+\n\n−\n\n+\n\n−\n+\n*M1 Differentiates using product rule\nd\nd\ny\n( a ( 1 t a n 2 ) ) 12 c o s 12\n1\n1\nt a n\na\nt a\n2\nn 2\n32\n( 2 a s e c 2 2 ) s i n    \n\n \n \n=\n+ − +\n+\n\n− A1 or quotient rule. Must be using correct\nfunction.\nc o s\ns e\n1\nc 2 2\nt a n\ns i\n2\nn\nc o s\nc o s 2 ( s i\ns\nn\ni n\n2 c o s 2 )\n0\n  \n \n   \n −\n+\n= −\n+\n=\nDM1 A1 Puts derivative = 0 and rearranges.\nAG. Intermediate steps must be shown.\nc o s ( 0 .5 ) −\nc o s ( 2  0 .5 ) ( s i n\ns i n\n( 2\n(\n\n0 .5\n0 .5\n))\n+ c o s ( 2  0 .5 ) )\n= 0 .2 3 5 and\nc o s ( 0 .6 ) −\nc o s ( 2  0 .6 ) ( s i n\ns i n\n( 2\n(\n\n0 .6\n0 .6\n))\n+ c o s ( 2  0 .6 ) )\n= − 0 .3 7 9\nB1) Shows sign change. Values calculated to\nat least one decimal place.\nOR\nAlternative method for 7(a)\ny 2\n1 t\na\na n 2\ns i n 2 \n\n=\n\n+\n (B1 Uses y r s i n  =\n−2 *M1 Differentiates using product rule\n dy  1   1 \n\n2y\n\n=\n \n2asincos−asin2\n \nsec22\n d 1+tan2 1+tan2\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(a)\n© Cambridge University Press & Assessment 2026 Page 22 of 23\n2 y d\nd\ny ( ( 1 t a n 2 ) 2 a s i n c o s 2 a s i n 2 s e c 2 2 )\n1 t\n1\na n 2\n2\n    \n \n  = + − \n+\n\nA1 or quotient rule. Must be using correct\nfunction.\nsec22sin sin DM1 Puts derivative = 0 and rearranges.\ncos− =cos− =0\n1+tan2 cos2(sin2+cos2)\nA1 AG. Intermediate steps must be shown.\nsin(0.5)\ncos(0.5)− =0.235 and\ncos(20.5)( sin(20.5)+cos(20.5))\nc o s ( 0 .6 ) −\nc o s ( 2  0 .6 ) ( s i n\ns i n\n( 2\n(\n\n0 .6\n0 .6\n))\n+ c o s ( 2  0 .6 ) )\n= − 0 .3 7 9\nB1)\nShows sign change. Values calculated to\nat least one decimal place.\n6\n\n7(b) B1 Initial line and pole clear. Curve in first\nquadrant through\n(\na , 0\n)\nand O.\nCondone pole not labelled but must be\nclearly identifiable.\n(\na , 0\n)\nnot needed.\nB1 Correct shape (gradient at end points and\napproximately symmetrical) Maximum\npoint should lie between 40% and 60% of\nwidth of the arc.\n2\nO ( a , 0 )\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(c)\n© Cambridge University Press & Assessment 2026 Page 23 of 23\n12 14\n0\nπ r 2 d a2 14\n0\nπ\n1 t\n1\na n 2\nd  \n\n = \n+\nB1 Using correct formula and correct limits.\nv t a n 2\nd\nd\nv\n2 s e c 2 2  \n\n=  =\nM1 Applies given substitution. Condone\nd\nd\nv\ns e c 2 2 \n\n=\n 1 4 π 1   1 1 M1 Clearly applies\na d= a dv\n2 1+tan2 4 1+v sec22\n0 0\ns e c 2 2 1 t a n 2 2   = +\nAllow sec22=1+v2written explicitly.\na4\n0 1\n1\nv 1 t a\n1\nn 2 2\nd v a4\n0\n( 1 v )\n1(\n1 v 2 )\nd v\n\n=\n \n+ +\n=\n\n\n+ +\nA1 Some working must be shown, including\ncalculations supporting change of limits.\nAG.\n( 1 + v )\n1(\n1 + v 2 )\n= 12\n\nv\n1\n+ 1\n−\nv\n2 v\n−\n+\n1\n1\n *M1 Partial fractions of correct form.\n= 12\n\nv\n1\n+ 1\n−\nv 2\nv\n+ 1\n+\nv 2\n1\n+ 1\n A1\nand separates\n−\nv\nv\n2\n+\n+\n1\n1\n.\na8  ln ( v + 1 ) − 12 ln ( v 2 + 1 ) + t a n − 1 v \n\n0\nDM1 Applies all three formulae from MF19 to\na three-term expression from above.\nFollow through their constants from line\nabove.\nA1 Correct.\n A1 The four previous marks must have been\n  v+1  \naln +tan−1v = 1 πa awarded and logarithms must be\n8    v2 +1    16 combined for this mark to be awarded.\n0\n9\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-12-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 17,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-12-q07-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-12-q07-p02.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-12-q07-p03.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-12-q07-p04.png"
+      ],
+      "source_pages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-12.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_12-p21.png",
+          "/9231/answer-assets/9231_s26_ms_12-p22.png",
+          "/9231/answer-assets/9231_s26_ms_12-p23.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2232
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2232,
+                  0.3384
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3384,
+                  0.4488
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4488,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.6761
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6761,
+                  0.7389
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7389,
+                  0.8114
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8114,
+                  0.888
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2006,
+                  0.2828
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2828,
+                  0.469
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.469,
+                  0.755
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2006,
+                  0.2909
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2909,
+                  0.3674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3674,
+                  0.4569
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4569,
+                  0.5624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5624,
+                  0.635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.635,
+                  0.7808
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7808,
+                  0.9122
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          21,
+          22,
+          23
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-12.pdf?download=1",
+        "mark_scheme_text": "7(a) EITHER\n© Cambridge University Press & Assessment 2026 Page 21 of 23\ny\n1 t\na\na n 2\n12\ns i n \n\n=\n\n+\n\n(B1 Uses y r s i n  =\nd\nd\ny\n1 t\na\na n 2\n12\nc o s 12 s i n\n1 t\na\na n 2\n12 ( 2\n( 1\na s\nt\ne\na\nc\nn\n2\n2\n2\n)\n)2 \n \n   \n \n=\n\n+\n\n−\n\n+\n\n−\n+\n*M1 Differentiates using product rule\nd\nd\ny\n( a ( 1 t a n 2 ) ) 12 c o s 12\n1\n1\nt a n\na\nt a\n2\nn 2\n32\n( 2 a s e c 2 2 ) s i n    \n\n \n \n=\n+ − +\n+\n\n− A1 or quotient rule. Must be using correct\nfunction.\nc o s\ns e\n1\nc 2 2\nt a n\ns i\n2\nn\nc o s\nc o s 2 ( s i\ns\nn\ni n\n2 c o s 2 )\n0\n  \n \n   \n −\n+\n= −\n+\n=\nDM1 A1 Puts derivative = 0 and rearranges.\nAG. Intermediate steps must be shown.\nc o s ( 0 .5 ) −\nc o s ( 2  0 .5 ) ( s i n\ns i n\n( 2\n(\n\n0 .5\n0 .5\n))\n+ c o s ( 2  0 .5 ) )\n= 0 .2 3 5 and\nc o s ( 0 .6 ) −\nc o s ( 2  0 .6 ) ( s i n\ns i n\n( 2\n(\n\n0 .6\n0 .6\n))\n+ c o s ( 2  0 .6 ) )\n= − 0 .3 7 9\nB1) Shows sign change. Values calculated to\nat least one decimal place.\nOR\nAlternative method for 7(a)\ny 2\n1 t\na\na n 2\ns i n 2 \n\n=\n\n+\n (B1 Uses y r s i n  =\n−2 *M1 Differentiates using product rule\n dy  1   1 \n\n2y\n\n=\n \n2asincos−asin2\n \nsec22\n d 1+tan2 1+tan2\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(a)\n© Cambridge University Press & Assessment 2026 Page 22 of 23\n2 y d\nd\ny ( ( 1 t a n 2 ) 2 a s i n c o s 2 a s i n 2 s e c 2 2 )\n1 t\n1\na n 2\n2\n    \n \n  = + − \n+\n\nA1 or quotient rule. Must be using correct\nfunction.\nsec22sin sin DM1 Puts derivative = 0 and rearranges.\ncos− =cos− =0\n1+tan2 cos2(sin2+cos2)\nA1 AG. Intermediate steps must be shown.\nsin(0.5)\ncos(0.5)− =0.235 and\ncos(20.5)( sin(20.5)+cos(20.5))\nc o s ( 0 .6 ) −\nc o s ( 2  0 .6 ) ( s i n\ns i n\n( 2\n(\n\n0 .6\n0 .6\n))\n+ c o s ( 2  0 .6 ) )\n= − 0 .3 7 9\nB1)\nShows sign change. Values calculated to\nat least one decimal place.\n6\n\n7(b) B1 Initial line and pole clear. Curve in first\nquadrant through\n(\na , 0\n)\nand O.\nCondone pole not labelled but must be\nclearly identifiable.\n(\na , 0\n)\nnot needed.\nB1 Correct shape (gradient at end points and\napproximately symmetrical) Maximum\npoint should lie between 40% and 60% of\nwidth of the arc.\n2\nO ( a , 0 )\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(c)\n© Cambridge University Press & Assessment 2026 Page 23 of 23\n12 14\n0\nπ r 2 d a2 14\n0\nπ\n1 t\n1\na n 2\nd  \n\n = \n+\nB1 Using correct formula and correct limits.\nv t a n 2\nd\nd\nv\n2 s e c 2 2  \n\n=  =\nM1 Applies given substitution. Condone\nd\nd\nv\ns e c 2 2 \n\n=\n 1 4 π 1   1 1 M1 Clearly applies\na d= a dv\n2 1+tan2 4 1+v sec22\n0 0\ns e c 2 2 1 t a n 2 2   = +\nAllow sec22=1+v2written explicitly.\na4\n0 1\n1\nv 1 t a\n1\nn 2 2\nd v a4\n0\n( 1 v )\n1(\n1 v 2 )\nd v\n\n=\n \n+ +\n=\n\n\n+ +\nA1 Some working must be shown, including\ncalculations supporting change of limits.\nAG.\n( 1 + v )\n1(\n1 + v 2 )\n= 12\n\nv\n1\n+ 1\n−\nv\n2 v\n−\n+\n1\n1\n *M1 Partial fractions of correct form.\n= 12\n\nv\n1\n+ 1\n−\nv 2\nv\n+ 1\n+\nv 2\n1\n+ 1\n A1\nand separates\n−\nv\nv\n2\n+\n+\n1\n1\n.\na8  ln ( v + 1 ) − 12 ln ( v 2 + 1 ) + t a n − 1 v \n\n0\nDM1 Applies all three formulae from MF19 to\na three-term expression from above.\nFollow through their constants from line\nabove.\nA1 Correct.\n A1 The four previous marks must have been\n  v+1  \naln +tan−1v = 1 πa awarded and logarithms must be\n8    v2 +1    16 combined for this mark to be awarded.\n0\n9\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-13-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 5,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-13-q05-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-13-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-13.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_13-p14.png",
+          "/9231/answer-assets/9231_s26_ms_13-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1003,
+              0.6328,
+              0.9692
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4376
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4376,
+                  0.5367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.6172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6172,
+                  0.7244
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7244,
+                  0.7873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7873,
+                  0.8888
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1003,
+              0.6328,
+              0.9692
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1724
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1724,
+                  0.2973
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2973,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4013,
+                  0.4674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4674,
+                  0.5302
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5302,
+                  0.6213
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.7961
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7961,
+                  0.8856
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-13.pdf?download=1",
+        "mark_scheme_text": "5(a) B1 Initial line drawn and correct parabolic shape\n(not vertical at furthest point), starts from the\npole.\n[Maximum distance of C from the pole is]\n© Cambridge University Press & Assessment 2026 Page 14 of 20\n2 ( π3 ) 12 . B1 Accept AWRT 2.05\n2\n\n5(b) 12 13\n0\nπ s e c 2 d     M1 Uses 12 r 2 d   with correct limits.\nCondone omission of d.\n12  t a n  130 π 12 13\n0\nπ t a n d     = −  M1 Integrates sec2by parts.\nA1 Allow omission of the half and limits for these\nmarks.\n12  t a n l n s e c  13\n0\nπ    = − A1 OE. Must have the half and the limits for this\nmark.\n( ) A1 OE, must be exact. ISW\n= 1 1π 3−ln2\n2 3\n5\n0  =\nTrace ID: PC-39A0636DD7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/13 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n5(c) r2cos2= x2 = M1 Uses\n© Cambridge University Press & Assessment 2026 Page 15 of 20\nx r c o s  = .\nx 2 = t a n − 1\ny\nx\nM1 y\nApplies tan=\nx\ny\ntan\n( x2)\n=\nx\ny= xtan\n( x2) A1 AG. Must see an intermediary step in the\nworking before the answer given\n3\n\n5(d) 12 ( 2 ( π3 ) 12 c o s 13 π ) ( 2 ( π3 ) 12 s i n 13 π ) = 16 π 3 B1 Area of triangle.\n16 π 3 − 12\n(\n13 π 3 − l n 2\n) M1 Area of triangle minus their answer to (b) (their\nanswer in (b) can be a decimal).\n12 l n 2 A1 OE\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-14-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-14-q07-p01.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-14-q07-p02.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-14-q07-p03.png",
+        "/9231/9231-topic-15-polar-coordinates/assets/9231-2026-mj-14-q07-p04.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-14.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_14-p22.png",
+          "/9231/answer-assets/9231_s26_ms_14-p23.png",
+          "/9231/answer-assets/9231_s26_ms_14-p24.png",
+          "/9231/answer-assets/9231_s26_ms_14-p25.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.7961
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3747
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3747,
+                  0.5633
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8405
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7429
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          22,
+          23,
+          24,
+          25
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-14.pdf?download=1",
+        "mark_scheme_text": "7(a) ( 2 ) 32 ( c o s ) ( s i n )   r = r r M1 Uses at least two of\nx 2 + y 2 = r 2 , c o s  x = r and s in  y = r\n.\n2 ( 12 s i n 2 ) 0  r r − = M1 Uses correct identity.\ns i n 2 2 s i n c o s    =\ny\nr 0r = 1sin2 A1 AG.\n2\n3\nx\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(b) (1sin2)2\n=\n1\n2 (−1π)2\n+5\n4\nOr\n© Cambridge University Press & Assessment 2026 Page 23 of 25\n12 s i n 2\n( 14\n1\nπ ) 2 5\n12\n\n\n=\n\n− +\n\nM1 Sets r values equal.\n1sin22 ( (−1π)2 +5 ) =1sin22 ( (−1π)2 +5 ) =4 A1 AG.\n4 4 4 Intermediate working must be shown.\nWe need to see e.g. ¼ or 22\n. s i n 2 ( 2  0 .5 ) ( ( 0 .5 − 14 π ) 2 + 5 ) − 4 = − 0 .4\ns i n 2 ( 2  0 .6 ) ( ( 0 .6 − 14 π ) 2 + 5 ) − 4 = 0 .4\nB1 Shows sign change, calculates to at\nleast 1dp.\n–0.401958833\n0.373343553\nNo conclusion required.\nAllow 3.598 < 4, 4.3733>4\n3\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(c) B1 Initial line drawn and petal shape for\n© Cambridge University Press & Assessment 2026 Page 24 of 25\nC\n1\nin the first quadrant, starting and\nending at the pole. Ignore graph in\nother quadrants for this B1.\nB1 Convex arc shape for C\n2\nwith the pole\non the concave side. Ignore graph in\nother quadrants for this B1.\nB1 Line of symmetry labelled on the\ndiagram\nor equation given and sketch\nsymmetrical about 14 π .  = Accept\nlabelled as 14 π . Both curves labelled.\nGraph only in first quadrant.\nB1 C Symmetrical, rounded end, 1\napparently tangential to 0  = and\nπ\n2\n = at the pole.\nC Symmetrical, angle between curve\n2\nand positive direction of =0 not\nmore than\nπ\n2\n.\nA line drawn vertically from the start\npoint of the arc would not intersect the\npetal.\nGraph only in first quadrant.\n4\no\nC\n14\n2\nπ \nC\n1\n=\n0  =\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(d)   sin22d= 1  1−cos4d= 1−1sin4  M1 Integrates\n \n0 2 0 2 4 0\n© Cambridge University Press & Assessment 2026 Page 25 of 25\ns i n 2 2  using correct\nidentity. Allow M1 if at most one\nnumerical or sign error in the\nintegration step.\nA1 (Seen somewhere, condone\nincorrect/missing limits.)\n1π 1π M1\n4 1 1  −1π4 Integrates\n d= tan−1  4   (−1π)2 +5 5  5 \n 4 \n( 14\n1\nπ ) 2 5  − +\n. For M1 must\nhave t a n 1 ( 14 π )  p − k − where p and k\nare numerical.\nA1 A1 for fully correct.\n(Seen somewhere, condone\nincorrect/missing limits.)\n14\n0\ns i n 2 2 d\n14 π\n( 14\n1\nπ ) 2 5\nd\n\n  \n\n\n +\n\n− +\nM1 Forms area of R with correct limits.\nThere are other possibilities.\n18 ( 14 s i n 4 ) 15 t a n 1 ( 15 ( 14 π ) )    = − − − − A1 AG. Use of limits seen and all previous\nmarks must have been awarded.\n=1(−1sin4)+1 5tan−1( 1 5(1π−))\n8 4 5 5 4\n6\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

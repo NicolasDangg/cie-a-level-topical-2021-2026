@@ -12,8 +12,8 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import type { Connect, Plugin } from 'vite'
 
-const SUBJECTS = new Set(['9702', '9618', '9990'])
-const ID = /^(9702|9618|9990)-20\d\d-(m|mj|on)-\d\d-q\d\d$/
+const SUBJECTS = new Set(['9702', '9618', '9990', '9231', '9700', '9701'])
+const ID = /^(9702|9618|9990|9231|9700|9701)-20\d\d-(m|mj|on)-\d\d-q\d\d$/
 const ROUTE = /^\/__dev\/questions\/([^/]+)\/([^/?]+)$/
 const LIST = /^\/__dev\/questions\/([^/?]+)$/
 

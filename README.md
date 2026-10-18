@@ -9,9 +9,18 @@ sorted by topic, with the official mark scheme beside each one. Live at
 | 9702 Physics | 70 | 436 |
 | 9618 Computer Science | 58 | 407 |
 | 9990 Psychology (AS; A2 Clinical and Consumer options) | 128 | 1007 |
+| 9231 Further Mathematics (Papers 1–4) | 144 | 1009 |
+| 9700 Biology (Papers 4–5) | 84 | 511 |
+| 9701 Chemistry (Papers 4–5) | 84 | 443 |
 
-A2 topics plus AS Psychology. 2026 sessions are listed as unavailable where the
+A-Level topics plus AS Psychology and Further Mathematics. Sessions are listed as unavailable where the
 download source did not provide them.
+
+Further Mathematics is grouped into syllabus units 1.1–4.5. Biology and
+Chemistry Paper 5 questions are under Planning, analysis and evaluation.
+Complete questions spanning several units are grouped by their principal
+assessed unit. Identical variants share the same assignment; reviewed
+corrections are in `python files/additional_subjects.py`.
 
 AS Psychology includes Papers 1 and 2 from 2021–2025: 64 question papers and
 64 official mark schemes, split into 631 questions. Paper 1 is grouped by
@@ -41,7 +50,7 @@ the theme menu can save a different preference.
 ## Repository layout
 
 ```
-9702/ 9618/ 9990/     Classic pages, question and answer PNG crops, manifests
+{subject}/           Classic pages, question and answer PNG crops, manifests
 content/{subject}/    JSON the app reads (index, topics, extracted questions)
 python files/         Content pipeline: crops, manifests, export, extraction
 web/                  The app (Vite, React, TypeScript, Tailwind)
@@ -52,6 +61,9 @@ REDESIGN_PLAN.md      The redesign plan, phase by phase
 ```
 
 ## Content pipeline
+
+See [AGENTS.md](AGENTS.md) for downloading and processing 9231 Further
+Mathematics Papers 1–4, 9700 Biology Papers 4–5 and 9701 Chemistry Papers 4–5.
 
 The pipeline runs only when new papers are added. PDFs go in; PNG crops and
 JSON come out. Existing image paths never change, so old links keep working.

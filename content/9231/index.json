@@ -1,0 +1,1813 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "subject_name": "Further Mathematics",
+  "syllabus_url": "https://www.cambridgeinternational.org/Images/697357-2026-2027-syllabus.pdf",
+  "generated": "2026-10-18",
+  "topics": [
+    {
+      "number": 11,
+      "label": "Roots of polynomial equations",
+      "slug": "9231-topic-11-roots-of-polynomial-equations",
+      "question_count": 32,
+      "distinct_count": 23
+    },
+    {
+      "number": 12,
+      "label": "Rational functions and graphs",
+      "slug": "9231-topic-12-rational-functions-and-graphs",
+      "question_count": 37,
+      "distinct_count": 27
+    },
+    {
+      "number": 13,
+      "label": "Summation of series",
+      "slug": "9231-topic-13-summation-of-series",
+      "question_count": 39,
+      "distinct_count": 28
+    },
+    {
+      "number": 14,
+      "label": "Matrices (Further Pure 1)",
+      "slug": "9231-topic-14-matrices-further-pure-1",
+      "question_count": 38,
+      "distinct_count": 28
+    },
+    {
+      "number": 15,
+      "label": "Polar coordinates",
+      "slug": "9231-topic-15-polar-coordinates",
+      "question_count": 36,
+      "distinct_count": 26
+    },
+    {
+      "number": 16,
+      "label": "Vectors",
+      "slug": "9231-topic-16-vectors",
+      "question_count": 36,
+      "distinct_count": 26
+    },
+    {
+      "number": 17,
+      "label": "Proof by induction",
+      "slug": "9231-topic-17-proof-by-induction",
+      "question_count": 34,
+      "distinct_count": 24
+    },
+    {
+      "number": 21,
+      "label": "Hyperbolic functions",
+      "slug": "9231-topic-21-hyperbolic-functions",
+      "question_count": 21,
+      "distinct_count": 16
+    },
+    {
+      "number": 22,
+      "label": "Matrices (Further Pure 2)",
+      "slug": "9231-topic-22-matrices-further-pure-2",
+      "question_count": 51,
+      "distinct_count": 35
+    },
+    {
+      "number": 23,
+      "label": "Differentiation",
+      "slug": "9231-topic-23-differentiation",
+      "question_count": 33,
+      "distinct_count": 24
+    },
+    {
+      "number": 24,
+      "label": "Integration",
+      "slug": "9231-topic-24-integration",
+      "question_count": 71,
+      "distinct_count": 52
+    },
+    {
+      "number": 25,
+      "label": "Complex numbers",
+      "slug": "9231-topic-25-complex-numbers",
+      "question_count": 40,
+      "distinct_count": 29
+    },
+    {
+      "number": 26,
+      "label": "Differential equations",
+      "slug": "9231-topic-26-differential-equations",
+      "question_count": 72,
+      "distinct_count": 52
+    },
+    {
+      "number": 31,
+      "label": "Motion of a projectile",
+      "slug": "9231-topic-31-motion-of-a-projectile",
+      "question_count": 38,
+      "distinct_count": 28
+    },
+    {
+      "number": 32,
+      "label": "Equilibrium of a rigid body",
+      "slug": "9231-topic-32-equilibrium-of-a-rigid-body",
+      "question_count": 37,
+      "distinct_count": 27
+    },
+    {
+      "number": 33,
+      "label": "Circular motion",
+      "slug": "9231-topic-33-circular-motion",
+      "question_count": 67,
+      "distinct_count": 49
+    },
+    {
+      "number": 34,
+      "label": "Hooke's law",
+      "slug": "9231-topic-34-hooke-s-law",
+      "question_count": 36,
+      "distinct_count": 26
+    },
+    {
+      "number": 35,
+      "label": "Linear motion under a variable force",
+      "slug": "9231-topic-35-linear-motion-under-a-variable-force",
+      "question_count": 36,
+      "distinct_count": 26
+    },
+    {
+      "number": 36,
+      "label": "Momentum",
+      "slug": "9231-topic-36-momentum",
+      "question_count": 36,
+      "distinct_count": 26
+    },
+    {
+      "number": 41,
+      "label": "Continuous random variables",
+      "slug": "9231-topic-41-continuous-random-variables",
+      "question_count": 36,
+      "distinct_count": 26
+    },
+    {
+      "number": 42,
+      "label": "Inference using normal and t-distributions",
+      "slug": "9231-topic-42-inference-using-normal-and-t-distributions",
+      "question_count": 74,
+      "distinct_count": 53
+    },
+    {
+      "number": 43,
+      "label": "Chi-squared tests",
+      "slug": "9231-topic-43-chi-squared-tests",
+      "question_count": 36,
+      "distinct_count": 26
+    },
+    {
+      "number": 44,
+      "label": "Non-parametric tests",
+      "slug": "9231-topic-44-non-parametric-tests",
+      "question_count": 37,
+      "distinct_count": 26
+    },
+    {
+      "number": 45,
+      "label": "Probability generating functions",
+      "slug": "9231-topic-45-probability-generating-functions",
+      "question_count": 36,
+      "distinct_count": 26
+    }
+  ],
+  "papers": [
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 5,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_14.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_24.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "34",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_34.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_44.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_11.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_12.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_13.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "14",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_14.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_21.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_22.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_23.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "24",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_24.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_31.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_32.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_33.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "34",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_34.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_41.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_42.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "44",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_44.pdf?download=true"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-11.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-12.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-13.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-14.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-21.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-22.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-23.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_count": 8,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-24.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-31.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-32.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-33.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "34",
+      "question_count": 7,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-34.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-41.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-42.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-43.pdf?download=1"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_count": 6,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-44.pdf?download=1"
+    }
+  ],
+  "missing_papers": [
+    {
+      "year": 2021,
+      "session": "May/June",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_14.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_24.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_34.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2021,
+      "session": "May/June",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_44.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_14.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_24.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_34.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2021,
+      "session": "Oct/Nov",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_44.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_14.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_24.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_34.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2022,
+      "session": "May/June",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_44.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_14.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_24.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_34.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2022,
+      "session": "Oct/Nov",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_44.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_14.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_24.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_34.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2023,
+      "session": "May/June",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_44.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_14.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_24.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_34.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2023,
+      "session": "Oct/Nov",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_44.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_14.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_24.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_34.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2024,
+      "session": "May/June",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_44.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_14.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_24.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_34.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2024,
+      "session": "Oct/Nov",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_44.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "11",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-11.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "12",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-12.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "13",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-13.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "14",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-14.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "21",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-21.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "22",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-22.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "23",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-23.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "24",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-24.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "31",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-31.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "32",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-32.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "33",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-33.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "34",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-34.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "41",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-41.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "42",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-42.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "43",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-43.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    },
+    {
+      "year": 2026,
+      "session": "Oct/Nov",
+      "variant": "44",
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-oct-nov/9231-mathematics---further-november-2026-question-paper-44.pdf?download=1",
+      "reason": "not available from the download source when checked on 2026-10-18"
+    }
+  ]
+}

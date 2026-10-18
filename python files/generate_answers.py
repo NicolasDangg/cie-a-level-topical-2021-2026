@@ -21,6 +21,9 @@ SUBJECTS = {
     "9702": {"name": "Physics"},
     "9618": {"name": "Computer Science"},
     "9990": {"name": "Psychology"},
+    "9231": {"name": "Further Mathematics"},
+    "9700": {"name": "Biology"},
+    "9701": {"name": "Chemistry"},
 }
 
 def page_markers(text, question_count, bare_questions=()):
@@ -33,7 +36,7 @@ def page_markers(text, question_count, bare_questions=()):
         )
         if m and 1 <= int(m.group(1)) <= question_count:
             markers.append((i, int(m.group(1))))
-        elif (bare := re.match(r"^\s*(\d{1,2})\s+[A-Z]", line)) and int(bare.group(1)) in bare_questions:
+        elif (bare := re.match(r"^\s*(\d{1,2})(?:\s|$)", line)) and int(bare.group(1)) in bare_questions:
             markers.append((i, int(bare.group(1))))
         elif (bracketed := re.match(r"^\s*\((\d{1,2})\)\s+[A-Z]", line)) and 1 <= int(bracketed.group(1)) <= question_count:
             markers.append((i, int(bracketed.group(1))))
@@ -45,15 +48,20 @@ def extract_sections(pdf_path, question_count):
     current = None
     with pdfplumber.open(pdf_path) as doc:
         for page_no, page in enumerate(doc.pages, 1):
-            text = page.extract_text() or ""
-            if "Question Answer Marks" not in text:
+            text_lines = page.extract_text_lines()
+            text = "\n".join(line["text"] for line in text_lines)
+            if not re.search(r"Question\s+Answer\b", text) or not re.search(r"\bMarks?\b", text):
                 continue
             lines = text.splitlines()
             # AS questions without subparts still have a number in the Question column.
-            bare_questions = {int(w["text"]) for w in page.extract_words()
-                              if w["text"].isdigit() and 40 <= w["x0"] < 90
+            words = page.extract_words()
+            header = next((w for w in words if w["text"] == "Question"), None)
+            left, right = (header["x0"] - 15, header["x1"] + 5) if header else (40, 90)
+            bare_questions = {int(w["text"]) for w in words
+                              if w["text"].isdigit() and left <= w["x0"] < right
                               and 1 <= int(w["text"]) <= question_count}
             markers = page_markers(text, question_count, bare_questions)
+            markers = [(i, q) for i, q in markers if left <= text_lines[i]["x0"] < right]
             if not markers:
                 if current is not None and text.strip():
                     by_question[current].append((page_no, text.strip()))
@@ -91,7 +99,7 @@ def ms_path(subject_dir, record):
     return qp.parent.parent / "ms" / qp.name.replace("_qp_", "_ms_")
 
 def ms_url(record):
-    return record["source_pdf"].replace("_qp_", "_ms_")
+    return record["source_pdf"].replace("_qp_", "_ms_").replace("question-paper-", "mark-scheme-")
 
 def render_page(pdf_path, page_no, output_path):
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -140,6 +148,8 @@ def build_subject(subject):
             key = str(path)
             if key not in sections_cache:
                 sections_cache[key] = extract_sections(path, qcount)
+                if subject in ("9231", "9700", "9701"):
+                    assert set(sections_cache[key]) == set(range(1, qcount + 1)), f"{path.name}: incomplete official answer extraction"
             section = sections_cache[key].get(record["question_number"], {})
             source_pages = section.get("source_pages", [])
             text = section.get("text", "")
@@ -184,6 +194,12 @@ def build_subject(subject):
     return {"subject": subject, "answers": len(answer_records), "available": available_ms, "unavailable": unavailable_ms, "mark_scheme_pdfs": len(sections_cache)}
 
 if __name__ == "__main__":
-    print(json.dumps([build_subject("9702"), build_subject("9618"), build_subject("9990")], indent=2))
-    export_data.main()
-    build_classic_html.main()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--subject", nargs="+", choices=SUBJECTS)
+    selected = parser.parse_args().subject or list(SUBJECTS)
+    print(json.dumps([build_subject(s) for s in selected], indent=2))
+    for subject in selected:
+        print(json.dumps(export_data.export_subject(subject)))
+        build_classic_html.build_subject(subject)
+    export_data.save_tape_cache()

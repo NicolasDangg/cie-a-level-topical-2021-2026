@@ -1,0 +1,4697 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 12,
+    "label": "Rational functions and graphs",
+    "slug": "9231-topic-12-rational-functions-and-graphs"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-11-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-11-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-11-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-11-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_11-p12.png",
+          "/9231/answer-assets/9231_s21_ms_11-p13.png",
+          "/9231/answer-assets/9231_s21_ms_11-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3175
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3868,
+                  0.5794
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5794,
+                  0.7905
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.606
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6873
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_11.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1 B1 States vertical asymptote.\nx(x+1)+9 9 M1 Finds oblique asymptote.\ny= =x+\nx+1 x+1\ny= x A1\n3\n\n7(b) dy M1 A1 Differentiates and sets derivative equal to 0.\n=1−9(x+1) −2 =0(x+1)2 =9\ndx\n( )\n2,5 A1\n(−4,−7 )\nA1\n4\n© UCLES 2021 Page 12 of 14\n\n7(c) B1 Axes labelled and correct asymptotes drawn.\nB1 Upper branch with (0,9) stated or shown on diagram.\n9\nB1 Lower branch correct and good approach to asymptotes\nthroughout, no extra branches.\nx\n3\n© UCLES 2021 Page 13 of 14\n\n7(d) B1 FT FT from sketch in (c) with asymptotes shown.\n9\nx\n13 13 M1 M1 Finds critical points, award M1 for each case.\nx2 +x+9= (x+1) or x2 +x+9=− (x+1)\n2 2 May state that x2 +x+9=−13(x+1) has no real\n2\nsolutions since 7>13.\nx2 −11x+ 5 =0 or x2 +15x+ 31 =0 2\n2 2 2 2\nx= 1,5 A1\n2\nx< 1 and x>5. A1\n2\n5\n© UCLES 2021 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-mj-12-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-12-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-12-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-12-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-11-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_12-p12.png",
+          "/9231/answer-assets/9231_s21_ms_12-p13.png",
+          "/9231/answer-assets/9231_s21_ms_12-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3175
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3868,
+                  0.5794
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5794,
+                  0.7905
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.606
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6873
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_12.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1 B1 States vertical asymptote.\nx(x+1)+9 9 M1 Finds oblique asymptote.\ny= =x+\nx+1 x+1\ny= x A1\n3\n\n7(b) dy M1 A1 Differentiates and sets derivative equal to 0.\n=1−9(x+1) −2 =0(x+1)2 =9\ndx\n( )\n2,5 A1\n(−4,−7 )\nA1\n4\n© UCLES 2021 Page 12 of 14\n\n7(c) B1 Axes labelled and correct asymptotes drawn.\nB1 Upper branch with (0,9) stated or shown on diagram.\n9\nB1 Lower branch correct and good approach to asymptotes\nthroughout, no extra branches.\nx\n3\n© UCLES 2021 Page 13 of 14\n\n7(d) B1 FT FT from sketch in (c) with asymptotes shown.\n9\nx\n13 13 M1 M1 Finds critical points, award M1 for each case.\nx2 +x+9= (x+1) or x2 +x+9=− (x+1)\n2 2 May state that x2 +x+9=−13(x+1) has no real\n2\nsolutions since 7>13.\nx2 −11x+ 5 =0 or x2 +15x+ 31 =0 2\n2 2 2 2\nx= 1,5 A1\n2\nx< 1 and x>5. A1\n2\n5\n© UCLES 2021 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-mj-13-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 7,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-13-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-13-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-13-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-mj-13-q07-p04.png"
+      ],
+      "source_pages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_13-p14.png",
+          "/9231/answer-assets/9231_s21_ms_13-p15.png",
+          "/9231/answer-assets/9231_s21_ms_13-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4915,
+                  0.6495
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6495,
+                  0.9017
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5415
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.556
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_13.pdf?download=true",
+        "mark_scheme_text": "7(a) 1− 5 1+ 5 B1 Vertical asymptotes. Must be exact.\nx= , x=\n2 2\ny=−1 B1 Horizontal asymptote.\n2\n\n7(b) dy (1+x−x2)(2x−1)−(x2 −x−3)(1−2x) M1 dy\n= Finds .\ndx ( 1+x−x2 )2 dx\n(2x−1)(−2)=0 M1 dy\nSets their equal to 0 and forms equation.\ndx\n( )\n1,−13 A1 WWW\n2 5\n3\n© UCLES 2021 Page 14 of 16\n\n7(c) y B1 Both axes labelled and correct asymptotes shown.\nB1 Correct shape and position, with all asymptotic\nbehaviour clear.\nx\n( ) ( )\n1 +1 13,0 , 1 −1 13,0 , (0,−3) B1 States exact coordinates of intersections with axes.\n2 2 2 2\n3\n© UCLES 2021 Page 15 of 16\n\n7(d) B1 FT FT from sketch in (c).\nB1 Correct shape as x tends to infinity and\nintersections with x axis.\nx2 −x−3 x2 −x−3 M2 Finds critical points, award M1 for each case.\n=3 or =−3\n1+x−x2 1+x−x2\n4x2 −4x−6=0 or −2x2 +2x=0\nx= 1 +1 7, x= 1 −1 7, x=0, x=1 A1 Must be exact.\n2 2 2 2\nx< 1 −1 7, 0<x<1, x> 1 +1 7 A1 FT Must be three distinct regions and strict\n2 2 2 2 inequalities.\n6\n© UCLES 2021 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2021-on-11-q07",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-11-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-11-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-11-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-11-q07-p04.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_11-p12.png",
+          "/9231/answer-assets/9231_w21_ms_11-p13.png",
+          "/9231/answer-assets/9231_w21_ms_11-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5391,
+                  0.6688
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6688,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5528
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.56
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_11.pdf?download=true",
+        "mark_scheme_text": "7(a) x=1, x=−1 B1 Vertical asymptotes.\ny =0 B1 Horizontal asymptote.\n2\n\n7(b) dy (4−4x2)(4)−(4x+5)(−8x) M1 dy\n= Finds .\ndx ( 4−4x2 ) 2 dx\n16x2 +40x+16=0 M1 Sets equal to 0 and forms equation.\n( ) ( )\n−2,1 , −1,1 A1 A1\n4 2\n4\n© UCLES 2021 Page 12 of 14\n\n7(c) B1 Axes and asymptotes.\nB1 Correct shape and position.\nx\n4x(cid:3397)5\ny(cid:3404)\n4-4x(cid:2870)\n( )\n(−5,0), 0,5 B1 States coordinates of intersections with axes.\n4 4\n3\n© UCLES 2021 Page 13 of 14\n1-(cid:3404)x 1(cid:3404)x\n\n7(d) B1 FT FT from sketch in part (c).\nB1 Correct shape at infinity.\n4x(cid:3397)5\ny(cid:3404)(cid:3628) (cid:3628)\n4-4x(cid:2870)\nx\n4x+5 5 4x+5 5 M2 Finds critical points, award M1 for each case.\n= or =−\n4−4x2 4 4−4x2 4\n5x2 +4x=0 or 5x2 −4x−10=0\nx=−4, x=0 or x= 2−3 6, x= 2+3 6 A1 A0 if –1.07, 1.87\n5 5 5 5 5\n2−3 6<x<−4, 0<x< 2+3 6 , x≠±1 A1 FT Condone exclusion of x=±1 from the range.\n5 5 5 5 5\n6\n© UCLES 2021 Page 14 of 14\n1-(cid:3404)x\n1(cid:3404)x"
+      }
+    },
+    {
+      "id": "9231-2021-on-12-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 6,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-12-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-12-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_12-p12.png",
+          "/9231/answer-assets/9231_w21_ms_12-p13.png",
+          "/9231/answer-assets/9231_w21_ms_12-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2756
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2756,
+                  0.4641
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5834
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4698
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4698,
+                  0.5528
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_12.pdf?download=true",
+        "mark_scheme_text": "6(a) x=3 B1 States vertical asymptote.\n9 M1 A1 Finds oblique asymptote.\ny=x+3+ leading toy=x+3\nx−3\n3\n\n6(b) yx−3y=x2 leading tox2 −yx+3y=0 M1 A1 Forms quadratic in x.\ny2 −4(3y)<0 leading to y2 −12y<0 M1 Uses that discriminant is negative.\n0< y<12 A1 AG\n4\n© UCLES 2021 Page 12 of 16\n\n6(c) B1 Axes and asymptotes.\nB1 Branches correct.\n𝑥(cid:2870)\n𝑦 (cid:3404)\n𝑥(cid:3398)3\n2\n© UCLES 2021 Page 13 of 16\n3\n(cid:3404)\n𝑥\n\n6(d)(i) B1 FT FT from sketch in (c).\n𝑥(cid:2870)\n𝑦 (cid:3404) (cid:4708) (cid:4708)\n𝑥(cid:3398)3 B1 Correct shape at infinity.\nB1 Correct shape of y= x −3.\nB1 Correct intercepts with axes (may be seen on graph).\nx\n4\n\n6(d)(ii) c ⩽ –3 B1\n1\n© UCLES 2021 Page 14 of 16\n3\n(cid:3404)\n𝑥"
+      }
+    },
+    {
+      "id": "9231-2021-on-13-q07",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-13-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-13-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-13-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2021-on-13-q07-p04.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2021-on-11-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_13-p12.png",
+          "/9231/answer-assets/9231_w21_ms_13-p13.png",
+          "/9231/answer-assets/9231_w21_ms_13-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5391,
+                  0.6688
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6688,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5528
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.56
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_13.pdf?download=true",
+        "mark_scheme_text": "7(a) x=1, x=−1 B1 Vertical asymptotes.\ny =0 B1 Horizontal asymptote.\n2\n\n7(b) dy (4−4x2)(4)−(4x+5)(−8x) M1 dy\n= Finds .\ndx ( 4−4x2 ) 2 dx\n16x2 +40x+16=0 M1 Sets equal to 0 and forms equation.\n( ) ( )\n−2,1 , −1,1 A1 A1\n4 2\n4\n© UCLES 2021 Page 12 of 14\n\n7(c) B1 Axes and asymptotes.\nB1 Correct shape and position.\nx\n4x(cid:3397)5\ny(cid:3404)\n4-4x(cid:2870)\n( )\n(−5,0), 0,5 B1 States coordinates of intersections with axes.\n4 4\n3\n© UCLES 2021 Page 13 of 14\n1-(cid:3404)x 1(cid:3404)x\n\n7(d) B1 FT FT from sketch in part (c).\nB1 Correct shape at infinity.\n4x(cid:3397)5\ny(cid:3404)(cid:3628) (cid:3628)\n4-4x(cid:2870)\nx\n4x+5 5 4x+5 5 M2 Finds critical points, award M1 for each case.\n= or =−\n4−4x2 4 4−4x2 4\n5x2 +4x=0 or 5x2 −4x−10=0\nx=−4, x=0 or x= 2−3 6, x= 2+3 6 A1 A0 if –1.07, 1.87\n5 5 5 5 5\n2−3 6<x<−4, 0<x< 2+3 6 , x≠±1 A1 FT Condone exclusion of x=±1 from the range.\n5 5 5 5 5\n6\n© UCLES 2021 Page 14 of 14\n1-(cid:3404)x\n1(cid:3404)x"
+      }
+    },
+    {
+      "id": "9231-2022-mj-11-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-mj-11-q05-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-mj-11-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_11-p10.png",
+          "/9231/answer-assets/9231_s22_ms_11-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.278,
+                  0.7897
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4416
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4416,
+                  0.7059
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_11.pdf?download=true",
+        "mark_scheme_text": "5(a) 30 M1 A1 Finds discriminant or roots of x2 x1,\nor completes square.\ny2 B1 Horizontal asymptote.\n3\n\n5(b) dy (x2 x1)(4x1)(2x2 x1)(2x1) M1 dy\n Finds .\ndx  x2 x1 2 dx\n3x2 6x0 M1 Sets equal to 0 and forms equation.\n0,1 2,3 A1 A1 One point correct, or both x values.\nOther point correct.\nAlternative method for question 5(b)\n2x2 x1y(x2 x1)0 M1 Forms quadratic equation\nFinds discriminant (y1)2 4(y1)(y2)AND states y exists if discriminant ≥ 0 M1\nOR does not exist if discriminant < 0\nFinds (0, -1) and (-2, 3) A1\nExplains why they are stationary values. A1 Double xroots for y1 andy3\nor no vertical asymptote etc\n4\n© UCLES 2022 Page 10 of 15\n\n5(c) B1 Axes and asymptote.\nB1 Correct shape and position.\n1,0, 1,0, (0,1) B1 States coordinates of intersections with\n2\naxes.\n3\n\n5(d) B1 FT FT from sketch in part (c). There must be\ncusps on the x axis.\n0k1 B1\n2\n© UCLES 2022 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-mj-12-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-mj-12-q05-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-mj-12-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-11-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_12-p10.png",
+          "/9231/answer-assets/9231_s22_ms_12-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.278,
+                  0.7897
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0724,
+              0.1481,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4416
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4416,
+                  0.7059
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_12.pdf?download=true",
+        "mark_scheme_text": "5(a) 30 M1 A1 Finds discriminant or roots of x2 x1,\nor completes square.\ny2 B1 Horizontal asymptote.\n3\n\n5(b) dy (x2 x1)(4x1)(2x2 x1)(2x1) M1 dy\n Finds .\ndx  x2 x1 2 dx\n3x2 6x0 M1 Sets equal to 0 and forms equation.\n0,1 2,3 A1 A1 One point correct, or both x values.\nOther point correct.\nAlternative method for question 5(b)\n2x2 x1y(x2 x1)0 M1 Forms quadratic equation\nFinds discriminant (y1)2 4(y1)(y2)AND states y exists if discriminant ≥ 0 M1\nOR does not exist if discriminant < 0\nFinds (0, -1) and (-2, 3) A1\nExplains why they are stationary values. A1 Double xroots for y1 andy3\nor no vertical asymptote etc\n4\n© UCLES 2022 Page 10 of 15\n\n5(c) B1 Axes and asymptote.\nB1 Correct shape and position.\n1,0, 1,0, (0,1) B1 States coordinates of intersections with\n2\naxes.\n3\n\n5(d) B1 FT FT from sketch in part (c). There must be\ncusps on the x axis.\n0k1 B1\n2\n© UCLES 2022 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-mj-13-q01",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-mj-13-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_13-p06.png",
+          "/9231/answer-assets/9231_s22_ms_13-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5197
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6019
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_13.pdf?download=true",
+        "mark_scheme_text": "1(a) B1 Axes and asymptotes.\nB1 Branches correct.\nx\n2\n© UCLES 2022 Page 6 of 17\n\n1(b) B1 FT FT from sketch in part (a), symmetrical about x0.\nB1 Correct shape at x0(reflection not turning point).\nx 1 M1 Finds critical point(s).\n2 leading to x 1\nx 1 3\n1x1, 1 x1 A1\n3 3\n4\n© UCLES 2022 Page 7 of 17"
+      }
+    },
+    {
+      "id": "9231-2022-mj-13-q03",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 3,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-mj-13-q03-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-mj-13-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_13-p09.png",
+          "/9231/answer-assets/9231_s22_ms_13-p10.png",
+          "/9231/answer-assets/9231_s22_ms_13-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3255
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.9041
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.44
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_13.pdf?download=true",
+        "mark_scheme_text": "3(a) x1 B1 States vertical asymptote.\nx1(axa1)a a M1 Finds oblique asymptote.\ny axa1\nx1 x1\nyaxa1 A1\n3\n© UCLES 2022 Page 9 of 17\n\n3(b) ax2 x1 yx y leading to ax2 (y1)x(y1)0 M1 A1 Forms a three term quadratic in x.\ny12\n4a(y1)0\nM1 Correct inequality using discriminant.\n1 y14a A1 AG\nClear method to reach given answer\neg (y1)(y14a)0\nAlternative method for question 3(b)\nax2 x1 yx y leading to ax2 (y1)x(y1)0 M1 A1 Forms three term quadratic in x.\ny12\n4a(y1)0\nM1 Correct inequality using discriminant. Must be clear\nlooking for where values of yexist.\n1 y14a A1 AG Clear method to reach given answer\neg (y1)(y14a)0\nSecond alternative method for question 3(b)\ndy (x1)(2ax1)(ax2 x1) M1\n 0\ndx (x1)2\nx0or x2 A1\nProves (0, 1) is local maximum and (2,4a1) is local minimum. M1 d2y\nEither or gradient either side\ndx2\nReference to position of asymptote or two distinct branches to justify A1 AG\n1 y14a\n4\n© UCLES 2022 Page 10 of 17\n\n3(c) B1 FT Asymptotes identified. FT from part 3a.\nB1 Two branches in correct position relative to correct\nasymptotes and of correct shape. Good asymptotic\nbehaviour.\nB1 Lower branch in all four quadrants from correct\nasymptotes.\n3\n© UCLES 2022 Page 11 of 17"
+      }
+    },
+    {
+      "id": "9231-2022-on-11-q07",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-11-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-11-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-11-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-11-q07-p04.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_11-p14.png",
+          "/9231/answer-assets/9231_w22_ms_11-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2853
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2853,
+                  0.5085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5085,
+                  0.9106
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7002
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_11.pdf?download=true",
+        "mark_scheme_text": "7(a) x= 2 B1 Vertical asymptote.\n5\n(5x−2)(x+ 2)+ 4 M1 A1 Oblique asymptote.\ny= 5 5 leading to y= x+ 2\n5x−2 5\n3\n\n7(b) dy (5x−2)(10x)−(5x2)(5) M1 dy\n= Finds .\ndx (5x−2)2 dx\n5x2 −4x=0 M1 Sets equal to 0 and forms quadratic equation.\n(0,0), (4,8) A1 A1\n5 5\n4\n\n7(c) B1 Axes and asymptotes.\nB1 Correct upper branch and asymptotic behaviour.\nB1 Correct lower branch.\n3\n© UCLES 2022 Page 14 of 15\n\n7(d) B1 FT FT from sketch in part (c).\nB1 Correct shape as x tends to infinity.\n5x2 5x2 M2 Finds critical points, award M1 for each case.\n=2 or =−2\n5x−2 5x−2\n5x2 −10x+4=0 or 5x2 +10x−4=0\nx=−1−3 5, x=−1+3 5 or x=1−1 5, x=1+1 5 A1 Must be exact.\n5 5 5 5\n−1−3 5x−1+3 5, 1−1 5x1+1 5 A1 FT Follow through on use of decimals.\n5 5 5 5\n6\n© UCLES 2022 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-12-q07",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-12-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-12-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-12-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-12-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_12-p13.png",
+          "/9231/answer-assets/9231_w22_ms_12-p14.png",
+          "/9231/answer-assets/9231_w22_ms_12-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.6174,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2297
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2297,
+                  0.3352
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3352,
+                  0.3811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3811,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4923,
+                  0.5342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5342,
+                  0.6027
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6027,
+                  0.6471
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6471,
+                  0.6882
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6882,
+                  0.7566
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7566,
+                  0.8155
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8155,
+                  0.8566
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.6174,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5342,
+                  0.5753
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.6174,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4287
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4287,
+                  0.5479
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5479,
+                  0.6003
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6003,
+                  0.6519
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6519,
+                  0.693
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_12.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1 B1 States vertical asymptote.\n(x+1)(x−2)+2 M1 Finds oblique asymptote.\ny=\nx+1\ny=x−2 A1\n3\n\n7(b) dy M1 A1 Differentiates and sets derivative equal to\n=1−2(x+1)−2 =0(x+1)2 =2\n0.\ndx\n( ) ( ) A1 A1\n−1+ 2,−3+2 2 , −1− 2,−3−2 2\n4\n© UCLES 2022 Page 13 of 15\n\n7(c) B1 Axes and asymptotes labelled.\nB1 Upper branch with (0,0) and (1,0) stated\nor clear on scale.\nB1 Lower branch correct and all asymptotic\napproaches correct.\n3\n© UCLES 2022 Page 14 of 15\n\n7(d) B1 FT FT from sketch in part (c).\nx2 −x x2 −x M2 Finds critical points, award M1 for each\n=6 or =−6\ncase.\nx+1 x+1\nx2 −7x−6=0 or x2 +5x+6=0\nx=−3,−2, 7−1 73, 7+1 73 A1\n2 2 2 2\n−3x−2 and 7−1 73x7+1 73 A1\n2 2 2 2\n5\n© UCLES 2022 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-13-q07",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-13-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-13-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-13-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2022-on-13-q07-p04.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2022-on-11-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_13-p14.png",
+          "/9231/answer-assets/9231_w22_ms_13-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2853
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2853,
+                  0.5085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5085,
+                  0.9106
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0621,
+              0.1374,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7002
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_13.pdf?download=true",
+        "mark_scheme_text": "7(a) x= 2 B1 Vertical asymptote.\n5\n(5x−2)(x+ 2)+ 4 M1 A1 Oblique asymptote.\ny= 5 5 leading to y= x+ 2\n5x−2 5\n3\n\n7(b) dy (5x−2)(10x)−(5x2)(5) M1 dy\n= Finds .\ndx (5x−2)2 dx\n5x2 −4x=0 M1 Sets equal to 0 and forms quadratic equation.\n(0,0), (4,8) A1 A1\n5 5\n4\n\n7(c) B1 Axes and asymptotes.\nB1 Correct upper branch and asymptotic behaviour.\nB1 Correct lower branch.\n3\n© UCLES 2022 Page 14 of 15\n\n7(d) B1 FT FT from sketch in part (c).\nB1 Correct shape as x tends to infinity.\n5x2 5x2 M2 Finds critical points, award M1 for each case.\n=2 or =−2\n5x−2 5x−2\n5x2 −10x+4=0 or 5x2 +10x−4=0\nx=−1−3 5, x=−1+3 5 or x=1−1 5, x=1+1 5 A1 Must be exact.\n5 5 5 5\n−1−3 5x−1+3 5, 1−1 5x1+1 5 A1 FT Follow through on use of decimals.\n5 5 5 5\n6\n© UCLES 2022 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-11-q06",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-11-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-11-q06-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-11-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_11-p11.png",
+          "/9231/answer-assets/9231_s23_ms_11-p12.png",
+          "/9231/answer-assets/9231_s23_ms_11-p13.png",
+          "/9231/answer-assets/9231_s23_ms_11-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5955,
+                  0.7293
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3916
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7019
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5125
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5125,
+                  0.7575
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_11.pdf?download=true",
+        "mark_scheme_text": "6(a) x2 B1 States vertical asymptote.\nx2 2x15x2x47 y x4 M1 A1 Finds oblique asymptote.\n3\n© UCLES 2023 Page 11 of 16\n\n6(b)\ndy\nx22x2  x2 2x15  M1 Differentiates.\n\ndx x22\n  A1 dy\nx2 4x110 or dy 1 7  Forms quadratic equation or simplifies .\ndx\n dx x22 \n \n42 4(1)(11)280 (or y'0 ) There are no turning points. A1 Correct conclusion.\n3\n© UCLES 2023 Page 12 of 16\n\n6(c) B1 Axes and asymptotes.\nB1 Branches correct.\n(0,7.5),5,0,(3,0) B1 States coordinates of intersections with axes.\n3\n© UCLES 2023 Page 13 of 16\n\n6(d) B1FT FT from sketch in (c).\nB1 Correct shape at infinity and on x axis.\n2\n\n6(e) x2 2x15 x2 2x15 M2 Finds critical points, award M1 for each case.\n15 or 15\nx2 2 x2 2\nx2 11x0 or x2 19x300\n2 2\nx0,11 or x12, 5 A1\n2 2\n12x0 or 5 x11 A1FT\n2 2\n4\n© UCLES 2023 Page 14 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-mj-12-q06",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-12-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-12-q06-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-12-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-11-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_12-p11.png",
+          "/9231/answer-assets/9231_s23_ms_12-p12.png",
+          "/9231/answer-assets/9231_s23_ms_12-p13.png",
+          "/9231/answer-assets/9231_s23_ms_12-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5955,
+                  0.7293
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3916
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7019
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0661,
+              0.1419,
+              0.9328
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5125
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5125,
+                  0.7575
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_12.pdf?download=true",
+        "mark_scheme_text": "6(a) x2 B1 States vertical asymptote.\nx2 2x15x2x47 y x4 M1 A1 Finds oblique asymptote.\n3\n© UCLES 2023 Page 11 of 16\n\n6(b)\ndy\nx22x2  x2 2x15  M1 Differentiates.\n\ndx x22\n  A1 dy\nx2 4x110 or dy 1 7  Forms quadratic equation or simplifies .\ndx\n dx x22 \n \n42 4(1)(11)280 (or y'0 ) There are no turning points. A1 Correct conclusion.\n3\n© UCLES 2023 Page 12 of 16\n\n6(c) B1 Axes and asymptotes.\nB1 Branches correct.\n(0,7.5),5,0,(3,0) B1 States coordinates of intersections with axes.\n3\n© UCLES 2023 Page 13 of 16\n\n6(d) B1FT FT from sketch in (c).\nB1 Correct shape at infinity and on x axis.\n2\n\n6(e) x2 2x15 x2 2x15 M2 Finds critical points, award M1 for each case.\n15 or 15\nx2 2 x2 2\nx2 11x0 or x2 19x300\n2 2\nx0,11 or x12, 5 A1\n2 2\n12x0 or 5 x11 A1FT\n2 2\n4\n© UCLES 2023 Page 14 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-mj-13-q07",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 7,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-13-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-13-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-mj-13-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_13-p14.png",
+          "/9231/answer-assets/9231_s23_ms_13-p15.png",
+          "/9231/answer-assets/9231_s23_ms_13-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3255,
+                  0.5351
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.664
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0615,
+              0.1373,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5915
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_13.pdf?download=true",
+        "mark_scheme_text": "7(a) x3 B1 States vertical asymptote.\nx3(x5)16 16 M1 Finds oblique asymptote.\ny x5\nx3 x3\nyx5 A1\n3\n\n7(b) dy 16 M1 Differentiates and sets equal to zero.\n1 0(x3)2 16\ndx x32\nx1,7 A1 Finds x-coordinates\n(1,0),(7,16) A1 States coordinates of turning points.\n3\n© UCLES 2023 Page 14 of 16\n\n7(c) B1FT Axes and labelled asymptotes.\nB1 Upper branch correct.\nB1 Lower branch correct and no additional branches.\n3\n© UCLES 2023 Page 15 of 16\n\n7(d) B1FT Clear labels, axes and their vertical asymptote.\nx2 2x1\ny B1FT x2 2x1\nx3\ny correct, FT from their sketch in (c).\nx3\nB1 x2 2x1\nUpper branch of y2  (positive square root).\nx3\nx2 2x1\ny2 \nx3 B1FT x2 2x1\nLower branch of y2  (negative square root).\nx2 2x1 x3\ny\nFT from previous mark.\nx3\nx22x1\ny2\nx3\n4\n© UCLES 2023 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2023-on-11-q07",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-11-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-11-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-11-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-11-q07-p04.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_11-p13.png",
+          "/9231/answer-assets/9231_w23_ms_11-p14.png",
+          "/9231/answer-assets/9231_w23_ms_11-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.552
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6221,
+                  0.7518
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3795
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3795,
+                  0.7736
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.336
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.336,
+                  0.5995
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_11.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1, x=2 B1 Vertical asymptotes.\ny=1 B1 Horizontal asymptote.\n2\n© UCLES 2023 Page 13 of 15\n\n7(b) dy (x2 −x−2)(2x)−(x2 +2)(2x−1) M1* dy\n= Finds .\ndx ( x2 −x−2 )2 dx\nx2 +8x−2=0 DM1 Sets equal to 0 and forms equation.\n(−8.2,0.9), (0.2,−0.9). A1 A1 Condone\n( ) ( )\n−4−3 2,2 2 , −4+3 2,−2 2 .\n3 3\n4\ny\n\n7(c) B1 Axes and all three asymptotes.\nB1 Correct shape and position, crossing horizontal\nasymptote.\nB1 States (0,−1)coordinates of intersection with axes,\nmay be seen on diagram.\nx\n(0,−1)\n3\n© UCLES 2023 Page 14 of 15\n\n7(d) B1 FT FT from sketch in (c)\nB1 All correct.\nx\n2\n\n7(e) x2 +2 x2 +2 M2 Finds critical points, award M1 for each case.\n=1 or =−1\nx2 −x−2 x2 −x−2\nx+4=0 or 2x2 −x=0\nx=−4 or x=0, x= 1 A1\n2\n−4x−1, 0 x 1, x2 B1 Must have three distinct regions. Condone −1\n2\nand 2.\n4\n© UCLES 2023 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-12-q07",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-12-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-12-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-12-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-12-q07-p04.png"
+      ],
+      "source_pages": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_12-p13.png",
+          "/9231/answer-assets/9231_w23_ms_12-p14.png",
+          "/9231/answer-assets/9231_w23_ms_12-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.923
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4247
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4948,
+                  0.6946
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6946,
+                  0.8687
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.923
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7164
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7164,
+                  0.8332
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.923
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7099
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_12.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1 B1 Vertical asymptote.\n(x+1)(x−1)+1 M1 Oblique asymptote.\ny=\nx+1\ny=x−1 A1\n3\n\n7(b) dy x2 +2x M1 dy\n= =0 Sets =0.\ndx (x+1)2 dx\n(0,0), (−2,−4) A1\n2\n© UCLES 2023 Page 13 of 15\n\n7(c) y B1 Axes and asymptotes.\nB1 Left branch correct.\nB1 Right branch correct.\nx\n3\n\n7(d) ( −2,−1) B1 B1 B1 for each correct coordinate. SC B1\n4 for ( −2,−1) and (0,0).\n4\n2\n© UCLES 2023 Page 14 of 15\n\n7(e) y B1 Left branch correct.\nB1 Right branch correct.\nx\nx2 x2 M2 Finds critical points, award M1 for\n=1 or =−1 each case.\nx+1 x+1\nx2 −x−1=0\nx=1−1 5 or x=1+1 5 A1\n2 2 2 2\nx−1, 1−1 5x1+1 5, x0 B1 Condone missing x0.\n2 2 2 2\n6\n© UCLES 2023 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-13-q07",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-13-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-13-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-13-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2023-on-13-q07-p04.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2023-on-11-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_13-p13.png",
+          "/9231/answer-assets/9231_w23_ms_13-p14.png",
+          "/9231/answer-assets/9231_w23_ms_13-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.552
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6221,
+                  0.7518
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3795
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3795,
+                  0.7736
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0399,
+              0.1106,
+              0.9595
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.336
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.336,
+                  0.5995
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_13.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1, x=2 B1 Vertical asymptotes.\ny=1 B1 Horizontal asymptote.\n2\n© UCLES 2023 Page 13 of 15\n\n7(b) dy (x2 −x−2)(2x)−(x2 +2)(2x−1) M1* dy\n= Finds .\ndx ( x2 −x−2 )2 dx\nx2 +8x−2=0 DM1 Sets equal to 0 and forms equation.\n(−8.2,0.9), (0.2,−0.9). A1 A1 Condone\n( ) ( )\n−4−3 2,2 2 , −4+3 2,−2 2 .\n3 3\n4\ny\n\n7(c) B1 Axes and all three asymptotes.\nB1 Correct shape and position, crossing horizontal\nasymptote.\nB1 States (0,−1)coordinates of intersection with axes,\nmay be seen on diagram.\nx\n(0,−1)\n3\n© UCLES 2023 Page 14 of 15\n\n7(d) B1 FT FT from sketch in (c)\nB1 All correct.\nx\n2\n\n7(e) x2 +2 x2 +2 M2 Finds critical points, award M1 for each case.\n=1 or =−1\nx2 −x−2 x2 −x−2\nx+4=0 or 2x2 −x=0\nx=−4 or x=0, x= 1 A1\n2\n−4x−1, 0 x 1, x2 B1 Must have three distinct regions. Condone −1\n2\nand 2.\n4\n© UCLES 2023 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-11-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-mj-11-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-mj-11-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_11-p11.png",
+          "/9231/answer-assets/9231_s24_ms_11-p12.png",
+          "/9231/answer-assets/9231_s24_ms_11-p13.png",
+          "/9231/answer-assets/9231_s24_ms_11-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3239
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3239,
+                  0.61
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6801
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5109
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5109,
+                  0.8977
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4093,
+                  0.7252
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_11.pdf?download=true",
+        "mark_scheme_text": "6(a) x2 B1\nx2(xa2)2a5 52a M1\ny xa2\nx2 x2\nyxa2 A1\n3\n\n6(b) dy x22xa  x2 ax1  M1 Differentiates.\n\ndx x22\n  A1 dy\nx2 4x2a10 or dy 1 2a5  Forms quadratic equation or simplifies .\ndx\n dx x22 \n  Not from wrong working.\n1642a1208a0 (or y'0 )  No stationary points M1 A1 Consideration of discriminant or sign of y' with\ncorrect conclusion.\n4\n© Cambridge University Press & Assessment 2024 Page 11 of 16\n\n6(c) B1 Axes and asymptotes labelled.\ny  xa2\nB1 Branches correct. (Asymptotes may cross above, on\nor below the x-axis.)\nx\nx2\n0, 1 B1 May be seen on their diagram.\n2\n3\n© Cambridge University Press & Assessment 2024 Page 12 of 16\n\n6(d)(i) B1 FT from their attempt in part 6(c).\nB1 Everything correct (approach to vertical asymptote\nand cusps correct).\nx\n2\n\n6(d)(ii) y B1\nya\nx\n1\n© Cambridge University Press & Assessment 2024 Page 13 of 16\n\n6(d)(iii) x2 ax1 x2 ax1 M1 Or direct use of x3\na or a\nx2 x2\nx2 12a0 or x2 2ax12a0\na a2 2a1 x 2a1,a a2 2a1 x 2a1\na5 A1\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-12-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-mj-12-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-mj-12-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-11-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_12-p11.png",
+          "/9231/answer-assets/9231_s24_ms_12-p12.png",
+          "/9231/answer-assets/9231_s24_ms_12-p13.png",
+          "/9231/answer-assets/9231_s24_ms_12-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3231
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3231,
+                  0.61
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6809
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5109
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5109,
+                  0.8977
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3384
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4085,
+                  0.7252
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_12.pdf?download=true",
+        "mark_scheme_text": "6(a) x2 B1\nx2(xa2)2a5 52a M1\ny xa2\nx2 x2\nyxa2 A1\n3\n\n6(b)\ndy\nx22xa  x2 ax1  M1 Differentiates.\n\ndx x22\n  A1 dy\nx2 4x2a10 or dy 1 2a5  Forms quadratic equation or simplifies .\ndx\n dx x22 \n  Not from wrong working.\n1642a1208a0 (or y'0 )  No stationary points M1 A1 Consideration of discriminant or sign of y' with\ncorrect conclusion.\n4\n© Cambridge University Press & Assessment 2024 Page 11 of 16\n\n6(c) B1 Axes and asymptotes labelled.\ny  xa2\nB1 Branches correct. (Asymptotes may cross above, on\nor below the x-axis.)\nx\nx2\n0, 1 B1 May be seen on their diagram.\n2\n3\n© Cambridge University Press & Assessment 2024 Page 12 of 16\n\n6(d)(i) B1 FT from their attempt in part 6(c).\nB1 Everything correct (approach to vertical asymptote\nand cusps correct).\nx\n2\n\n6(d)(ii) y B1\nya\nx\n1\n© Cambridge University Press & Assessment 2024 Page 13 of 16\n\n6(d)(iii) x2 ax1 x2 ax1 M1 Or direct use of x3\na or a\nx2 x2\nx2 12a0 or x2 2ax12a0\na a2 2a1x 2a1,a a2 2a1x 2a1\na5 A1\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-13-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-mj-13-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-mj-13-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_13-p12.png",
+          "/9231/answer-assets/9231_s24_ms_13-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.5802
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5802,
+                  0.8259
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9276
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3755,
+                  0.7623
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_13.pdf?download=true",
+        "mark_scheme_text": "6(a) x2 30 has no real roots. B1 OE\ny0 B1 Horizontal asymptote.\n2\n\n6(b) dy (x2 3)(x1)(2x) M1 dy\n Finds .\ndx  x2 3 2 dx\nx2 2x30 M1 Sets equal to 0 and simplifies to quadratic\nequation.\n 3, 1 , 1, 1 A1 A1\n6 2\n4\n© Cambridge University Press & Assessment 2024 Page 12 of 16\n\n6(c) y B1 Axes and approach to asymptote.\nB1 Correct smooth shape and position.\nx\n(1, 0),  0, 1 B1 States coordinates of intersections with\n3\naxes, may be shown on their graph.\n3\n\n6(d) y B1 Sections for x0 and x1 correct\nB1 1x0 correct.\nx\n  B1 States coordinates of intersections with\n(1, 0), 0,  1\n3 axes, may be shown on their graph.\n  B1 May be shown on their graph.\n1,  1\n2\n4\n© Cambridge University Press & Assessment 2024 Page 13 of 16"
+      }
+    },
+    {
+      "id": "9231-2024-on-11-q06",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-on-11-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-on-11-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_11-p11.png",
+          "/9231/answer-assets/9231_w24_ms_11-p12.png",
+          "/9231/answer-assets/9231_w24_ms_11-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1749
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1749,
+                  0.245
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.245,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.4827
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5528,
+                  0.6229
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.6672
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6672,
+                  0.7083
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2127,
+                  0.2595
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2595,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3127,
+                  0.3537
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3537,
+                  0.772
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.772,
+                  0.834
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.834,
+                  0.8751
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3554
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3554,
+                  0.3965
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3965,
+                  0.4376
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5077,
+                  0.6124
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6124,
+                  0.6591
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6591,
+                  0.7043
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7043,
+                  0.7454
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_11.pdf?download=true",
+        "mark_scheme_text": "6(a) 1 B1 Vertical asymptotes.\nx= , x=3\n2\ny=2 B1 Horizontal asymptote.\n2\n© Cambridge University Press & Assessment 2024 Page 11 of 15\n\n6(b) dy (2x2 −7x+3)(8x+1)−(4x2 +x+1)(4x−7) M1 dy\n= Finds . Allow top line only for M1.\ndx ( 2x2 −7x+3 )2 dx\n−3x2 +2x+1=0 M1 Sets equal to 0 and forms equation.\n( −1,1) , (1,−3) A1 A1\n3 5\n4\nxy\n\n6(c) B1 Axes and asymptotes. Clear identification (label\nor clear intersection with axes at correct place).\nB1 x3 correctly approaching asymptotes, not too\ntruncated.\nB1 1 x3 correct.\n2\nB1 x 1 correct.\n2\n( 0,1) B1 States coordinates of intersection with axis. May\n3\nbe seen on their graph.\n5\n© Cambridge University Press & Assessment 2024 Page 12 of 15\n\n6(d) B1FT FT from sketch in (c). At least two branches.\nk3 B1\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-12-q06",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-on-12-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-on-12-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_12-p11.png",
+          "/9231/answer-assets/9231_w24_ms_12-p12.png",
+          "/9231/answer-assets/9231_w24_ms_12-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1708
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1708,
+                  0.2176
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2176,
+                  0.2587
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2587,
+                  0.3521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3521,
+                  0.4504
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4504,
+                  0.5399
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5399,
+                  0.581
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2208
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2208,
+                  0.3159
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3159,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.419
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.419,
+                  0.4601
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4601,
+                  0.7413
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7413,
+                  0.7824
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1311,
+              0.7035,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.3231
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3231,
+                  0.3699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3699,
+                  0.4134
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4134,
+                  0.4537
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5238,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.6648
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6648,
+                  0.7236
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7236,
+                  0.7647
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_12.pdf?download=true",
+        "mark_scheme_text": "6(a) x2 +1=0 has no real roots. B1\ny=1 B1 Horizontal asymptote.\n2\n\n6(b) yx2 + y = x2 +3(1− y)x2 − y+3=0 M1 A1 Forms quadratic in x or uses\n2\ny =1+ .\nx2 +1\n−4(1−y)(3−y) 0 M1 Uses that discriminant is 0 or\n2\n0 2.\nx2 +1\n1 y3 A1 Explanation of why y 1\nAG.\n4\n© Cambridge University Press & Assessment 2024 Page 11 of 16\n\n6(c) dy ( x2 +1 )(2x)− ( x2 +3 )(2x) M1 Differentiates\n= =0\ndx ( x2 +1 )2\n(0,3) A1\nAlternative method for question 6(c)\nWhen y =3 2x2 =0 M1 Using inequality from (b)\n(0,3) A1\n2\ny\n\n6(d) B1 Axes and correct asymptote labelled.\nB1 Correct shape and position.\nB1 States (0,3)coordinates of intersection\nwith axes, may been seen on diagram.\nx\n3\n© Cambridge University Press & Assessment 2024 Page 12 of 16\n\n6(e) B1FT FT from sketch in (d)\n1\n3\nx2 +1 1 M1 Finds critical points.\n=\nx2 +3 2\nx2 =1x=1 A1\n−1x1 A1\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-13-q06",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-on-13-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2024-on-13-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2024-on-11-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_13-p11.png",
+          "/9231/answer-assets/9231_w24_ms_13-p12.png",
+          "/9231/answer-assets/9231_w24_ms_13-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1749
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1749,
+                  0.245
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.245,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.4835
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5528,
+                  0.6229
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.668
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.668,
+                  0.7091
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2119
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2119,
+                  0.2595
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2595,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3127,
+                  0.3537
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3537,
+                  0.772
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.772,
+                  0.834
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.834,
+                  0.8751
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1374,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3554
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3554,
+                  0.3965
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3965,
+                  0.4376
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5077,
+                  0.6124
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6124,
+                  0.6591
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6591,
+                  0.7043
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7043,
+                  0.7454
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_13.pdf?download=true",
+        "mark_scheme_text": "6(a) 1 B1 Vertical asymptotes.\nx= , x=3\n2\ny=2 B1 Horizontal asymptote.\n2\n© Cambridge University Press & Assessment 2024 Page 11 of 15\n\n6(b) dy (2x2 −7x+3)(8x+1)−(4x2 +x+1)(4x−7) M1 dy\n= Finds . Allow top line only for M1.\ndx ( 2x2 −7x+3 )2 dx\n−3x2 +2x+1=0 M1 Sets equal to 0 and forms equation.\n( −1,1) , (1,−3) A1 A1\n3 5\n4\nxy\n\n6(c) B1 Axes and asymptotes. Clear identification (label\nor clear intersection with axes at correct place).\nB1 x3 correctly approaching asymptotes, not too\ntruncated.\nB1 1 x3 correct.\n2\nB1 x 1 correct.\n2\n( 0,1) B1 States coordinates of intersection with axis. May\n3 be seen on their graph.\n5\n© Cambridge University Press & Assessment 2024 Page 12 of 15\n\n6(d) B1FT FT from sketch in (c). At least two branches.\nk3 B1\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-11-q07",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-11-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-11-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-11-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-11-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_11-p16.png",
+          "/9231/answer-assets/9231_s25_ms_11-p17.png",
+          "/9231/answer-assets/9231_s25_ms_11-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2651
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2651,
+                  0.4988
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5592
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5592,
+                  0.7937
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3699
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_11.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1, x=4 B1 Vertical asymptotes.\n2\ny=1 B1 Horizontal asymptote.\n2\n\n7(b) dy (2x2 −7x−4)(4x−5)−(2x2 −5x)(4x−7) M1 dy\n= Finds .\ndx ( 2x2 −7x−4 )2 dx\n4x2 +16x−20=0 M1 Sets equal to 0 and forms equation.\n( −5,25) ( 1,1) A1 A1\n27 3\n4\n© Cambridge University Press & Assessment 2025 Page 16 of 18\n\n7(c) B1 Axes and asymptotes labelled.\nB1 Correct shape and position.\nx\n(0,0), (5,0 ) B1 States coordinates of intersections with axes.\n2 May be seen on their diagram.\n3\ny\n\n7(d) B1 Correct shape and position.\nx\n1\n© Cambridge University Press & Assessment 2025 Page 17 of 18\n\n7(e) 2x2 −5x 1 2x2 −5x 1 M2 Finds critical points, award M1 for each case.\n= or =−\n2x2 −7x−4 9 2x2 −7x−4 9\n16x2 −38x+4=0 or 20x2 −52x−4=0\nx=19 + 3 33, x=19− 3 33 or x=13+ 3 21, x=13− 3 21 A1 A1\n16 16 16 16 10 10 10 10\n13 − 3 21 x19 − 3 33, 19+ 3 33x13+ 3 21 A1\n10 10 16 16 16 16 10 10\n5\n© Cambridge University Press & Assessment 2025 Page 18 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-12-q07",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-12-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-12-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-12-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-12-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_12.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-11-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_12-p16.png",
+          "/9231/answer-assets/9231_s25_ms_12-p17.png",
+          "/9231/answer-assets/9231_s25_ms_12-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2651
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2651,
+                  0.4988
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5592
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5592,
+                  0.7937
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0644,
+              0.1351,
+              0.935
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3699
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_12.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1, x=4 B1 Vertical asymptotes.\n2\ny=1 B1 Horizontal asymptote.\n2\n\n7(b) dy (2x2 −7x−4)(4x−5)−(2x2 −5x)(4x−7) M1 dy\n= Finds .\ndx ( 2x2 −7x−4 )2 dx\n4x2 +16x−20=0 M1 Sets equal to 0 and forms equation.\n( −5,25) ( 1,1) A1 A1\n27 3\n4\n© Cambridge University Press & Assessment 2025 Page 16 of 18\n\n7(c) B1 Axes and asymptotes labelled.\nB1 Correct shape and position.\nx\n(0,0), (5,0 ) B1 States coordinates of intersections with axes.\n2 May be seen on their diagram.\n3\ny\n\n7(d) B1 Correct shape and position.\nx\n1\n© Cambridge University Press & Assessment 2025 Page 17 of 18\n\n7(e) 2x2 −5x 1 2x2 −5x 1 M2 Finds critical points, award M1 for each case.\n= or =−\n2x2 −7x−4 9 2x2 −7x−4 9\n16x2 −38x+4=0 or 20x2 −52x−4=0\nx=19 + 3 33, x=19− 3 33 or x=13+ 3 21, x=13− 3 21 A1 A1\n16 16 16 16 10 10 10 10\n13 − 3 21 x19 − 3 33, 19+ 3 33x13+ 3 21 A1\n10 10 16 16 16 16 10 10\n5\n© Cambridge University Press & Assessment 2025 Page 18 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-13-q06",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-13-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-13-q06-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-13-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_13.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_13-p14.png",
+          "/9231/answer-assets/9231_s25_ms_13-p15.png",
+          "/9231/answer-assets/9231_s25_ms_13-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4222,
+                  0.6116
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6809,
+                  0.8759
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3465
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3465,
+                  0.7889
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.057,
+              0.1277,
+              0.9424
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4649
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4649,
+                  0.8509
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_13.pdf?download=true",
+        "mark_scheme_text": "6(a) x=−a B1 States vertical asymptote.\n(x+a)(x−a)+a2 +a a2 +a M1 Finds oblique asymptote.\ny= =x−a+\nx+a x+a\ny=x−a\nA1\n3\n© Cambridge University Press & Assessment 2025 Page 14 of 19\n\n6(b) dy M1 Differentiates\n=1−(a2 +a)(x+a)−2 =0 or x2+2ax−a=0\ndx\nA1 Sets correct derivative to zero or ACF of\nquadratic equation\nA1 CAO. No equivalent forms.\nx=−a a2 +a\n3\n\n6(c) y B1FT Axes shown and asymptotes labelled.\nFT on asymptotes from (a)\nB1 Lower branch correct.\nB1 Upper branch with (0,1) stated or 1 marked on\n1\nvertical axis and no others.\nx\n3\n© Cambridge University Press & Assessment 2025 Page 15 of 19\n\n6(d)\nxy\nB1FT FT from sketch in (c)\n1\n1\n\n6(e) x2 +a M1 Finds critical points.\n=a\nx+a\nx2−ax+a−a2 =0\nx2 +a B1 Quadratic equation sufficient for B1. ISW\nOr =−ax2 +ax+a+a2 =0\nx+a x2 +a\nMay state that =−a has no real solutions\nx+a\nsince a0.\na2 −4 ( a−a2) =5a2 −4a0 M1 Uses that discriminant is positive to get a range\nof values for a.\nCan not be 0 so M0.\na 4. A1\n5\n4\n© Cambridge University Press & Assessment 2025 Page 16 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-mj-14-q07",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-14-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-14-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-mj-14-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_14.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_14-p15.png",
+          "/9231/answer-assets/9231_s25_ms_14-p16.png",
+          "/9231/answer-assets/9231_s25_ms_14-p17.png",
+          "/9231/answer-assets/9231_s25_ms_14-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1773
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1773,
+                  0.2458
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2458,
+                  0.299
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.299,
+                  0.3521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3521,
+                  0.4392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4392,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5504,
+                  0.5955
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5955,
+                  0.6366
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.2571
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2571,
+                  0.307
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.307,
+                  0.3691
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3691,
+                  0.4102
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4102,
+                  0.5915
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5915,
+                  0.6446
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6446,
+                  0.6857
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4472
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4472,
+                  0.5101
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5101,
+                  0.5512
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.5604,
+              0.6277,
+              0.931
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4384
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4384,
+                  0.5141
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5141,
+                  0.56
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.56,
+                  0.6027
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6027,
+                  0.6438
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_14.pdf?download=true",
+        "mark_scheme_text": "7(a) y=1 B1\n1\n© Cambridge University Press & Assessment 2025 Page 15 of 18\n\n7(b) x2 +x−4= yx2 + yx+2y M1\n(y−1)x2 +(y−1)x+2y+4[=0]\nCorrectly forms quadratic equation in x.\n(y−1)2 −4(y−1)(2y+4) 0(y−1)(y−1−8y−16) 0 M1 Uses discriminant to obtain condition for real roots.\n(y−1)(7y+17) 0−17 y 1. A1\n7\nExplains why y1 −17 y1. A1 AG.\n7\n4\n\n7(c) dy 12x+6 M1 A1 Sets derivative equal to 0.\n= =0\ndx ( x2 +x+2 )2\nAlternative\nx2 +x−4 Sets y=−17 and forms equation for x.\n=−17 7\nx2 +x+2 7\n( −1,−17) B1\n2 7\n3\n© Cambridge University Press & Assessment 2025 Page 16 of 18\n\n7(d) y B1 Axes and asymptotes drawn and labelled.\nB1 Correct shape and position.\nx\n(0,−2), ( 1 ( −1− 17 ) ,0 ) , ( 1 ( −1+ 17 ) ,0 ) B1 Coordinates of the intersections with the axes.\n2 2 Allow (0, -2), (1.56, 0), (-2.56, 0)\n3\n© Cambridge University Press & Assessment 2025 Page 17 of 18\n\n7(e) y B1FT Symmetrical about x=0, FT their graph from (d).\nB1 Correct shape, not smooth at (0,−2).\nx\n|x|2 +|x|−4 M1 Finds critical point(s).\n=−1 3|x|2 +3|x|−6=0\n|x|2 +|x|+2 2\n|x|=1 A1\n−1x1 A1\n5\n© Cambridge University Press & Assessment 2025 Page 18 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-on-11-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 7,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-11-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-11-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-11-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-11-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_11.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_11-p15.png",
+          "/9231/answer-assets/9231_w25_ms_11-p16.png",
+          "/9231/answer-assets/9231_w25_ms_11-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6124
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5222,
+                  0.8598
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_11.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−3−1 5, x=−3+1 5 B1 Vertical asymptotes.\n2 2 2 2\ny=0 B1 Horizontal asymptote.\n2\n\n7(b) dy (x2 +3x+1)(1)−(x+2)(2x+3) M1 dy\n= Finds .\ndx ( x2 +3x+1 )2 dx\nx2 +4x+5=0 M1 Sets equal to 0 and forms quadratic\nequation.\nDiscriminant is 42 −20=−40 so no real roots. A1 AG\n3\n© Cambridge University Press & Assessment 2025 Page 15 of 17\n\n7(c) y B1 Axes and asymptotes labelled.\nB1 Correct shape and position.\nB1 States coordinates of intersections with\naxes, (0,2)and (−2,0), may be seen on\ndiagram.\nx\n3\n© Cambridge University Press & Assessment 2025 Page 16 of 17\n\n7(d) y B1FT FT from sketch in part 7(c)\nB1 From a correct graph and with correct\nshape at (−2,0).\nx\n2\n\n7(e) x+2 x+2 M2 Finds critical points, award M1 for each\n=2 or =−2\nx2 +3x+1 x2 +3x+1 case.\n−2x2 −5x=0 or 2x2 +7x+4=0\nx=−5, x=0 or x=−7−1 17, x=−7+1 17 A1\n2 4 4 4 4\n−7−1 17x−5, −7+1 17x0 , x−31 5 A1 −7−1 17x−3−1 5,\n4 4 2 4 4 2 2 4 4 2 2\n−3−1 5x−5,\n2 2 2\n−7+1 17x−3+1 5,\n4 4 2 2\n−3+1 5x0.\n2 2\n4\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-12-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 7,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-12-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-12-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-12-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-12-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_12.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_12-p17.png",
+          "/9231/answer-assets/9231_w25_ms_12-p18.png",
+          "/9231/answer-assets/9231_w25_ms_12-p19.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0667,
+              0.138,
+              0.9333
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3175
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3175,
+                  0.5036
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0667,
+              0.138,
+              0.9333
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.7333
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0667,
+              0.138,
+              0.9333
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5689,
+                  0.8179
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          19
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_12.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−1 B1 Vertical asymptote.\nx(x+1)+1 M1 Oblique asymptote.\ny=\nx+1\ny=x A1\n3\n\n7(b) dy x2 +2x M1 dy\n= =0 Sets =0.\ndx (x+1)2 dx\n(0,1), (−2,−3) A1 A1 1 mark for each correct coordinate.\nSCB1 if just the correct x values listed\n3\n© Cambridge University Press & Assessment 2025 Page 17 of 19\n\n7(c) B1FT Axes and asymptotes labelled.\nB1 Left branch correct with all approaches\nto the asymptotes correct.\nB1 Right branch correct with a smooth\nminimum point.\n3\n© Cambridge University Press & Assessment 2025 Page 18 of 19\n\n7(d) B1FT Symmetrical about x = 0 and follow\nthrough from part (c) right branch\nB1 Correct shape of a curve and smooth at\n(0,1) from a correct graph in part (c)\n2\n\n7(e) x2 +x+1 M1 Finds critical point.\n=3\nx+1\nx2 −2x−2=0\nx=1+ 3 A1 For selecting just the positive value of\nx.\n−1− 3x1+ 3 A1\n3\n© Cambridge University Press & Assessment 2025 Page 19 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-13-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 7,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-13-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-13-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-13-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-13-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_13.pdf?download=true",
+      "duplicate_of": "9231-2025-on-11-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_13-p15.png",
+          "/9231/answer-assets/9231_w25_ms_13-p16.png",
+          "/9231/answer-assets/9231_w25_ms_13-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6124
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5222,
+                  0.8598
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_13.pdf?download=true",
+        "mark_scheme_text": "7(a) x=−3−1 5, x=−3+1 5 B1 Vertical asymptotes.\n2 2 2 2\ny=0 B1 Horizontal asymptote.\n2\n\n7(b) dy (x2 +3x+1)(1)−(x+2)(2x+3) M1 dy\n= Finds .\ndx ( x2 +3x+1 )2 dx\nx2 +4x+5=0 M1 Sets equal to 0 and forms quadratic\nequation.\nDiscriminant is 42 −20=−40 so no real roots. A1 AG\n3\n© Cambridge University Press & Assessment 2025 Page 15 of 17\n\n7(c) y B1 Axes and asymptotes labelled.\nB1 Correct shape and position.\nB1 States coordinates of intersections with\naxes, (0,2)and (−2,0), may be seen on\ndiagram.\nx\n3\n© Cambridge University Press & Assessment 2025 Page 16 of 17\n\n7(d) y B1FT FT from sketch in part 7(c)\nB1 From a correct graph and with correct\nshape at (−2,0).\nx\n2\n\n7(e) x+2 x+2 M2 Finds critical points, award M1 for each\n=2 or =−2\nx2 +3x+1 x2 +3x+1 case.\n−2x2 −5x=0 or 2x2 +7x+4=0\nx=−5, x=0 or x=−7−1 17, x=−7+1 17 A1\n2 4 4 4 4\n−7−1 17x−5, −7+1 17x0 , x−31 5 A1 −7−1 17x−3−1 5,\n4 4 2 4 4 2 2 4 4 2 2\n−3−1 5x−5,\n2 2 2\n−7+1 17x−3+1 5,\n4 4 2 2\n−3+1 5x0.\n2 2\n4\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-14-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 7,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-14-q07-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-14-q07-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-14-q07-p03.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2025-on-14-q07-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_14.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_14-p17.png",
+          "/9231/answer-assets/9231_w25_ms_14-p18.png",
+          "/9231/answer-assets/9231_w25_ms_14-p19.png",
+          "/9231/answer-assets/9231_w25_ms_14-p20.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6011
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6704,
+                  0.8719
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4037
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6994
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1477,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5036
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5036,
+                  0.8493
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_14.pdf?download=true",
+        "mark_scheme_text": "7(a) x=1.8 B1\n(10x−18)(x+ 7 )−27 27 M1 Must be an attempt to find the constant term.\ny= 10 5 =x+ 7 − 5\n10x−18 10 10x−18\ny=x+0.7 A1\n3\n© Cambridge University Press & Assessment 2025 Page 17 of 20\n\n7(b) dy 100x2 −360x+378 M1 Differentiates.\n=\ndx (10x−18)2\nA1 Forms quadratic equation if using discriminant\n \ndy 54\n50x2 −180x+189=0 or =1+  dy\n dx (10x−18)2  method. (Or writes in a form to show it is positive)\n  dx\n1802 −4(50)(189)=−54000 (or y'0 )  No stationary points M1 A1 Consideration of discriminant or sign of y' with\ncorrect conclusion.\n4\n© Cambridge University Press & Assessment 2025 Page 18 of 20\n\n7(c) B1 Axes and asymptotes labelled.\nB1 Branches correct.\nx\n(0,1), (−0.9,0), (2,0) B1 May be seen on their diagram.\n3\n© Cambridge University Press & Assessment 2025 Page 19 of 20\n\n7(d) y B1 FT from their attempt in (c).\nB1 Everything correct with sharp changes of direction at\nintersections with xaxis.\nx\n2\n\n7(e) 10x2 −11x−18 −29 4441\n =−4x= \n10x−18 20\n \n10x2 −11x−18 M1 Forms an equation to find required critical values for\n=4 x.\n10x−18\n10x2 −51x+54=0 A1\np= 3, q=18 A1 x= 3,x=18\n2 5 2 5\nA1 p,q clearly identified in correct order.\n4\n© Cambridge University Press & Assessment 2025 Page 20 of 20"
+      }
+    },
+    {
+      "id": "9231-2026-mj-11-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "11",
+      "question_number": 6,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-11-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-11-q06-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-11-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-11.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_11-p17.png",
+          "/9231/answer-assets/9231_s26_ms_11-p18.png",
+          "/9231/answer-assets/9231_s26_ms_11-p19.png",
+          "/9231/answer-assets/9231_s26_ms_11-p20.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2321
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2321,
+                  0.3409
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3409,
+                  0.448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.5512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6213,
+                  0.6624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6624,
+                  0.7317
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7317,
+                  0.8227
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2361
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2361,
+                  0.423
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7164
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5077
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5077,
+                  0.6052
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6052,
+                  0.664
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.664,
+                  0.7639
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-11.pdf?download=1",
+        "mark_scheme_text": "6(a) x = − 1 B1 Vertical asymptote.\n(x+1)(x−2)+4 M1 Oblique asymptote - must show attempt to\ny=\nfind constant term.\n4x+4\ny = 14 x − 12 A1 Must be a linear equation.\n3\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b) dy 4x2 +8x−12\n= =0\ndx (4x+4)2\n© Cambridge University Press & Assessment 2026 Page 18 of 23\n4 x 2 + 8 x − 1 2 = 0\nM1\nSets\nd\nd\ny\nx\n= 0 .\n(1,1), (−3,−7) A1 A1 for x-coordinates.\n4 4\nA1 A1 for y-coordinates correctly linked to x-\ncoordinates.\nAllow A1 for one completely correct\npoint.\n3\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(c) B1 FT Axes and asymptotes labelled.\nFollow through their two asymptotes from\n(a) for this mark only.\nB1 Left branch correct and also all\napproaches to the asymptotes.\nB1 Right branch correct including a smooth\nminimum in the first quadrant.\n3\n© Cambridge University Press & Assessment 2026 Page 19 of 23\ny = 14 x − 12\nx = − 1\ny\nx\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(d) B1 Must be fully correct, including vertical\nasymptote.\n1\n\n6(e)\n© Cambridge University Press & Assessment 2026 Page 20 of 23\nx 2\n4\n−\nx\nx\n+\n+\n4\n2\n= − 2 or\nx 2\n4\n−\nx\nx\n+\n+\n4\n2\n= 2\nx 2 + 7 x + 1 0 = 0 x 2 − 9 x − 6 = 0\nM2 Finds critical points, award M1 for each\ncase. Must be using equations.\nx=−5,−2 x = 12\n(\n9 − 1 0 5\n)\n, x = 12\n(\n9 + 1 0 5\n) A1 All four correct, exact answers.\n− 5  x  − 2 12\n(\n9 − 1 0 5\n)\n x  12\n(\n9 + 1 0 5\n)\ny\nA1 CAO\n4\nx\nTrace ID: PC-1563EA0F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/11 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-12-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "12",
+      "question_number": 6,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-12-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-12-q06-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-12-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-12.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_12-p17.png",
+          "/9231/answer-assets/9231_s26_ms_12-p18.png",
+          "/9231/answer-assets/9231_s26_ms_12-p19.png",
+          "/9231/answer-assets/9231_s26_ms_12-p20.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2321
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2321,
+                  0.3409
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3409,
+                  0.448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.5512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6213,
+                  0.6624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6624,
+                  0.7317
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7317,
+                  0.8227
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2361
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2361,
+                  0.423
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7164
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1306,
+              0.6363,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5077
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5077,
+                  0.6052
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6052,
+                  0.664
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.664,
+                  0.7639
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-12.pdf?download=1",
+        "mark_scheme_text": "6(a) x = − 1 B1 Vertical asymptote.\n(x+1)(x−2)+4 M1 Oblique asymptote - must show attempt to\ny=\nfind constant term.\n4x+4\ny = 14 x − 12 A1 Must be a linear equation.\n3\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b) dy 4x2 +8x−12\n= =0\ndx (4x+4)2\n© Cambridge University Press & Assessment 2026 Page 18 of 23\n4 x 2 + 8 x − 1 2 = 0\nM1\nSets\nd\nd\ny\nx\n= 0 .\n(1,1), (−3,−7) A1 A1 for x-coordinates.\n4 4\nA1 A1 for y-coordinates correctly linked to x-\ncoordinates.\nAllow A1 for one completely correct\npoint.\n3\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(c) B1 FT Axes and asymptotes labelled.\nFollow through their two asymptotes from\n(a) for this mark only.\nB1 Left branch correct and also all\napproaches to the asymptotes.\nB1 Right branch correct including a smooth\nminimum in the first quadrant.\n3\n© Cambridge University Press & Assessment 2026 Page 19 of 23\ny = 14 x − 12\nx = − 1\ny\nx\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(d) B1 Must be fully correct, including vertical\nasymptote.\n1\n\n6(e)\n© Cambridge University Press & Assessment 2026 Page 20 of 23\nx 2\n4\n−\nx\nx\n+\n+\n4\n2\n= − 2 or\nx 2\n4\n−\nx\nx\n+\n+\n4\n2\n= 2\nx 2 + 7 x + 1 0 = 0 x 2 − 9 x − 6 = 0\nM2 Finds critical points, award M1 for each\ncase. Must be using equations.\nx=−5,−2 x = 12\n(\n9 − 1 0 5\n)\n, x = 12\n(\n9 + 1 0 5\n) A1 All four correct, exact answers.\n− 5  x  − 2 12\n(\n9 − 1 0 5\n)\n x  12\n(\n9 + 1 0 5\n)\ny\nA1 CAO\n4\nx\nTrace ID: PC-F469E54369\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/12 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-13-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "13",
+      "question_number": 6,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-13-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-13-q06-p02.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-13-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-13.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_13-p15.png",
+          "/9231/answer-assets/9231_s26_ms_13-p16.png",
+          "/9231/answer-assets/9231_s26_ms_13-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1003,
+              0.6328,
+              0.9692
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1724
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1724,
+                  0.2973
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2973,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4013,
+                  0.4674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4674,
+                  0.5302
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5302,
+                  0.6213
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.7961
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7961,
+                  0.8856
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1003,
+              0.6328,
+              0.9692
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2176
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2176,
+                  0.2796
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2796,
+                  0.3739
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3739,
+                  0.5391
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5391,
+                  0.6422
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6422,
+                  0.8203
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1003,
+              0.6328,
+              0.9692
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1958
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1958,
+                  0.2675
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2675,
+                  0.3392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.3876
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3876,
+                  0.4496
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4496,
+                  0.498
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.498,
+                  0.5391
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-13.pdf?download=1",
+        "mark_scheme_text": "6(a) x2 +x+1=0 has no real roots as discriminant is [1 2 − 4 = ] − 3 B1 The discriminant needs be evaluated, compared and this is less than zero, hence\nand concluded.\nshown.\nOr shows that the expression is always positive\n(i.e. completing the square) and concludes.\ny =0 B1 Horizontal asymptote.\n2\nTrace ID: PC-39A0636DD7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/13 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b) dy (x2 +x+1)(1)−(x+1)(2x+1) M1\nFinds\n=\ndx ( x2 +x+1 )2\n© Cambridge University Press & Assessment 2026 Page 16 of 20\nd\nd\ny\nx\n. Allow one arithmetic error for this\nmark.\nx 2 + 2 x = 0 M1 Sets equal to 0, forms equation and attempts to\nsolve.\n(0,1) and (−2,−1) A1 Condone clearly paired x and y.\n3\n3\n\n6(c) B1 Axes and approach to asymptote.\nB1 Correct shape and position, and maximum\napparently on the axis\n( 0 , 1 ) and ( − 1 , 0 ) B1 States coordinates of just the two intersections\nwith axes, may be seen on their diagram.\n3\n\n6(d) B1FT FT provided sketch in part (c) has both positive\nand negative y values\nB1 Correct shape at (−1,0)and must have a correct\ngraph in part (c)\n2\ny\nx\nx\ny\nTrace ID: PC-39A0636DD7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/13 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(e)\n© Cambridge University Press & Assessment 2026 Page 17 of 20\nx 2\nx\n+\n+\nx\n1\n+ 1\n=\n1\n3\nor\nx 2\nx\n+\n+\nx\n1\n+ 1\n\n1\n3\nM1 Writing down the equation or inequality\nx 2\nx\n+\n+\nx\n1\n+ 1\n= −\n1\n3\nor\nx 2\nx\n+\n+\nx\n1\n+ 1\n −\n1\n3\nM1 Writing down the equation or inequality\nEITHER:\nx  1 − 3\n(A1 Writing both inequalities ISW\n, x 1+ 3\nx  − 2 A1) ISW\nOR:\nAlternative for the final 2 marks\nx  − 2 , − 2  x  1 − 3 , x  1 + 3 (A2,0) All three regions correct.\nAvailable marks 4\nTrace ID: PC-39A0636DD7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/13 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-14-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 1,
+      "variant": "14",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-14-q06-p01.png",
+        "/9231/9231-topic-12-rational-functions-and-graphs/assets/9231-2026-mj-14-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-14.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_14-p19.png",
+          "/9231/answer-assets/9231_s26_ms_14-p20.png",
+          "/9231/answer-assets/9231_s26_ms_14-p21.png",
+          "/9231/answer-assets/9231_s26_ms_14-p22.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5181,
+                  0.6688
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4932
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6511
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.7961
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-14.pdf?download=1",
+        "mark_scheme_text": "6(a) x = 0 , x=1 B1 Both vertical asymptotes.\ny = 1 B1 Horizontal asymptote and no extra\nasymptotes.\n2\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b)\n© Cambridge University Press & Assessment 2026 Page 20 of 25\nd\nd\ny\nx\n=\n− 2\n( 2\nx\nx\n2\n2\n−\n−\n4\n2\nx\nx\n+\n) 2\n2 *M1\nFinds\nd\nd\ny\nx\n. A method which clearly\ndemonstrates the use of quotient rule,\nproduct rule or rearrangement must be\nseen.\nx 2 + 2 x − 1 = 0 DM1 Sets equal to 0 and forms quadratic\nequation.\n( − 2 .4 , 0 .9 ) , ( 0 .4 , − 1 .9 ) A1 A1 Accept ( − 1 − 2 , − 12 + 2 ) ,\n(\n− 1 + 2 , − 12 − 2\n)\nA1 A0 for correct x values but y values\nmissing or incorrect.\n4\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(c) B1FT Axes and asymptotes labelled. Accept\nlabelled by numerical intercepts with\nasymptotes.\nAllow FT from (a) for this B mark\nonly.\nB1 LHS correct shape and position,\ncrossing horizonal asymptote.\nThe minimum should be indicated by\nthe shape of the curve and the\nasymptotic approach. Do not expect\naccurate scale.\nB1 Both branches for\n© Cambridge University Press & Assessment 2026 Page 21 of 25\nx  0 correct.\n3\nx = 1\nx\ny\ny=1\nTrace ID: PC-4F45C0CD5B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/1a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/14 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(d) B1FT Must be a single curve from LHS to\nRHS of the page, with no breaks.\nFollow through the max / min for their\ngraph for (c) as long as it has three\nbranches. Numerical values need not be\nconsidered for this mark.\nB1 Correct shape and intersections with\naxis and relationship with asymptotes.\n© Cambridge University Press & Assessment 2026 Page 22 of 25\n− 1  x  0 B1\nx  1 B1\n4\nQuestion Answer Marks Guidance"
+      }
+    }
+  ]
+}

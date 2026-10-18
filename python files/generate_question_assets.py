@@ -14,6 +14,7 @@ import pdfplumber
 import pypdfium2 as pdfium
 
 import export_data
+import additional_subjects
 
 ROOT = Path(__file__).resolve().parent.parent
 TODAY = date.today().isoformat()
@@ -94,6 +95,9 @@ SUBJECTS = {
     },
 }
 
+TOPICS.update(additional_subjects.TOPICS)
+SUBJECTS.update(additional_subjects.SUBJECTS)
+
 PHYSICS_TOPIC_OVERRIDES = {
     **{qid: 12 for qid in (
         "9702-2023-mj-41-q02", "9702-2023-mj-43-q02",
@@ -138,11 +142,11 @@ def normalize_session(code):
     return {"m": ("m", "March"), "s": ("mj", "May/June"), "w": ("on", "Oct/Nov")}[code]
 
 def parse_pdf(path):
-    m = re.search(r"(9702|9618|9990)_([msw])(\d{2})_qp_(\d{2})\.pdf$", path.name)
+    m = re.search(r"(\d{4})_([msw])(\d{2})_qp_(\d{2})\.pdf$", path.name)
     if not m:
         return None
     subject, raw_session, yy, variant = m.groups()
-    if variant not in SUBJECTS[subject]["allowed"]:
+    if subject not in SUBJECTS or variant not in SUBJECTS[subject]["allowed"]:
         return None
     session_code, session = normalize_session(raw_session)
     return {
@@ -154,7 +158,7 @@ def parse_pdf(path):
 def expected_question_count(meta):
     if meta["subject"] == "9990":
         return 8 if meta["paper"] == 3 and meta["year"] < 2024 else SUBJECTS["9990"]["expected_questions"][str(meta["paper"])]
-    return SUBJECTS[meta["subject"]]["expected_questions"][str(meta["paper"])]
+    return SUBJECTS[meta["subject"]]["expected_questions"].get(str(meta["paper"]))
 
 def detect_starts(meta):
     candidates = []
@@ -163,11 +167,16 @@ def detect_starts(meta):
             for word in page.extract_words(x_tolerance=2, y_tolerance=2):
                 text, x0 = word["text"].strip(), float(word["x0"])
                 if 40 <= x0 <= 70 and text.isdigit() and 1 <= int(text) <= 20:
-                    candidates.append((page_no, float(word["top"]), int(text)))
+                    candidates.append((page_no, float(word["top"]), int(text), x0, float(word["x1"])))
     starts, wanted = [], 1
-    for page_no, top, number in candidates:
+    question_left = question_right = None
+    for page_no, top, number, left, right in candidates:
+        if meta["subject"] in additional_subjects.SUBJECTS and question_right is not None and min(abs(left - question_left), abs(right - question_right)) > 2:
+            continue  # Numbered procedure steps sit to the right of the question-number column.
         if number == wanted:
             starts.append({"question_number": wanted, "page": page_no, "top": top})
+            if question_right is None:
+                question_left, question_right = left, right
             wanted += 1
     assert len(starts) >= 2, f"{meta['path'].name}: could not find the printed question sequence; {candidates}"
     return starts
@@ -220,15 +229,32 @@ def question_spans(meta, starts):
                 ranges.append({"page": page_no, "top": top, "bottom": bottom})
                 text_parts.append(text)
                 marks += marks_in(text)
+            text = "\n".join(text_parts).strip()
+            printed_total = re.search(r"\[Total:\s*(\d+)\]", text)
+            if meta["subject"] in additional_subjects.SUBJECTS and printed_total:
+                marks = int(printed_total.group(1))
             spans.append({
                 "question_number": start["question_number"],
                 "page_ranges": ranges,
-                "text": "\n".join(text_parts).strip(),
+                "text": text,
                 "marks": marks or None,
             })
     return spans
 
 def classify(subject, paper, text, question_id=None):
+    if subject in additional_subjects.SUBJECTS:
+        if paper == 5:
+            return None, "Planning, analysis and evaluation", f"{subject}-experimental-skills"
+        match = re.fullmatch(r"(\d{4})-(\d{4})-(m|mj|on)-(\d{2})-q(\d{2})", question_id or "")
+        if not match:
+            raise ValueError(f"Invalid question id: {question_id}")
+        _, year, session, variant, question = match.groups()
+        raw = {"m": "m", "mj": "s", "on": "w"}[session]
+        folder = {"m": "March", "mj": "May-June", "on": "Oct-Nov"}[session]
+        units = ROOT / subject / "_source-pdfs" / f"{year}-{folder}" / "units" / f"{subject}_{raw}{year[2:]}_qp_{variant}.json"
+        number = json.loads(units.read_text())["assignments"][str(int(question))]
+        number = additional_subjects.TOPIC_OVERRIDES.get(question_id, number)
+        return next((n, label, f"{subject}-topic-{n:02d}-{slug}") for n, label, slug in TOPICS[subject] if n == number)
     if subject == "9702" and paper == 5:
         return None, "Practical skills", "9702-practical-skills"
     if subject == "9618" and paper == 4:
@@ -421,6 +447,12 @@ def render_crop(pdf_doc, page_no, top, bottom, target):
     image.crop((left, y0, right, max(y0 + 20, y1))).save(target, format="PNG", optimize=True)
 
 def source_url(meta, kind="qp"):
+    report = ROOT / meta["subject"] / "download-report.json"
+    if report.is_file():
+        filename = f"{meta['subject']}_{meta['raw_session']}{str(meta['year'])[2:]}_{kind}_{meta['variant']}.pdf"
+        for result in json.loads(report.read_text()):
+            if Path(result["path"]).name == filename:
+                return result["url"]
     folder = {"m": f"{meta['year']}-March", "s": f"{meta['year']}-May-June", "w": f"{meta['year']}-Oct-Nov"}[meta["raw_session"]]
     if meta["raw_session"] == "m" and meta["year"] == 2022:
         folder = "2022-Feb-March"
@@ -443,6 +475,11 @@ def build_subject(subject):
     for meta in metas:
         starts, spans = detect_starts(meta), None
         spans = question_spans(meta, starts)
+        if subject in additional_subjects.SUBJECTS:
+            total = {1: 75, 2: 75, 3: 50, 4: 50}[meta["paper"]] if subject == "9231" else {4: 100, 5: 30}[meta["paper"]]
+            if subject == "9700" and meta["year"] == 2021 and meta["paper"] == 4:
+                total = 115  # Both optional 15-mark essays are included in the topical collection.
+            assert sum(s["marks"] or 0 for s in spans) == total, f"{meta['path'].name}: extracted marks do not sum to {total}"
         doc = pdfium.PdfDocument(str(meta["path"]))
         papers.append({
             "year": meta["year"], "session": meta["session"], "session_code": meta["session_code"],
@@ -484,7 +521,7 @@ def build_subject(subject):
                     variants = [v for v in variants if v.endswith("2")]
             for variant in variants:
                 if (year, raw_session, variant) not in available:
-                    reason = "unpublished as of 2026-09-24" if year == 2026 and subject != "9990" else "not available from the local downloader/source search"
+                    reason = f"not available from the download source when checked on {TODAY}"
                     temp = {"subject": subject, "year": year, "raw_session": raw_session, "variant": variant, "paper": int(variant[0])}
                     missing.append({"year": year, "session": session, "variant": variant, "source_pdf": source_url(temp), "reason": reason})
     for values in grouped.values():
@@ -504,6 +541,13 @@ def build_subject(subject):
     return {"subject": subject, "papers": len(papers), "records": len(records), "missing": len(missing), "topics": {k: len(v) for k, v in grouped.items()}}
 
 if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--subject", nargs="+", choices=SUBJECTS)
+    selected = parser.parse_args().subject or list(SUBJECTS)
     ROOT.mkdir(parents=True, exist_ok=True)
-    print(json.dumps([build_subject("9702"), build_subject("9618"), build_subject("9990")], indent=2))
-    export_data.main()
+    print(json.dumps([build_subject(s) for s in selected], indent=2))
+    for subject in selected:
+        if (ROOT / subject / "answers-manifest.json").is_file():
+            export_data.export_subject(subject)
+    export_data.save_tape_cache()

@@ -1,0 +1,136 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9701",
+  "topic": {
+    "number": 31,
+    "label": "Halogen compounds",
+    "slug": "9701-topic-31-halogen-compounds"
+  },
+  "questions": [
+    {
+      "id": "9701-2023-mj-42-q08",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 8,
+      "marks": 15,
+      "image_paths": [
+        "/9701/9701-topic-31-halogen-compounds/assets/9701-2023-mj-42-q08-p01.png",
+        "/9701/9701-topic-31-halogen-compounds/assets/9701-2023-mj-42-q08-p02.png",
+        "/9701/9701-topic-31-halogen-compounds/assets/9701-2023-mj-42-q08-p03.png",
+        "/9701/9701-topic-31-halogen-compounds/assets/9701-2023-mj-42-q08-p04.png"
+      ],
+      "source_pages": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s23_ms_42-p16.png",
+          "/9701/answer-assets/9701_s23_ms_42-p17.png",
+          "/9701/answer-assets/9701_s23_ms_42-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3352
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4045,
+                  0.5995
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5995,
+                  0.6406
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4899
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4899,
+                  0.5528
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5528,
+                  0.5947
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5415
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5415,
+                  0.5842
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_ms_42.pdf?download=true",
+        "mark_scheme_text": "8(a)  chlorobenzene is less reactive than chloroethane OWTTE 2\n p-orbital / lone pair on Cl will overlap / delocalise into the ring\n due to partial double C-Cl bond OWTTE\nOR C-Cl bond strengthened (more)\nAny two [1], all three [2]\n\n8(b)(i) ethyl 3-chloropropanoate 1\n© UCLES 2023 Page 16 of 19\n\n8(b)(ii) W 4\nX\nO\nOH\nHO ONa\nY Z\nO O\nHO H N\n2\nOH O\nO\n4  [1] for each structure\n\n8(b)(iii) M1 step 1 NaCN / KCN in ethanol (heat) 2\nM2 step 2 H + Ni / H + Pt ALLOW LiAlH\n2 2 4\n\n8(c)(i) (because solvent / D / CDCl ) doesn’t give a signal / peak / absorption ORA 1\n3\n© UCLES 2023 Page 17 of 19\n\n8(c)(ii) 4\nchemical splitting number of 1H atoms\nenvironment of proton\nshift δ / ppm pattern responsible for the peak\n1.2 alkyl / alkane / (R-)CH triplet 3\n(3)\n2.8 alkyl next to C=O / triplet 2\nCH C=O\n(2)\n3.7 alkyl next to triplet 2\nelectronegative atom /\nCH -Cl\n(2)\n3.9 alkyl next to quartet / 2\nelectronegative atom / quadruplet\nCH -O\n(2)\nAny three [1], any six [2], any nine [3], all twelve [4]\n\n8(c)(iii) ( = 3.9) three H on neighbouring / adjacent C / it’s next to a CH 1\n3\n© UCLES 2023 Page 18 of 19"
+      }
+    }
+  ]
+}

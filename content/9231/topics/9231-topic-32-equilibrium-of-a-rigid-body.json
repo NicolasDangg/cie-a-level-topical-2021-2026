@@ -1,0 +1,2600 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 32,
+    "label": "Equilibrium of a rigid body",
+    "slug": "9231-topic-32-equilibrium-of-a-rigid-body"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-31-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-mj-31-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-mj-31-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_31-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5842
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5842,
+                  0.8622
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_31.pdf?download=true",
+        "mark_scheme_text": "4(a) Centre of mass M1\nVolume from base of\ncylinder\n1 kh\nCone πr2kh h+\n3 4\nh\nCylinder πr2h\n2\nCombined πr2h   1 k +1   x\n3 \nTake moments about base: A1 2 terms correct.\nπr2h   1 k +1   x = 1 πr2kh  h+ kh  + πr2h h A1 All terms correct.\n3  3  4  2\n( )\nh k2 + 4k +6 A1 AG. Shown convincingly.\nx =\n4 ( 3+ k )\n4\n\n4(b) r M1\ntanθ=\nx\n4 6h ( k +3 ) M1 4\n= Equate to and simplify to quadratic.\n( )\n3 h k2 +4k +6 3\n2k2 −k −15=0\nk=3 A1 CAO. No other solutions.\n3\n© UCLES 2021 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-32-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-mj-32-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-mj-32-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-31-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_32-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5842
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5842,
+                  0.8622
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) Centre of mass M1\nVolume from base of\ncylinder\n1 kh\nCone πr2kh h+\n3 4\nh\nCylinder πr2h\n2\nCombined πr2h   1 k +1   x\n3 \nTake moments about base: A1 2 terms correct.\nπr2h   1 k +1   x = 1 πr2kh  h+ kh  + πr2h h A1 All terms correct.\n3  3  4  2\n( )\nh k2 + 4k +6 A1 AG. Shown convincingly.\nx =\n4 ( 3+ k )\n4\n\n4(b) r M1\ntanθ=\nx\n4 6h ( k +3 ) M1 4\n= Equate to and simplify to quadratic.\n( )\n3 h k2 +4k +6 3\n2k2 −k −15=0\nk=3 A1 CAO. No other solutions.\n3\n© UCLES 2021 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-33-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 1,
+      "marks": 3,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-mj-33-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_33-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7994
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_33.pdf?download=true",
+        "mark_scheme_text": "1 Centre of mass B1 All distances correct.\nArea\nfrom DB\nABD 24a2 – a ABCD can be split in other ways, for example ADC and ABC.\nBCD 48a2 2a\nCombined 72a2 x\nTaking moments about DB: M1 Moments equation with masses in correct ratio.\n72a2x = 24a2 ×−a + 48a2 ×2a\nOR\nTaking moments about A:\n72a2x = 24a2×2a+48a2 ×5a\nOR\nTaking moments about G:\n24a 2( x+a )= 48a2 ×( 2a−x )\nx =a A1 CWO\nAlternative method for question 1\n6a−3a B1 One calculation.\nADC: distance of centre of mass from BD = =a\n3\n6a−3a\nABC: distance of centre of mass from BD = =a\n3\nSecond calculation or statement about symmetry M1\nx =a A1\n3\n© UCLES 2021 Page 6 of 16"
+      }
+    },
+    {
+      "id": "9231-2021-on-31-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-on-31-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-on-31-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_31-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6575
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6575,
+                  0.8727
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_31.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Attempt at moments with three terms.\nArea Centre of mass from AD\n3\nSquare 9a2 a\n2\n3\nCDF ah a\n2\n3 1\nBEC ah 3a− h\n2 3\nResulting AEFC 9a2 −3ah x\nTaking moments about AD: A1 Two terms correct.\n( )  3  3  3  1  A1 All correct.\n9a2 −3ah x =  9a2× a  −  ah×a  −  ah×  3a− h \n 2  2  2  3 \n27a2 −12ah+h2\n\n9a−h A1 AEF\nx =\n6 ( 3a−h )  \n=\n6  \ny =x B1 By symmetry or equal to their x.\n5\n\n4(b) For equilibrium, x ⩽ 3a – h B1 Accept strict inequality.\n27a2 – 12ah + h2 ⩽ 6(3a – h)2\n27a2– 24ah + 5h2 ⩾ 0 M1 Homogeneous 3-term quadratic inequality.\n9 A1 CAO.\nh ⩽ a\n5\n3\n© UCLES 2021 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-on-32-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-on-32-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-on-32-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_32-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5866
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5866,
+                  0.8775
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Attempt at moments, 3 terms.\nVolume Centre of mass from AB\n2 3\nHemisphere πa3 a\n3 8\nCylinder πka(\na\n)2\nka\n2 2\n2\n2 a\nRemainder πa3 −πka   x\n3 2\nTaking moments about AB: A1 Any 2 terms correct.\n2 a 2 2 3   a 2 ka A1 All correct.\n πa3 −πka   ×x =  πa3× a  − πka   × \n3 2  3 8   2 2 \n   \n( )\n3a 2−k2 A1 Shown convincingly, AG.\nx =\n2 ( 8−3k )\n4\n\n4(b) x B1\ntanθ=\na\n( )\n3 2−k2\n7\n=\n2 ( 8−3k ) 18\n27k2 −21k+2=0 M1 Rearrange to form quadratic.\n2 1 A1 Both answers correct.\nk = and k =\n3 9\n3\n© UCLES 2021 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-on-33-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-on-33-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2021-on-33-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2021-on-31-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_33-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6575
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6575,
+                  0.8727
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_33.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Attempt at moments with three terms.\nArea Centre of mass from AD\n3\nSquare 9a2 a\n2\n3\nCDF ah a\n2\n3 1\nBEC ah 3a− h\n2 3\nResulting AEFC 9a2 −3ah x\nTaking moments about AD: A1 Two terms correct.\n( )  3  3  3  1  A1 All correct.\n9a2 −3ah x =  9a2× a  −  ah×a  −  ah×  3a− h \n 2  2  2  3 \n27a2 −12ah+h2\n\n9a−h A1 AEF\nx =\n6 ( 3a−h )  \n=\n6  \ny =x B1 By symmetry or equal to their x.\n5\n\n4(b) For equilibrium, x ⩽ 3a – h B1 Accept strict inequality.\n27a2 – 12ah + h2 ⩽ 6(3a – h)2\n27a2– 24ah + 5h2 ⩾ 0 M1 Homogeneous 3-term quadratic inequality.\n9 A1 CAO.\nh ⩽ a\n5\n3\n© UCLES 2021 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-mj-31-q04",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-mj-31-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-mj-31-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_31-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5197,
+                  0.8405
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_31.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Moments equation, condone missing ends of cylinder.\nArea Centre of mass from AB\nOne expression on the RHS correct.\n1\nCylinder 2πah2πa2 h\n2\nShell 2π2a2 ha\nMoments about AB A1 A1 One correct expression on RHS correct scores A1.\nx  2πah2πa2 2π2a2 2π2a2 ha  2πah2πa2  1 h  \n2 \n2h10ax h2 ah8ah8a2 A1\nh2 9ah8a2\nx \n2h5a\n4\n\n4(b) a B1\ntan\nx\nh2 9ah8a2 3 M1 Form inequality and rearrange to quadratic, condone\nx   a equation.\n2h5a 2\nh2 6ah7a20\nhah7a0 M1 Attempt to solve, condone equation.\n7a ha A1\n4\n© UCLES 2022 Page 8 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-32-q04",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-mj-32-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-mj-32-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-31-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_32-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5197,
+                  0.8405
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Moments equation, condone missing ends of cylinder.\nArea Centre of mass from AB\nOne expression on the RHS correct.\n1\nCylinder 2πah2πa2 h\n2\nShell 2π2a2 ha\nMoments about AB A1 A1 One correct expression on RHS correct scores A1.\nx  2πah2πa2 2π2a2 2π2a2 ha  2πah2πa2  1 h  \n2 \n2h10ax h2 ah8ah8a2 A1\nh2 9ah8a2\nx \n2h5a\n4\n\n4(b) a B1\ntan\nx\nh2 9ah8a2 3 M1 Form inequality and rearrange to quadratic, condone\nx   a equation.\n2h5a 2\nh2 6ah7a20\nhah7a0 M1 Attempt to solve, condone equation.\n7a ha A1\n4\n© UCLES 2022 Page 8 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-33-q01",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-mj-33-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_33-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6728
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_33.pdf?download=true",
+        "mark_scheme_text": "1 M1 Attempt at moments equation with all necessary terms.\nArea Distance from Oy\nOther options possible for RHS of moments equation, for\nTriangle OCD 6 2 example:\n(1) OAC: 30  6 and ABC: 12  9\nRectangle (2) OBC: 12  4 and OAB: 30 8\n24 6\nDEBC (3) Subtraction: 607.5611213\nTriangle BAE 12 11\nTrapezium\n42 x\nOCBA\nwhere D is point with coordinates (3, 0) and E is a point with\ncoordinates (9, 0).\nParts that would give correct total area 42 B1\nMoments about Oy A1 Correct equation.\n42x 622461211 (=288)\n288 A1\nx  6.86\n42\n4\n© UCLES 2022 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-33-q07",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-mj-33-q07-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-mj-33-q07-p02.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-mj-33-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_33-p12.png",
+          "/9231/answer-assets/9231_s22_ms_33-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7196
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4198
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_33.pdf?download=true",
+        "mark_scheme_text": "7(a) Frictional force =  normal reaction at D and E B1 F R, F N\nAB BC\nMoments about B, NaRaWa(sincos) B1 One moments equation about any point involving all relevant\nforces, resolved if necessary (AEF).\nMoments about centre, F aF aWa(cossin)\nAB BC\nMoments about D, F aNaWacossin\nBC\nMoments about E, RaF aWacossin\nAB\nParallel to AB, N F WsinWsin B1 Two resolutions: all relevant terms, different frictional forces\nAB\nPerpendicular to AB, F RWcosWcos [Vertical: RcosF BC cosNsinF AB sinW W\nBC\nHorizontal: F sinF cosRsin Ncos]\nBC AB\nAlternative approach using two moments equations can earn the\nB1B1\n1 M1 Combine appropriate equations.\nN R 1N 1R\n2\n 1   1  M1 Collect terms to obtain ratio/fraction in terms of  only (CWO),\nN1 1 R1 1 \n 2   2  any equivalent simplified form.\n1 1  1 1 \nN  R  \n2 2  2 2 \nR :N 1  :1  A1\n6\n© UCLES 2022 Page 12 of 13\n\n7(b) N R M1 Must include  terms.\nDivide resolution equations: tan\nN R\n1 M1 FT their answer to part (a).\nN\n3\nUse R2N: tan\n7\nN\n3\n1 A1\ntan\n7\n3\n© UCLES 2022 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-31-q03",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-on-31-q03-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-on-31-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_31-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2087
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2087,
+                  0.3255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3255,
+                  0.3666
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3666,
+                  0.4118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4118,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.5488
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5488,
+                  0.5907
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5907,
+                  0.6591
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6591,
+                  0.7002
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_31.pdf?download=true",
+        "mark_scheme_text": "3(a) Let F and R be friction and normal reaction at A M1 Correct terms, allow sign errors and cos/sin mix.\nTake moments about A, for rod\nN3a=W2acos+kW4acos\n4 A1 At least one intermediate line of working.\n3N =(2+4k)W\n5\n8\nN = W(1+2k) AG\n15\n2\n\n3(b) Ncos+R=W +kW B1 Resolve (to include R) for rod.\n6 B1 Both.\n→F=Nsin and F = R\n7\n28 21 M1 Find R or N .\nso R= W(1+2k) or R= W(1+k)\n75 45\nEliminate to find k M1 Complete method.\n1 A1\nk =\n3\n5\n© UCLES 2022 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-on-32-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-on-32-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_32-p07.png",
+          "/9231/answer-assets/9231_w22_ms_32-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3441
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3441,
+                  0.5334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5334,
+                  0.6317
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6317,
+                  0.7123
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7123,
+                  0.7623
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": true
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2063
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2063,
+                  0.2748
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2748,
+                  0.3441
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3441,
+                  0.4263
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4263,
+                  0.4674
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_32.pdf?download=true",
+        "mark_scheme_text": "2\nArea Distance from AB\nABC 27a2 2a\n9 1\nABD ax x\n2 3\n9\nShape ADC 27a2 − ax x\n2\nTaking moments about AB M1 Moments equation with 3 terms.\n 9  9 1\nx 27a2 − ax= 27a2 2a− ax  x\nA1 At least 2 terms correct.\n 2  2 3\n 54a3− 3 ax2  A1 All correct.\n \n2\nx = \n9\n 27a2 − ax \n 2 \nFor equilibrium, x x, B1 Use correct condition: allow strict inequality.\nCan be implied by correct final answer x 3a.\n3  9 \n54a3− ax2 x27a2 − ax\n2  2 \n54a2 −27ax+3x2 0 M1 Simplify and attempt to solve a quadratic inequality or equation.\n(x−3a)(x−6a) 0\n(0 ) x 3a [only] A1 CAO\n© UCLES 2022 Page 7 of 15\n\n2 Alternative method for question 2\nTaking moments with B as origin. M1\n1 1 A2\nx = (0+x+6a)=2a+ x\n3 3\n1 B1 Allow strict inequality.\nFor equilibrium, x x, so x 2a+ x\n3\n(0 ) x 3a M1\nA1\n6\n© UCLES 2022 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-33-q03",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-on-33-q03-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2022-on-33-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2022-on-31-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_33-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2087
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2087,
+                  0.3255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3255,
+                  0.3666
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3666,
+                  0.4118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4118,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.5488
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5488,
+                  0.5907
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5907,
+                  0.6591
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6591,
+                  0.7002
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_33.pdf?download=true",
+        "mark_scheme_text": "3(a) Let F and R be friction and normal reaction at A M1 Correct terms, allow sign errors and cos/sin mix.\nTake moments about A, for rod\nN3a=W2acos+kW4acos\n4 A1 At least one intermediate line of working.\n3N =(2+4k)W\n5\n8\nN = W(1+2k) AG\n15\n2\n\n3(b) Ncos+R=W +kW B1 Resolve (to include R) for rod.\n6 B1 Both.\n→F=Nsin and F = R\n7\n28 21 M1 Find R or N .\nso R= W(1+2k) or R= W(1+k)\n75 45\nEliminate to find k M1 Complete method.\n1 A1\nk =\n3\n5\n© UCLES 2022 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-31-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-mj-31-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-mj-31-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_31-p10.png",
+          "/9231/answer-assets/9231_s23_ms_31-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8026
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.423
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_31.pdf?download=true",
+        "mark_scheme_text": "4(a) [Mass is proportional to volume] M1 A1\nDistance of Distance of\nVolume centre of mass centre of mass\nfrom vertical axis from OC\n2 3\nHemisphere\n2a3\n2a  2a\n3 8\n1\nCylinder a2d a d\n2\nObject\n2\n2a3 a2d x y\n3\n  2 2a3 a2d  x  16 a32a a2da Moments equation, dimensionally correct, correct\n3  3 number of terms. Allow sign errors.\n32a2 3ad A1 AG. At least one line of intermediate working.\nSimplify to x \n16a3d\n  2 2a3 πa2d  y  16 πa3   3 2a   πa2d 1 d M1 M nu o m m b e e n r t o s f e t q e u rm ati s o . n A , l d lo im w e s n i s g i n o n e a rr ll o y r s c . o rrect, correct\n3  3  8  2\n3  d2 8a2 A1 AEF\ny \n216a3d\n5\n© UCLES 2023 Page 10 of 15\n\n4(b) 2ax B1\nsin\n2a\n1 32a2 3ad M1 Remove fractions\n2a 2a\n6 16a3d\n5\n16a3d32a3d\n3\n8 A1\nd  a\n3\n3\n© UCLES 2023 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-32-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-mj-32-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-mj-32-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-31-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_32-p10.png",
+          "/9231/answer-assets/9231_s23_ms_32-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8026
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.423
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) [Mass is proportional to volume] M1 A1\nDistance of Distance of\nVolume centre of mass centre of mass\nfrom vertical axis from OC\n2 3\nHemisphere\n2a3\n2a  2a\n3 8\n1\nCylinder a2d a d\n2\nObject\n2\n2a3 a2d x y\n3\n  2 2a3 a2d  x  16 a32a a2da Moments equation, dimensionally correct, correct\n3  3 number of terms. Allow sign errors.\n32a2 3ad A1 AG. At least one line of intermediate working.\nSimplify to x \n16a3d\n  2 2a3 πa2d  y  16 πa3   3 2a   πa2d 1 d M1 M nu o m m b e e n r t o s f e t q e u rm ati s o . n A , l d lo im w e s n i s g i n o n e a rr ll o y r s c . o rrect, correct\n3  3  8  2\n3  d2 8a2 A1 AEF\ny \n216a3d\n5\n© UCLES 2023 Page 10 of 15\n\n4(b) 2ax B1\nsin\n2a\n1 32a2 3ad M1 Remove fractions\n2a 2a\n6 16a3d\n5\n16a3d32a3d\n3\n8 A1\nd  a\n3\n3\n© UCLES 2023 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-33-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-mj-33-q03-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-mj-33-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_33-p06.png",
+          "/9231/answer-assets/9231_s23_ms_33-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6591
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.39
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_33.pdf?download=true",
+        "mark_scheme_text": "3(a) [Mass is proportional to area] B1 All correct for ABC and DEC.\nArea Centre of mass\nfrom AC\nABC 1 2a\n.6a.8a (24a2)\n2\nDEC 1 1\nx.5a x\n2 3\nADEB 5 x\n24a2  xa\n2\n 5  1 5 M1 All moment terms present, dimensionally correct,\nMoments [about AC] x  24a2  xa  24a22a x ax allow sign error.\n 2  3 2\nA1 All correct moments about AC.\n288a2 5x2 A1 AEF\nx \n348a5x\n4\n© UCLES 2023 Page 6 of 14\n\n3(b) 288a2 5x2 B1 FT FT their expression for x from part (a).\nOn the point of toppling about E: x x, x\n348a5x\nRearrange to 3-term quadratic: 10x2 144ax288a2 0 M1 Allow 3-term inequality.\n25x12ax12a0, A1 Single correct answer, no inequality, CWO.\n12\nx a\n5\n3\n© UCLES 2023 Page 7 of 14"
+      }
+    },
+    {
+      "id": "9231-2023-on-31-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-on-31-q03-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-on-31-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_31-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6261
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_31.pdf?download=true",
+        "mark_scheme_text": "3 Let N be normal reaction at B and F the frictional force acting downwards B1\nTcos=F+W\n→Tsin=N B1\nMoments about B: Ta=Wsina+Wcosa M1A1 A moments equation with all relevant forces.\n1 M1\nF = N used\n2\n 1  M1 Combine to obtain equation in .\n(cos+sin)  cos− sin  =1 oe Equation in trigonometric functions only.\n 2 \n1 3 M1 Solve trigonometric equation.\ncossin=\n(sin)2\n2 2\nsin(cos−3sin)=0\n1 A1\ntan=\n3\n8\n© UCLES 2023 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-32-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-on-32-q03-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-on-32-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_32-p07.png",
+          "/9231/answer-assets/9231_w23_ms_32-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1374,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6857
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1374,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3956
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4593,
+                  0.8501
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_32.pdf?download=true",
+        "mark_scheme_text": "3(a) Mass is proportional to area B1 At least two areas correct, at least one distance correct\nCentre of mass\nArea\nfrom AC\n1 1\nABC 2aa a\n2 3\n1 a 2 2a\nBDE 2  a−  \n2 k 3k\n2\n1 a\nADEC − 2  +a2 x\n2 k\n 1 a 2  1  2a a 2 M1A1 Moments equation, dimensionally correct, correct number\nx− 2  +a2= aa2 −a−    of terms.\n  2 k   3  3k k\na ( k2 +k−2 ) A1 a ( k3−3k+2 )\nx = Allow unsimplified single fraction .\n3k(k+1) 3k ( k2 −1 )\n4\n© UCLES 2023 Page 7 of 15\n\n3(b) x  5  B1 With their x from part (a).\ntan= =\n \na  18\nSo 18 ( k2 +k−2 ) =5 ( 3k2 +3k ) M1 Obtain a polynomial in k only, e.g. k3−13k+12=0,\nmay be implied.\nk2 +k−12=0\n(k+4)(k−3)=0, A1 CWO\nk=3 only\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-33-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-on-33-q03-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2023-on-33-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2023-on-31-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_33-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6261
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_33.pdf?download=true",
+        "mark_scheme_text": "3 Let N be normal reaction at B and F the frictional force acting downwards B1\nTcos=F+W\n→Tsin=N B1\nMoments about B: Ta=Wsina+Wcosa M1A1 A moments equation with all relevant forces.\n1 M1\nF = N used\n2\n 1  M1 Combine to obtain equation in .\n(cos+sin)  cos− sin  =1 oe Equation in trigonometric functions only.\n 2 \n1 3 M1 Solve trigonometric equation.\ncossin=\n(sin)2\n2 2\nsin(cos−3sin)=0\n1 A1\ntan=\n3\n8\n© UCLES 2023 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-31-q04",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-mj-31-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-mj-31-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_31-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6084
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6084,
+                  0.8316
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_31.pdf?download=true",
+        "mark_scheme_text": "4(a) Frictional force F and normal reaction R at point of contact of ring with plane. M1 Only allow cos/sin errors for T and W\nResolve parallel to plane: F TcosWsin components, sign errors.\nAccept equations for vertical and horizontal (both\nneeded).\nMoments about O: FaTasin B1\nCombine and substitute for : M1 Expression for T in terms of W .\nT  1W A1 CAO\n3\nAlternative solution for question 4(a)\nMoments about point where ring touches plane: TasinTacosWasin M1 A1 Only allow cos/sin errors, sign errors.\nMust be dimensionally correct.\nRearrange and substitute for : M1 Expression for T in terms of W .\nT  1W A1 CAO\n3\n4\n\n4(b) Resolve perpendicular to plane: RTsinWcos M1 Only allow cos/sin errors for T and W\ncomponents, sign errors.\nUse F R and combine to reach an equation in  only. M1 From part (a), F TcosWsin or\nF Tsin.\n 1 A1\n7\n3\n© Cambridge University Press & Assessment 2024 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-32-q04",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-mj-32-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-mj-32-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-31-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_32-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6084
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6084,
+                  0.8316
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) Frictional force F and normal reaction R at point of contact of ring with plane. M1 Only allow cos/sin errors for T and W\nResolve parallel to plane: F TcosWsin components, sign errors.\nAccept equations for vertical and horizontal (both\nneeded).\nMoments about O: FaTasin B1\nCombine and substitute for : M1 Expression for T in terms of W .\nT  1W A1 CAO\n3\nAlternative solution for question 4(a)\nMoments about point where ring touches plane: TasinTacosWasin M1 A1 Only allow cos/sin errors, sign errors.\nMust be dimensionally correct.\nRearrange and substitute for : M1 Expression for T in terms of W .\nT  1W A1 CAO\n3\n4\n\n4(b) Resolve perpendicular to plane: RTsinWcos M1 Only allow cos/sin errors for T and W\ncomponents, sign errors.\nUse F R and combine to reach an equation in  only. M1 From part (a), F TcosWsin or\nF Tsin.\n 1 A1\n7\n3\n© Cambridge University Press & Assessment 2024 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-33-q05",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 5,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-mj-33-q05-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-mj-33-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_33-p10.png",
+          "/9231/answer-assets/9231_s24_ms_33-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6422
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4456,
+                  0.697
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_33.pdf?download=true",
+        "mark_scheme_text": "5(a) M1 A1 Note that moments about OB is M0 (y 6a).\nOBC OAC ABC\nMoments equation about OC with all terms\npresent, allow sign error, dimensionally correct.\n1\nArea 24a18a 9ax 216a2 9ax All correct for A1.\n2\nCentre of mass 8a 1x x\nfrom OC 3\nMoments about OC\n 216a2 9ax  x 216a28a9ax 1 x\n3\n576a2 x2 x24a A1 Accept any equivalent form.\nx  or\n72a3x 3\nAlternative solution to question 5(a)\nConsider system as equivalent to particles at (0, 18a), (x, 0) and (24a, 0) B1\nThen the x-coordinate of the centre of mass is at 1x24a M1 A1\n3\n3\n© Cambridge University Press & Assessment 2024 Page 10 of 15\n\n5(b) 18a6a 18a y y 18a M1 A1 Either way up (their value for x may be\ntan or or or\nx x 1 5ax 1 2a 1x substituted in).\n2\nx2 30ax144a2 0 M1 Obtain homogeneous (quadratic) equation\nNote that if simplified form of x is used, equation\nOr, with simplified form, 30ax24a will be linear.\nx6a A1 Single correct answer only.\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-31-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-on-31-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-on-31-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_31-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5912,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4617
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4617,
+                  0.5463
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5463,
+                  0.5874
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5874,
+                  0.6728
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6728,
+                  0.7413
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7413,
+                  0.8098
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8098,
+                  0.8509
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_31.pdf?download=true",
+        "mark_scheme_text": "4(a) B1 Correct volumes and distances for large and small.\nLarge Small Object\nM1 Moments equation with 3 terms, dimensionally\ncorrect.\n2  2  4 \nVolume a2h   a  kh a2h1− k\n3   9  A1 Correct, unsimplified.\nCentre of 1 1\nmass from h kh x\nAB\n2 2\nMoments about AB:\n2\n 4  1 2  1\na2h1− k y = a2h h−\n\na\n\nkh kh\n 9  2 3  2\n( 9−4k2)\nh\nA1\ny =\n2(9−4k)\n4\n\n4(b)\ny\n( 9−4k2)\nh 3\nB1 FT FT their part (a)\ntan= : =\na 2(9−4k)a 2\n8 M1\nUse h= a and simplify to quadratic in k: 32k2 −36k+9=0\n3\n3 3 A1\nk = ,\n8 4\n3\n© Cambridge University Press & Assessment 2024 Page 8 of 12"
+      }
+    },
+    {
+      "id": "9231-2024-on-32-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-on-32-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-on-32-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_32-p11.png",
+          "/9231/answer-assets/9231_w24_ms_32-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2329
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2329,
+                  0.274
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.274,
+                  0.494
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.494,
+                  0.6124
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6124,
+                  0.6946
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2353
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2353,
+                  0.3457
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.415,
+                  0.4891
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4891,
+                  0.614
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) In this question, allow equivalent marks for resolutions in different directions and B1\nmoments about other points. Apply the guidance given in the main scheme.\nTcos+F =2W\n→Tsin=R B1\nMoments about A: M1 All relevant terms included, dimensionally correct,\nTcos3asin+Tsin3acos=W3asin+Wkasin forces must be resolved if appropriate.\nAllow sin/cos mix, allow sign errors.\nLHS: any equivalent expression, for example\n3Tasin2, 3Tasin(180−2).\nOR\nAll relevant terms included, dimensionally correct,\nMoments about C:\nforces must be resolved if appropriate.\nR3acos=F3asin+W(ka−3a)sin\nAllow sin/cos mix, allow sign errors.\nT M1 1\n[6aTcos=(3+k)aW and (3cos+sin)=2W give]  and giveand give Use F = R and eliminate T and W to obtain an\n3 3\n1 expression in k and , dependent on a\n12cos=(3+k)(cos+ sin)\n3 dimensionally correct moments equation.\nk=5 A1\n5\n© Cambridge University Press & Assessment 2024 Page 11 of 19\n\n4(b) A complete method to find F in terms of W M1 Any complete method to find F.\nFor example, substitute into moments equation to\n2\nobtain T [T = 13 W, R=2W] .\n3\n2 A1 Correct.\nF = W\n3\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-33-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-on-33-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2024-on-33-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2024-on-31-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_33-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5912,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4617
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4617,
+                  0.5463
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5463,
+                  0.5874
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5874,
+                  0.6728
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6728,
+                  0.7413
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7413,
+                  0.8098
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8098,
+                  0.8509
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_33.pdf?download=true",
+        "mark_scheme_text": "4(a) B1 Correct volumes and distances for large and small.\nLarge Small Object\nM1 Moments equation with 3 terms, dimensionally\ncorrect.\n2  2  4 \nVolume a2h   a  kh a2h1− k\n3   9  A1 Correct, unsimplified.\nCentre of 1 1\nmass from h kh x\nAB\n2 2\nMoments about AB:\n2\n 4  1 2  1\na2h1− k y = a2h h−\n\na\n\nkh kh\n 9  2 3  2\n( 9−4k2)\nh\nA1\ny =\n2(9−4k)\n4\n\n4(b)\ny\n( 9−4k2)\nh 3\nB1 FT FT their part (a)\ntan= : =\na 2(9−4k)a 2\n8 M1\nUse h= a and simplify to quadratic in k: 32k2 −36k+9=0\n3\n3 3 A1\nk = ,\n8 4\n3\n© Cambridge University Press & Assessment 2024 Page 8 of 12"
+      }
+    },
+    {
+      "id": "9231-2025-mj-31-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-mj-31-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-mj-31-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_31-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.556
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.556,
+                  0.7591
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_31.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Allow one error for cone or hemisphere.\nVolume CoM above base\nSOI, may be seen in moments equation.\nCone 18πr3 3r\n2\nHemisphere 16πr3 3r\n3 4\nTotal object 18πr3 −16πr3 y\n3\n( 18πr3−16πr3) y =18πr3(3r)−16πr3(3r) M1 A moments equation with 3 terms, allow sign\n3 2 3 4 errors, must be dimensionally correct.\nA1 Fully correct equation, does not need to be\nsimplified.\ny = 69r A1\n38\n4\n\n4(b) When on point of toppling: M1 3r their y\nFor attempt at tan using or .\n3r\ntan=\ntheir y\n\n\n= 3\n2\n8\n3\n\n\ntheir y 3r\nA1 FT FT their y .\n=58.8o A1 CAO\n3\n© Cambridge University Press & Assessment 2025 Page 12 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-32-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-mj-32-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-mj-32-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-31-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_32-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.556
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.556,
+                  0.7591
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) M1 Allow one error for cone or hemisphere.\nVolume CoM above base\nSOI, may be seen in moments equation.\nCone 18πr3 3r\n2\nHemisphere 16πr3 3r\n3 4\nTotal object 18πr3 −16πr3 y\n3\n( 18πr3−16πr3) y =18πr3(3r)−16πr3(3r) M1 A moments equation with 3 terms, allow sign\n3 2 3 4 errors, must be dimensionally correct.\nA1 Fully correct equation, does not need to be\nsimplified.\ny = 69r A1\n38\n4\n\n4(b) When on point of toppling: M1 3r their y\nFor attempt at tan using or .\n3r\ntan=\ntheir y\n\n\n= 3\n2\n8\n3\n\n\ntheir y 3r\nA1 FT FT their y .\n=58.8o A1 CAO\n3\n© Cambridge University Press & Assessment 2025 Page 12 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-33-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 4,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-mj-33-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-mj-33-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_33-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7494
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_33.pdf?download=true",
+        "mark_scheme_text": "4 B1 Allow one error in first two columns.\nAreas 2a2 1\n2\na(2a) 2a2 + 1\n2\na(2a)\nCorrect distances about any point.\nSOI, may be seen in moments equation.\nDistances from D −1a 2a x\n2 3\n−2a2(1a)+1 ( 2a2)(2a)= ( 3a2) x *M1 A moments equation with 3 terms, must be\n2 2 3 dimensionally correct. (x =1a or x =8a)\n9 9\nm (1a ) =km(2a) DM1 Moments equation about toppling point D.\n9 2 terms only, OE. Must include k.\nk = 1 A1\n18\nAlternative method for question 4\nB1 Correct ratios including k.\nRatio of masses 2a2 1 2 a(2a) k ( 2a2 + 1 2 a(2a)) Must simply to 2:1:3k.\nSOI, may be seen in moments equation.\n2 (1a ) =1 (2a ) +3k(2a) *M1 A moments equation about D with 3 terms, must\n2 3 be dimensionally correct. Must include k.\nDM1 Using correct distances.\nk = 1 A1\n18\n4\n© Cambridge University Press & Assessment 2025 Page 12 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-34-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-mj-34-q05-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-mj-34-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_34.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_34-p13.png",
+          "/9231/answer-assets/9231_s25_ms_34-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8662
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1741
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1741,
+                  0.6591
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6591,
+                  0.8703
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_34.pdf?download=true",
+        "mark_scheme_text": "5(a) Split into rectangle AGED and triangle GFE (DA parallel to EG). M1 All terms present. All terms must be dimensionally correct.\nArea CoM from AD CoM from AB\nMoments about AD: 18a2x =6ah (1h ) + ( 18a2 −6ah )(1h+2a ) Rectangle 6ah 1h 3a\n2 3 2\nTriangle 18a2 −6ah 1h+2a 2a\n3\nAFED 18a2 x y\nA1 Fully correct equation, does not need to be simplified.\nh2 −6ah+36a2 A1 AG, shown convincingly.\nx =\n18a\nMoments about AB: 18a2y =6ah(3a)+ ( 18a2 −6ah )(2a) M1 All terms present. All terms must be dimensionally correct.\ny =2a+1h A1 Must expand brackets and collect like terms.\n3\nAlternative method for question 5(a)\nSplit into triangle AED and triangle AEF. M1 All terms present. All terms must be dimensionally correct.\nArea CoM from AD CoM from AB\nMoments about AD: 18a2x =3ah (1h ) + ( 18a2 −3ah )(2a) AED 3ah 1h 4a\n3 3\nAEF 18a2 −3ah 2a 2a\nAFED 18a2 x y\nA1 Fully correct equation, does not need to be simplified.\nh2 −6ah+36a2 A1 AG, shown convincingly.\nx =\n18a\nMoments about AB: 18a2y =3ah(4a)+ ( 18a2 −3ah )(2a) M1 All terms present. All terms must be dimensionally correct.\n© Cambridge University Press & Assessment 2025 Page 13 of 17\n\n5(a) Alternative method for question 5(a)\nSubtract triangle EFH from rectangle AFHD M1 All terms present. All terms must be dimensionally correct.\n(H is on DC, FH parallel to AD). Area CoM from AD CoM from AB\nAFHD 36a2 −6ah 3a− 1h 3a\nMoments about AD: 2\n18a2x = ( 36a2 −6ah )( 3a−1h ) − ( 18a2 −6ah )( 4a−1h ) EFH 18a2 −6ah 4a−1 3 h 4a\n2 3\nAFED 18a2 x y\nA1 Fully correct equation, does not need to be simplified.\nh2 −6ah+36a2 A1 AG, shown convincingly.\nx =\n18a\nMoments about AB: M1 All terms present. All terms must be dimensionally correct.\n18a2y = ( 36a2 −6ah )(3a)− ( 18a2 −6ah )(4a)\ny =2a+1h A1 Must expand brackets and collect like terms.\n3\n5\n\n5(b) x B1 Correct expression for tan.\ntan=\n6a− y\nh2 −6ah+36a2 M1 FT Equate their expression for tan (must involve x and y ) to 7 ,\n15\n18a = 7 leading to 5h2−16ah+12a2 =0 . substitute the correct x and their y and simplify to a 3-term\n6a−(2a+1h) 15\n3 h2 −6ah+36a2 \n  (h−2a)(5h−6a)=0  quadratic. May see 15  18a   =7 ( 6a−2a−1 3 h ) .\n© Cambridge University Press & Assessment 2025 Page 14 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-31-q05",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-on-31-q05-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-on-31-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_31-p13.png",
+          "/9231/answer-assets/9231_w25_ms_31-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4923
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5971
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5971,
+                  0.7977
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_31.pdf?download=true",
+        "mark_scheme_text": "5(a) x =ka+1h M1 May be seen in a table.\n3\nx = 1(3ka+h) A1 AG, shown convincingly.\n3\ny =a+1(h−a)= 1(2a+h) B1 May be seen in a table.\n3 3\nAlternative method for question 5(a)\nCoordinates A(ka, 0), B(ka+h, h), C(ka, 2a) M1 Complete method to find x.\nx =1(ka+ka+h+ka)= 1(3ka+h)\n3 3 A1 AG, shown convincingly.\ny =1(0+h+2a)= 1(h+2a) B1\n3 3\n3\n© Cambridge University Press & Assessment 2025 Page 13 of 17\n\n5(b) Taking moments about the x-axis: M1 Moments equation with 3 terms.\nx ( 2ka2 +ah ) = 2ka21ka+ah ( ka+1h ) Area From OD\n2 3\nOACD 2ka2 1ka\n2\nABC ah ka+1h\n3\nShape OABCD 2ka2 +ah x\nA1 Fully correct moments equation. May be seen in part 5(a).\nFor equilibrium, x≤ka, so M1 Use correct condition with their x for OABCD.\na2k2 +ahk+1h2 Allow strict inequality.\n3 ≤ka M1 for simplifying and attempting to solve an inequality.\n2ak+h\nMay be implied by correct final answer.\n(0≤)h≤ 3ka A1 CAO\n4\n\n5(c) Point of toppling means h= 3ka=a. B1\n( )\nx =1a 3+1\n3\n[h=a, meaning triangle ABC is isosceles.] B1\ny =a (by symmetry)\n2\n© Cambridge University Press & Assessment 2025 Page 14 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-32-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-on-32-q03-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-on-32-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_32-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5117
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5117,
+                  0.8775
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_32.pdf?download=true",
+        "mark_scheme_text": "3(a) Vertical distance of COM of sector from OA: B1 SOI\n( 2acos(1π)) sin(1π)\n4a\nAllow unsimplified.\n4 4 =\n3(1π) 3π\n4\nka2(1a)+ 1πa2  a− 4a = ( ka2 + 1πa2) y M1 3\neq\n-t\nu\ne\na\nr\nt\nm\nio n\nd\n.\ni mensionally correct moments\n2 4  3π 4\n  6ka+3πa−4a=3(4k+π)y  A1 FT Correct moments equation, allow\nunsimplified.\nFT their vertical distance of COM of sector\nfrom OA.\n6k+3π−4 A1 AEF, but do not allow fractions within\ny = a\n3(4k+π) numerator and/or denominator.\n4\n\n3(b) 4a M1 Dimensionally correct moments equation\nka2(1\n2\nka)= 1\n4\nπa2\n 3π   about OB using their horizontal distance of\nCOM of sector from OB.\nk2 = 2 k = 2 =0.816 A1\n 3 3\nAlternative method for question 3(b)\n( 6k2 +3kπ+4 ) a M1 Use of x =ka with their x, which may be\nOn the point of toppling, x =ka: =ka seen in part 3(a).\n3(4k+π)\n6k2 +4=12k2 k = 2 =0.816 A1\n  3\n2\n© Cambridge University Press & Assessment 2025 Page 11 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-33-q05",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-on-33-q05-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-on-33-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2025-on-31-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_33-p13.png",
+          "/9231/answer-assets/9231_w25_ms_33-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4923
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5971
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5971,
+                  0.7977
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_33.pdf?download=true",
+        "mark_scheme_text": "5(a) x =ka+1h M1 May be seen in a table.\n3\nx = 1(3ka+h) A1 AG, shown convincingly.\n3\ny =a+1(h−a)= 1(2a+h) B1 May be seen in a table.\n3 3\nAlternative method for question 5(a)\nCoordinates A(ka, 0), B(ka+h, h), C(ka, 2a) M1 Complete method to find x.\nx =1(ka+ka+h+ka)= 1(3ka+h)\n3 3 A1 AG, shown convincingly.\ny =1(0+h+2a)= 1(h+2a) B1\n3 3\n3\n© Cambridge University Press & Assessment 2025 Page 13 of 17\n\n5(b) Taking moments about the x-axis: M1 Moments equation with 3 terms.\nx ( 2ka2 +ah ) = 2ka21ka+ah ( ka+1h ) Area From OD\n2 3\nOACD 2ka2 1ka\n2\nABC ah ka+1h\n3\nShape OABCD 2ka2 +ah x\nA1 Fully correct moments equation. May be seen in part 5(a).\nFor equilibrium, x≤ka, so M1 Use correct condition with their x for OABCD.\na2k2 +ahk+1h2 Allow strict inequality.\n3 ≤ka M1 for simplifying and attempting to solve an inequality.\n2ak+h\nMay be implied by correct final answer.\n(0≤)h≤ 3ka A1 CAO\n4\n\n5(c) Point of toppling means h= 3ka=a. B1\n( )\nx =1a 3+1\n3\n[h=a, meaning triangle ABC is isosceles.] B1\ny =a (by symmetry)\n2\n© Cambridge University Press & Assessment 2025 Page 14 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-34-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-on-34-q03-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2025-on-34-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_34.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_34-p11.png",
+          "/9231/answer-assets/9231_w25_ms_34-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5947
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6511
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6511,
+                  0.801
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_34.pdf?download=true",
+        "mark_scheme_text": "3(a) Area From AD From AB B1 Areas and distances from AD correct.\nABCD 4a2 a a Does not need to be presented in a table.\nAED a2 1a 2a\n3 3\nBCF ah 2a−1h 4a\n3 3\nShape BFDE 3a2 −ah x y\nTaking moments about AD: M1 Dimensionally correct moments equation with at least\n( 3a2 −ah ) x =4a2a−a21a−ah(2a−1h) three correct terms.\n3 3\n11a3−2a2h+1ah2 1a(h2 −6ah+11a2) h2 −6ah+11a2 A1 AG, shown convincingly.\nx = 3 3 = 3 =\n3a2 −ah a(3a−h) 3(3a−h)\nTaking moments about AB: M1 Dimensionally correct moments equation with at least\n( 3a2 −ah ) y =4a2a−a22a− ah4a three correct terms.\n3 3\n2a(5a−2h) A1\ny =\n3(3a−h)\n© Cambridge University Press & Assessment 2025 Page 11 of 18\n\n3(a) Alternative method for question 3(a)\nArea From AD From AB B1 Areas and distances from AD correct.\nDEF a(2a−h) 1(3a−h) 4a Does not need to be presented in a table.\n3 3\nEBF a2 1(5a−h) 2a\n3 3\nShape BFDE 3a2 −ah x y\nTaking moments about AD: M1 Dimensionally correct moments equation with at least\n( 3a2 −ah ) x =a (2a−h)1(3a−h)+a21(5a−h) two correct terms.\n3 3\n1a(6a2 −5ah+h2 +5a2 −ah) 1a(h2 −6ah+11a2) h2 −6ah+11a2 A1 AG, shown convincingly.\nx = 3 = 3 =\n3a2 −ah a(3a−h) 3(3a−h)\nTaking moments about AB: M1 Dimensionally correct moments equation with at least\n( 3a2 −ah ) y =a(2a−h)4a+a22a two correct terms.\n3 3\n2a(5a−2h) A1\ny =\n3(3a−h)\n5\n\n3(b) x≥a meaning h2 −3ah+2a2≥0 M1 Use condition x≥a and simplify to three-term\nhomogeneous quadratic inequality.\n[0]h≤a, h=2a. A1 Accept h=0.\n2\n© Cambridge University Press & Assessment 2025 Page 12 of 18"
+      }
+    },
+    {
+      "id": "9231-2026-mj-31-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2026-mj-31-q01-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2026-mj-31-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-31.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_31-p09.png",
+          "/9231/answer-assets/9231_s26_ms_31-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9401
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.726
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9401
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7405
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-31.pdf?download=1",
+        "mark_scheme_text": "1(a) (1x)πr2x+(9r+x)18πr3 =x ( πr2x+18πr3) M1 Moments equation with three terms, dimensionally\n2 8 correct so must be of the form\nr2x2 +(r+x)r3 =x ( r2x+r3) where\n,,,, are all non-zero constants.\nFor reference:\nShape Distance Volume\nCylinder\n© Cambridge University Press & Assessment 2026 Page 9 of 22\n12 x π r 2 x\nHemisphere 38  3 r + x 12  43 π ( 3 r ) 3 = 1 8 π r 3\nTotal x πr2(x+18r)\nB1 At least two terms correct.\nA1 All correct.\n2x2 +81r2 +72xr A1\nx = OE, for example,\n4x+72r\n12 π x 2 r 2\nπ\n+\n2 r\n8 14\nx +\nπ r\n1\n4\n8\n+\nπ r\n1\n3\n8 π r 3 x\n.\nAll individual terms must be simplified.\nISW after correct answer seen.\n4\nTrace ID: PC-76076FFBDF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n1(b) x−x *M1\ntan= For\n3r\n© Cambridge University Press & Assessment 2026 Page 10 of 22\nt a n\n3\n =\nx −\nr\nx\nor t a n\n3\n =\nx −\nr\nx\nor t a n\n3\n =\nx\nr\n− x\nor t a n\n3\n =\nx −\nr\nx\nonly (allow equivalents with x\nreplaced with r or vice versa).\n2x2 +81x2 +72x2 DM1\n−x For\n4x+72x\ntan=\n3x\nt a n\n3\n =\nx −\nx\nx\nor t a n\n3\n =\nx −\nx\nx\nonly with their x\ncorrectly substituted – their xmust be dimensionally\ncorrect and have come from an expression of the\nform\na x 2 +\nd\nb\nx\nr\n+\n2\ne\n+\nr\nc x r\nwith a, b, c, d and e being non-\nzero.\nMust be in terms of either x or r only.\n155x 79\nIf correct, may see −x= x in numerator.\n76 76\nFor reference: t a n\n7 9\n2 2 8\n =  .\n=19.1 A1 AWRT 19.1 (19.110752…) or 0.334 radians\n(0.3335455…).\n79\nAllow tan=− =19.1for full marks (but\n228\nA0 if given as a negative angle).\n3\nTrace ID: PC-76076FFBDF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-32-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2026-mj-32-q01-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2026-mj-32-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-32.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_32-p09.png",
+          "/9231/answer-assets/9231_s26_ms_32-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0667,
+              0.1306,
+              0.9322
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7252
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0667,
+              0.1306,
+              0.9322
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7438
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-32.pdf?download=1",
+        "mark_scheme_text": "1(a)\n© Cambridge University Press & Assessment 2026 Page 9 of 22\n( 12 x )  π r 2 x + ( 98 r + x )  1 8 π r 3 = x  ( π r 2 x + 1 8 π r 3 ) M1 Moments equation with three terms, dimensionally\ncorrect so must be of the form\nr2x2 +(r+x)r3 =x ( r2x+r3) where\n,,,, are all non-zero constants.\nFor reference:\nShape Distance Volume\nCylinder 12 x π r 2 x\nHemisphere 38  3 r + x 14π(3r)3 =18πr3\n2 3\nTotal x π r 2 ( x + 1 8 r )\nB1 At least two terms correct.\nA1 All correct.\nx =\n2 x 2 +\n4\n8\nx\n1 r\n+\n2\n7\n+\n2 r\n7 2 x r A1\nOE, for example,\n12 π x 2 r 2\nπ\n+\n2 r\n8 14\nx +\nπ r\n1\n4\n8\n+\nπ r\n1\n3\n8 π r 3 x\n.\nAll individual terms must be simplified.\nISW after correct answer seen.\n4\nTrace ID: PC-852B15CDF8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n1(b)\n© Cambridge University Press & Assessment 2026 Page 10 of 22\nt a n\n3\n =\nx −\nr\nx *M1\nFor t a n\n3\n =\nx −\nr\nx\nor t a n\n3\n =\nx −\nr\nx\nor t a n\n3\n =\nx\nr\n− x\n3r\nor tan= only (allow equivalents with x\nx−x\nreplaced with r or vice versa).\nt a n\n2 2\n4\n8 1 2\n73 2\n7 2 2\n =\nx +\nx +\nx +\nx\nx\nx\n− x\nDM1\nFor t a n\n3\n =\nx −\nx\nx\nor t a n\n3\n =\nx −\nx\nx\nonly with their x\ncorrectly substituted – their xmust be\ndimensionally correct and have come from an\nexpression of the form\na x 2 +\nd\nb\nx\nr\n+\n2\ne\n+\nr\nc x r\nwith a, b, c, d\nand e being non-zero.\nMust be in terms of either x or r only.\nIf correct, may see\n1 5\n7\n5\n6\nx\n− x =\n7\n7\n9\n6\nx in numerator.\nFor reference: t a n\n7 9\n2 2 8\n =  .\n1 9 .1  =  A1 AWRT 19.1 (19.110752…) or 0.334 radians\n(0.3335455…).\nAllow t a n\n7 9\n2 2 8\n1 9 .1   = −  =  for full marks (but\nA0 if given as a negative angle).\n3\nTrace ID: PC-852B15CDF8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-33-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2026-mj-33-q04-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2026-mj-33-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-33.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_33-p13.png",
+          "/9231/answer-assets/9231_s26_ms_33-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6197
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.527
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.527,
+                  0.701
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-33.pdf?download=1",
+        "mark_scheme_text": "4(a)\n© Cambridge University Press & Assessment 2026 Page 13 of 20\n( d 3 + 1\n3\nd 2 h ( k + 1 ) ) x = 13 k h d 2 ( 12 d + 14 k h )\nM1 Dimensionally correct moments equation, which must be of\nthe form ( d3+d2h(k+1)) x =khd2(d+kh) where\n, , ,  are all non-zero constants.\nFor reference:\nVolume From AB\nCube d 3 0\nVertical pyramid 13 h d 2 0\nHorizontal pyramid 1khd2\n3\n12 d + 14 k h\nObject d 3 + 13 d 2 h ( k + 1 ) x\nB1 Either side of equation correct.\nA1 Fully correct moments equation.\nkh(2d +kh) A1 1khd2(1d +1kh)\nx = OE, for example, 3 2 4 or\n4(hk+h+3d) d3+ 1d2h(k+1)\n3\n1\n2\n2\nd\nd\nk\n+\nh +\n4 k\nk\nh\n2 h\n+\n2\n4 h\n.\nISW\n4\nTrace ID: PC-202C151F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b)\n© Cambridge University Press & Assessment 2026 Page 14 of 20\nx = 12 d B1FT SOI, equate their x to 12 d .\nk 2 h 2 − 2 d h − 6 d 2  = 0  M1 Rearrange to obtain a 3-term quadratic in h of the form\n2 2 2  0     k h + d h + d = . Allow, for example, an equation of\nthe form k 2 h 2 − 2 d h = 6 d 2 .\nTheir x\nkh(d+kh)\nmust be of the form , where\n(hk+h+d)\n, , , ,   are all non-zero constants\nh =\nd + d\nk\n1\n2\n+ 6 k 2 \n=\nd\nk 2\n(\n1 + 1 + 6 k 2\n) \nA1\nOE, for example, h =\n2 d + 4 d\n2\n2\nk\n+\n2\n2 4 k 2 d 2\n.\nIf seen, must reject\nd\nk 2\n(\n1 − 1 + 6 k 2\n)\n.\n3\n\n4(c)\n1 .5 d =\nd\nk 2\n(\n1 + 1 + 6 k 2\n) M1 Dependent on M1 in 4(b).\nEquating their h to 1.5d or substituting h = 1.5d into\nk 2 h 2 − 2 d h − 6 d 2 = 0 .\nk=2 only A1 If seen, k=0 and k = − 2 must be rejected.\n2\nTrace ID: PC-202C151F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-34-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2026-mj-34-q02-p01.png",
+        "/9231/9231-topic-32-equilibrium-of-a-rigid-body/assets/9231-2026-mj-34-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-34.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_34-p10.png",
+          "/9231/answer-assets/9231_s26_ms_34-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6543
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.8388
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-34.pdf?download=1",
+        "mark_scheme_text": "2(a) EITHER:\nTaking moments about AD:\n© Cambridge University Press & Assessment 2026 Page 10 of 25\n( a 2 − 18 a 2 ( 1 + 12 ) ) x = a 2  12 a − 18 a 2  12 ( a − 16 a  12 ) − 18 a 2  56 a\n13a2x = 1a3− 1 a2(11a ) − 5 a3  16 2 16 12 48 \nTaking moments about AB:\n( a 2 − 18 a 2 ( 1 + 12 ) ) y = a 2  12 a − 18 a 2  12  16 a − 18 a 2  56 a\n  11 36 a 2 y = 12 a 3 − 19\n6\na 3 − 54\n8\na 3 \n(M1 Dimensionally correct moments equation about\nAD with all terms present.\nAt least two correct terms.\nFor reference:\nArea From AD From AB\nABCD a2 12 a 12 a\nBFE 18 a 2  12 a − 16 a  12 16 a\nCFG 18 a 2 56 a 56 a\nShape\nBCDEF\na 2 − 18 a 2 ( 1 + 12 ) x y\nM1 Dimensionally correct moments equation about\nAB with all terms present.\nAt least two correct terms.\nA1 One correct unsimplified equation.\nx = 51\n2\na A1 AG WWW, A0 if any errors seen. Allow a\ncorrect equation followed by this answer with no\nintermediate working for this mark.\ny = 37 78 a A1) WWW but no working required.\nOE, answer must be exact.\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2(a) OR:\nAlternative – rectangle and two triangles.\nTaking moments about AD:\n© Cambridge University Press & Assessment 2026 Page 11 of 25\n( 12 a 2 + 18 a 2 + 31\n6\na 2 ) x = 12 a 2  14 a + 18 a 2  71\n2\na + 31\n6\na 2  34 a\nTaking moments about AB:\n( 12 a 2 + 18 a 2 + 31\n6\na 2 ) y = 12 a 2  12 a + 18 a 2  13 a + 31\n6\na 2  12 a\n(M1 Dimensionally correct moments equation about\nAD with all terms present.\nAt least two correct terms.\nM1 Dimensionally correct moments equation about\nAB with all terms present.\nAt least two correct terms.\nA1 One correct unsimplified equation.\nx = 5 a A1 AG WWW, A0 if any errors seen. Allow a\n12\ncorrect equation followed by this answer with no\nintermediate working for this mark.\ny = 37 78 a A1) WWW but no working required.\nOE, answer must be exact.\nAvailable marks 5\n\n2(b) 1a− 5 a M1 1a− 5 a a− y\ntan= 2 12 For tan= 2 12 or tan= OE\na− y a− y 1a− 5 a\n2 12\nwith their y substituted. Their y must be of the\nform ka, where 0  k  1 .\nNote that use of y = 37a leads to tan=13.\n78 82\n=9.0 A1 WWW, must come from a correct (but possibly\ninexact) value of y =(0.4743...)a.\nAllow AWRT 9 (9.0085037…) or 0.157\n(0.157228…) in radians.\n2\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

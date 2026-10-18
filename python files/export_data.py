@@ -21,7 +21,7 @@ from PIL import Image, ImageChops
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 SCHEMA = "topicalpaper-content/v2"
-SUBJECTS = ("9702", "9618", "9990")
+SUBJECTS = ("9702", "9618", "9990", "9231", "9700", "9701")
 
 
 def question_sort_key(record):

@@ -1,0 +1,3276 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 25,
+    "label": "Complex numbers",
+    "slug": "9231-topic-25-complex-numbers"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-21-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-mj-21-q05-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-mj-21-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_21-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2329
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2329,
+                  0.3473
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3473,
+                  0.7067
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_21.pdf?download=true",
+        "mark_scheme_text": "5(a) z−zn+1 zn+1 − z B1\nor .\n1−z z −1\n1\n\n5(b) zn =1 and z≠1 leading to z+z2 +z3 +...+zn =0 leading to M1 A1 Must see zn =1.\n1+z+z2 +...+zn−1 =0\n2\n\n5(c) ∞ z cosθ+isinθ M1 A1 Applies sum to infinity and substitutes for z.\nzm = =\n1−z 3−cosθ−isinθ\nm=1\n( cosθ+isinθ)( 3−cosθ+isinθ)\nM1 A1 Rationalises denominator.\n( 3−cosθ)2 +sin2θ\n3cosθ−cos2θ−sin2θ+isinθcosθ+isinθ( 3−cosθ) M1 Applies sin2θ+cos2θ=1 or eiθ+e−iθ= 2cosθ.\n9−6cosθ+cos2θ+sin2θ\n ∞  3cosθ−1 M1 A1 Takes the real part, AG.\nRe zm  =\n10−6cosθ\nm=1 \n7\n© UCLES 2021 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-22-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-mj-22-q05-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-mj-22-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-21-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_22-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2329
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2329,
+                  0.3473
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3473,
+                  0.7067
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_22.pdf?download=true",
+        "mark_scheme_text": "5(a) z−zn+1 zn+1 − z B1\nor .\n1−z z −1\n1\n\n5(b) zn =1 and z≠1 leading to z+z2 +z3 +...+zn =0 leading to M1 A1 Must see zn =1.\n1+z+z2 +...+zn−1 =0\n2\n\n5(c) ∞ z cosθ+isinθ M1 A1 Applies sum to infinity and substitutes for z.\nzm = =\n1−z 3−cosθ−isinθ\nm=1\n( cosθ+isinθ)( 3−cosθ+isinθ)\nM1 A1 Rationalises denominator.\n( 3−cosθ)2 +sin2θ\n3cosθ−cos2θ−sin2θ+isinθcosθ+isinθ( 3−cosθ) M1 Applies sin2θ+cos2θ=1 or eiθ+e−iθ= 2cosθ.\n9−6cosθ+cos2θ+sin2θ\n ∞  3cosθ−1 M1 A1 Takes the real part, AG.\nRe zm  =\n10−6cosθ\nm=1 \n7\n© UCLES 2021 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-23-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-mj-23-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9117
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2103
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2103,
+                  0.6213
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_23.pdf?download=true",
+        "mark_scheme_text": "1(a) a=1, b=i B1\n1\n\n1(b) z=ei2\n5\nkπ M1 Finds one fifth root of unity.\nz=ei2 5 kπ, k =0,1,2,3,4 A1 Gives all fifth roots of unity. Accept 1 not in exponential form.\nA0 if r =1 not seen or implied.\nArgument of i is 1π. B1\n2\nz=ei1 6 π M1 A1 Finds one root of z3 =i.\nA0 if first root not given in exponential form.\nz=ei5\n6\nπ, ei3\n2\nπ A1 Finds other two roots of z3 =i. A0 if r =1 not seen or implied.\nWithhold final A1 if a and b reversed in part (b) but all other\nwork correct.\n6 SC If z=e i ( 1 1 0 π+2 5 kπ ) , k =0,1,2,3,4 award M1 A1 A1 only.\n( )\nSC If z=e i 2 3 kπ , k =0,1,2 award M1 A1 only.\n© UCLES 2021 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2021-mj-23-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-mj-23-q04-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-mj-23-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_23-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9117
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4811
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_23.pdf?download=true",
+        "mark_scheme_text": "4 z−z −1 =2isinθand z+z −1 =2cosθ B1 Use of z−z −1 =2isinθ and z+z −1 =2cosθ\n( z−z −1 )5 = ( z5 −z −5 ) −5 ( z3−z −3 ) +10 ( z−z −1 ) M1 A1 Expands and groups. A0 if grouping not shown.\n( z+z −1 )5 = ( z5 +z −5 ) +5 ( z3 +z −3 ) +10 ( z+z −1 ) M1 A1 Expands and groups. A0 if grouping not shown.\n25isin5θ 2isin5θ−5(2isin3θ)+10(2isinθ) M1 Substitutes zn +z −n =2cosnθand zn −z −n =2isinnθ.\n=\n25cos5θ 2cos5θ+5 ( 2cos3θ)+10 ( 2cosθ)\nsin5θ−5sin3θ+10sinθ A1 Justifies cancellation of constants.\ntan5θ= .\ncos5θ+5cos3θ+10cosθ\n7\n© UCLES 2021 Page 9 of 15"
+      }
+    },
+    {
+      "id": "9231-2021-on-21-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-on-21-q06-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-on-21-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_21-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5294
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5294,
+                  0.8308
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_21.pdf?download=true",
+        "mark_scheme_text": "6(a) ( cos5θ+isin5θ)=( c+is )5 M1 Uses binomial theorem.\nsin5θ=s5 −10c2s3 +5c4s A1\ns5 −10 ( 1−s2 ) s3 +5 ( 1−s2 )2 s M1 Uses c2 =1−s2 or cot2θ=cosec2θ−1 after dividing\nnumerator and denominator by s5.\n16s5 −20s3 +5s A1\n1 cosec5θ M1 Divides simplified numerator and denominator by s5.\ncosec5θ= ×\n16s5 −20s3 +5s cosec5θ\ncosec5θ A1 AG\n5cosec4θ−20cosec2θ+16\n6\n\n6(b) ( ) x5 M1 Relates with equation in part (a).\nx5 =2 5x4 −20x2 +16 leading to =2\n5x4 −20x2 +16\ncosec5θ=2leading to sin5θ= 1 M1 Solves sin5θ= 1.\n2 2\n( )\nx=cosec 1 π A1 Gives one correct solution.\n30\n( ) ( ) ( ) ( )\ncosec 5 π ,cosec − 7 π ,cosec −11π ,cosec 13π A1 Gives four other solutions. Allow different values of q\n30 30 30 30\nas long as all five solutions are found.\n9.56, 2, –1.49, –1.09, 1.02\n4\n© UCLES 2021 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-22-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-on-22-q04-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-on-22-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_22-p08.png",
+          "/9231/answer-assets/9231_w21_ms_22-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.415
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4851,
+                  0.5882
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5882,
+                  0.8106
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3376
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4069,
+                  0.6978
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_22.pdf?download=true",
+        "mark_scheme_text": "4(a) ei2 5 kπ, k =0,1,2,3,4 B2 OE. B1 for 1 correct fifth root of unity.\nB2 for exactly 5 distinct, correct roots.\n2\n\n4(b) ( c+is )4 =c4 +4c3(is)+6c2(is)2 +4c(is)3+(is)4 M1 A1 Uses binomial expansion. Can also go RHS to LHS\nusing 2cosθ=z+z −1.\ncos4θ=c4 −6c2s2 +s4 =c4 −6c2(1−c2)+(1−c2)2 M1 Applies s2 =1−c2 or 2cosθ=z+z −1.\n8cos4θ−8cos2θ+1 A1 AG. Can get final A1 without first.\nSC: Using double angle formulae scores 1/4.\n4\n© UCLES 2021 Page 8 of 14\n\n4(c) 8x9 −8x7 +x5 −8x4 +8x2 −1=(x5 −1)(8x4 −8x2 +1) B1\ncos4θ=0 leading to4θ= 1(2k+1)π M1 A1 Solves cos4θ=0. A1 for 4θ= 1π,3π,5π,7π OE.\n2 2 2 2 2\ncos0,cos1π,cos3π,cos5π,cos7π A1 Gives exactly 5 distinct, real roots.\n8 8 8 8\nAccept 1,±cos1π,±cos3π.\n8 8\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-on-23-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-on-23-q06-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2021-on-23-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2021-on-21-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_23-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5294
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5294,
+                  0.8308
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_23.pdf?download=true",
+        "mark_scheme_text": "6(a) ( cos5θ+isin5θ)=( c+is )5 M1 Uses binomial theorem.\nsin5θ=s5 −10c2s3 +5c4s A1\ns5 −10 ( 1−s2 ) s3 +5 ( 1−s2 )2 s M1 Uses c2 =1−s2 or cot2θ=cosec2θ−1 after dividing\nnumerator and denominator by s5.\n16s5 −20s3 +5s A1\n1 cosec5θ M1 Divides simplified numerator and denominator by s5.\ncosec5θ= ×\n16s5 −20s3 +5s cosec5θ\ncosec5θ A1 AG\n5cosec4θ−20cosec2θ+16\n6\n\n6(b) ( ) x5 M1 Relates with equation in part (a).\nx5 =2 5x4 −20x2 +16 leading to =2\n5x4 −20x2 +16\ncosec5θ=2leading to sin5θ= 1 M1 Solves sin5θ= 1.\n2 2\n( )\nx=cosec 1 π A1 Gives one correct solution.\n30\n( ) ( ) ( ) ( )\ncosec 5 π ,cosec − 7 π ,cosec −11π ,cosec 13π A1 Gives four other solutions. Allow different values of q\n30 30 30 30\nas long as all five solutions are found.\n9.56, 2, –1.49, –1.09, 1.02\n4\n© UCLES 2021 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-21-q07",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-mj-21-q07-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-mj-21-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_21-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5665
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5665,
+                  0.8501
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_21.pdf?download=true",
+        "mark_scheme_text": "7(a) sin7Imcis7 M1 Uses binomial theorem.\nsin7s7 21c2s535c4s37c6s A1\nsin7s7 21  1s2 s5 35  1s22 s37  1s23 s M1 Uses c2 1s2.\nsin7s7 21  1s2 s5 35  12s2 s4 s37  13s2 3s4 s6 s\nsin764s7 112s556s37s A1\n1 M1 Divides numerator and denominator by s7.\ncosec7\n64s7 112s5 56s37s\ncosec7 A1 AG\ncosec7 CWO\n7cosec656cosec4112cosec264\n6\n\n7(b) x7 M1 A1 Relates with equation in part (a).\nx7 2  7x6 56x4 112x2 64  leading to 2\n7x6 56x4 112x2 64\ncosec72 leading to sin7 1 M1 Solves sin7 1.\n2 2\nxcosec 1 π A1 Gives one correct solution.\n42\nxcosecqπ, q19,11, 7 , 5 ,13,17 A1 Gives six other solutions. Allow different values of q as\n42 42 42 42 42 42\nlong as all seven solutions are found.\n5\n© UCLES 2022 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-22-q07",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-mj-22-q07-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-mj-22-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-21-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_22-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5665
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5665,
+                  0.8501
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_22.pdf?download=true",
+        "mark_scheme_text": "7(a) sin7Imcis7 M1 Uses binomial theorem.\nsin7s7 21c2s535c4s37c6s A1\nsin7s7 21  1s2 s5 35  1s22 s37  1s23 s M1 Uses c2 1s2.\nsin7s7 21  1s2 s5 35  12s2 s4 s37  13s2 3s4 s6 s\nsin764s7 112s556s37s A1\n1 M1 Divides numerator and denominator by s7.\ncosec7\n64s7 112s5 56s37s\ncosec7 A1 AG\ncosec7 CWO\n7cosec656cosec4112cosec264\n6\n\n7(b) x7 M1 A1 Relates with equation in part (a).\nx7 2  7x6 56x4 112x2 64  leading to 2\n7x6 56x4 112x2 64\ncosec72 leading to sin7 1 M1 Solves sin7 1.\n2 2\nxcosec 1 π A1 Gives one correct solution.\n42\nxcosecqπ, q19,11, 7 , 5 ,13,17 A1 Gives six other solutions. Allow different values of q as\n42 42 42 42 42 42\nlong as all seven solutions are found.\n5\n© UCLES 2022 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-23-q01",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-mj-23-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.049,
+              0.1248,
+              0.9499
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3296
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3997,
+                  0.6471
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_23.pdf?download=true",
+        "mark_scheme_text": "1 z3 7 37i14ei1 6 π B1 Converts 7 37i to exponential form.\nz 14 1 3ei 1 1 8 π M1 A1 Finds one root.\n1\nz 14 1 3ei 1 1 8 1π, z 14 1 3ei 1 1 8 3π A1FT A1FT Finds other two roots. FT on modulus. Others given\n2 3 scores A1 A0.\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-on-21-q07",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-on-21-q07-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-on-21-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_21-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2377
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2377,
+                  0.3312
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3312,
+                  0.5834
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5834,
+                  0.7019
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_21.pdf?download=true",
+        "mark_scheme_text": "7(a) wn −1 B1\nw−1\n1\n\n7(b) (1+itan)k =seck(cos+isin)k =seck(cosk+isink) M1 A1 Applies de Moivre’s theorem, AG.\n2\n\n7(c) n−1 (1+itan)n −1 M1 A1 Applies part (a).\n(1+itan)k\n=\nitan\nk=0\n−cotsecn(icosn−sinn)+icot A1\nn−1 M1 A1 Takes imaginary part, AG.\nsecksink=cot ( 1−secncosn )\nk=0\n5\n\n7(d) 6m−1 M1 A1 Sets = 1π.\n=1π 2ksin (1kπ ) =1 3 ( 1−26mcos(2mπ)) =1 3 ( 1−26m) 3\n3 3 3 3\nk=0\n2\n© UCLES 2022 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-22-q05",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-on-22-q05-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-on-22-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_22-p09.png",
+          "/9231/answer-assets/9231_w22_ms_22-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.5855,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1942
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1942,
+                  0.274
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.274,
+                  0.3441
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3441,
+                  0.4351
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4351,
+                  0.5044
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5044,
+                  0.5455
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5455,
+                  0.6293
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6293,
+                  0.6704
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7333,
+                  0.8058
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8058,
+                  0.8469
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.5855,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1773
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1773,
+                  0.2345
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2345,
+                  0.3658
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3658,
+                  0.4069
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4069,
+                  0.4666
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4666,
+                  0.5181
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5181,
+                  0.5697
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5697,
+                  0.6229
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6229,
+                  0.7051
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7051,
+                  0.7462
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_22.pdf?download=true",
+        "mark_scheme_text": "5(a) 1,i B1\nAccept exponential form\ne0,eiπ 2,eiπ,ei3\n2\nπ\nor\ntrigonometric form. Four values specified.\n1\n© UCLES 2022 Page 9 of 15\n\n5(b) cos4=Re(cos+isin)4 =cos4−6cos2sin2+sin4 M1 A1 Expands and takes real part.\ncos4−6cos2 ( 1−cos2 ) + ( 1−2cos2+cos4 ) M1 Applies sin2=1−cos2.\n8cos4−8cos2+1 A1 AG. Can award final A1 without previous A1 if\npenultimate line seen.\nSC. Applying cos2A=2cos2 A−1 twice scores\n1/4.\n4\n\n5(c) ( 8x4 −8x2 +1 )4 = 9 , x=cos M1 Applies identify given in (b).\n16\ncos4=1 3 A1 Need  and exact value for A1.\n2\n4=1π+2kπ 4=5π+2kπ M1 Solves cos4=1 3 or cos4=−1 3\n6 6 2 2\ncos ( 1 π ) A1 Gives one correct solution.\n24\ncos(11π),cos(13π),cos(23π), A1 Gives other solutions. Accept\n24 24 24\ncos ( 1 π ) ,cos(11π),cos(5 π),cos(7 π)\ncos(5 π),cos(7 π),cos(17π),cos(19π),\n24 24 24 24\n24 24 24 24\n5\n© UCLES 2022 Page 10 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-23-q07",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-on-23-q07-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2022-on-23-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2022-on-21-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_23-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2377
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2377,
+                  0.3312
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3312,
+                  0.5834
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5834,
+                  0.7019
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_23.pdf?download=true",
+        "mark_scheme_text": "7(a) wn −1 B1\nw−1\n1\n\n7(b) (1+itan)k =seck(cos+isin)k =seck(cosk+isink) M1 A1 Applies de Moivre’s theorem, AG.\n2\n\n7(c) n−1 (1+itan)n −1 M1 A1 Applies part (a).\n(1+itan)k\n=\nitan\nk=0\n−cotsecn(icosn−sinn)+icot A1\nn−1 M1 A1 Takes imaginary part, AG.\nsecksink=cot ( 1−secncosn )\nk=0\n5\n\n7(d) 6m−1 M1 A1 Sets = 1π.\n=1π 2ksin (1kπ ) =1 3 ( 1−26mcos(2mπ)) =1 3 ( 1−26m) 3\n3 3 3 3\nk=0\n2\n© UCLES 2022 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-mj-21-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-mj-21-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_21-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4456
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4456,
+                  0.6229
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_21.pdf?download=true",
+        "mark_scheme_text": "3(a) zz1 2cos B1 Use of zz1 2cos.\n zz14   z4 z4 4  z2 z2 6 M1 A1 Expands and groups. M1 A0 for no clear grouping.\nCorrect substitution of zn cosnisinn for each\nterm scores M1 A1.\n2cos4 2cos442cos26 M1 Substitutes zn zn 2cosn. If zn cosnisinn\nused then must cancel sin.\ncos41cos44cos23 A1 AG. SC B1 expands cosisin4 and uses\n8\ntrigonometric identities.\n5\n\n3(b)  1 2 1x23 2dx 1 6 π cos4d 11sin42sin23 1 6 π M1 A1 Applies substitution (M1) gets to cos4d,\n \n0 0 8 4 0\nchanges limits, integration correct (A1).\n1  9 3π  A1\n16 4\n3\n© UCLES 2023 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-22-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-mj-22-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-21-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_22-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4456
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4456,
+                  0.6229
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_22.pdf?download=true",
+        "mark_scheme_text": "3(a) zz1 2cos B1 Use of zz1 2cos.\n zz14   z4 z4 4  z2 z2 6 M1 A1 Expands and groups. M1 A0 for no clear grouping.\nCorrect substitution of zn cosnisinn for each\nterm scores M1 A1.\n2cos4 2cos442cos26 M1 Substitutes zn zn 2cosn. If zn cosnisinn\nused then must cancel sin.\ncos41cos44cos23 A1 AG. SC B1 expands cosisin4 and uses\n8\ntrigonometric identities.\n5\n\n3(b)  1 2 1x23 2dx 1 6 π cos4d 11sin42sin23 1 6 π M1 A1 Applies substitution (M1) gets to cos4d,\n \n0 0 8 4 0\nchanges limits, integration correct (A1).\n1  9 3π  A1\n16 4\n3\n© UCLES 2023 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-23-q03",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-mj-23-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_23-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.5036
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5882,
+                  0.8292
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_23.pdf?download=true",
+        "mark_scheme_text": "3 zz1 2isinand zz1 2cos B1 Use of zz1 2isin and zz1 2cos\n zz14   z4 z4 4  z2 z2 6 M1 A1 Expands and groups.\n zz14   z4 z4 4  z2 z2 6 M1 A1 Expands and groups. Only withhold one A1 mark\n(this or the previous) for no clear grouping.\n24cos4 2cos442cos26 M1 Substituteszn zn 2cosn once in LHS.\n\n24sin4 2cos442cos26\ncos44cos23 A1\ncot4\ncos44cos23\n7\nPartial\nQuestion Answer Guidance\nMarks"
+      }
+    },
+    {
+      "id": "9231-2023-on-21-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 2,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-21-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2804
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2804,
+                  0.3215
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3215,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3626,
+                  0.4037
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4633,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.6019
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6019,
+                  0.7172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7172,
+                  0.7583
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_21.pdf?download=true",
+        "mark_scheme_text": "2 1 π B1 Finds modulus and argument of 4+4i 3.\n(z+5i)3 =4+4i 3=8e3\n 1 1  1  1  M1 A1 Finds one root.\nz =2cos π+isin π−5i = 2cos π+i2sin π−5\n1  9 9  9  9 \n7  7  13  13  A1 FT Finds other two roots. FT on their modulus.\nz =2cos π+i  2sin π−5 , z =2cos π+i  2sin π−5 \n2 9  9  3 9  9 \nA1 FT\n5\n© UCLES 2023 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2023-on-21-q08",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 8,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-21-q08-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-21-q08-p02.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-21-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_21-p12.png",
+          "/9231/answer-assets/9231_w23_ms_21-p13.png",
+          "/9231/answer-assets/9231_w23_ms_21-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2321
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2321,
+                  0.2732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3433,
+                  0.4158
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4158,
+                  0.4561
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4561,
+                  0.5286
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5286,
+                  0.6068
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6068,
+                  0.6914
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.7671
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7671,
+                  0.8453
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2393
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2393,
+                  0.3135
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3135,
+                  0.3973
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3973,
+                  0.477
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.477,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.6342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6342,
+                  0.7099
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7099,
+                  0.7921
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7921,
+                  0.8332
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1918
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1918,
+                  0.3078
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3078,
+                  0.3489
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3489,
+                  0.4174
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4174,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.5737
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_21.pdf?download=true",
+        "mark_scheme_text": "8(a) zn −1 B1\nz−1\n1\n\n8(b) zn −1 cosn−1+isinn B1\n=\nz−1 cos−1+isin\n(cosn−1+isinn)(cos−1−isin) M1 Multiplies numerator and denominator by complex\nconjugate.\n(cos−1+isin)(cos−1−isin)\nzn −1 cosncos+sinnsin−cosn−cos+1 M1 Takes real part.\nRe = cos(n−1)=cosncos+sinnsin\n\nz−1\n\n(cos−1)2 +sin2\ncosncos+sinnsin−cosn 1 A1\n= +\n2(1−cos) 2\ncosn(cos−1)+sinnsin 1 M1 Factorises.\n= +\n2(1−cos) 2\n© UCLES 2023 Page 12 of 14\n\n8(b) 1 sinnsin M1 A1 Divides through by denominator. AG.\n=\n\n1−cosn+\n\n2 1−cos \nAlternative method for question 8(b)\nzn −1 ein−1 B1\n=\nz−1 ei−1\ne i(n−1 2 ) −e−i1 2  cos(n−1)+isin(n−1)−cos1+isin(1) M1\n= 2 2 2 2\nei1\n2\n−e−i1\n2\n 2isin1\n2\nzn −1 sin(n−1)+sin1 M1 Takes real part\nRe = 2 2\nz−1 2sin1\n \n2\nsin(n−1)\n1\nA1\n= 2 +\n2sin1 2\n2\nsinncos1−cosnsin1 1 M1 Uses compound angle identity\n= 2 2 +\n2sin1 2\n2\nsinncos1 1 1 M1 Divides through by denominator.\n= 2 − cosn+\n2sin1 2 2\n2\nsinnsin 1 1 sinnsin 1 1 A1 AG. sin=2sin1cos1 and\n− cosn+ = − cosn+ 2 2\n4sin2 1\n2\n 2 2 2(1−cos) 2 2 2sin2 1=1−cos.\n2\n7\n© UCLES 2023 Page 13 of 14\n\n8(c) 1 1 1 1 1 2 1 n−1 M1 A1 Forms sum of areas of rectangles given in the diagram.\n cosxdx + cos + cos + cos\nA0 if comparison with integral missing or unclear.\n0 n n n n n n n\n n 1 M1 A1 1\nsin sin Applies result from part (b) with = . AG.\n1 1 2 n−1 1  n n n  n\n=  1+cos +cos ++cos  = 1−cos + \nn n n n  2n  n 1−cos 1 \n n \n4\n\n8(d) 1 1 1 1 2 1 n M1 A1 Forms sum of areas of rectangles. A0 if comparison\n cosxdx cos + cos + cos\nwith integral missing or unclear.\n0 n n n n n n\n 1  1 A1\nsin1sin sin1sin\n1  n  1 1 1  n \n= 1−cos1+ + cos1− = cos1−1+ \n2n 1 n n 2n 1\n 1−cos   1−cos \n n   n \n3\n© UCLES 2023 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2023-on-22-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-22-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_22-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.6625,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2143,
+                  0.2707
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2707,
+                  0.3167
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3167,
+                  0.3578
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3578,
+                  0.4085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4085,
+                  0.4601
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4601,
+                  0.531
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.531,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.635
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_22.pdf?download=true",
+        "mark_scheme_text": "3(a) cos5=Re(cos+isin)5 =cos5−10sin2cos3+5sin4cos M1 A1 Expands and takes real part. Accept\n1\nRHS to LHS using 2cos=z+ .\nz\n=cos5−10cos3 ( 1−cos2 ) +5cos ( 1−2cos2+cos4 ) M1 Applies sin2=1−cos2.\n=16cos5−20cos3+5cos A1 AG\n4\n\n3(b) x=cos, cos5=1 2 M1 Applies identify given in (b).\n2\n5=1+2k M1 Solves cos5=1 2\n4 2\ncos ( 1 π ) A1 Gives one correct solution. Accept\n20\nq= 1 .\n20\ncos(9 π),cos(17π),cos(25π),cos(33π) A1 Gives other solutions. OE. A0 for\n20 20 20 20\nrepeated roots.\n4\n© UCLES 2023 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-23-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 2,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-23-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2023-on-21-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2804
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2804,
+                  0.3215
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3215,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3626,
+                  0.4037
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4633,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.6019
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6019,
+                  0.7172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7172,
+                  0.7583
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_23.pdf?download=true",
+        "mark_scheme_text": "2 1 π B1 Finds modulus and argument of 4+4i 3.\n(z+5i)3 =4+4i 3=8e3\n 1 1  1  1  M1 A1 Finds one root.\nz =2cos π+isin π−5i = 2cos π+i2sin π−5\n1  9 9  9  9 \n7  7  13  13  A1 FT Finds other two roots. FT on their modulus.\nz =2cos π+i  2sin π−5 , z =2cos π+i  2sin π−5 \n2 9  9  3 9  9 \nA1 FT\n5\n© UCLES 2023 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2023-on-23-q08",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 8,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-23-q08-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-23-q08-p02.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2023-on-23-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2023-on-21-q08",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_23-p12.png",
+          "/9231/answer-assets/9231_w23_ms_23-p13.png",
+          "/9231/answer-assets/9231_w23_ms_23-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2321
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2321,
+                  0.2732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3433,
+                  0.4158
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4158,
+                  0.4561
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4561,
+                  0.5286
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5286,
+                  0.6068
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6068,
+                  0.6914
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.7671
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7671,
+                  0.8453
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2393
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2393,
+                  0.3135
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3135,
+                  0.3973
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3973,
+                  0.477
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.477,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.6342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6342,
+                  0.7099
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7099,
+                  0.7921
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7921,
+                  0.8332
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1918
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1918,
+                  0.3078
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3078,
+                  0.3489
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3489,
+                  0.4174
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4174,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.5737
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_23.pdf?download=true",
+        "mark_scheme_text": "8(a) zn −1 B1\nz−1\n1\n\n8(b) zn −1 cosn−1+isinn B1\n=\nz−1 cos−1+isin\n(cosn−1+isinn)(cos−1−isin) M1 Multiplies numerator and denominator by complex\nconjugate.\n(cos−1+isin)(cos−1−isin)\nzn −1 cosncos+sinnsin−cosn−cos+1 M1 Takes real part.\nRe = cos(n−1)=cosncos+sinnsin\n\nz−1\n\n(cos−1)2 +sin2\ncosncos+sinnsin−cosn 1 A1\n= +\n2(1−cos) 2\ncosn(cos−1)+sinnsin 1 M1 Factorises.\n= +\n2(1−cos) 2\n© UCLES 2023 Page 12 of 14\n\n8(b) 1 sinnsin M1 A1 Divides through by denominator. AG.\n=\n\n1−cosn+\n\n2 1−cos \nAlternative method for question 8(b)\nzn −1 ein−1 B1\n=\nz−1 ei−1\ne i(n−1 2 ) −e−i1 2  cos(n−1)+isin(n−1)−cos1+isin(1) M1\n= 2 2 2 2\nei1\n2\n−e−i1\n2\n 2isin1\n2\nzn −1 sin(n−1)+sin1 M1 Takes real part\nRe = 2 2\nz−1 2sin1\n \n2\nsin(n−1)\n1\nA1\n= 2 +\n2sin1 2\n2\nsinncos1−cosnsin1 1 M1 Uses compound angle identity\n= 2 2 +\n2sin1 2\n2\nsinncos1 1 1 M1 Divides through by denominator.\n= 2 − cosn+\n2sin1 2 2\n2\nsinnsin 1 1 sinnsin 1 1 A1 AG. sin=2sin1cos1 and\n− cosn+ = − cosn+ 2 2\n4sin2 1\n2\n 2 2 2(1−cos) 2 2 2sin2 1=1−cos.\n2\n7\n© UCLES 2023 Page 13 of 14\n\n8(c) 1 1 1 1 1 2 1 n−1 M1 A1 Forms sum of areas of rectangles given in the diagram.\n cosxdx + cos + cos + cos\nA0 if comparison with integral missing or unclear.\n0 n n n n n n n\n n 1 M1 A1 1\nsin sin Applies result from part (b) with = . AG.\n1 1 2 n−1 1  n n n  n\n=  1+cos +cos ++cos  = 1−cos + \nn n n n  2n  n 1−cos 1 \n n \n4\n\n8(d) 1 1 1 1 2 1 n M1 A1 Forms sum of areas of rectangles. A0 if comparison\n cosxdx cos + cos + cos\nwith integral missing or unclear.\n0 n n n n n n\n 1  1 A1\nsin1sin sin1sin\n1  n  1 1 1  n \n= 1−cos1+ + cos1− = cos1−1+ \n2n 1 n n 2n 1\n 1−cos   1−cos \n n   n \n3\n© UCLES 2023 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-mj-21-q01",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2024-mj-21-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3578
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_21.pdf?download=true",
+        "mark_scheme_text": "1 z3 216cos5π i216sin5π B1 Finds modulus and argument of 108 3108i\n6 6\nz 6cos5π i6sin5π M1 A1FT Finds one root. FT on their modulus. For M1\n1 18 18\nmust have divided their argument of\n108 3108i by 3.\nz 6cos17π i6sin17π,z 6cos29π i6sin29π M1 A1 Finds other two roots.\n2 18 18 3 18 18\n5\n© Cambridge University Press & Assessment 2024 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-mj-22-q01",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2024-mj-22-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_22-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3578
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_22.pdf?download=true",
+        "mark_scheme_text": "1 z3 216cos5π i216sin5π B1 Finds modulus and argument of 108 3108i\n6 6\nz 6cos5π i6sin5π M1 A1FT Finds one root. FT on their modulus. For M1\n1 18 18\nmust have divided their argument of\n108 3108i by 3.\nz 6cos17π i6sin17π,z 6cos29π i6sin29π M1 A1 Finds other two roots.\n2 18 18 3 18 18\n5\n© Cambridge University Press & Assessment 2024 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-mj-23-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 6,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2024-mj-23-q06-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2024-mj-23-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_23-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.382,
+                  0.5834
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5834,
+                  0.9154
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_23.pdf?download=true",
+        "mark_scheme_text": "6(a) z4 z4n 1  M1 Uses sum of geometric series.\nz4 z4(z4)z4(z4)n1 \nz4 1\nz4 z4n 1  z2 z4n2 z2 A1 Divides numerator and denominator by z2, AG.\n \nz4 1 z2 z2 z2\n2\n\n6(b) z2 z2 2isin2 B1 Simplifies denominator.\nz4n2 z2 cos(4n2)isin(4n2)cos2isin2 M1 A1 Applies de Moivre’s theorem to numerator.\n (Used at least once for M1.) Accept\nz2 z2 2isin2\nz2 cos22isincossin2.\nn cos(4n2)cos2 M1 Equates imaginary parts.\nsin4r\n2sin2\nr1\nn cos2cos(4n2) A1 AG. Must see evidence of eliminating i from the\nsin4r\ndenominator.\n2sin2\nr1\n5\n© Cambridge University Press & Assessment 2024 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-on-22-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2024-on-22-q04-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2024-on-22-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_22-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1448,
+              0.6163,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1781
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1781,
+                  0.2329
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2329,
+                  0.3046
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3046,
+                  0.4174
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4174,
+                  0.4633
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4633,
+                  0.5085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5085,
+                  0.5713
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5713,
+                  0.7172
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_22.pdf?download=true",
+        "mark_scheme_text": "4(a) cos6=Re(cos+isin)6 =cos6−15cos4sin2+15cos2sin4−sin6 M1A1 Expands and takes real part.\nsin6=Im(cos+isin)6 =6cos5sin−20cos3sin3+6cossin5 M1A1 Takes imaginary part\ncos6−15cos4sin2+15cos2sin4−sin6 sin−6 M1 Divides numerator and denominator by\ncot6= \n6cos5sin−20cos3sin3+6cossin5 sin−6 sin6.\ncot6−15cot4+15cot2−1 A1 AG\ncot6=\n6cot5−20cot3+6cot\n6\n\n4(b) x=cot, cot6=1 B1 Applies identity given in (b).\n6= 1+k M1 Solves cot6=1\n4\ncot ( 1 π ) A1 Gives one correct solution.\n24 7.60\ncot ( 5 π ) ,cot (3π ) ,cot (13π ) ,cot (17π ) ,cot (7π ) A1 Gives other five solutions.\n24 8 24 24 8 1.30, 0.41, –0.13, –0.77, –2.41\nWithhold A1 mark for repeated roots.\n4\n© Cambridge University Press & Assessment 2024 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2025-mj-21-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-21-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_21-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3465
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4166,
+                  0.6471
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6471,
+                  0.8453
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_21.pdf?download=true",
+        "mark_scheme_text": "1 z3 =27−27i=27 2e−i1 4 π B1 Modulus and argument of z3 (does not need to be in\nexponential form).\nz =32 1 6e−i 1 1 2 π M1 A1 Finds one root. Cube root must be taken for M1.\n1\nz =32 1 6ei 1 7 2 π, z =32 1 6e−i 1 9 2 π A1FT A1FT Finds other two roots. FT on modulus. Withhold one\n2 3 answer mark for omission of i.\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-21-q03",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-21-q03-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-21-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_21-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5068,
+                  0.8114
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_21.pdf?download=true",
+        "mark_scheme_text": "3 z−z−1=2isin B1 Use of z−z−1=2isin\n( z−z−1)5 = ( z5 −z−5) −5 ( z3−z−3) +10 ( z−z−1) M1 A1 Expands and groups. No clear grouping is M1 A0.\n25isin5=2isin5−5(2isin3)+10(2isin) M1 A1FT Substituteszn −z−n =2isinn on RHS. FT on signs of\ncoefficients only. Substitutingzn −z−n =isinnon\nRHS is M1 A0. Omission of i is M0.\n16 A1 Cancelation of i justified.\n cosec5= .\nsin5−5sin3+10sin\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-22-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-22-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_22-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3465
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4166,
+                  0.6471
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6471,
+                  0.8453
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_22.pdf?download=true",
+        "mark_scheme_text": "1 z3 =27−27i=27 2e−i1 4 π B1 Modulus and argument of z3 (does not need to be in\nexponential form).\nz =32 1 6e−i 1 1 2 π M1 A1 Finds one root. Cube root must be taken for M1.\n1\nz =32 1 6ei 1 7 2 π, z =32 1 6e−i 1 9 2 π A1FT A1FT Finds other two roots. FT on modulus. Withhold one\n2 3 answer mark for omission of i.\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-22-q03",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-22-q03-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-22-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-21-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_22-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5068,
+                  0.8114
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_22.pdf?download=true",
+        "mark_scheme_text": "3 z−z−1=2isin B1 Use of z−z−1=2isin\n( z−z−1)5 = ( z5 −z−5) −5 ( z3−z−3) +10 ( z−z−1) M1 A1 Expands and groups. No clear grouping is M1 A0.\n25isin5=2isin5−5(2isin3)+10(2isin) M1 A1FT Substituteszn −z−n =2isinn on RHS. FT on signs of\ncoefficients only. Substitutingzn −z−n =isinnon\nRHS is M1 A0. Omission of i is M0.\n16 A1 Cancelation of i justified.\n cosec5= .\nsin5−5sin3+10sin\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-23-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-23-q05-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-23-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_23-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5958,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1257,
+                  0.1797
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1797,
+                  0.2264
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2264,
+                  0.2869
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2869,
+                  0.3336
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3336,
+                  0.4069
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4069,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.5238
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5238,
+                  0.6132
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6132,
+                  0.6688
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6688,
+                  0.7236
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7236,
+                  0.8356
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8356,
+                  0.8791
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_23.pdf?download=true",
+        "mark_scheme_text": "5(a) (cos5+isin5)=(c+is)5 M1 Uses binomial theorem.\ncos5=c5−10s2c3+5s4c A1\n=c5−10 ( 1−c2) c3+5 ( 1−c2)2 c M1 Uses s2 =1−c2.\n=16c5−20c3+5c A1\n1 sec5 M1 Divides simplified numerator and\nsec5= \n16c5 −20c3+5c sec5 denominator by c5.\nsec5 A1 AG.\n=\n5sec4−20sec2+16\n6\n\n5(b)\nx5 = 2 ( 5x4 −20x2 +16 ) \nx5\n= 2\nB1 Relates with equation in part (a). Can be\n3 5x4 −20x2 +16 3 implied by M1 mark.\nsec5= 2 cos5= 3 M1 Solves cos5= 3.\n3 2 2\nx=sec ( 1 π ) A1 Gives one correct solution.\n30\nsec (11π ) ,sec (13π ) ,sec (23π ) ,sec (25π ) A1 Gives four other solutions. Allow different\n30 30 30 30\nvalues of q as long as all five solutions are\nfound.\n-1.35, -1.15, 1.01, 2.46, 4.81\n4\n© Cambridge University Press & Assessment 2025 Page 13 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-24-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-24-q05-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-mj-24-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_24.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_24-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4408
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4408,
+                  0.7816
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_24.pdf?download=true",
+        "mark_scheme_text": "5(a)\nsin7=Im\n( (c+is)7) M1 Uses binomial expansion and takes imaginary part.\n=−s7 +21c2s5−35c4s3+7c6s A1\n=−s7 +21 ( 1−s2) s5−35 ( 1−s2)2 s3+7 ( 1−s2)3 s M1 Applies c2 =1−s2.\n( 1−s2)3 =−s6 +3s4 −3s2 +1 B1 No sight of ( 1−s2)3 fully expanded is B0.\nsin7=−64s7 +112s5−56s3+7s A1 AG.\n5\n\n5(b) x=sin sin0 sin7=0 M1 Solves sin7=0 and excludes sin=0. For M1\nthe roots from sin=0 must be excluded at some\nstage of their working. (This could be implied by\ntheir final answers.)\nx=sin (1π ) A1 One correct root.\n7\nsin ( −1π ) , sin ( 2π ) , sin ( 3π ) A1 Exactly five other correct roots. Allow different\n7 7 7 values of q which give these roots. Accept\n−sin\n(1π )\n, sin\n(2π )\n, sin\n(3π )\n.\n7 7 7\nJust listing correct values of q without any\nreference of x is M1 SCB1 (2/3).\n3\n© Cambridge University Press & Assessment 2025 Page 13 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-21-q08",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 8,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-21-q08-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-21-q08-p02.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-21-q08-p03.png"
+      ],
+      "source_pages": [
+        16,
+        17,
+        18
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_21-p17.png",
+          "/9231/answer-assets/9231_w25_ms_21-p18.png",
+          "/9231/answer-assets/9231_w25_ms_21-p19.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2337
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2337,
+                  0.6648
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5786,
+                  0.8896
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3272
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          19
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_21.pdf?download=true",
+        "mark_scheme_text": "8(a) zn+1−z B1\nz−1\n1\n\n8(b) (1)n+1\ncos(n+1)−1cos+i\n( (1)n+1\nsin(n+1)−1sin\n) B1\nzn+1−z\n2 2 2 2\n=\nz−1 1cos−1+i1sin\n2 2\n(1)n+1\ncos(n+1)−1cos+i\n( (1)n+1\nsin(n+1)−1sin\n) *M1 Multiplies numerator and denominator by complex\n2 2 2 2\n1cos−1−i1sin\nconjugate of z–1.\n 2 2\n1cos−1+i1sin 1cos−1−i1sin\n2 2 2 2\n−1sin ( (1)n+1 cos(n+1)−1cos ) +(1cos−1) ( (1)n+1 sin(n+1)−1sin ) DM1 A1 Takes imaginary part.\n2 2 2 2 2 2\n5−cos\n4\n−(1)n+2 sincos(n+1)+(1)n+2 cossin(n+1)−(1)n+1 sin(n+1)+ 1sin M1 A1 Uses sin(A−B)=sinAcosB−cosAsinB in\n2 2 2 2\nnumerator, AG.\n5 −cos\n4\n(1)n+2 sinn−(1)n+1\nsin(n+1)+ 1sin\n= 2 2 2\n5 −cos\n4\n© Cambridge University Press & Assessment 2025 Page 17 of 19\n\n8(b) Alternative method for question 8(b)\nz=1ei B1\n2\nzn+1−z\n(1)n+1 ei(n+1)−(1)ei M1 A1\n= 2 2\nz−1 1ei−1\n2\n(1)n+1 ei(n+1)−(1)ei 1e−i−1 M1 Multiplies numerator and denominator by complex\n2 2  2 conjugate.\n1ei−1 1e−i−1\n2 2\n(1)n+2 ein−(1)n+1 ei(n+1)+ 1ei−1  M1 A1 Takes imaginary part\nIm 2 2 2 4\n 5 −cos \n 4 \n(1)n+2 sinn−(1)n+1 sin(n+1)+ 1sin\n= 2 2 2\n5 −cos\n4\n6\n\n8(c)  n (1)m mcosm= d   (1 2 )n+2 sinn−(1 2 )n+1 sin(n+1)+1 2 sin   M1 Differentiates the result from (b).\n2 d 5−cos \nm=1  4 \n(5 −cos) ( (1)n+2 ncosn−(1)n+1 (n+1)cos(n+1)+ 1cos ) M1 A1\n4 2 2 2\n=\n(5 −cos)2\n4\n( (1)n+2 sinn−(1)n+1\nsin(n+1)+ 1sin\n)\nsin\n2 2 2\n−\n(5 −cos)2\n4\n3\n© Cambridge University Press & Assessment 2025 Page 18 of 19\n\n8(d)   (1)m mcosm= (5 4 −cos)(1 2 cos)−(1 2 sin)sin M1 n(1 2 )n →0 as n→.\n2 (5 −cos)2\nm=1 4\n5cos−1 A1\n= 8 2\n(5 −cos)2\n4\n2\n© Cambridge University Press & Assessment 2025 Page 19 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-22-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 2,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-22-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_22-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4376,
+                  0.7832
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_22.pdf?download=true",
+        "mark_scheme_text": "2 z4 =8−8i 3=16e−i1 3 π B1 Finds the modulus and argument of z4. Does\nnot have to be in exponential form.\nz =2e−i 1 1 2 π M1 A1 Finds one root. Allow for the method mark for\n1 \nthem to use their r and their .\n4\nz =2ei 1 5 2 π A1FT Finds another root. Follow through only on the\n2 modulus\nz =2e−i 1 7 2 π, z =2ei 1 1 2 1π A1FT Finds other two roots. Follow through only on\n3 4 the modulus. Withhold 1 answer mark for\nomission of i.\n5\n© Cambridge University Press & Assessment 2025 Page 9 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-22-q04",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-22-q04-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-22-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_22-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3715
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3715,
+                  0.6124
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_22.pdf?download=true",
+        "mark_scheme_text": "4(a) z+z−1 =2cos B1 SOI\n( z+z−1)6 = ( z6 +z−6) +6 ( z4 +z−4) +15 ( z2 +z−2) +20 M1 A1 Expands and groups.\n26cos6=2cos6+12cos4+30cos2+20 M1 Substitutes zn +z−n =2cosn.\ncos6= 1 cos6+ 3 cos4+15cos2+ 5 A1 OE. Fractions do not need to be simplified.\n32 16 32 16\n5\n\n4(b)  1 2 π cos62xdx= 1 π( 1 cos6+ 3 cos4+15cos2+ 5 )d M1 Applies (a). Must have the 1 and the correct\n0 2 0 32 16 32 16 2\nlimits for this mark.\nπ A1\n= 1\n\n1 sin6+ 3 sin4+15sin2+ 5\n\n2 192 64 64 16 0\n= 5 π A1\n32\n3\n© Cambridge University Press & Assessment 2025 Page 11 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-23-q08",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 8,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-23-q08-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-23-q08-p02.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-23-q08-p03.png"
+      ],
+      "source_pages": [
+        16,
+        17,
+        18
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2025-on-21-q08",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_23-p17.png",
+          "/9231/answer-assets/9231_w25_ms_23-p18.png",
+          "/9231/answer-assets/9231_w25_ms_23-p19.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2337
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2337,
+                  0.6648
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5786,
+                  0.8896
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3272
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          19
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_23.pdf?download=true",
+        "mark_scheme_text": "8(a) zn+1−z B1\nz−1\n1\n\n8(b) (1)n+1\ncos(n+1)−1cos+i\n( (1)n+1\nsin(n+1)−1sin\n) B1\nzn+1−z\n2 2 2 2\n=\nz−1 1cos−1+i1sin\n2 2\n(1)n+1\ncos(n+1)−1cos+i\n( (1)n+1\nsin(n+1)−1sin\n) *M1 Multiplies numerator and denominator by complex\n2 2 2 2\n1cos−1−i1sin\nconjugate of z–1.\n 2 2\n1cos−1+i1sin 1cos−1−i1sin\n2 2 2 2\n−1sin ( (1)n+1 cos(n+1)−1cos ) +(1cos−1) ( (1)n+1 sin(n+1)−1sin ) DM1 A1 Takes imaginary part.\n2 2 2 2 2 2\n5−cos\n4\n−(1)n+2 sincos(n+1)+(1)n+2 cossin(n+1)−(1)n+1 sin(n+1)+ 1sin M1 A1 Uses sin(A−B)=sinAcosB−cosAsinB in\n2 2 2 2\nnumerator, AG.\n5 −cos\n4\n(1)n+2 sinn−(1)n+1\nsin(n+1)+ 1sin\n= 2 2 2\n5 −cos\n4\n© Cambridge University Press & Assessment 2025 Page 17 of 19\n\n8(b) Alternative method for question 8(b)\nz=1ei B1\n2\nzn+1−z\n(1)n+1 ei(n+1)−(1)ei M1 A1\n= 2 2\nz−1 1ei−1\n2\n(1)n+1 ei(n+1)−(1)ei 1e−i−1 M1 Multiplies numerator and denominator by complex\n2 2  2 conjugate.\n1ei−1 1e−i−1\n2 2\n(1)n+2 ein−(1)n+1 ei(n+1)+ 1ei−1  M1 A1 Takes imaginary part\nIm 2 2 2 4\n 5 −cos \n 4 \n(1)n+2 sinn−(1)n+1 sin(n+1)+ 1sin\n= 2 2 2\n5 −cos\n4\n6\n\n8(c)  n (1)m mcosm= d   (1 2 )n+2 sinn−(1 2 )n+1 sin(n+1)+1 2 sin   M1 Differentiates the result from (b).\n2 d 5−cos \nm=1  4 \n(5 −cos) ( (1)n+2 ncosn−(1)n+1 (n+1)cos(n+1)+ 1cos ) M1 A1\n4 2 2 2\n=\n(5 −cos)2\n4\n( (1)n+2 sinn−(1)n+1\nsin(n+1)+ 1sin\n)\nsin\n2 2 2\n−\n(5 −cos)2\n4\n3\n© Cambridge University Press & Assessment 2025 Page 18 of 19\n\n8(d)   (1)m mcosm= (5 4 −cos)(1 2 cos)−(1 2 sin)sin M1 n(1 2 )n →0 as n→.\n2 (5 −cos)2\nm=1 4\n5cos−1 A1\n= 8 2\n(5 −cos)2\n4\n2\n© Cambridge University Press & Assessment 2025 Page 19 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-24-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-24-q03-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2025-on-24-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_24.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_24-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0428,
+              0.114,
+              0.9572
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4464
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4464,
+                  0.9017
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_24.pdf?download=true",
+        "mark_scheme_text": "3(a) sin5=Im(cos+isin)5 =sin5−10sin3cos2+5sincos4 M1 A1 Expands and clearly taking imaginary\npart, enough terms for M1. Accept RHS\n1\nto LHS using 2isin= z− .\nz\n=sin5−10sin3 ( 1−sin2 ) +5sin ( 1−sin2 )2 M1 Applies cos2=1−sin2.\n=16sin5−20sin3+5sin A1 AG, intermediate line of working needed,\ne.g. expanding\n( 1−sin2 )2 =1−2sin2+sin4.\n4\n\n3(b) M1 Applies identify given in (b).\nx=sin, sin5= 1 3\n2\n5= 1π+2kπ or 5= 2π+2kπ M1 Solves sin5= 1 3.\n3 3 2\nsin( 1 π) A1 Gives one correct solution. Accept\n15\nq= 1 .\n15\nsin(2 π),sin(− 5 π),sin(− 4 π),sin(7 π) A1 Gives other solutions. OE. A0 for\n15 15 15 15\nrepeated roots.\nsin( 2 π)=sin(13π)\n15 15\nsin(7 π)=sin(8 π)\n15 15\nsin(− 5 π)=sin(−1π)=sin(5π)=\n15 3 3\nsin(25π)\n15\nsin(− 4 π)=sin(−11π)=sin(19π)\n15 15 15\n4\n© Cambridge University Press & Assessment 2025 Page 12 of 19"
+      }
+    },
+    {
+      "id": "9231-2026-mj-21-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2026-mj-21-q07-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2026-mj-21-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-21.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_21-p15.png",
+          "/9231/answer-assets/9231_s26_ms_21-p16.png",
+          "/9231/answer-assets/9231_s26_ms_21-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.66
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7301,
+                  0.8501
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2764
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2764,
+                  0.7857
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.747
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-21.pdf?download=1",
+        "mark_scheme_text": "7(a) z −\n1 −\nz n\nz\n+ 1\nor\nz n +\nz\n1\n−\n−\n1\nz\nor\nz ( z\nz\nn\n−\n−\n1\n1 ) B1\n1\nTrace ID: PC-80D328BA4A\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/21 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(b)\n© Cambridge University Press & Assessment 2026 Page 16 of 18\ne 2i7 π B1 States one root of z 7 = 1 , z  1 .\nei2\n7\nkπ\nk = 2 , , 6\nB1 Five other roots. No repeats or incorrect roots, z = 1\nmust be omitted.\n2\n\n7(c) EITHER:\n1\n1 1\ne 1\ne\ni\n1 i\n\n\nm\n\n=\nz m =\nz\n− z\n=\n−\n− +\n− +\n(*M1 A1 Applies sum to infinity and substitutes for z. Expect\ne\ne i\ne i\n\n −\n.\n( 1\ne 1\ne\ni\n1\n(\ni\n1\n) ( 1\ne 1\ne\ni\n1\n)\ni ) 1 e\ne\n1 i\n1 i\ne\ne\n1 i\n2\ne 2\n  \n   \n=\n−\n− +\n− +\n− −\n−\n−\n− −\n=\n− − −\n− +\n−\n−\n− +\n−\n+ −\nDM1 Rationalises denominator. Expect\ne\ne i\ne i\ne\ne\ne\ne\ni\ni e 2 e\n1 e(\ne i\ni\ne\n1\ni ) 1\n  \n    −\n −\n−\n−\n−\n\n=\n−\n+\n+\n−\n− +\n.\ne 1\n1\n( c o\n2\ns\ne 1 c\ni\no\ns\ns\ni n )\ne\ne\n2\n2  \n\n=\n−\n− −\n+\n+\n−\n−\n− e ( c\ne\no\n2\ns\n2 e\ni s\nc o\ni\ns\nn )\n1\n1  \n\n\n=\n−\n+\n+\n−  DM1 A1 Applies ei+e−i=2cos\nR e\n1\n1\ne\n2\n1\ne\nc o\n1\ns\nc o s\ne 2\ne 2 e 2\ne c\n2\no\ne\ns\nc o s\n1\n1\n \n \n\nm\n\n=\nz m\n\n=\n−\n−\n−\n−\n+\n−\n−\n=\n−\n−\n+\nDM1 A1) Takes the real part, AG.\nOR:\nAlternative method for question 7(c)\n1\n1 e\ne i\ne i ( e\nc o s\nc o s\ni) s i n\ni s i n\n  \n  \nm\n\n=\nz m =\nz\n− z\n=\n−\n=\n−\n+\n−\n(*M1 A1 Applies sum to infinity and substitutes for z.\nTrace ID: PC-80D328BA4A\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/21 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(c)\n© Cambridge University Press & Assessment 2026 Page 17 of 18\n( e\ne\nc o s\nc o\nc o s\ns\ni s\n)\nc\ni\no\nn\ni s i\n2 s\nn\n( e\n( e\ni s i n\n( e\nc o s\nc o s\nc o s\nc o s\n))\n2 )\n+\n+\ni\ni\ni\ns\ns\ns\ns\ni n\ni n\ni n\ni n 2\n( e c o s ) s i n 2\n   \n   \n      \n \n=\n−\n+\n−\n−\n+\n −\n−\n−\n+\n+\n\n− −\nDM1 Rationalises denominator.\ne c\ne\no\n2\ns\n2 e\n1\nc o\ni\ns\ne s i n\n1\n \n\n=\n−\n− +\n+\nDM1 A1 Applies s i n 2 c o s 2 1   + = .\n   ecos−1 DM1 A1) Takes the real part, AG.\nRe zm =\n  e2 −2ecos+1\nm=1\nAvailable marks 7\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-22-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2026-mj-22-q07-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2026-mj-22-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-22.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_22-p15.png",
+          "/9231/answer-assets/9231_s26_ms_22-p16.png",
+          "/9231/answer-assets/9231_s26_ms_22-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.66
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7301,
+                  0.8501
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2764
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2764,
+                  0.7857
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.747
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-22.pdf?download=1",
+        "mark_scheme_text": "7(a) z −\n1 −\nz n\nz\n+ 1\nor\nz n +\nz\n1\n−\n−\n1\nz\nor\nz ( z\nz\nn\n−\n−\n1\n1 ) B1\n1\nTrace ID: PC-45F835F92B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/22 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(b)\n© Cambridge University Press & Assessment 2026 Page 16 of 18\ne 2i7 π B1 States one root of z 7 = 1 , z  1 .\nei2\n7\nkπ\nk = 2 , , 6\nB1 Five other roots. No repeats or incorrect roots, z = 1\nmust be omitted.\n2\n\n7(c) EITHER:\n1\n1 1\ne 1\ne\ni\n1 i\n\n\nm\n\n=\nz m =\nz\n− z\n=\n−\n− +\n− +\n(*M1 A1 Applies sum to infinity and substitutes for z. Expect\ne\ne i\ne i\n\n −\n.\n( 1\ne 1\ne\ni\n1\n(\ni\n1\n) ( 1\ne 1\ne\ni\n1\n)\ni ) 1 e\ne\n1 i\n1 i\ne\ne\n1 i\n2\ne 2\n  \n   \n=\n−\n− +\n− +\n− −\n−\n−\n− −\n=\n− − −\n− +\n−\n−\n− +\n−\n+ −\nDM1 Rationalises denominator. Expect\ne\ne i\ne i\ne\ne\ne\ne\ni\ni e 2 e\n1 e(\ne i\ni\ne\n1\ni ) 1\n  \n    −\n −\n−\n−\n−\n\n=\n−\n+\n+\n−\n− +\n.\ne 1\n1\n( c o\n2\ns\ne 1 c\ni\no\ns\ns\ni n )\ne\ne\n2\n2  \n\n=\n−\n− −\n+\n+\n−\n−\n− e ( c\ne\no\n2\ns\n2 e\ni s\nc o\ni\ns\nn )\n1\n1  \n\n\n=\n−\n+\n+\n−  DM1 A1 Applies ei+e−i=2cos\nR e\n1\n1\ne\n2\n1\ne\nc o\n1\ns\nc o s\ne 2\ne 2 e 2\ne c\n2\no\ne\ns\nc o s\n1\n1\n \n \n\nm\n\n=\nz m\n\n=\n−\n−\n−\n−\n+\n−\n−\n=\n−\n−\n+\nDM1 A1) Takes the real part, AG.\nOR:\nAlternative method for question 7(c)\n1\n1 e\ne i\ne i ( e\nc o s\nc o s\ni) s i n\ni s i n\n  \n  \nm\n\n=\nz m =\nz\n− z\n=\n−\n=\n−\n+\n−\n(*M1 A1 Applies sum to infinity and substitutes for z.\nTrace ID: PC-45F835F92B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/22 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(c)\n© Cambridge University Press & Assessment 2026 Page 17 of 18\n( e\ne\nc o s\nc o\nc o s\ns\ni s\n)\nc\ni\no\nn\ni s i\n2 s\nn\n( e\n( e\ni s i n\n( e\nc o s\nc o s\nc o s\nc o s\n))\n2 )\n+\n+\ni\ni\ni\ns\ns\ns\ns\ni n\ni n\ni n\ni n 2\n( e c o s ) s i n 2\n   \n   \n      \n \n=\n−\n+\n−\n−\n+\n −\n−\n−\n+\n+\n\n− −\nDM1 Rationalises denominator.\ne c\ne\no\n2\ns\n2 e\n1\nc o\ni\ns\ne s i n\n1\n \n\n=\n−\n− +\n+\nDM1 A1 Applies s i n 2 c o s 2 1   + = .\n   ecos−1 DM1 A1) Takes the real part, AG.\nRe zm =\n  e2 −2ecos+1\nm=1\nAvailable marks 7\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-23-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2026-mj-23-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-23.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_23-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3683
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4376,
+                  0.8566
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-23.pdf?download=1",
+        "mark_scheme_text": "1\n© Cambridge University Press & Assessment 2026 Page 9 of 19\nw 5 = − 3 2 = 3 2 e iπ B1 Converts to exponential form.\nz\n1\n= 2 e 1i5 π M1 A1 Finds one root in required form.\nz\n2\n= 2 e − 1i5 π A1 Finds another root.\nz\n3\n= 2 e 3i5 π , z\n4\n= 2 e − 3i5 π , z\n5\n= 2 e − iπ = − 2 A1 Finds other three roots.\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-24-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2026-mj-24-q07-p01.png",
+        "/9231/9231-topic-25-complex-numbers/assets/9231-2026-mj-24-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-24.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_24-p16.png",
+          "/9231/answer-assets/9231_s26_ms_24-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5697
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.502
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-24.pdf?download=1",
+        "mark_scheme_text": "7(a)\n© Cambridge University Press & Assessment 2026 Page 16 of 19\nc o s 7 R e ( c i s ) 7  = + *M1 Uses binomial theorem.\n=c7 −21s2c5+35s4c3−7s6c A1\n=c7 −21c5( 1−c2) +35c3( 1−c2)2 −7c ( 1−c2)3 M1 Uses\n=c7 −21c5( 1−c2) +35c3( 1−2c2 +c4) −7c ( 1−3c2 +3c4 −c6)\ns 2 = 1 − c 2 .\n=64c7 −112c5 +56c3−7c A1 Must have shown expansion of ( 1 − c 2 ) 3 clearly.\ns e c 7\n6 4 c 7 1 1 2 c\n1\n5 5 6 c 3 7 c\ns\ns\ne\ne\nc\nc\n7\n7\n\n\n\n =\n− + −\n\nDM1 Divides numerator and denominator by c7.\n(Must see working for this.)\nsec7 A1 AG. CWO\nsec7=\n64−112sec2+56sec4−7sec6\n6\nTrace ID: PC-F3F6C8368E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/24 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(b)\nx7 =2 ( 7x6 −56x4 +112x2 −64 ) \nx7\n=−2\nM1A1 Relates with equation in (a). M1 for setting\n64−112x2 +56x4 −7x6\n© Cambridge University Press & Assessment 2026 Page 17 of 19\nx s e c  = and deriving sec7=a. A1 for\na = − 2 . M1 can be implied from\nx7\n=−2.\n64−112x2 +56x4 −7x6\nsec7=−2cos7=−1 M1 Solves\n2\nc o s 7 12 .  = −\nx = s e c ( 22\n1\nπ ) A1 Gives one correct solution.\nx = s e c ( q π ) , q = − 1 62\n1\n, − 1 02\n1\n, − 42\n1\n, 82\n1\n, 1 42\n1\n = 23  , 22 01 A1 Gives six other solutions. Allow different values\nof q if all seven solutions are found. Might see\nq = 22\n1\n, 82\n1\n, 1 42\n1\n, 22 01 , 22 61 , 32 21 , 32 81 .\n5\nTrace ID: PC-F3F6C8368E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/24 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

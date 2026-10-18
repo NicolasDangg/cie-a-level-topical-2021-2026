@@ -8,6 +8,9 @@ export const SUBJECTS = [
   { code: '9702', name: 'Physics' },
   { code: '9618', name: 'Computer Science' },
   { code: '9990', name: 'Psychology' },
+  { code: '9231', name: 'Further Mathematics' },
+  { code: '9700', name: 'Biology' },
+  { code: '9701', name: 'Chemistry' },
 ] as const
 
 export function isSubject(code: string | undefined): code is (typeof SUBJECTS)[number]['code'] {

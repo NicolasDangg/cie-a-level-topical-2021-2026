@@ -1,0 +1,1556 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9701",
+  "topic": {
+    "number": 30,
+    "label": "Hydrocarbons",
+    "slug": "9701-topic-30-hydrocarbons"
+  },
+  "questions": [
+    {
+      "id": "9701-2021-mj-42-q06",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 11,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2021-mj-42-q06-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2021-mj-42-q06-p02.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2021-mj-42-q06-p03.png"
+      ],
+      "source_pages": [
+        13,
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s21_ms_42-p12.png",
+          "/9701/answer-assets/9701_s21_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0672,
+              0.143,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5608
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5608,
+                  0.6446
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6446,
+                  0.8533
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0672,
+              0.143,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1869
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1869,
+                  0.527
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5874,
+                  0.6285
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6285,
+                  0.7147
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7147,
+                  0.7566
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7566,
+                  0.9057
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_ms_42.pdf?download=true",
+        "mark_scheme_text": "6(a) 4\ncorrect isomers and correct assignment to peaks: mark as •  •  •  • \n\n6(b)(i) RCl + AlCl  R+ + AlCl – 1\n3 4\nOR Cl(CH ) COOH + AlCl  +(CH ) COOH + AlCl –\n2 3 3 2 3 4\n\n6(b)(ii) 2\n© UCLES 2021 Page 12 of 16\n\n6(b)(iii) SOCl OR PCl 1\n2 5\nALLOW PCl AND heat\n3\n\n6(b)(iv) 3\nM1: arrow to R+ OR arrow to positive carbon of +(CH ) COOH\n2 3\nM2: correct structure of intermediate\nM3: arrow from C-H bond into the ring AND H+\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2021-on-42-q07",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2021-on-42-q07-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2021-on-42-q07-p02.png"
+      ],
+      "source_pages": [
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-oct-nov/9701_w21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w21_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2756
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2756,
+                  0.3167
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3167,
+                  0.3578
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3578,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3989,
+                  0.5246
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5246,
+                  0.672
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7325,
+                  0.8163
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-oct-nov/9701_w21_ms_42.pdf?download=true",
+        "mark_scheme_text": "7(a) C H O [1] 1\n4 3 2\n\n7(b) 2\nbenzene-1,3-dicarboxylic acid 5 [1]\nbenzene-1,4-dicarboxylic acid 3 [1]\n\n7(c)(i) benzoic acid [1] 1\n\n7(c)(ii) COOH directs 3 position [1] 1\n\n7(c)(iii) electrophilic substitution [1] 1\n\n7(c)(iv) M1 curly arrow from within hexagon towards CH C+=O [1] 3\n3\nM2 correct intermediate [1]\nM3 curly arrow from C–H bond into hexagon and correct product Q [1]\n\n7(c)(v) MnO – / KMnO / manganateVII / permanganate aq / H+ / acidified / OH– then acid / alkaline then 1\n4 4\nacid heat / boil / reflux / T>50o\nOR\nalkaline iodine followed by acidification [1]\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2022-on-41-q08",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 8,
+      "marks": 8,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2022-on-41-q08-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2022-on-41-q08-p02.png"
+      ],
+      "source_pages": [
+        20,
+        21
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w22_ms_41-p14.png",
+          "/9701/answer-assets/9701_w22_ms_41-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.87,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6076
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6777,
+                  0.7188
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7188,
+                  0.7615
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.87,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4255,
+                  0.4666
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4666,
+                  0.577
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.577,
+                  0.6616
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7309,
+                  0.7929
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7929,
+                  0.8558
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_ms_41.pdf?download=true",
+        "mark_scheme_text": "8(a) 120° AND sp2 1\n\n8(b)(i) C H Cl + AlCl → CH CH + + AlCl – 1\n2 5 3 3 2 4\n© UCLES 2022 Page 14 of 16\n\n8(b)(ii) 3\ncurly arrow 1 AND curly arrow 2 [1]\ncorrect intermediate structure [1]\nC H C H AND H+ [1]\n6 5 2 5\n\n8(c)(i) (aqueous / alkaline) AgNO / silver nitrate 1\n3\n\n8(c)(ii) C H Cl + H O → C H OH + HCl 1\n2 5 2 2 5\n/ C H Cl + NaOH → C H OH + NaCl\n2 5 2 5\nAND Ag+ + Cl – → AgCl\nAND NO equation shown for C H Cl\n6 5\n\n8(c)(iii) lone pair / p-orbital from Cl overlaps with benzene ring 1\nAND\nstronger / partial double C-Cl bond OR difficult to break C-Cl bond\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2022-on-43-q08",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 8,
+      "marks": 8,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2022-on-43-q08-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2022-on-43-q08-p02.png"
+      ],
+      "source_pages": [
+        20,
+        21
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2022-on-41-q08",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w22_ms_43-p14.png",
+          "/9701/answer-assets/9701_w22_ms_43-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.87,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6076
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6777,
+                  0.7188
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7188,
+                  0.7615
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.87,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4255,
+                  0.4666
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4666,
+                  0.577
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.577,
+                  0.6616
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7309,
+                  0.7929
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7929,
+                  0.8558
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_ms_43.pdf?download=true",
+        "mark_scheme_text": "8(a) 120° AND sp2 1\n\n8(b)(i) C H Cl + AlCl → CH CH + + AlCl – 1\n2 5 3 3 2 4\n© UCLES 2022 Page 14 of 16\n\n8(b)(ii) 3\ncurly arrow 1 AND curly arrow 2 [1]\ncorrect intermediate structure [1]\nC H C H AND H+ [1]\n6 5 2 5\n\n8(c)(i) (aqueous / alkaline) AgNO / silver nitrate 1\n3\n\n8(c)(ii) C H Cl + H O → C H OH + HCl 1\n2 5 2 2 5\n/ C H Cl + NaOH → C H OH + NaCl\n2 5 2 5\nAND Ag+ + Cl – → AgCl\nAND NO equation shown for C H Cl\n6 5\n\n8(c)(iii) lone pair / p-orbital from Cl overlaps with benzene ring 1\nAND\nstronger / partial double C-Cl bond OR difficult to break C-Cl bond\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2023-m-42-q05",
+      "year": 2023,
+      "session": "March",
+      "session_code": "m",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 22,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-m-42-q05-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-m-42-q05-p02.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-m-42-q05-p03.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-m-42-q05-p04.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-m-42-q05-p05.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-m-42-q05-p06.png"
+      ],
+      "source_pages": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-march/9701_m23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_m23_ms_42-p12.png",
+          "/9701/answer-assets/9701_m23_ms_42-p13.png",
+          "/9701/answer-assets/9701_m23_ms_42-p14.png",
+          "/9701/answer-assets/9701_m23_ms_42-p15.png",
+          "/9701/answer-assets/9701_m23_ms_42-p16.png"
+        ],
+        "tape": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "source_pages": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-march/9701_m23_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) any three points from: 3\n• bond angle = 120°\nAND shape is hexagonal ring planar / trigonal planar\n• (carbons are) sp2 hybridised\n• contains delocalised electrons in the  bonds / system\n• (sp2 orbitals) overlap end-on-end/ head-on to form  bonds\n• a p orbital (from each carbon atom) overlaps sideways\n(with each other above and below the ring) forming  bonds\n\n5(b)(i) Cl + AlCl → Cl+ + AlCl – 1\n2 3 4\n© UCLES 2023 Page 12 of 17\n\n5(b)(ii) 3\n+ H+\nM1 curly arrow from inside hexagon of aromatic ring to Cl +\nCON going to a lone pair on Cl\nM2 intermediate\nM3 curly arrow from C—H bond to inside the ring AND H+\n\n5(c)(i) electrophilic substitution 1\n© UCLES 2023 Page 13 of 17\n\n5(c)(ii) 1\nOR\n4-substituted acyl / alkyl derivative\nALLOW\n3-substituted acyl / alkyl derivative\n© UCLES 2023 Page 14 of 17\n\n5(c)(iii) (most) acyl chloride > alkyl chloride > aryl chloride (least) 1\nany two from: 2\n• acyl chlorides: carbon (in C—Cl) is more electron deficient\nAND it is also attached to an oxygen atom / two electronegative atoms\nOR C—Cl bond is weakest / weakened in acyl chlorides\nAND it is also attached to an oxygen atom / two electronegative atoms\n• aryl chlorides (no hydrolysis) C—Cl bond is part of delocalised system / partially double bond character so C—Cl\nbond is stronger\nOR lone pair on Cl delocalises with  ring so C—Cl bond is stronger\n• alkyl chlorides carbon atom has a smaller +\nAND due to the carbon being only attached to one electronegative atom\nOR C—Cl bond strengthened\nAND by electron donating effect / positive inductive effect of alkyl / R group\n\n5(d) (CH ) CNH (in ethanol) [substitution] } in either order 1\n3 3 2\nLiAlH OR NaBH [reduction ] } in either order 1\n4 4\n1\n[substitution first] OR [reduction first]\n\n5(e)(i) rotate the plane of polarised light in the opposite direction 1\nOR stereoisomers / molecules that are non-superimposable mirror images\n\n5(e)(ii) need to separate the optical isomers to form the pure active isomer 1\nOR reduced / different biological activity of ‘other’ enantiomer\nOR lower yield of biologically active molecule / desired molecule\n\n5(e)(iii) chiral catalyst OR use of an enzyme 1\n© UCLES 2023 Page 15 of 17\n\n5(f)(i) ten / 10 1\n\n5(f)(ii) ( = 0.9–1.7) 3\n• 9H\n• singlet\n• –CH / alkane\n3\n( = 3.2–4.0) / ( = 2.3–3.0)\n• 1H\n• triplet\n• –CHO / alkyl next to electronegative atom\nOR Ar-CH / alkyl next to aromatic ring\n( = 6.0–9.0)\n• 4H\n• multiplet\n• H–Ar / attached to aromatic ring\nany three [1] any six [2] all nine [3]\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2023-mj-42-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 14,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-mj-42-q05-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-mj-42-q05-p02.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-mj-42-q05-p03.png"
+      ],
+      "source_pages": [
+        11,
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s23_ms_42-p12.png",
+          "/9701/answer-assets/9701_s23_ms_42-p13.png",
+          "/9701/answer-assets/9701_s23_ms_42-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2522
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2522,
+                  0.3392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.4029
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4722,
+                  0.7317
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7317,
+                  0.7937
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7937,
+                  0.9009
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.365
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.365,
+                  0.5633
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5633,
+                  0.606
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4923
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5616,
+                  0.6027
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6027,
+                  0.8139
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8139,
+                  0.8759
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a)(i) 3\nM1 M2 M3 BOTH\n\n5(a)(ii) M1 reaction 1: hydrogenation / reduction 2\nM2 mechanism 2: (free) radical substitution\n\n5(b) the substitution product is stabilised by delocalization of -electrons / by -electrons in the ring 1\nOR\nthe addition product is not stabilised by delocalisation (of -)electrons ALLOW addition product will remove -electron\ndelocalised system\n© UCLES 2023 Page 12 of 19\n\n5(c)(i) 3\nM1 curly arrow from inside the hexagon to S atom\nM2 structure of the intermediate\nM3 curly arrow from C-H bond into the ring AND formation/loss of H+\n\n5(c)(ii) 1\n\n5(d)(i) CH COOH + SOBr  CH COBr + HBr + SO 1\n3 2 3 2\n© UCLES 2023 Page 13 of 19\n\n5(d)(ii) M1 acyl bromides > acyl chlorides > alkyl chlorides 3\neasiest hardest\nM2 M3 Any two from:\nAcyl bromides easiest\n in acyl bromides C–Br is much weaker ORA AND due to less orbital overlap / Br having a larger atomic radii\nAcyl halides easier than alkyl chlorides\n carbon in C–Cl / C–Br / C–X bond is more +/electron deficient\nOR C–Cl / C–Br bond is weaker (than C-Cl in alkyl chlorides)\nAND attached to an oxygen atom / two electronegative atoms / electron withdrawing C=O group ORA\nalkyl chlorides hardest\n in alkyl chlorides C–Cl bond strengthened\nAND by positive inductive effect / electron donating effect of alkyl / R group\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2023-on-42-q07",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-on-42-q07-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2023-on-42-q07-p02.png"
+      ],
+      "source_pages": [
+        18,
+        19
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w23_ms_42-p09.png",
+          "/9701/answer-assets/9701_w23_ms_42-p10.png",
+          "/9701/answer-assets/9701_w23_ms_42-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3465
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3465,
+                  0.4093
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4093,
+                  0.6753
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7446,
+                  0.8082
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2498
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2498,
+                  0.6035
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4698
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4698,
+                  0.7558
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_ms_42.pdf?download=true",
+        "mark_scheme_text": "7(a) CH Cl + AlCl [1] 2\n3 3\nhot alkaline) MnO – [1]\n4\n© UCLES 2023 Page 9 of 14\n\n7(b) 4, 110-160, 2\n1, 25-50 either order [1]\n4, 110-160,\n1, 160-185 either order [1]\n\n7(c)(i) Mark J and K together. 4\neither or J or K [1]\nJ or K [1]\nfor the ring substituted product – AlCl [1]\n3\nfor the side-chain substituted product – uv [1]\n© UCLES 2023 Page 10 of 14\n\n7(c)(ii) 3\nL [1]\nM [1]\nPCl + heat OR SOCl OR PCl [1]\n3 2 5"
+      }
+    },
+    {
+      "id": "9701-2024-mj-41-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-mj-41-q06-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-mj-41-q06-p02.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-mj-41-q06-p03.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-mj-41-q06-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s24_ms_41-p10.png",
+          "/9701/answer-assets/9701_s24_ms_41-p11.png",
+          "/9701/answer-assets/9701_s24_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.4778
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4778,
+                  0.5608
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5608,
+                  0.6019
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6019,
+                  0.8106
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8106,
+                  0.8517
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4698
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.614
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6833,
+                  0.7244
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7244,
+                  0.7655
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7655,
+                  0.8066
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_ms_41.pdf?download=true",
+        "mark_scheme_text": "6(a)(i) ratio of the concentrations of solute in two solvents 1\n\n6(a)(ii) M1 10.5 = (y ÷ 25) ÷ ((0.74–y) ÷ 40) 2\nM2 y = 0.642 g\n\n6(b) 2\nsp sp2 sp3\nKekulé benzene 0 6 0\nDewar benzene 0 4 2\nLadenburg benzene 0 0 6\nM1 row 1 and 2 correct\nM2 row 3 correct\n\n6(c) M1 120° AND hexagonal/trigonal planar 2\nM2 C-C has -bonds and -bonds AND C-H have -bonds only\n\n6(d) bond strain OR ring strain 1\n\n6(e) 1\npeaks\nDewar benzene 2\nLadenburg benzene 1\ndelocalised benzene 1\n\n6(f)(i) BrCH CH CH CH Br + FeBr → BrCH CH CH CH + + FeBr – 1\n2 2 2 2 3 2 2 2 2 4\n© Cambridge University Press & Assessment 2024 Page 10 of 18\n\n6(f)(ii) 3\nM1 curly arrow from inside the hexagon towards C+\nM2 structure of the intermediate\nM3 curly arrow from C–H bond into the ring AND H+\n© Cambridge University Press & Assessment 2024 Page 11 of 18\n\n6(f)(iii) M1 Y 2\nM2\nZ\nO\nOR\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2024-mj-43-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-mj-43-q06-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-mj-43-q06-p02.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-mj-43-q06-p03.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-mj-43-q06-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2024-mj-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s24_ms_43-p10.png",
+          "/9701/answer-assets/9701_s24_ms_43-p11.png",
+          "/9701/answer-assets/9701_s24_ms_43-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.4778
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4778,
+                  0.5608
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5608,
+                  0.6019
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6019,
+                  0.8106
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8106,
+                  0.8517
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4698
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1447,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.614
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6833,
+                  0.7244
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7244,
+                  0.7655
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7655,
+                  0.8066
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_ms_43.pdf?download=true",
+        "mark_scheme_text": "6(a)(i) ratio of the concentrations of solute in two solvents 1\n\n6(a)(ii) M1 10.5 = (y ÷ 25) ÷ ((0.74–y) ÷ 40) 2\nM2 y = 0.642 g\n\n6(b) 2\nsp sp2 sp3\nKekulé benzene 0 6 0\nDewar benzene 0 4 2\nLadenburg benzene 0 0 6\nM1 row 1 and 2 correct\nM2 row 3 correct\n\n6(c) M1 120° AND hexagonal/trigonal planar 2\nM2 C-C has -bonds and -bonds AND C-H have -bonds only\n\n6(d) bond strain OR ring strain 1\n\n6(e) 1\npeaks\nDewar benzene 2\nLadenburg benzene 1\ndelocalised benzene 1\n\n6(f)(i) BrCH CH CH CH Br + FeBr → BrCH CH CH CH + + FeBr – 1\n2 2 2 2 3 2 2 2 2 4\n© Cambridge University Press & Assessment 2024 Page 10 of 18\n\n6(f)(ii) 3\nM1 curly arrow from inside the hexagon towards C+\nM2 structure of the intermediate\nM3 curly arrow from C–H bond into the ring AND H+\n© Cambridge University Press & Assessment 2024 Page 11 of 18\n\n6(f)(iii) M1 Y 2\nM2\nZ\nO\nOR\nQuestion Answer Marks"
+      }
+    },
+    {
+      "id": "9701-2024-on-42-q07",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-on-42-q07-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2024-on-42-q07-p02.png"
+      ],
+      "source_pages": [
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w24_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1448,
+              0.8717,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3086
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3086,
+                  0.3497
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.419,
+                  0.4609
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4609,
+                  0.523
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.523,
+                  0.5858
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5858,
+                  0.6269
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6269,
+                  0.6696
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6696,
+                  0.7534
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7534,
+                  0.7945
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7945,
+                  0.859
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_ms_42.pdf?download=true",
+        "mark_scheme_text": "7(a) aluminium chloride OR AlCl [1] 1\n3\n\n7(b)(i) delocalised system / delocalised ring / pi system / pi ring [1] 2\nC–Cl bond [1]\n\n7(b)(ii) C–H bond [1] 2\ndelocalised system / delocalised ring / pi system / pi ring [1]\n\n7(c) 0, 5, 1 [1] 1\n\n7(d) C H + Cl → C H Cl + HCl [1] 1\n6 6 2 6 5\n\n7(e) Cl + 1\nhydrogen / H\nchlorine / Cl [1]\n\n7(f)(i) nucleophilic substitution AND ethanol [1] 1\n\n7(f)(ii) delocalisation of LP of Cl with  system [1] 2\nC–Cl bond is stronger in chlorobenzene / partly double [1]\n© Cambridge University Press & Assessment 2024 Page 10 of 12"
+      }
+    },
+    {
+      "id": "9701-2025-mj-41-q08",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 8,
+      "marks": 11,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2025-mj-41-q08-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2025-mj-41-q08-p02.png"
+      ],
+      "source_pages": [
+        18,
+        19
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s25_ms_41-p14.png",
+          "/9701/answer-assets/9701_s25_ms_41-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.7558
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7558,
+                  0.7961
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7961,
+                  0.8807
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2095
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2095,
+                  0.34
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.34,
+                  0.4239
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4239,
+                  0.6914
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.8614
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_ms_41.pdf?download=true",
+        "mark_scheme_text": "8(a)(i) Br + AlBr → Br+ + AlBr – 1\n2 3 4\n\n8(a)(ii) 2\n• reference to methyl group having an effect\n• methyl group is 2,4,6 directing\nCorrect structure and one correct point [1] correct structure and two correct points [2]\n\n8(a)(iii) 3\n→ →\nM1: first curly arrow from inside hexagon towards Br+\nM2: correct intermediate\nM3: second curly arrow from bond into hexagon AND organic product, H+\n\n8(b)(i) chlorobutane AND white precipitate 1\n\n8(b)(ii) M1: C\n4\nH\n9\nCl + H\n2\nO → C\n4\nH\n9\nOH + H+ + Cl – 2\nM2: Cl – + Ag+ → AgCl [1]\n© Cambridge University Press & Assessment 2025 Page 14 of 16\n\n8(b)(iii) M1: delocalisation of lone pair of Cl into benzene ring /  system 2\nM2: strengthens C–Cl bond / causes C–Cl bond to have partial double bond nature"
+      }
+    },
+    {
+      "id": "9701-2025-mj-43-q08",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 8,
+      "marks": 11,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2025-mj-43-q08-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2025-mj-43-q08-p02.png"
+      ],
+      "source_pages": [
+        18,
+        19
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_qp_43.pdf?download=true",
+      "duplicate_of": "9701-2025-mj-41-q08",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_s25_ms_43-p14.png",
+          "/9701/answer-assets/9701_s25_ms_43-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.448,
+                  0.7558
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7558,
+                  0.7961
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7961,
+                  0.8807
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2095
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2095,
+                  0.34
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.34,
+                  0.4239
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4239,
+                  0.6914
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.8614
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_ms_43.pdf?download=true",
+        "mark_scheme_text": "8(a)(i) Br + AlBr → Br+ + AlBr – 1\n2 3 4\n\n8(a)(ii) 2\n• reference to methyl group having an effect\n• methyl group is 2,4,6 directing\nCorrect structure and one correct point [1] correct structure and two correct points [2]\n\n8(a)(iii) 3\n→ →\nM1: first curly arrow from inside hexagon towards Br+\nM2: correct intermediate\nM3: second curly arrow from bond into hexagon AND organic product, H+\n\n8(b)(i) chlorobutane AND white precipitate 1\n\n8(b)(ii) M1: C\n4\nH\n9\nCl + H\n2\nO → C\n4\nH\n9\nOH + H+ + Cl – 2\nM2: Cl – + Ag+ → AgCl [1]\n© Cambridge University Press & Assessment 2025 Page 14 of 16\n\n8(b)(iii) M1: delocalisation of lone pair of Cl into benzene ring /  system 2\nM2: strengthens C–Cl bond / causes C–Cl bond to have partial double bond nature"
+      }
+    },
+    {
+      "id": "9701-2025-on-44-q05",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 5,
+      "marks": 13,
+      "image_paths": [
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2025-on-44-q05-p01.png",
+        "/9701/9701-topic-30-hydrocarbons/assets/9701-2025-on-44-q05-p02.png"
+      ],
+      "source_pages": [
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9701/answer-assets/9701_w25_ms_44-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9561
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3175
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3175,
+                  0.3997
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3997,
+                  0.44
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.44,
+                  0.4819
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4819,
+                  0.5238
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5238,
+                  0.8251
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8251,
+                  0.8654
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_ms_44.pdf?download=true",
+        "mark_scheme_text": "5(a) M1 and M2: any two [1], all three [2] 4\n• (hexagonal ring) planar / (trigonal) planar\n• 120o\n• sp2 hybridised\nM3: p orbitals overlap sideways / laterally (with each other above and below the ring) forming  bonds\nM4:  bonds form when sp2 / hybridised orbitals overlap end-on-end / head on\n\n5(b)(i) M1: (reaction 5) Pt / Ni + H (+ heat) 2\n2\nM2: (reaction 6) (CH\n3\n)\n2\nCHCOCl + AlCl3 (+ heat)\n\n5(b)(ii) reduction / hydrogenation 1\n\n5(c)(i) (CH CH group) directs to 2-, 4- (and 6-) positions AND due to being an electron donating group 1\n2 3\n\n5(c)(ii) CH CH Br + FeBr → CH CH + + FeBr – 1\n3 2 3 3 2 4\n\n5(c)(iii) 3\norganic intermediate\nM1: curly arrow from inside / touching the hexagon to (CH ) group / C+ charge\n2\nM2: structure of the intermediate\nM3: curly arrow from C-H bond into / onto the ring AND formation / loss of H+\n\n5(c)(iv) H+ + FeBr – → HBr + FeBr 1\n4 3\n© Cambridge University Press & Assessment 2025 Page 12 of 16"
+      }
+    }
+  ]
+}

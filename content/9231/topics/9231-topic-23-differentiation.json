@@ -1,0 +1,2669 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 23,
+    "label": "Differentiation",
+    "slug": "9231-topic-23-differentiation"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-on-21-q01",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2021-on-21-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4359,
+                  0.6334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.693,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_21.pdf?download=true",
+        "mark_scheme_text": "1 ex tanx+sec2x B1 Finds first derivative.\n( )\nex tanx+2sec2x+2sec2xtanx M1 A1 Finds second derivative.\ny(0)=0, y'(0)=1, y''(0)=2 M1 Evaluates derivatives at x=0.\ny=x+x2 A1\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-on-21-q03",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2021-on-21-q03-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2021-on-21-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_21-p06.png",
+          "/9231/answer-assets/9231_w21_ms_21-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4359,
+                  0.6334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.693,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5197
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_21.pdf?download=true",
+        "mark_scheme_text": "3(a) 3xy2y'+ y3 B1 Differentiates xy3.\n( )\n−4 x3y'+3x2y =0 B1 Differentiates x3y.\n( ) ( )\n3(−1)(1)y'+13−4 (−1)3y'+3(−1)2(1) =0 leading to y'=11 B1 Substitutes (−1,1), AG. y' 3xy2 −4x3 =12x2y− y3\n3\n© UCLES 2021 Page 6 of 13\n\n3(b) 3xy2 −4x3 y''+ y' 6xyy'+3y2 −12x2 B1 B1 Differentiates 3xy2 −4x3 y'.\n( )\n+3y2y'−12 x2y'+2xy =0 B1 Differentiates y3−12x2y.\n3xy2y''−4x3y''+6xy ( y' )2 +6y2y'−24x2y'−24xy=0\n( )( ) ( )( )\n3xy2 −4x3 12x2y'+24xy−3y2y' − 12x2y− y3 6xyy'+3y2 −12x2\ny''=\n(\n3xy2 −4x3\n)2\ny''+11(−75)+3(11)−12(9)=0 M1 Substitutes (–1, 1)\ny''=900 A1\n5\n© UCLES 2021 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-23-q01",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2021-on-23-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2021-on-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4359,
+                  0.6334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.693,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_23.pdf?download=true",
+        "mark_scheme_text": "1 ex tanx+sec2x B1 Finds first derivative.\n( )\nex tanx+2sec2x+2sec2xtanx M1 A1 Finds second derivative.\ny(0)=0, y'(0)=1, y''(0)=2 M1 Evaluates derivatives at x=0.\ny=x+x2 A1\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-on-23-q03",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2021-on-23-q03-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2021-on-23-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2021-on-21-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_23-p06.png",
+          "/9231/answer-assets/9231_w21_ms_23-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4359,
+                  0.6334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.693,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5197
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_23.pdf?download=true",
+        "mark_scheme_text": "3(a) 3xy2y'+ y3 B1 Differentiates xy3.\n( )\n−4 x3y'+3x2y =0 B1 Differentiates x3y.\n( ) ( )\n3(−1)(1)y'+13−4 (−1)3y'+3(−1)2(1) =0 leading to y'=11 B1 Substitutes (−1,1), AG. y' 3xy2 −4x3 =12x2y− y3\n3\n© UCLES 2021 Page 6 of 13\n\n3(b) 3xy2 −4x3 y''+ y' 6xyy'+3y2 −12x2 B1 B1 Differentiates 3xy2 −4x3 y'.\n( )\n+3y2y'−12 x2y'+2xy =0 B1 Differentiates y3−12x2y.\n3xy2y''−4x3y''+6xy ( y' )2 +6y2y'−24x2y'−24xy=0\n( )( ) ( )( )\n3xy2 −4x3 12x2y'+24xy−3y2y' − 12x2y− y3 6xyy'+3y2 −12x2\ny''=\n(\n3xy2 −4x3\n)2\ny''+11(−75)+3(11)−12(9)=0 M1 Substitutes (–1, 1)\ny''=900 A1\n5\n© UCLES 2021 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-21-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-mj-21-q05-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-mj-21-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_21-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3642
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3642,
+                  0.7655
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_21.pdf?download=true",
+        "mark_scheme_text": "5(a) d B1 Differentiates (x1)y correctly.\n(x1)y(x1)y' y\ndx\nd  x y13 3x y12y'1 B1 Differentiates x y13 correctly.\ndx\n(1)y'3y'10 y'3 B1 Substitutes (0,0), AG.\n4\n3\n\n5(b) x1y''2y' B1 Differentiates (x1)y' y.\n3x y12 y''61 y'2x y10 B1 B1 Differentiates 3(x y1)21 y'.\nExpect\n6x y11 y6x y11 yy\ninstead of 61 y2x y1.\ny''233y''612 0 M1 Substitutes (0,0).\n4 4\ny'' 9 A1\n32\ny''(0) M1 A1 Finds Maclaurin’s series.\ny  y(0) y'(0)x x2 3 x 9 x2\n2! 4 64\n7\n© UCLES 2022 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-22-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-mj-22-q05-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-mj-22-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-21-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_22-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3642
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3642,
+                  0.7655
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_22.pdf?download=true",
+        "mark_scheme_text": "5(a) d B1 Differentiates (x1)y correctly.\n(x1)y(x1)y' y\ndx\nd  x y13 3x y12y'1 B1 Differentiates x y13 correctly.\ndx\n(1)y'3y'10 y'3 B1 Substitutes (0,0), AG.\n4\n3\n\n5(b) x1y''2y' B1 Differentiates (x1)y' y.\n3x y12 y''61 y'2x y10 B1 B1 Differentiates 3(x y1)21 y'.\nExpect\n6x y11 y6x y11 yy\ninstead of 61 y2x y1.\ny''233y''612 0 M1 Substitutes (0,0).\n4 4\ny'' 9 A1\n32\ny''(0) M1 A1 Finds Maclaurin’s series.\ny  y(0) y'(0)x x2 3 x 9 x2\n2! 4 64\n7\n© UCLES 2022 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-23-q04",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-mj-23-q04-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-mj-23-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_23-p08.png",
+          "/9231/answer-assets/9231_s22_ms_23-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.049,
+              0.1248,
+              0.9499
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3811,
+                  0.7365
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.049,
+              0.1248,
+              0.9499
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4666
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_23.pdf?download=true",
+        "mark_scheme_text": "4(a) dy 1 B1\n1\ndt 1t2\ndx 1 B1\n1\ndt 1t2\ndy dy dt 1t2 1 1t2 M1 Uses chain rule.\n   \ndx dt dx 1t2 t2\n 1t2 1  1t2  1t2 A1 AG\n 1t2  \n t2  t2\n \n4\n© UCLES 2022 Page 8 of 15\n\n4(b) t2  2tt  1t21 2  2t  1t2  1t2  M1 A1 Applies product or quotient rule.\nd dy  \n\n \ndtdx t4\nt2 1t21 2 2  1 1t2  M1 A1 Uses chain rule. Simplification not required for A1.\nd2y\n \n 1t2\ndx2 t5\n \nt2 22 t2 1 1t2\n\nt5\n80 when t 3. A1\n3 4\n5\n© UCLES 2022 Page 9 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-21-q01",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-on-21-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5407,
+                  0.6873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6873,
+                  0.8743
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_21.pdf?download=true",
+        "mark_scheme_text": "1 ex B1 Finds first derivative.\ny'=\n1+ex\nex B1 Finds second derivative.\ny''=\n( 1+ex)2\ny(0)=ln2, y'(0)= 1, y''(0)= 1 B1 Evaluates at x=0.\n2 4\ny=y(0)+y'(0)x+ 1 y''(0)x2+ M1 Allow 2! missing.\n2!\nln2+1x+1x2 A1 Decimal used for ln2 scores A0.\n2 8\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-on-22-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-on-22-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_22-p06.png",
+          "/9231/answer-assets/9231_w22_ms_22-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.5855,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2635,
+                  0.3046
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3046,
+                  0.3457
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3457,
+                  0.3892
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3892,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.4714
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5318,
+                  0.6011
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6011,
+                  0.6704
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6704,
+                  0.7204
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7204,
+                  0.7615
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.5855,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1749
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1749,
+                  0.228
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.228,
+                  0.2844
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2844,
+                  0.3763
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3763,
+                  0.4585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4585,
+                  0.5471
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5471,
+                  0.5979
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5979,
+                  0.639
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_22.pdf?download=true",
+        "mark_scheme_text": "2(a) d B1 Differentiates (x+1)y correctly.\n((x+1)y)=(x+1)y'+ y\ndx\nd ( y2)\n=2yy'\nB1 Differentiates y2correctly.\ndx\n(1)y'−2+2(−2)y'=0 leading toy'=−2 B1 Substitutes (0,−2), AG.\n3\n3\n© UCLES 2022 Page 6 of 15\n\n2(b) (x+1)y''+2y' B1 Differentiates (x+1)y'+ y.\n+2yy''+2(y')2\n=0\nB1 Differentiates 2yy'.\ny''+2\n( −2)\n+2(−2)y''+2\n( −2)2\n=0\nM1 Substitutes (0,−2) into their expression with y''.\n3 3\ny''=− 4 A1\n27\nAlternative method for question 2(b)\n−y (x+1+2y)(−y')+ y(1+2y') B1 B1 B1 for (x+1+2y)(−y') in numerator.\ny'= y''=\nx+1+2y (x+1+2y)2 B1 for y(1+2y') in numerator.\n(0+1+2(−2))(2)−2 ( 1+2(−2)) M1 Substitutes (0,−2) and y'=−2 into their\ny''= 3 3 3\n(0+1+2(−2))2 expression.\ny''=− 4 A1\n27\n4\n© UCLES 2022 Page 7 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-23-q01",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2022-on-23-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2022-on-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5407,
+                  0.6873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6873,
+                  0.8743
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_23.pdf?download=true",
+        "mark_scheme_text": "1 ex B1 Finds first derivative.\ny'=\n1+ex\nex B1 Finds second derivative.\ny''=\n( 1+ex)2\ny(0)=ln2, y'(0)= 1, y''(0)= 1 B1 Evaluates at x=0.\n2 4\ny=y(0)+y'(0)x+ 1 y''(0)x2+ M1 Allow 2! missing.\n2!\nln2+1x+1x2 A1 Decimal used for ln2 scores A0.\n2 8\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-mj-21-q08",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 8,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-21-q08-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-21-q08-p02.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-21-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_21-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.336
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.336,
+                  0.6052
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6052,
+                  0.8848
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_21.pdf?download=true",
+        "mark_scheme_text": "8(a) 2 et et B1\nsecht  tanht \net et et et\n 2  2  et et2 4 e2t 2e2t 4  et et2 M1 A1 Expands, gets to e2t 2e2t 4 for M1, AG.\n1 et et     et et2   et et2   et et2  et et2\n3\n\n8(b) dy B1\n4tanh3tsech2t\ndt\ndx tanhtsech2ttanht  tanht  sech2t1  tanh3t  M1 A1 M1 sensible attempt at derivative of x.\ndt\ndy dy dt 4tanh3tsech2t M1 A1 dy dx\n   4sech2t Applies chain rule, must substitute their and\ndx dt dx tanh3t dt dt\nfor M1, AG.\n5\n\n8(c) d2y d dy dt 8sech2ttanht sech2t M1 A1 d2y d dy\n    8 Finds . For M1  csech2ttanht.AEF.\ndx2 dtdx dx tanh3t tanh2t dx2 dtdx\nAccept 8cosech2t.\n8\nsech2t\n9 8  1tanh2t   9tanh2ttanh2t  16\nM1 A1 Sets equal to 9\n2\n, uses identity from (a) or equivalent.\ntanh2t 2 2 25\nAccept sinh2t16 or cosh2t 25.\n9 9\nx,y 8 ln3,881 A1 A1 A1 for each correct coordinate. t ln3\n25 5 625\n6\n© UCLES 2023 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-22-q08",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 8,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-22-q08-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-22-q08-p02.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-22-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-21-q08",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_22-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.336
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.336,
+                  0.6052
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6052,
+                  0.8848
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_22.pdf?download=true",
+        "mark_scheme_text": "8(a) 2 et et B1\nsecht  tanht \net et et et\n 2  2  et et2 4 e2t 2e2t 4  et et2 M1 A1 Expands, gets to e2t 2e2t 4 for M1, AG.\n1 et et     et et2   et et2   et et2  et et2\n3\n\n8(b) dy B1\n4tanh3tsech2t\ndt\ndx tanhtsech2ttanht  tanht  sech2t1  tanh3t  M1 A1 M1 sensible attempt at derivative of x.\ndt\ndy dy dt 4tanh3tsech2t M1 A1 dy dx\n   4sech2t Applies chain rule, must substitute their and\ndx dt dx tanh3t dt dt\nfor M1, AG.\n5\n\n8(c) d2y d dy dt 8sech2ttanht sech2t M1 A1 d2y d dy\n    8 Finds . For M1  csech2ttanht.AEF.\ndx2 dtdx dx tanh3t tanh2t dx2 dtdx\nAccept 8cosech2t.\n8\nsech2t\n9 8  1tanh2t   9tanh2ttanh2t  16\nM1 A1 Sets equal to 9\n2\n, uses identity from (a) or equivalent.\ntanh2t 2 2 25\nAccept sinh2t16 or cosh2t 25.\n9 9\nx,y 8 ln3,881 A1 A1 A1 for each correct coordinate. t ln3\n25 5 625\n6\n© UCLES 2023 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-23-q01",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-23-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_23-p06.png",
+          "/9231/answer-assets/9231_s23_ms_23-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.8147
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3288,
+                  0.6793
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6793,
+                  0.784
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_23.pdf?download=true",
+        "mark_scheme_text": "1(a)\nf '(x)\n 1x21\n2\nB1 Correct first derivative.\nf ''(x)x\n 1x23\n2\nB1 Correct second derivative.\nf\n'''(x)3x2 1x25\n2 \n 1x23\n2\nM1 Differentiates their f ''(x) using product rule.\nf(0)0 f '(0)1 f ''(0)0 f '''(0)1 M1 Evaluates their derivatives at x0. Must have\nattempted all three derivatives.\nsin1x x 1x3 A1 CWO.\n6\nAlternative method for question 1(a)\nsinyx f '(x)secy (B1) Finds first derivative.\nf\n''(x)tanysecy2 (B1) Finds second derivative.\nf '''(x)  2tan2 ysec2 ysec4 y  secy3sec5 y2sec3 y (M1) Differentiates tanysecy2 using product and chain\nrule.\nf(0)0 f '(0)1 f ''(0)0 f '''(0)1 (M1) Evaluates their derivatives at x0. Must have\nattempted all three derivatives.\nsin1x x 1x3 (A1) CWO.\n6\n5\n© UCLES 2023 Page 6 of 15\n\n1(b) 151 B1\n750\n1\nPartial\nQuestion Answer Guidance\nMarks"
+      }
+    },
+    {
+      "id": "9231-2023-mj-23-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-23-q04-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-mj-23-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_23-p08.png",
+          "/9231/answer-assets/9231_s23_ms_23-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.5036
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5882,
+                  0.8292
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.4263
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5109,
+                  0.668
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_23.pdf?download=true",
+        "mark_scheme_text": "4(a) d  4y3 12y2y' B1 Differentiates y3 correctly.\ndx\nd  x y6 6(x y)5(1 y') B1 Differentiates x y6 correctly.\ndx\n12  32 y'611 y'0 y' 1 B1 Substitutes (4,3), AG.\n17\n3\n© UCLES 2023 Page 8 of 15\n\n4(b) 2y2y''4yy2 B1 Differentiates y2y.\nx y5 y5x y41 y2 0 B1 B1 Differentiates (x y)51 y.\n17y12  1 2 5(1)4 182 017y 96 0 M1 Substitutes (4,3).\n17 17 17\n96 A1\ny\n289\n5\nPartial\nQuestion Answer Guidance\nMarks"
+      }
+    },
+    {
+      "id": "9231-2023-on-22-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-on-22-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_22-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.6625,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2224
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2224,
+                  0.274
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.274,
+                  0.3336
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3336,
+                  0.39
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.39,
+                  0.4714
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4714,
+                  0.5318
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5318,
+                  0.5818
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5818,
+                  0.6446
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6446,
+                  0.6857
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_22.pdf?download=true",
+        "mark_scheme_text": "1 EITHER Solution 1 M1 Changes ln(x+2) or ln ( x2 +5 )\nln(x+2)=ln ( 2(1+1x)) =ln2+ln(1+1x)\n2 2 so that the formula given in the list\nof formulae (MF19) can be applied.\nln(x+2)=ln2+1x−1x2+ A1\n2 8\nln ( x2 +5 ) =ln ( 5 ( 1+1x2)) =ln5+1x2 + A1\n5 5\n( ln2+1x−1x2 + ) + ( ln5+1x2+ ) M1 Sums power series\n2 8 5\nOR Solution 2 (M1 A1) Finds first derivative.\nf '(x)=(x+2)−1 +2x ( x2 +5 )−1\nf ''(x)=−(x+2)−2 −(2x)2( x2 +5 )−2 +2 ( x2 +5 )−1 (A1) Finds second derivative.\nf(0)=ln10 f '(0)= 1 f ''(0)= 3 (M1) Evaluates derivatives at zero.\n2 20\nln(x+2)+ln ( x2 +5 ) =ln10+1x+ 3 x2 A1 Accept ln10 written as ln2+ln5\n2 40 but do not accept decimals. WWW.\n5\n© UCLES 2023 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-22-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2023-on-22-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_22-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.6625,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1934
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1934,
+                  0.2627
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2627,
+                  0.3038
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3038,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3779,
+                  0.5093
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5093,
+                  0.5866
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5866,
+                  0.6608
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6608,
+                  0.7019
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_22.pdf?download=true",
+        "mark_scheme_text": "2(a) dy dx B1\n=et(t+1), =−t−2\ndt dt\ndy\n=\ndy\n\ndt =−t2et(t+1)=−et( t3+t2) M1 A1 Uses chain rule, AG.\ndx dt dx\n3\n\n2(b) d \n\ndy\n\n=−et( 3t2 +2t ) −et( t3+t2) =−et( t3+4t2 +2t ) M1 A1 Applies product rule.\ndtdx\nd2y\n=t3et( t2 +4t+2 )\nM1 A1 Uses chain rule, multiplies by their\ndt\ndx2\nfor M1.\ndx\nAlternative method for question 2(b)\nd2y =−et  3t2 dt +2t dt  −et( t3 +t2)dt (M1 A1) Differentiates −et( t3+t2)\ndx2  dx dx dx implicitly.\nd2y =et( −4t2 −2t−t3)dt =t3et( t2 +4t+2 ) (M1 A1) Substitutes dt =−t2.\ndx2 dx dx\n4\n© UCLES 2023 Page 7 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-21-q02",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 2,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-mj-21-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_21-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6438
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_21.pdf?download=true",
+        "mark_scheme_text": "2 e1x2 e  ex2 e  1x2   B1 Changes e1x2 or e1x so that the formula given\nin the list of formulae (MF19) can be applied.\ne1x e  1x 1x2   B1\n2\ne  1x2   e  1x 1x2   M1 Sums power series.\n2\ne1x2 e1x 2eex 3ex2  A1\n2\nAlternative method for question 2\nf'(x)2xe1x2 e1x B1 Finds first derivative.\nf''(x)4x2e1x2 2e1x2 e1x B1 Finds second derivative.\nf(0)2e f'(0)e f''(0)3e M1 Evaluates their derivatives at zero.\ne1x2 e1x 2eex 3ex2  A1\n2\n4\n© Cambridge University Press & Assessment 2024 Page 7 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-mj-21-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-mj-21-q03-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-mj-21-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_21-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3094
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3094,
+                  0.506
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5753,
+                  0.8574
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_21.pdf?download=true",
+        "mark_scheme_text": "3(a) dy t dx 1 B1\ncos1t , \ndt 1t2 dt 1t2\ndy dy dt M1 A1 Uses chain rule, AG.\n  t 1t2 cos1t\ndx dt dx\n3\n\n3(b) d dy 1t2 tcos1t tcos1t M1 A1 Applies product rule.\n 1  2\ndtdx 1t2 1t2 1t2\nd2y M1 A1 Uses chain rule.\n2 1t2 tcos1t\ndx2\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-22-q02",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 2,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-mj-22-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-21-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_22-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6438
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_22.pdf?download=true",
+        "mark_scheme_text": "2 e1x2 e  ex2 e  1x2   B1 Changes e1x2 or e1x so that the formula given\nin the list of formulae (MF19) can be applied.\ne1x e  1x 1x2   B1\n2\ne  1x2   e  1x 1x2   M1 Sums power series.\n2\ne1x2 e1x 2eex 3ex2  A1\n2\nAlternative method for question 2\nf'(x)2xe1x2 e1x B1 Finds first derivative.\nf''(x)4x2e1x2 2e1x2 e1x B1 Finds second derivative.\nf(0)2e f'(0)e f''(0)3e M1 Evaluates their derivatives at zero.\ne1x2 e1x 2eex 3ex2  A1\n2\n4\n© Cambridge University Press & Assessment 2024 Page 7 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-mj-22-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-mj-22-q03-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-mj-22-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-21-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_22-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3094
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3094,
+                  0.506
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5753,
+                  0.8574
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_22.pdf?download=true",
+        "mark_scheme_text": "3(a) dy t dx 1 B1\ncos1t , \ndt 1t2 dt 1t2\ndy dy dt M1 A1 Uses chain rule, AG.\n  t 1t2 cos1t\ndx dt dx\n3\n\n3(b) d dy 1t2 tcos1t tcos1t M1 A1 Applies product rule.\n 1  2\ndtdx 1t2 1t2 1t2\nd2y M1 A1 Uses chain rule.\n2 1t2 tcos1t\ndx2\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-23-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-mj-23-q03-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-mj-23-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_23-p07.png",
+          "/9231/answer-assets/9231_s24_ms_23-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4915,
+                  0.7865
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4722
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_23.pdf?download=true",
+        "mark_scheme_text": "3(a) d  8y3 24y2y' B1 Differentiates y3 correctly.\ndx\nd B1 Differentiates xy correctly.\n2xy2xy' y\ndx\n3(2)2 2(2)y'2(1)24(1)2y'01020y'0 B1 Substitutes (2,1) into\n y'1 3x2 2xy'2y24y2y'0, AG. Must see\n2\nintermediary step between substitution and the\nfinal answer.\n3\n© Cambridge University Press & Assessment 2024 Page 7 of 15\n\n3(b) 6x2xy''2y' B1 Differentiates 3x2 2xy'.\n2y'24y2y''24y'(2y)y'0 B1 B1 Differentiates 2y24y2y'.\nB1 for 2y'24y2y''.\nB1 for\n48yy'2\n. (Allow alternative using\nquotient rule.)\n6(2)2(2)y''412412 y''48(1)12\n020y''260\nM1 Substitutes (2,1) into their expression (must\n2 2\nhave derivatives y' and y'').\ny''13 A1 OE\n10\n5\n© Cambridge University Press & Assessment 2024 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-on-21-q02",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-on-21-q02-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-on-21-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3602
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5504
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5504,
+                  0.8074
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_21.pdf?download=true",
+        "mark_scheme_text": "2(a) dy\n=\ndy\n\ndt\n=−\n1\n\n( −t2)\n=\nt2 M1A1 Uses chain rule, AG.\ndx dt dx 1−t2 1−t2\n2\n\n2(b) d dy 2t 1−t2 +t3( 1−t2)−1 2 M1A1 Applies Quotient rule.\n =\ndtdx 1−t2\nd2y\n=\n2t 1−t2 +t3( 1−t2)−1 2 ( −t2) =−2t3( 1−t2)−1\n2\n−t5( 1−t2)−3\n2\nM1A1 Uses chain rule.\ndx2 1−t2\n=−t3( 1−t2)−3 2 ( 2 ( 1−t2) +t2 ) =−t3( 1−t2)−3 2 ( 2−t2)\n4\n© Cambridge University Press & Assessment 2024 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-on-22-q02",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-on-22-q02-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-on-22-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_22-p06.png",
+          "/9231/answer-assets/9231_w24_ms_22-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1448,
+              0.6163,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2127,
+                  0.2675
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2675,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4327,
+                  0.5036
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5036,
+                  0.5753
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5753,
+                  0.6898
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1448,
+              0.6163,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2047
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2047,
+                  0.2587
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2587,
+                  0.386
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.386,
+                  0.4408
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4408,
+                  0.527
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5971,
+                  0.643
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.643,
+                  0.7059
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7059,
+                  0.7687
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7687,
+                  0.8638
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_22.pdf?download=true",
+        "mark_scheme_text": "2(a) d\n( 4y2)\n=8yy'\nB1 Differentiates y2 correctly.\ndx\nd xy'+ y B1 Differentiates ln(xy) correctly.\n(4ln(xy))=4 =4y'y−1+4x−1\ndx xy\n8 (1) y'+4(2)y'+4 (1) =0y'=−1 B1 Substitutes (2,1) into\n2 2 6 2\n8y'y+4y'y−1+4x−1=0, AG.\n3\n© Cambridge University Press & Assessment 2024 Page 6 of 13\n\n2(b) EITHER Solution 1 (B1B1 Differentiates 8y'y+4y'y−1+4x−1=0.\n8(y')2 +8y''y−4(y')2 y−2+4y−1y''−4x−2 =0 B1 for 8(y')2 +8y''y and B1 for other terms.\n8(−1)2 +8y''(1)−16(−1)2 +8y''−1=0 M1) Substitutes ( 2,1) .\n6 2 6 2\nOR Solution 2 (B1B1 B1 for x−1( 2y+ y−1)−2( 2y'−y−2y' ) and B1\ny'=−x−1(\n2y+\ny−1)−1\nfor\nx−2(\n2y+\ny−1)−1\n.\ny''=x−1( 2y+ y−1)−2( 2y'−y−2y' ) +x−2( 2y+ y−1)−1\ny''=1(1+2)−2(−1)(2−4)+1(1+2)−1 M1) Substitutes ( 2,1) and y'=−1.\n2 6 4 2 6\n12y''−11=0 y''= 11 A1\n9 108\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-23-q02",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-on-23-q02-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2024-on-23-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2024-on-21-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.361
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4311,
+                  0.5512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5512,
+                  0.809
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_23.pdf?download=true",
+        "mark_scheme_text": "2(a) dy\n=\ndy\n\ndt\n=−\n1\n\n( −t2)\n=\nt2 M1A1 Uses chain rule, AG.\ndx dt dx 1−t2 1−t2\n2\n\n2(b) d dy 2t 1−t2 +t3( 1−t2)−1 2 M1A1 Applies Quotient rule.\n =\ndtdx 1−t2\nd2y\n=\n2t 1−t2 +t3( 1−t2)−1 2 ( −t2) =−2t3( 1−t2)−1\n2\n−t5( 1−t2)−3\n2\nM1A1 Uses chain rule.\ndx2 1−t2\n=−t3( 1−t2)−3 2 ( 2 ( 1−t2) +t2 ) =−t3( 1−t2)−3 2 ( 2−t2)\n4\n© Cambridge University Press & Assessment 2024 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2025-mj-23-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-mj-23-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_23-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5958,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1257,
+                  0.1805
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1805,
+                  0.2595
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2595,
+                  0.3497
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3497,
+                  0.4053
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4053,
+                  0.4488
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5205,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.726
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.726,
+                  0.7695
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_23.pdf?download=true",
+        "mark_scheme_text": "1 f '(x)=−(x+2)−2e (x+2)−1 B1 Finds first derivative.\nf\n''(x)=(x+2)−4e(x+2)-1 +2(x+2)−3 e(x+2)-1\n=\n2x+5\ne\n(x+2)−1 B1 Finds second derivative.\n(x+2)4\nf(0)=e 1 2 f '(0)=−1e 1 2 f ''(0)= 5 e 1 2 *M1 Evaluates derivatives at zero. Must have\n4 16 attempted second derivative using the\nproduct rule.\ne (x+2)−1 =e 1 2 −1e 1 2x+ 5 e 1 2x2 DM1 A1\n4 32\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-23-q03",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-mj-23-q03-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-mj-23-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_23-p10.png",
+          "/9231/answer-assets/9231_s25_ms_23-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5958,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1257,
+                  0.195
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.195,
+                  0.2651
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2651,
+                  0.3723
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3723,
+                  0.415
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.415,
+                  0.4585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5302,
+                  0.5987
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5987,
+                  0.6777
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6777,
+                  0.755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.755,
+                  0.7985
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.5958,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1257,
+                  0.1797
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1797,
+                  0.2844
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2844,
+                  0.4214
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4214,
+                  0.4714
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4714,
+                  0.5149
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_23.pdf?download=true",
+        "mark_scheme_text": "3(a) d ( 9y2)\n=18yy'\nB1 Differentiates y2 correctly.\ndx\nd ( −3sinh−1(xy) ) =−3 xy'+ y M1 A1 Differentiates sinh−1(xy) correctly.\ndx 1+x2y2\n18 y'−3 4y'+1 3 =0 y'=−1 A1 Substitutes( 4,1) and shows at least one\n3 5 2 3\n3\nintermediate step, AG.\n4\n© Cambridge University Press & Assessment 2025 Page 10 of 17\n\n3(b) 18yy''+18(y')2 B1 Differentiates 18yy'\n 1+x2y2 (xy''+2y')−(xy'+ y)2( 1+x2y2)−1 2(xy)  B1 B1 Differentiates −3 xy'+ y .\n \n−3 1+x2y2\n 1+x2y2 \n \n \n5(4y''−1)−(5)2(3)(4) M1\nSubstitutes ( 4,1) . and y=−\n1\n18 y''+18−33 3 5 3 =0 3 2\n3 4 25\n9\n45(4y''−1)−60\n18 y''+18− =0\n3 4 25\n−6 y''+87 =0 y''= 29 A1\n5 10 4\n5\n© Cambridge University Press & Assessment 2025 Page 11 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-24-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-mj-24-q04-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-mj-24-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_24.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_24-p11.png",
+          "/9231/answer-assets/9231_s25_ms_24-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6906
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7607,
+                  0.8517
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.307
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.307,
+                  0.6567
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_24.pdf?download=true",
+        "mark_scheme_text": "4(a) x=0(t−1)(t2 +1)=0 B1 Factorises or considers other roots of x=0.\n1\n© Cambridge University Press & Assessment 2025 Page 11 of 17\n\n4(b) dx dy B1\n=3t2 −2t+1 =(t+1)et\ndt dt\ndy dy dt dy (t+1)et M1 A1 Applies chain rule, AG.\n=   =\ndx dt dx dx 3t2 −2t+1\n3\n\n4(c) d  (t+1)et  ( 3t2 −2t+1 )( (t+1)et +et) −(t+1)et(6t−2) *M1 Differentiates dy with respect to t.\n = dx\ndt 3t2 −2t+1 ( 3t2 −2t+1 )2\nd2y ( 3t2 −2t+1 ) (t+2)et −(t+1)(6t−2)et M1 A1 Applies chain rule.\n=\ndx2 ( 3t2 −2t+1 )3\ny(0)=e, y'(0)=e, y''(0)=−1e A1 Evaluates derivatives at t=1.\n4\ny''(0) DM1 A1 Finds Maclaurin’s series. For M1, must have\ny= y(0)+ y'(0)x+ x2 =e+ex−1ex2\n2! 8 attempted second derivative.\n6\n© Cambridge University Press & Assessment 2025 Page 12 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-21-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-on-21-q02-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-on-21-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_21-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.494
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.494,
+                  0.697
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.697,
+                  0.8114
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_21.pdf?download=true",
+        "mark_scheme_text": "2(a) dy dy dt 1+sinht M1 A1 Applies chain rule.\n=  =\ndx dt dx cosht\n2\n\n2(b)\nd\nd\nt\n\n \n1+\nco\ns\ns\ni\nh\nnh\nt\nt\n \n= cosht(cosht\nc\n)\no\n−\nsh\n(1\n2\n+\nt\nsinht)sinht = 1\nc\n−\no\ns\ns\ni\nh\nn\n2\nh\nt\nt M1 A1 Finds\nd\nd\nt\n \n\nd\nd\ny\nx\n \n\n.\nd2y d dy dt 1−sinht M1 A1 Applies chain rule, AG.\n=\n \n =\ndx2 dtdx dx cosh3t\n4\n\n2(c) x2 M1 A1 Finds Maclaurin’s series. M1 for y(0), y'(0) and\ny= y(0)+xy'(0)+ y''(0)=1+x+ 1x2\n2! 2 y''(0) evaluated. A0 if 2! not simplified to 2.\n2\n© Cambridge University Press & Assessment 2025 Page 9 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-22-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-on-22-q03-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-on-22-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_22-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3755,
+                  0.6487
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_22.pdf?download=true",
+        "mark_scheme_text": "3(a) d ( x2y ) = x2y'+2xy B1 Differentiates x2y correctly.\ndx\nd ( (x+ y)3) =3(x+ y)2(1+ y') M1 Differentiates (x+ y)3 correctly.\ndx\ny'−4+3(1+ y')=0 y'= 1 A1 Some evidence of substituting (−1,2), into an\n4\nequation set to zero. AG.\n3\n\n3(b) x2y''+2xy'+2xy'+2y B1 B1 Differentiates x2y'+2xy.\n+3(x+ y)2 y''+6(1+ y')2(x+ y)=0 B1 B1 Differentiates 3(x+y)2(1+y').\n(−1)2y''+4(−1)(1)+2(2)+3y''+6(5)2=0 M1 Substitutes (−1,2) and y'= 1 into their\n4 4 4\nexpression with at least a y''in their expression\ny''=−99 A1\n32\n6\n© Cambridge University Press & Assessment 2025 Page 10 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-23-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-on-23-q02-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-on-23-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2025-on-21-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_23-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.494
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.494,
+                  0.697
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.697,
+                  0.8114
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_23.pdf?download=true",
+        "mark_scheme_text": "2(a) dy dy dt 1+sinht M1 A1 Applies chain rule.\n=  =\ndx dt dx cosht\n2\n\n2(b)\nd\nd\nt\n\n \n1+\nco\ns\ns\ni\nh\nnh\nt\nt\n \n= cosht(cosht\nc\n)\no\n−\nsh\n(1\n2\n+\nt\nsinht)sinht = 1\nc\n−\no\ns\ns\ni\nh\nn\n2\nh\nt\nt M1 A1 Finds\nd\nd\nt\n \n\nd\nd\ny\nx\n \n\n.\nd2y d dy dt 1−sinht M1 A1 Applies chain rule, AG.\n=\n \n =\ndx2 dtdx dx cosh3t\n4\n\n2(c) x2 M1 A1 Finds Maclaurin’s series. M1 for y(0), y'(0) and\ny= y(0)+xy'(0)+ y''(0)=1+x+ 1x2\n2! 2 y''(0) evaluated. A0 if 2! not simplified to 2.\n2\n© Cambridge University Press & Assessment 2025 Page 9 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-24-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 7,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-on-24-q07-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2025-on-24-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_24.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_24-p16.png",
+          "/9231/answer-assets/9231_w25_ms_24-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0428,
+              0.114,
+              0.9572
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2933
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2933,
+                  0.386
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.386,
+                  0.7454
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0428,
+              0.114,
+              0.9572
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.8775
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_24.pdf?download=true",
+        "mark_scheme_text": "7(a)(i) sec2 1t B1 Differentiates x with respect to t. AG.\nx=4 2 +3cosec2t−3\ntan1t\n2\nx=8cosect+3cosec2t−3=8cosect+3cot2t\n1\n\n7(a)(ii) y=6cosect−4cot2t B1 Differentiates y with respect to t.\n1\n\n7(a)(iii) x2+ y2 = ( 8cosect+3cot2t )2 + ( 6cosect−4cot2t )2 M1 A1 Expands and simplifies x2+ y2. A1 for\nreaching 100cosec2t+25cot4t .\n=100cosec2t+25cot4t =100cosec2t+25 ( cosec2t−1 )2\n=25cosec4t+50cosec2t+25\n=25 ( cosec2t+1 )2 *M1 A1 Factorises x2+ y2. ALT:\n25 ( cot2t+2 )2 .\n5 1 3 π cosec2t+1dt =5−cott+t1 3 π =5 ( − 1 +1π+ 3−1π ) = 5π+10 3 DM1 A1 Applies correct formula for arc length and\n1 6 π 1 6 π 3 3 6 6 3 integrates.\nAnswer in terms of π and 3 for A1.\n6\n© Cambridge University Press & Assessment 2025 Page 16 of 19\n\n7(b) y 6cosect−4cot2t 6sint−4cos2t 6sect−4cott B1 Finds first derivative.\n= = =\nx 8cosect+3cot2t 8sint+3cos2t 8sect+3cott\nd 6cosect−4cot2t M1 dy\nDifferentiates with respect to t.\n \ndt8cosect+3cot2t\n\ndx\nEnough terms for M1.\n( 8csct+3cot2t )( −6cottcsct+8cottcsc2t ) + ( 6csct−4cot2t )( 6csc2tcott+8cottcsct )\n=\n( 8cosect+3cot2t )2\nor\nd 6sint−4cos2t\n \ndt8sint+3cos2t\n\n( 8sint+3cos2t )(6cost+8costsint)− ( 6sint−4cos2t )(8cost−6costsint)\n=\n( 8sint+3cos2t )2\n100costsin2t+50cos3t 50cost ( sin2t+1 ) 50cottcosect ( cosec2t+1 ) A1\n= =\n( 8sint+3cos2t )2 ( 8sint+3cos2t )2 ( 8cosect+3cot2t )2\nd2y d 6sint−4cos2t dt 50sin2tcost ( sin2t+1 ) M1 A1 Applies chain rule.\n=   =\ndx2 dt8sint+3cos2t  dx ( 8sint+3cos2t )3\n50cottcosect ( cosec2t+1 )\n=\n( 8cosect+3cot2t )3\n5\n© Cambridge University Press & Assessment 2025 Page 17 of 19"
+      }
+    },
+    {
+      "id": "9231-2026-mj-21-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2026-mj-21-q04-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2026-mj-21-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-21.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_21-p11.png",
+          "/9231/answer-assets/9231_s26_ms_21-p12.png",
+          "/9231/answer-assets/9231_s26_ms_21-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5214
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5907,
+                  0.8936
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8042
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5753
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-21.pdf?download=1",
+        "mark_scheme_text": "4(a) d\nd x\n( ( x − y ) 5 ) = 5 ( x − y ) 4 ( 1 − y )' B1 Differentiates ( x − y ) 5 correctly.\nd\nd x\n( ln ( x y ) ) =\nx y '+\nx y\ny\n= y ' y − 1 + x − 1\nB1 Differentiates ln(xy) correctly.\n5 ( 1 − y )' − 12 y '− 1 = 0  y ' = 81\n1\nB1 Substitutes ( − 1 , − 2 ) into\n5 ( x − y ) 4 ( 1 − y )' + y ' y − 1 + x − 1 = 0 , AG. CWO.\nMight see y (' y − 1 − 5 ( x − y ) 4 ) = − 5 ( x − y ) 4 − x − 1 .\n3\nTrace ID: PC-80D328BA4A\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/21 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b) EITHER:\n© Cambridge University Press & Assessment 2026 Page 12 of 18\n− 5 ( x − y ) 4 y ''+ 2 0 ( 1 − y )' 2 ( x − y ) 3\n(B1 B1 Differentiates 5 ( x − y ) 4 ( 1 − y )' .\n− ( y ') 2 y − 2 + y − 1 y ''− x − 2 = 0 B1\nDifferentiates y ' y − 1 + x − 1 . Might see\nx y '+\nx y\ny\ndifferentiated using product or quotient rules.\nxy(xy''+2y')−(xy'+ y)2\nE.g. .\n(xy)2\nOr − ( x y ) − 2 ( x y '+ y ) 2 + ( x y ) − 1 ( x y ''+ 2 y )' .\n− 5 (1 ) 4 y ''+ 2 0 ( 1 − 81\n1\n) 2 ( 1 ) 3 − 14 ( 81\n1\n) 2 − 12 y ''− 1 = 0 M1 Substitutes ( − 1 , − 2 ) and y'= 8 .\n11\n− 1 12 y ''+ 4 3\n1 2 1\n= 0  y '' =\n1\n83 63\n1\nA1)\nOR:\nAlternative method for question 4(b)\ny (' − y − 2 y '− 2 0 ( x − y ) 3 ( 1 − y )' ) + y ( '' y − 1 − 5 ( x − y ) 4 ) (B1 B1 Differentiates both sides of\ny (' y − 1 − 5 ( x − y ) 4 ) = − 5 ( x − y ) 4 − x − 1 .\n= − 2 0 ( x − y ) 3 ( 1 − y )' + x − 2 B1\n( 81\n1\n) ( − 14  81\n1\n− 2 0  31\n1\n) + y ( '' − 12 − 5 ) = − 2 0  31\n1\n+ 1 M1 Substitutes ( − 1 , − 2 ) and y'= 8 .\n11\n− 1 12 y ''+ 4 3\n1 2 1\n= 0  y '' =\n1\n83 63\n1\nA1)\nTrace ID: PC-80D328BA4A\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/21 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b) OR:\nSecond alternative method for question 4(b)\n( 5(x−y)4 −y−1 )( 20(x−y)3(1−y')−x−2 ) (B1 B1 Numerator of derivative of\n5(x− y)4 +x−1\n− ( 5(x−y)4 +x−1 )( 20(x− y)3(1− y')+ y−2y' ) y'= 5(x− y)4 − y−1 .\n© Cambridge University Press & Assessment 2026 Page 13 of 18\n( 5 ( x − y ) 4 − y − 1 ) 2 B1 Denominator of derivative of\ny ' =\n5\n5\n(\n(\nx\nx\n−\n−\ny\ny\n)\n)\n4\n4\n+\n−\nx\ny\n−\n−\n1\n1\n. Can be implied by ( 1 12 ) 2 .\ny '' =\n( 5 + 12 ) ( 2 0  31\n1\n− 1\n( 5\n) −\n+\n(\n12\n5\n)\n−\n2\n1 ) ( 2 0  31\n1\n+ 21\n1\n) M1 Substitutes ( − 1 , − 2 ) and y'= 8 into their\n11\nexpression.\ny '' =\n1\n83 63\n1\nA1)\nAvailable marks 5\nTrace ID: PC-80D328BA4A\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/21 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-22-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-23-differentiation/assets/9231-2026-mj-22-q04-p01.png",
+        "/9231/9231-topic-23-differentiation/assets/9231-2026-mj-22-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-22.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_22-p11.png",
+          "/9231/answer-assets/9231_s26_ms_22-p12.png",
+          "/9231/answer-assets/9231_s26_ms_22-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5214
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5907,
+                  0.8936
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8042
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5753
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-22.pdf?download=1",
+        "mark_scheme_text": "4(a) d\nd x\n( ( x − y ) 5 ) = 5 ( x − y ) 4 ( 1 − y )' B1 Differentiates ( x − y ) 5 correctly.\nd\nd x\n( ln ( x y ) ) =\nx y '+\nx y\ny\n= y ' y − 1 + x − 1\nB1 Differentiates ln(xy) correctly.\n5 ( 1 − y )' − 12 y '− 1 = 0  y ' = 81\n1\nB1 Substitutes ( − 1 , − 2 ) into\n5 ( x − y ) 4 ( 1 − y )' + y ' y − 1 + x − 1 = 0 , AG. CWO.\nMight see y (' y − 1 − 5 ( x − y ) 4 ) = − 5 ( x − y ) 4 − x − 1 .\n3\nTrace ID: PC-45F835F92B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/22 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b) EITHER:\n© Cambridge University Press & Assessment 2026 Page 12 of 18\n− 5 ( x − y ) 4 y ''+ 2 0 ( 1 − y )' 2 ( x − y ) 3\n(B1 B1 Differentiates 5 ( x − y ) 4 ( 1 − y )' .\n− ( y ') 2 y − 2 + y − 1 y ''− x − 2 = 0 B1\nDifferentiates y ' y − 1 + x − 1 . Might see\nx y '+\nx y\ny\ndifferentiated using product or quotient rules.\nxy(xy''+2y')−(xy'+ y)2\nE.g. .\n(xy)2\nOr − ( x y ) − 2 ( x y '+ y ) 2 + ( x y ) − 1 ( x y ''+ 2 y )' .\n− 5 (1 ) 4 y ''+ 2 0 ( 1 − 81\n1\n) 2 ( 1 ) 3 − 14 ( 81\n1\n) 2 − 12 y ''− 1 = 0 M1 Substitutes ( − 1 , − 2 ) and y'= 8 .\n11\n− 1 12 y ''+ 4 3\n1 2 1\n= 0  y '' =\n1\n83 63\n1\nA1)\nOR:\nAlternative method for question 4(b)\ny (' − y − 2 y '− 2 0 ( x − y ) 3 ( 1 − y )' ) + y ( '' y − 1 − 5 ( x − y ) 4 ) (B1 B1 Differentiates both sides of\ny (' y − 1 − 5 ( x − y ) 4 ) = − 5 ( x − y ) 4 − x − 1 .\n= − 2 0 ( x − y ) 3 ( 1 − y )' + x − 2 B1\n( 81\n1\n) ( − 14  81\n1\n− 2 0  31\n1\n) + y ( '' − 12 − 5 ) = − 2 0  31\n1\n+ 1 M1 Substitutes ( − 1 , − 2 ) and y'= 8 .\n11\n− 1 12 y ''+ 4 3\n1 2 1\n= 0  y '' =\n1\n83 63\n1\nA1)\nTrace ID: PC-45F835F92B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/22 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b) OR:\nSecond alternative method for question 4(b)\n( 5(x−y)4 −y−1 )( 20(x−y)3(1−y')−x−2 ) (B1 B1 Numerator of derivative of\n5(x− y)4 +x−1\n− ( 5(x−y)4 +x−1 )( 20(x− y)3(1− y')+ y−2y' ) y'= 5(x− y)4 − y−1 .\n© Cambridge University Press & Assessment 2026 Page 13 of 18\n( 5 ( x − y ) 4 − y − 1 ) 2 B1 Denominator of derivative of\ny ' =\n5\n5\n(\n(\nx\nx\n−\n−\ny\ny\n)\n)\n4\n4\n+\n−\nx\ny\n−\n−\n1\n1\n. Can be implied by ( 1 12 ) 2 .\ny '' =\n( 5 + 12 ) ( 2 0  31\n1\n− 1\n( 5\n) −\n+\n(\n12\n5\n)\n−\n2\n1 ) ( 2 0  31\n1\n+ 21\n1\n) M1 Substitutes ( − 1 , − 2 ) and y'= 8 into their\n11\nexpression.\ny '' =\n1\n83 63\n1\nA1)\nAvailable marks 5\nTrace ID: PC-45F835F92B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/22 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

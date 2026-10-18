@@ -22,7 +22,7 @@ export default function Topic() {
   return <TopicPage key={`${subject}/${topicSlug}`} subject={subject} slug={topicSlug} />
 }
 
-/** "Practice this topic", once some of its questions are checked for practice sets. */
+/** "Practise this topic", once some of its questions are checked for practice sets. */
 function PracticeLink({ subject, slug }: { subject: string; slug: string }) {
   const practice = useResource(`practice:${subject}`, () => loadPractice(subject))
   const count = practice.status === 'ready' ? (practice.data.topics[slug]?.length ?? 0) : 0
@@ -32,7 +32,7 @@ function PracticeLink({ subject, slug }: { subject: string; slug: string }) {
       to={`/practice?subject=${subject}&topic=${encodeURIComponent(slug)}`}
       className="order-last ml-auto inline-flex h-9 items-center gap-2 rounded-md bg-ink px-3 text-sm font-medium text-desk no-underline hover:opacity-90"
     >
-      <ListChecks size={15} aria-hidden /> Practice this topic
+      <ListChecks size={15} aria-hidden /> Practise this topic
     </Link>
   )
 }

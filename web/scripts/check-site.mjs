@@ -73,7 +73,7 @@ async function fullShot(page, file) {
 // 1. Every classic URL still serves.
 {
   const classic = ['/', '/index.html']
-  for (const subject of ['9702', '9618', '9990']) {
+  for (const subject of ['9702', '9618', '9990', '9231', '9700', '9701']) {
     classic.push(`/${subject}/index.html`)
     for (const entry of readdirSync(path.join(siteDir, subject), { withFileTypes: true })) {
       if (entry.isDirectory() && !entry.name.startsWith('_') && entry.name !== 'answer-assets')
@@ -91,7 +91,7 @@ async function fullShot(page, file) {
 {
   const { context, page } = await newPage('parity')
   let topics = 0
-  for (const subject of ['9702', '9618', '9990']) {
+  for (const subject of ['9702', '9618', '9990', '9231', '9700', '9701']) {
     const index = JSON.parse(readFileSync(path.join(siteDir, 'content', subject, 'index.json'), 'utf8'))
     for (const t of index.topics) {
       const html = readFileSync(path.join(siteDir, subject, t.slug, 'questions.html'), 'utf8')
@@ -214,6 +214,10 @@ const shots = [
   { name: 'topic-mobile', url: TOPIC, width: 375 },
   { name: 'topic-mobile-answer', url: `${TOPIC}?answers=9702-2023-on-42-q01`, width: 375 },
   { name: 'home-mobile', url: '/app/', width: 375 },
+  { name: 'further-maths-mobile', url: '/app/9231', width: 375 },
+  { name: 'biology-mobile', url: '/app/9700', width: 375 },
+  { name: 'chemistry-mobile', url: '/app/9701', width: 375 },
+  { name: 'further-maths-answer', url: '/app/9231/9231-topic-17-proof-by-induction?answers=9231-2021-mj-11-q01', width: 1440 },
 ]
 for (const s of shots) {
   const { context, page } = await newPage(s.name, { width: s.width, theme: s.theme })

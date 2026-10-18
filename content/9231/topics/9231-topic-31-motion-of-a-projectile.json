@@ -1,0 +1,3131 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 31,
+    "label": "Motion of a projectile",
+    "slug": "9231-topic-31-motion-of-a-projectile"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-31-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-31-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-31-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-31-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_31-p12.png",
+          "/9231/answer-assets/9231_s21_ms_31-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.697
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4625,
+                  0.7075
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_31.pdf?download=true",
+        "mark_scheme_text": "7(a) At greatest height 0=100sinθ− gt M1\nt = 8 A1\nTherefore times at height H are t=3 (and t =13) B1\n1 M1\nSubstitute into H =100sinθt− gt2\n2\nH =195 A1\nAlternative method to question 7(a)\n1 M1\n↑H =100sinθt− gt2\n2\nAnd H =100sinθ( t+10 )− 1 g ( t+10 )2 A1\n2\nSubtract: 1000sinθ= 1 g ( 20t+100 ) M1\n2\nt=3 B1\nH =195 A1\n© UCLES 2021 Page 12 of 13\n\n7(a) Alternative method to question 7(a)\n1 B1\n↑H =100sinθt− gt2\n2\nM1 A1\n(100sinθ)2−2gH\nDifference between roots =\n1\ng\n2\nEquate to 10 and rearrange to find H M1\nH =195 A1\n5\n\n7(b) Time to required point = 15 s B1\n( )\n↑v=100sinθ−10×15 =−70 B1 Both components.\n→v=100cosθ=60\nMagnitude = 92.2 B1\nAngle below horizontal = tan -1 (70/60) = 49.4° B1\n4\n© UCLES 2021 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-32-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-32-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-32-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-32-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-31-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_32-p12.png",
+          "/9231/answer-assets/9231_s21_ms_32-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.697
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4625,
+                  0.7075
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_32.pdf?download=true",
+        "mark_scheme_text": "7(a) At greatest height 0=100sinθ− gt M1\nt = 8 A1\nTherefore times at height H are t=3 (and t =13) B1\n1 M1\nSubstitute into H =100sinθt− gt2\n2\nH =195 A1\nAlternative method to question 7(a)\n1 M1\n↑H =100sinθt− gt2\n2\nAnd H =100sinθ( t+10 )− 1 g ( t+10 )2 A1\n2\nSubtract: 1000sinθ= 1 g ( 20t+100 ) M1\n2\nt=3 B1\nH =195 A1\n© UCLES 2021 Page 12 of 13\n\n7(a) Alternative method to question 7(a)\n1 B1\n↑H =100sinθt− gt2\n2\nM1 A1\n(100sinθ)2−2gH\nDifference between roots =\n1\ng\n2\nEquate to 10 and rearrange to find H M1\nH =195 A1\n5\n\n7(b) Time to required point = 15 s B1\n( )\n↑v=100sinθ−10×15 =−70 B1 Both components.\n→v=100cosθ=60\nMagnitude = 92.2 B1\nAngle below horizontal = tan -1 (70/60) = 49.4° B1\n4\n© UCLES 2021 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-33-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-33-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-33-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-mj-33-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_33-p14.png",
+          "/9231/answer-assets/9231_s21_ms_33-p15.png",
+          "/9231/answer-assets/9231_s21_ms_33-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3892
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3892,
+                  0.5915
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5915,
+                  0.701
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.639
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4593
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_33.pdf?download=true",
+        "mark_scheme_text": "7(a) R2 M1\ny = 0 in trajectory equation: Rtanθ−g =0\n2u2\n( cosθ)2\n(\nR=)2u2sinθcosθ\nonly\nA1 A\nu\nn\n2\ny\nsi\ne\nn\nq\n2\nu\nθ\nivale\n2\nn\nu\nt s\n2\ni\nt\nn\na\ng\nn\nl\nθ\ne term expression, for example:\ng\n, , at least one intermediate line of\ng g sec2θ\nworking, not just quoting a result.\nSC B1 using SUVAT.\n2\n\n7(b) u2sinθcosθ M1 Or use SUVAT.\nx=their\nand substitute in trajectory equation.\ng\nu2 ( sinθ)2 A1 Single term.\nH =\n2g\n2\n\n7(c) 4H B1 AG\nUse R= and simplify: tanθ= 3, θ = 60°\n3\n1\n© UCLES 2021 Page 14 of 16\n\n7(d) dy gx M1 Differentiate with respect to x.\n=tanθ−\ndx u2\n( cosθ)2\nx M1 dy\ntanθ− =±1 used Use =±1 as limiting case.\n4 ( cosθ)2 dx\nx = 3 +1, x = 3 −1 A1\n3 −1< x < 3 +1 A1 Strict inequality, exact values.\nAlternative method for question 7(d)\n1 dy M1 Differentiate with respect to x.\ny= 3x− x2, = 3−x\n2 dx\ndy M1 dy\n=±1 used Use =±1 as limiting case.\ndx dx\nx = 3 +1 , x = 3 −1 A1\n3 −1< x < 3 +1 A1 Strict inequality, exact values.\n© UCLES 2021 Page 15 of 16\n\n7(d) Alternative method for question 7(d)\nv =±v M1 Used, both cases considered.\nWhen moving at 45° to horizontal,\nx y\nv = 40 cosθ , v = 40sinθ−10t M1\nx y\n1 ( ) 1 ( )\nt= 30− 10 , t= 30+ 10\n10 10\nx = 3 +1 , x = 3 −1 A1\n3 −1< x < 3 +1 A1 Strict inequality, exact values.\n4\n© UCLES 2021 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2021-on-31-q05",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 5,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-on-31-q05-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-on-31-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_31-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5608
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_31.pdf?download=true",
+        "mark_scheme_text": "5 At A: ↑usinθ−8g →ucosθ M1 Both.\nusinθ−8g A1\ntanα=\nucosθ\nAt B: ↑usinθ−32g →ucosθ M1 Both.\nusinθ−32g A1\ntanβ=\nucosθ\nusinθ−8g usinθ−32g B1 Perpendicular directions, so tanα×tanβ=−1.\n× =−1\nucosθ ucosθ\nu2 −320u+25600=0 M1 Simplify to a quadratic in u.\nu=160 A1\n7\n© UCLES 2021 Page 10 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-on-32-q01",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-on-32-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_32-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2562
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2562,
+                  0.4448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4448,
+                  0.5616
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_32.pdf?download=true",
+        "mark_scheme_text": "1(a) Velocity: →ucosα B1\n↑usinα−gT B1 Allow 10 for g. Must be T.\n2\n\n1(b) ucosα sinα M1 FT Allow missing minus sign on RHS for M1.\n=− oe\nusinα−gT cosα FT from (a).\nu A1\nT =\ngsinα\n2\n\n1(c) u B1 AG\nsinα<1 giving T >\ng\n1\n© UCLES 2021 Page 6 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-on-33-q05",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 5,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-on-33-q05-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2021-on-33-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2021-on-31-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_33-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5608
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_33.pdf?download=true",
+        "mark_scheme_text": "5 At A: ↑usinθ−8g →ucosθ M1 Both.\nusinθ−8g A1\ntanα=\nucosθ\nAt B: ↑usinθ−32g →ucosθ M1 Both.\nusinθ−32g A1\ntanβ=\nucosθ\nusinθ−8g usinθ−32g B1 Perpendicular directions, so tanα×tanβ=−1.\n× =−1\nucosθ ucosθ\nu2 −320u+25600=0 M1 Simplify to a quadratic in u.\nu=160 A1\n7\n© UCLES 2021 Page 10 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-mj-31-q07",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-mj-31-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-mj-31-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-mj-31-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_31-p13.png",
+          "/9231/answer-assets/9231_s22_ms_31-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4512,
+                  0.8171
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.303
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_31.pdf?download=true",
+        "mark_scheme_text": "7(a) For Q: xucosT B1\n35 B1\nFor P: x cosT 1\n2\n35 M1 Equate and attempt to rearrange.\nCollision, so cosT 1ucosT\n2\n35 3 2 A1 AG\n T 1u T\nShown convincingly.\n2 5 5\n4uT 21 5T 1\n4\n\n7(b) Vertical motion to collision: M1 A1 M1 for both expressions, one correct.\n1\nFor Q: yusinT  gT2\n2\n35 1\nFor P: y sinT 1 g(T 1)2\n2 2\n1 1 35 4 1 M1 Equate and attempt to solve\nEquate: u T  gT2   T 1 g(T 1)2\n5 2 2 5 2\n14T 1 1 g  T2 2T 1T2  21 T 1\n2 4\n16T 3621T 21, 1 55T A1\nT 3\n4\n© UCLES 2022 Page 13 of 14\n\n7(c) x42 B1\ny 24 M1\ny24 (or 24 m below O) A1 Correct sign or in words.\n3\n© UCLES 2022 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-32-q07",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-mj-32-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-mj-32-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-mj-32-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-31-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_32-p13.png",
+          "/9231/answer-assets/9231_s22_ms_32-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4512,
+                  0.8171
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.303
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_32.pdf?download=true",
+        "mark_scheme_text": "7(a) For Q: xucosT B1\n35 B1\nFor P: x cosT 1\n2\n35 M1 Equate and attempt to rearrange.\nCollision, so cosT 1ucosT\n2\n35 3 2 A1 AG\n T 1u T\nShown convincingly.\n2 5 5\n4uT 21 5T 1\n4\n\n7(b) Vertical motion to collision: M1 A1 M1 for both expressions, one correct.\n1\nFor Q: yusinT  gT2\n2\n35 1\nFor P: y sinT 1 g(T 1)2\n2 2\n1 1 35 4 1 M1 Equate and attempt to solve\nEquate: u T  gT2   T 1 g(T 1)2\n5 2 2 5 2\n14T 1 1 g  T2 2T 1T2  21 T 1\n2 4\n16T 3621T 21, 1 55T A1\nT 3\n4\n© UCLES 2022 Page 13 of 14\n\n7(c) x42 B1\ny 24 M1\ny24 (or 24 m below O) A1 Correct sign or in words.\n3\n© UCLES 2022 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-33-q03",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-mj-33-q03-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-mj-33-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_33-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4263
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4263,
+                  0.855
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_33.pdf?download=true",
+        "mark_scheme_text": "3(a) Components of velocity : 25cos 25sin2g B1\nM1 A1 Expression for speed or square of speed.\nSpeed =\n25cos2 25sin2g2\n25cos2 25sin2g2 152 M1 Attempt to solve and find value for sin\n625100gsin4g2 225\n800 4 A1\nsin \n1000 5\n5\n\n3(b) 225sin B1\nTime of flight   = 4 (s)\n g \n225sin M1 Any equivalent method.\nRange = 25cos\ng\nRange = 60 (m) A1 CWO\nAlternative method for question 3(b)\n4 1 B1 Equation of trajectory..\ny x x2\n3 45\nSubstitute y0 and solve M1\n60 (m) A1\n3\n© UCLES 2022 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-31-q07",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-on-31-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-on-31-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-on-31-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_31-p11.png",
+          "/9231/answer-assets/9231_w22_ms_31-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.2659
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2659,
+                  0.307
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.307,
+                  0.3481
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3481,
+                  0.3892
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1974
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1974,
+                  0.2385
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2385,
+                  0.3328
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3328,
+                  0.4271
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4271,
+                  0.5004
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5004,
+                  0.5512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5512,
+                  0.6398
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6398,
+                  0.6809
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_31.pdf?download=true",
+        "mark_scheme_text": "7(a) 1 M1\n0=Vsin75t− gt2\n2\n2V A1 AG\nt = sin75\ng\n2\n\n7(b) Vertical component of velocity is unchanged. B1\n1\n© UCLES 2022 Page 11 of 12\n\n7(c)  15  B1\nHorizontally to wall, →15=Vcos75t;  t = \n Vcos75\neVcos75 B1 Speed after rebound.\n15 M1 Time back to O\nT =\neVcos75  3 \nt = T\n 5 \nVertically for whole flight: M1\n2V\nt+T = sin75\ng\n15 15 2V A1\n+ = sin75\nVcos75 eVcos75 g\nV2cos75sin75=20g M1\nMultiply by 2: V2sin150=40g, V 2 =80g A1\n( )\nV =4 5g =8.94 g\n7\n© UCLES 2022 Page 12 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-on-32-q05",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-on-32-q05-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-on-32-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_32-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.2345
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2345,
+                  0.3118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3118,
+                  0.3844
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3844,
+                  0.4472
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4472,
+                  0.5326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.7059
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7059,
+                  0.7744
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7744,
+                  0.8437
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8437,
+                  0.8848
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_32.pdf?download=true",
+        "mark_scheme_text": "5(a) → x=ucos t B1 Result quoted from MF19 scores 0/4.\n1 B1\n y=usin t− gt2\n2\n2 M1\nx 1  x \nEliminate t: y=usin  − g  \ncos 2 ucos \ngx2 A1 Must be an intermediate line of working.\ny=xtan− (1+tan2)\nAG\n2u2\n4\n\n5(b) 4 302  4 2 M1 Substituting values correctly.\n20=30 −10 1+  \n3 2u2  3 \n \nu2 =625, u=25 A1\nSubstitute back into trajectory equation, M1 Obtain a 3-term quadratic.\ng302 36\n20=30tan − sec2 =30tan − (1+tan2 )\n2.252 5\n18tan2−75tan+68=0\n4 M1\nOne solution is , (3tan−4)(6tan−17)=0\n3\n17 A1\nGiving tan=\n6\n5\n© UCLES 2022 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-33-q07",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-on-33-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-on-33-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2022-on-33-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2022-on-31-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_33-p11.png",
+          "/9231/answer-assets/9231_w22_ms_33-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.2659
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2659,
+                  0.307
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.307,
+                  0.3481
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3481,
+                  0.3892
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1974
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1974,
+                  0.2385
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2385,
+                  0.3328
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3328,
+                  0.4271
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4271,
+                  0.5004
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5004,
+                  0.5512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5512,
+                  0.6398
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6398,
+                  0.6809
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_33.pdf?download=true",
+        "mark_scheme_text": "7(a) 1 M1\n0=Vsin75t− gt2\n2\n2V A1 AG\nt = sin75\ng\n2\n\n7(b) Vertical component of velocity is unchanged. B1\n1\n© UCLES 2022 Page 11 of 12\n\n7(c)  15  B1\nHorizontally to wall, →15=Vcos75t;  t = \n Vcos75\neVcos75 B1 Speed after rebound.\n15 M1 Time back to O\nT =\neVcos75  3 \nt = T\n 5 \nVertically for whole flight: M1\n2V\nt+T = sin75\ng\n15 15 2V A1\n+ = sin75\nVcos75 eVcos75 g\nV2cos75sin75=20g M1\nMultiply by 2: V2sin150=40g, V 2 =80g A1\n( )\nV =4 5g =8.94 g\n7\n© UCLES 2022 Page 12 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-31-q07",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-31-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-31-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-31-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_31-p14.png",
+          "/9231/answer-assets/9231_s23_ms_31-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.8622
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3223
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_31.pdf?download=true",
+        "mark_scheme_text": "7(a) 800sin2 B1\nH 80sin2 or\ng\n40sin B1\nT 4sin or\ng\n2\n\n7(b) 1 1 M1 A1 No extra terms.\nBetween t T and t 3  H \n103T2\n4 2\n1 M1 Substitute their expressions for H and T from\nUse results from part (a)\n80sin2534sin2\npart (a) and obtain a quadratic equation in sin\n4\nwith no more than three terms.\n4sin28sin30\n1 A1 Single answer. NFWW.\nsin , 30\n2\nAlternative method for question 7 part (b)\n3 1 M1 A1 120 sin45\nH  y3403 sin 1032\n4 2\n3 M1 Substitute their expressions for H and T from\nUse results from (a): 80sin2120 sin45\npart (a) and obtain a quadratic equation in sin\n4\nwith no more than three terms.\n4sin28sin30\n1 A1 Single answer. NFWW.\nsin , 30\n2\n4\n© UCLES 2023 Page 14 of 15\n\n7(c) When t 3 speeds 40cos and 40sin103 B1\nSquare and add to find square of speed: v2   20 3 2 102 M1 Must be numerical.\nv2 1300, v10 13 [= 36.1] A1\n3\n© UCLES 2023 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-32-q07",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-32-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-32-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-32-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-31-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_32-p14.png",
+          "/9231/answer-assets/9231_s23_ms_32-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.8622
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3223
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_32.pdf?download=true",
+        "mark_scheme_text": "7(a) 800sin2 B1\nH 80sin2 or\ng\n40sin B1\nT 4sin or\ng\n2\n\n7(b) 1 1 M1 A1 No extra terms.\nBetween t T and t 3  H \n103T2\n4 2\n1 M1 Substitute their expressions for H and T from\nUse results from part (a)\n80sin2534sin2\npart (a) and obtain a quadratic equation in sin\n4\nwith no more than three terms.\n4sin28sin30\n1 A1 Single answer. NFWW.\nsin , 30\n2\nAlternative method for question 7 part (b)\n3 1 M1 A1 120 sin45\nH  y3403 sin 1032\n4 2\n3 M1 Substitute their expressions for H and T from\nUse results from (a): 80sin2120 sin45\npart (a) and obtain a quadratic equation in sin\n4\nwith no more than three terms.\n4sin28sin30\n1 A1 Single answer. NFWW.\nsin , 30\n2\n4\n© UCLES 2023 Page 14 of 15\n\n7(c) When t 3 speeds 40cos and 40sin103 B1\nSquare and add to find square of speed: v2   20 3 2 102 M1 Must be numerical.\nv2 1300, v10 13 [= 36.1] A1\n3\n© UCLES 2023 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-33-q07",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-33-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-33-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-mj-33-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_33-p13.png",
+          "/9231/answer-assets/9231_s23_ms_33-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6076
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4021
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_33.pdf?download=true",
+        "mark_scheme_text": "7(a) For aircraft, d 5T B1\n1 B1 To point of collision.\nFor ball, 4usin T  10T2\n2\nFor ball, ucos T d 85T 8 B1\nEliminate u: *M1\nu4 1 5\n 45T2\n55T 8\n4 T  10T2, u and u\n5 2 4T 3T\nDependent on LHS of second B1 being 4,\n3  45T2 45T 8 expression involving only T\n3T2 4T 40 DM1 Dependent on previous M1.\nObtain and solve 3-term quadratic.\nT 2 A1 Single correct answer.\n6 2\nNote d 8 used leads to T  B1B1B0M1M1A0\n3\n© UCLES 2023 Page 13 of 14\n\n7(b) usin10T M1 OE\ntan1\nAccept ‘tan = ……’\nucos\n8 A1 OE\ntan1\n9\nDirection is 41.6° below the horizontal A1 CAO\nNote: d 8 used leads to 20.9 above the\nhorizontal.\n3\n© UCLES 2023 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2023-on-31-q05",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-on-31-q05-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-on-31-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_31-p10.png",
+          "/9231/answer-assets/9231_w23_ms_31-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3683
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7413
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_31.pdf?download=true",
+        "mark_scheme_text": "5(a) gx2 M1\nUse equation of trajectory: y=xtan− sec2:\n2u2\n3 1\n(3a)2\n 1\na=3a −g 1+\n \n8 3 2u2  9\n5 5ga A1 At least one step of working.\na= , u2 =8ga\n8 u2 AG\n2\n© UCLES 2023 Page 10 of 13\n\n5(b) 2usin B1\nFor P, time of flight T =\ng\nFor P, range = Tucos B1\n1 1 B1\nFor Q, time of flight = T, so range = TVcos\n2 2\nEquate: Vcos=2ucos (1)\n1 M1\ngT2\n1 2 4Vsin\nFor Q vertically: 0=Vsin T − , so T =\n2 4 g\nEquate with result for P: A1\n4Vsin 2usin 1\n= so Vsin= usin (2)\ng g 2\nFrom (1) and (2): V2 =u2   4(cos)2 + 1 (sin)2  M1\n 4 \n 9 1 1  145 A1\nV2 =u2\n\n4 + \n\n= u2\n 10 4 10 40\nV = 29ag\n7\n© UCLES 2023 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-32-q06",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-on-32-q06-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-on-32-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_32-p11.png",
+          "/9231/answer-assets/9231_w23_ms_32-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1374,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4045
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1374,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.635
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_32.pdf?download=true",
+        "mark_scheme_text": "6(a) → x=ucos t\n1 B1 Both correct.\n y=usin t− gt2\n2\n2 M1 Eliminate.\nx 1  x \nEliminate t: y=usin − g \nucos 2 ucosα\ngx2 A1\ny=xtan− sec2 AG\n2u2\n3\n© UCLES 2023 Page 11 of 15\n\n6(b) 4 g322 16 B1\nh=32tan− sec2 [= 32tan− sec2]\n5 2402 5\ng322 8 B1\nh=32tan− sec2 [= 32tan− sec2]\n( )2 5\n2 40 2\n8 5 16 M1 Equate expressions for h and obtain a 3-term quadratic in\n32tan− sec2= (32tan− sec2)\ntan.\n5 4 5\n32t−\n8( 1+t2)\n=40t−4\n( 1+t2)\n5\n3t2 −10t+3=0\n1 A1 Both correct\nt=3,\n3\nh=80 M1 For using their value of t to work out one value of h.\n80\nh=\nA1 Both correct\n9\n6\n© UCLES 2023 Page 12 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-33-q05",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-on-33-q05-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2023-on-33-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2023-on-31-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_33-p10.png",
+          "/9231/answer-assets/9231_w23_ms_33-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3683
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7413
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_33.pdf?download=true",
+        "mark_scheme_text": "5(a) gx2 M1\nUse equation of trajectory: y=xtan− sec2:\n2u2\n3 1\n(3a)2\n 1\na=3a −g 1+\n \n8 3 2u2  9\n5 5ga A1 At least one step of working.\na= , u2 =8ga\n8 u2 AG\n2\n© UCLES 2023 Page 10 of 13\n\n5(b) 2usin B1\nFor P, time of flight T =\ng\nFor P, range = Tucos B1\n1 1 B1\nFor Q, time of flight = T, so range = TVcos\n2 2\nEquate: Vcos=2ucos (1)\n1 M1\ngT2\n1 2 4Vsin\nFor Q vertically: 0=Vsin T − , so T =\n2 4 g\nEquate with result for P: A1\n4Vsin 2usin 1\n= so Vsin= usin (2)\ng g 2\nFrom (1) and (2): V2 =u2   4(cos)2 + 1 (sin)2  M1\n 4 \n 9 1 1  145 A1\nV2 =u2\n\n4 + \n\n= u2\n 10 4 10 40\nV = 29ag\n7\n© UCLES 2023 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-31-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 3,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-31-q03-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-31-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_31-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4529
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_31.pdf?download=true",
+        "mark_scheme_text": "3 usin605g, and ucos60 , or usin6015g , and ucos60 B1\nusin605g M1* Accept equivalent for t15.\nIf  is direction of velocity at t 5, tan\nucos60\nusin605g usin6015g M1dep Multiply two expressions involving relevant\nFor perpendicular directions,   1\nvelocities and equate to – 1.\nucos60 ucos60\nSimplify: 3u2 75g2 10 3ug1u2 0, u2 100 3u75000 M1 Simplify to quadratic in u (may see g ).\n4 4\nu5 3g A1 OE. Accept 50 3 or 86.6.\n5\n© Cambridge University Press & Assessment 2024 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-31-q07",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-31-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-31-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-31-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_31-p12.png",
+          "/9231/answer-assets/9231_s24_ms_31-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4666
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4666,
+                  0.776
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3231
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_31.pdf?download=true",
+        "mark_scheme_text": "7(a) Energy: 1mu2  1mv2 mga1cos *M1 m must be present, dimensionally correct, no\n2 2 missing terms.\nAllow sin instead of cos.\nAllow sign errors.\nmv2 B1 No reaction when P loses contact.\nN2L: mgcos\na\nEliminate v2 DM1\nu2 2ag A1 AG\ncos\n3ag\n4\n\n7(b) Vertical component of velocity of P when it leaves the sphere: vsin *B1 Must not come from u.\n 55ag \n \n \n216\n \nV2 vsin2 2ga1cos DM1 Use of 'v2 u2 2as.\nAllow sin for cos.\nAllow sign errors.\n847ag A1 AEF\nV \n216\n3\n© Cambridge University Press & Assessment 2024 Page 12 of 13\n\n7(c) 1 847ag 55ag  M1\nt    \n \ng 216 216\n \n1  a a A1\n847  55 1.48\n6 6g g\n2\n© Cambridge University Press & Assessment 2024 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-32-q03",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 3,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-32-q03-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-32-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-31-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_32-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4529
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_32.pdf?download=true",
+        "mark_scheme_text": "3 usin605g, and ucos60 , or usin6015g , and ucos60 B1\nusin605g M1* Accept equivalent for t15.\nIf  is direction of velocity at t 5, tan\nucos60\nusin605g usin6015g M1dep Multiply two expressions involving relevant\nFor perpendicular directions,   1\nvelocities and equate to – 1.\nucos60 ucos60\nSimplify: 3u2 75g2 10 3ug1u2 0, u2 100 3u75000 M1 Simplify to quadratic in u (may see g ).\n4 4\nu5 3g A1 OE. Accept 50 3 or 86.6.\n5\n© Cambridge University Press & Assessment 2024 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-32-q07",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 7,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-32-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-32-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-32-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_32-p12.png",
+          "/9231/answer-assets/9231_s24_ms_32-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4666
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4666,
+                  0.776
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3231
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_32.pdf?download=true",
+        "mark_scheme_text": "7(a) Energy: 1mu2  1mv2 mga1cos *M1 m must be present, dimensionally correct, no\n2 2 missing terms.\nAllow sin instead of cos.\nAllow sign errors.\nmv2 B1 No reaction when P loses contact.\nN2L: mgcos\na\nEliminate v2 DM1\nu2 2ag A1 AG\ncos\n3ag\n4\n\n7(b) Vertical component of velocity of P when it leaves the sphere: vsin *B1 Must not come from u.\n 55ag \n \n \n216\n \nV2 vsin2 2ga1cos DM1 Use of 'v2 u2 2as.\nAllow sin for cos.\nAllow sign errors.\n847ag A1 AEF\nV \n216\n3\n© Cambridge University Press & Assessment 2024 Page 12 of 13\n\n7(c) 1 847ag 55ag  M1\nt    \n \ng 216 216\n \n1  a a A1\n847  55 1.48\n6 6g g\n2\n© Cambridge University Press & Assessment 2024 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-33-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 6,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-33-q06-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-mj-33-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_33-p11.png",
+          "/9231/answer-assets/9231_s24_ms_33-p12.png",
+          "/9231/answer-assets/9231_s24_ms_33-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4456,
+                  0.697
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7542
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5246
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_33.pdf?download=true",
+        "mark_scheme_text": "6(a) Components of velocity are ucos, usingt B1\n2 M1 Square and add components of velocity and\nucos2 usingt2\n\n\n \n3\n4 u\n\n  equate to   3 u   2 .\n4 \n7 A1 AG\nu2 100usin25000\nAt least one correct line of working seen.\n16\n3\n© Cambridge University Press & Assessment 2024 Page 11 of 15\n\n6(b) Let  be angle of direction of motion with horizontal at t5, then B1 Either way up.\nusin5g\ntan\nucos\n usin5g M1 Must be – 1 not +1.\ntan tan1, so tan   1 FT their expression for tan.\n ucos \nu50sin A1\nUse in result from part (a) to form equation in u or sin M1\n4 A1 Both.\nu2 1600, u40 and sin\n5\nAlternative method for question 6(b)\n3 M1\nucos usin\n4\n4 4 A1\ntan or sin\n3 5\n3 4 M1 A1 Allow sign error.\n ucos u50\n4 5\n4 A1 Both seen.\nu40 and sin\n5\n© Cambridge University Press & Assessment 2024 Page 12 of 15\n\n6(b) Alternative method for question 6(b)\n3 M1\nucos usin\n4\n4 4 A1\ntan or sin\n3 5\nUse in result from part (a) to form equation in u M1\n 1000 A1\nu40\n\nand\n\n 7 \n4 A1 Both seen.\nu40 only and sin\n5\n5\n© Cambridge University Press & Assessment 2024 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-on-31-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-on-31-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_31-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5912,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2474,
+                  0.2885
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2885,
+                  0.3304
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3304,
+                  0.3715
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3715,
+                  0.4126
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4819,
+                  0.5544
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5544,
+                  0.6253
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6253,
+                  0.7204
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7204,
+                  0.7897
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7897,
+                  0.8308
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_31.pdf?download=true",
+        "mark_scheme_text": "1  1  M1 For one equation with one error.\nUse equation of trajectory with point (56, H) or 84, H\n 2 \nA1 Both correct.\n5g 1 5g\nH =112− 562 or H =168− 842\n2u2 2 2u2\nEliminate to find u or H M1\nu=35 A1\nH = 48 A1\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-32-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-on-32-q05-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-on-32-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_32-p12.png",
+          "/9231/answer-assets/9231_w24_ms_32-p13.png",
+          "/9231/answer-assets/9231_w24_ms_32-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2353
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2353,
+                  0.3457
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.415,
+                  0.4891
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4891,
+                  0.614
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2442
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2442,
+                  0.3183
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3183,
+                  0.3876
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3876,
+                  0.4649
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4649,
+                  0.5431
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5431,
+                  0.6543
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1652
+                ],
+                "wide": true
+              },
+              {
+                "y": [
+                  0.1652,
+                  0.3006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3006,
+                  0.3908
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3908,
+                  0.4641
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4641,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.6317
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6317,
+                  0.7421
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_32.pdf?download=true",
+        "mark_scheme_text": "5(a)\nUse correct equation of trajectory:\n4\na=3a\n1\n−\ng (3a)2\n\n\n1+\n1\n\nM1 No (implied) sight of trajectory equation M0.\n5 3 2u2  9\n4 5ga2 5ga 1 A1 At least one step of intermediate working must be\na=a− , = , u2 =25ga seen.\n5 u2 u2 5\nAG\n2\n© Cambridge University Press & Assessment 2024 Page 12 of 19\n\n5(b) For P, time of flight T and range R B1\nFor Q, time of flight ½ T and range R\n 2usin  10a Time of flight for P or Q.\nT = =\n \n g  g\n2 3 B1 Range for P.\n[From motion of P, R= 25ag =] 1 5a\ng 10\n1 2R M1 Obtain an expression for vcos. May involve u\nFor Q: →R=vcos T, vcos=\nand .\n2 T\n2 M1 Obtain an expression for vsin. May involve u\n1 1 1  1\n 0=vsin T − g  T  , vsin= gT and .\n2 2 2  4\n2 2 M1\n2R 1   5 \nSquare and add: v2 =   +  gT   =90ag+ ag \n T  4   8 \n725 A1 1\nv2 = ag gT\n8 tan= 4 = 1\n2R 12\nT\n© Cambridge University Press & Assessment 2024 Page 13 of 19\n\n5(b) Alternative method for question 5(b)\nFor P, time of flight T and range R M1\nFor Q, time of flight ½ T and range R\nHorizontal motion for P and Q\nT\nR=ucosT and R=(vcos)\n2 Both.\nVertical motion for P and Q M1\ngT gT 1\nusin= and vsin= Both, may come from using s=ut+ at2.\n2 4 2\nEquate two expressions for R: A1 6\nvcos= u\nvcos=2ucos\n10\nEquate two expressions for vertical motion: A1\n1 1\nvsin= usin vsin= u\n2 2 10\n 1   29  M1\nSquare and add: v2 =u2 4cos2+ sin2\n\n= u2\n\n 4   8 \n29 725 A1\n25ag = ag\n8 8\n6\n© Cambridge University Press & Assessment 2024 Page 14 of 19"
+      }
+    },
+    {
+      "id": "9231-2024-on-33-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2024-on-33-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2024-on-31-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_33-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5912,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.2893
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2893,
+                  0.3304
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3304,
+                  0.3715
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3715,
+                  0.4126
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4827,
+                  0.5544
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5544,
+                  0.6245
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6245,
+                  0.7212
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7212,
+                  0.7897
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7897,
+                  0.8308
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_33.pdf?download=true",
+        "mark_scheme_text": "1  1  M1 For one equation with one error.\nUse equation of trajectory with point (56, H) or 84, H\n 2 \nA1 Both correct.\n5g 1 5g\nH =112− 562 or H =168− 842\n2u2 2 2u2\nEliminate to find u or H M1\nu=35 A1\nH = 48 A1\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-31-q02",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-31-q02-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-31-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_31-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3989,
+                  0.8711
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_31.pdf?download=true",
+        "mark_scheme_text": "2(a)\n10=35t−\ng 352( 1+t2) B1 Use trajectory equation to set up quadratic in\n2242 t=tan using (35,10).\n6125t2−20160t+11885=0 M1 Form three-term quadratic in t and equate to 0.\nOE, for example 1225t2−4032t+2377=0.\ntan=0.769leading to =37.6. A1 If B0M0 earned, award B1 for correct answer.\ntan=2.52 leading to =68.4. A1 If B0M0 earned, award B1 for correct answer.\n4\n\n2(b) g M1 Complete method to find the range, x, using the\nUse trajectory equation with y = 0: 0=xtan− x2(1+tan2)\n2242 larger of their two values found in part 2(a).\n39.5 A1 Accept 39.4≤x≤39.5.\nAlternative method for question 2(b)\nTime of flight, T =4.8sin [= 4.4629…] M1 Complete method to find the range, x, using the\nx=24Tcos larger of their two values found in part 2(a).\n39.5 A1 Accept 39.4≤x≤39.5.\nAlternative method for question 2(b)\nu2sin2 M1 Complete method to find the range, x, using the\nUse range formula: x=\nlarger of their two values found in part 2(a).\ng\n39.5 A1 Accept 39.4≤x≤39.5.\n2\n© Cambridge University Press & Assessment 2025 Page 10 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-32-q02",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-32-q02-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-32-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-31-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_32-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3989,
+                  0.8711
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_32.pdf?download=true",
+        "mark_scheme_text": "2(a)\n10=35t−\ng 352( 1+t2) B1 Use trajectory equation to set up quadratic in\n2242 t=tan using (35,10).\n6125t2−20160t+11885=0 M1 Form three-term quadratic in t and equate to 0.\nOE, for example 1225t2−4032t+2377=0.\ntan=0.769leading to =37.6. A1 If B0M0 earned, award B1 for correct answer.\ntan=2.52 leading to =68.4. A1 If B0M0 earned, award B1 for correct answer.\n4\n\n2(b) g M1 Complete method to find the range, x, using the\nUse trajectory equation with y = 0: 0=xtan− x2(1+tan2)\n2242 larger of their two values found in part 2(a).\n39.5 A1 Accept 39.4≤x≤39.5.\nAlternative method for question 2(b)\nTime of flight, T =4.8sin [= 4.4629…] M1 Complete method to find the range, x, using the\nx=24Tcos larger of their two values found in part 2(a).\n39.5 A1 Accept 39.4≤x≤39.5.\nAlternative method for question 2(b)\nu2sin2 M1 Complete method to find the range, x, using the\nUse range formula: x=\nlarger of their two values found in part 2(a).\ng\n39.5 A1 Accept 39.4≤x≤39.5.\n2\n© Cambridge University Press & Assessment 2025 Page 10 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-33-q07",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-33-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-33-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-33-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_33-p15.png",
+          "/9231/answer-assets/9231_s25_ms_33-p16.png",
+          "/9231/answer-assets/9231_s25_ms_33-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2434
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2434,
+                  0.5633
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5633,
+                  0.884
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8896
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.382
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_33.pdf?download=true",
+        "mark_scheme_text": "7(a) v =Usin45−gT B1\ny\nv =Ucos45\nx\n1\n\n7(b) v B1 SOI\ny =−tan60\nv\nx\n U  M1 Substitute values for trigonometric ratios to obtain\n−gT\n  a linear equation in U and T only.\n2\n =− 3 U − 2gT =− 3U\nU\n \n 2 \nU ( ) 2U( ) U ( ) A1 AG, shown convincingly.\nT = 1+ 3 = 1+ 3 = 2+ 6\n2g 2g 2g\n3\n\n7(c) U B1 D in terms of U and T .\nD= T\n2\nU B1 H in terms of U and T .\nH = T −1gT2\n2 2 With or without modulus sign.\nU M1 OE\n2 T −1 2 gT2 1 2 2−1 2 ( 1 2 U ( 2+ 6 )) 1− 3 Obtain a numerical value, may be un-simplified.\n= = Division or ratios.\nU 1 2 2\nT 2 With or without modulus sign.\n2\nH:D=1 :1+ 3 A1 OE (for exampleH:D= 3−1:2), CWO\n© Cambridge University Press & Assessment 2025 Page 15 of 17\n\n7(c) Alternative method for question 7(c)\nU  U ( ) B1 D in terms of U and g .\nD=  2+ 6 \n22g \nU  U ( )  U ( ) 2  U2  B1 H in terms of U and g .\nH =  2+ 6 −1g 2+ 6  = −  With or without modulus sign.\n22g  2 2g   2g \n2 M1 OE\nU  U ( )  U ( )\n 2+ 6 −1g 2+ 6  Obtain a numerical value, may be un-simplified.\n22g  2 2g  1− 3 Division or ratios.\n=\nU  U ( ) 2 With or without modulus sign.\n 2+ 6 \n22g \nH:D=1 :1+ 3 A1 OE (for exampleH:D= 3−1:2), CWO\nAlternative method for question 7(c)\nD= U U ( 2+ 6 ) B1 D= U2 ( 1+ 3 )\n2 2g 2g\n2 2 B1\n 6   2 \n U = U −2gH\n   \n2 2\n   \nU2 M1\n()H =\n2g\nH:D=1 :1+ 3 A1 OE (for exampleH:D= 3−1:2), CWO\n4\n© Cambridge University Press & Assessment 2025 Page 16 of 17\n\n7(d) 2 3  2  B1 OE, accept un-simplified.\nw = U = U Allow negative sign.\ny 3 2  3 \n2 M1\n U \nw2 =w2 + = 2U2 + 1U2\ny   2    3 2 \nA1 CWO\nw=U 2+1 =U 7\n3 2 6\n3\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-34-q03",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-34-q03-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-mj-34-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_34.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_34-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4448,
+                  0.668
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_34.pdf?download=true",
+        "mark_scheme_text": "3(a)  x  B1 Explicitly stated.\n(→) x=(ucos) t or t =\n \n ucos\n(  ) y=(usin) t−1gt2 B1 Explicitly stated.\n2\n2 M1 Eliminate t.\n x   x \ny=usin  −1g   Must see this substitution.\nucos 2 ucos\ngx2 A1 AG, shown convincingly.\ny=xtan− sec2\nDependent on all 3 previous marks being awarded.\n2u2\n4\n\n3(b) 8=64tan−128 ( 1+tan2 ) M1 May be un-simplified, must be an equation in a single\n5 trigonometric function.\n16tan2−40tan+21=0 M1 Obtain 3-term quadratic.\nAEF, for example 128tan2−320tan+168=0.\ntan= 3, 7 A1 Both answers required.\n4 4\n3\n© Cambridge University Press & Assessment 2025 Page 11 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-31-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 7,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-31-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-31-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-31-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_31-p16.png",
+          "/9231/answer-assets/9231_w25_ms_31-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.9114
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3457
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3457,
+                  0.697
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_31.pdf?download=true",
+        "mark_scheme_text": "7(a) dy 2gx M1 Valid attempt at differentiating.\n=tan−\ndx 2u2cos2\ndy B1\n=−1\ndx\n−1= 4− 2 x M1 Form equation with –1 and attempt to find a value for x .\n3 45 A A\nx =105 A1 525\nA 2 52.5 or .\ng\ny = 35 A1 175 dy\nA 4 8.75 or . SC B1 for 35 OE from setting =+1.\n2g 4 dx\nAlternative method for question 7(a)\nHorizontally: v =25cos=15 M1 Both equations, allow sign error.\nH\nVertically: v =25sin−gt=20−gt\nV\nv B1\nAt A: V =−tan45=−1\nv\nH\n20−gt M1 With RHS = –1, find value for t and x or y\n=−1, t= 7 A A\n15 2\nx =105 A1 525\nA 2 52.5 or .\ng\ny = 35 A1 175 dy\nA 4 8.75 or . SC B1 for 35 OE from setting =+1.\n2g 4 dx\n5\n© Cambridge University Press & Assessment 2025 Page 16 of 17\n\n7(b) Let v be the velocity before the collision at A. B1\nu =ucos=15=v\nx x\nv =−v =−15 B1\ny x\nB1 FT\nSpeed: v2 +v2 =15 2 (ms–1)\nx y\n3\n\n7(c) Let w be the velocity after the collision. M1 Correct application of NEL.\nw=ev=5 2\n3 A1\ngx2 M1 Substitute values into trajectory equation and solve to find x.\n−35 =xtan45− , 9x2 −x−35 =0. OR\n4 2 ( 5 2 )2 (cos45)2 5 4 Complete method to find x that firstly determines the time of\n3\nthe flight after the particle strikes the barrier.\nOR\n35=−5 21 2t+1gt2, t=3\n4 3 2 2 2\nx=(wcos45)t =53\n \n3 2\nx= 5 (metres) A1\n2\n4\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-32-q04",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-32-q04-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-32-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_32-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4279
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4279,
+                  0.7438
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) Horizontal velocities are the same: B1 B0 M0 M0 A0 for using U =U .\nq\nU cos=Ucos\nq\nd =(Usin)T −1gT2 + ( U sin ) T +1gT2 M1 Apply vertical equation of motion on both\n2 q 2 particles and combine.\nUcos  M1 Substitute U and simplify.\nd =(Usin)T + sinT q\n cos \nd =UT(sin+costan) A1 AG, shown convincingly.\n4\n\n4(b) Usin=gT B1 Correct equation for T.\nU2sin M1 Substitute their expression for T in given\nd = (sin+costan) result from part 4(a) OR complete method for\ng\nfinding d in terms of U and g only.\nMay include unevaluated trigonometric\nfunctions.\nNote: d =2UT and U =2gT .\nU2 A1\nd =\ng\n3\n© Cambridge University Press & Assessment 2025 Page 12 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-33-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 7,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-33-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-33-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-33-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2025-on-31-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_33-p16.png",
+          "/9231/answer-assets/9231_w25_ms_33-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.9114
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3457
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3457,
+                  0.697
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_33.pdf?download=true",
+        "mark_scheme_text": "7(a) dy 2gx M1 Valid attempt at differentiating.\n=tan−\ndx 2u2cos2\ndy B1\n=−1\ndx\n−1= 4− 2 x M1 Form equation with –1 and attempt to find a value for x .\n3 45 A A\nx =105 A1 525\nA 2 52.5 or .\ng\ny = 35 A1 175 dy\nA 4 8.75 or . SC B1 for 35 OE from setting =+1.\n2g 4 dx\nAlternative method for question 7(a)\nHorizontally: v =25cos=15 M1 Both equations, allow sign error.\nH\nVertically: v =25sin−gt=20−gt\nV\nv B1\nAt A: V =−tan45=−1\nv\nH\n20−gt M1 With RHS = –1, find value for t and x or y\n=−1, t= 7 A A\n15 2\nx =105 A1 525\nA 2 52.5 or .\ng\ny = 35 A1 175 dy\nA 4 8.75 or . SC B1 for 35 OE from setting =+1.\n2g 4 dx\n5\n© Cambridge University Press & Assessment 2025 Page 16 of 17\n\n7(b) Let v be the velocity before the collision at A. B1\nu =ucos=15=v\nx x\nv =−v =−15 B1\ny x\nB1 FT\nSpeed: v2 +v2 =15 2 (ms–1)\nx y\n3\n\n7(c) Let w be the velocity after the collision. M1 Correct application of NEL.\nw=ev=5 2\n3 A1\ngx2 M1 Substitute values into trajectory equation and solve to find x.\n−35 =xtan45− , 9x2 −x−35 =0. OR\n4 2 ( 5 2 )2 (cos45)2 5 4 Complete method to find x that firstly determines the time of\n3\nthe flight after the particle strikes the barrier.\nOR\n35=−5 21 2t+1gt2, t=3\n4 3 2 2 2\nx=(wcos45)t =53\n \n3 2\nx= 5 (metres) A1\n2\n4\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-34-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2025-on-34-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_34.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_34-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2973
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2973,
+                  0.6503
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_34.pdf?download=true",
+        "mark_scheme_text": "2(a) gx2 B1 Allow equation derived from first principles.\nUse trajectory equation from MF19: y=xtan− .\n2u2cos2 Substitute tan=2, cos2=1 , g=10 and simplify.\n5\n10x2 25x2 AG, shown convincingly.\ny=2x− =2x−\n2u21 u2\n5\n1\n\n2(b) 2582 M1 Substitute correctly and solve equation from part 2(a).\n12=28−\nu2\nu2 =400 u=20 A1\n25D2 M1 Solve the equation from part 2(a) with y=0.\n0=2D− leading to D=0, D=32.\n400\n25D2 M1 Solve the equation from part 2(a) with y=7.\n7=2D− leading to D=4, D=28.\n400\n28≤D≤32 only. A1 Accept strict inequalities.\n5\n© Cambridge University Press & Assessment 2025 Page 10 of 18"
+      }
+    },
+    {
+      "id": "9231-2026-mj-31-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 7,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-31-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-31-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-31-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-31.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_31-p20.png",
+          "/9231/answer-assets/9231_s26_ms_31-p21.png",
+          "/9231/answer-assets/9231_s26_ms_31-p22.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9401
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6519
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9401
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7244
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9401
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6293
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          20,
+          21,
+          22
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-31.pdf?download=1",
+        "mark_scheme_text": "7 EITHER:\ns =10+53 [13] and\nhor 5\n© Cambridge University Press & Assessment 2026 Page 20 of 22\n s\nv e r\n=  45  5   4 \n(*B1 For both unsimplified distances – may see these two\nvalues on a diagram.\n4 u t s i n 12 g t 2  = − and 1 3 c o s  = u t DM1 Applying s = u t + 12 a t 2 both horizontally and\nvertically.\nAllow sin/cos mix only.\nNo sign errors, must be using a=−g.\nDependent on previous B1 mark.\nucos 4 usin−gt 3 B1 Use perpendicular condition to form a correct\n= or =−\nequation in u, t and\ngt−usin 3 ucos 4\n−3ucos=4usin−4gt\n. \n− 3\n 1 3\nt\n\n= 4\n 4 + 12t g t 2 \n− 4 g t\nM1 Eliminate two of\n2gt2 =55\n \n, ,  u t to obtain an equation in one\nvariable only – dependent on all previous marks.\nCan be implied by t = 12 1 1 = 1 .6 5 8 3 1 ...\nu c o s 21 61 1 1 , u s i n 72 12 1 1 5 3 .8     = =   =  A1 AWRT 53.8 (53.78116…) or 0.939 (0.938658…).\nu = 1 3 .3 A1)\nAWRT 13.3 (13.26735…) or 7 74 44 5 .\nTrace ID: PC-76076FFBDF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7 OR:\nAlternative Method 1\ns =10+53 [13] and\nhor 5\n© Cambridge University Press & Assessment 2026 Page 21 of 22\n s\nv e r\n=  45  5   4 \n(*B1 For both unsimplified distances – may see these two\nvalues on a diagram.\n4=13tan−\ng132\n( 1+tan2 )\nDB1 Correct trajectory equation in terms of u and  in\nany form.\n2u2\ntan− g13( 1+tan2 ) =−3\nu2 4\n4 2 t a n 4 1 3 (1 t a n 2 ) 3 2     u − g   + = − u \nor\n4 ucos = or\n3 u2sin2−2g4\n3\n4\ns i n\nc o s\n1\nc\n3\no s\n\n\n\n− =\nu\nu\n−\nu\ng\nM1 Differentiate general trajectory equation, set equal to\n− 34 and use their horizontal distance travelled to\nform an equation in u and  only. Allow a single\nslip in the differentiation of the trajectory equation.\nOR\nUse perpendicular condition to form a correct\nequation in u and .\n1 6 9\n2 6\n( 1\nt a n\nt a n 2\n8\n) 4 1\n4\n3\nt a\n( 1\nn\nt a n\n3\n2 )  \n \ng +\n−\n=\ng  +\n+\nM1 Attempt to combine their two equations to arrive at\nan equation in either u or  only – dependent on all\nprevious marks.\nMay see, if correct, 1 6 9\n1 6\nt a n 2 1 3 t a n 42 95 76 [ 0 ]   − − = .\nt a n 75 12   =   5 3 .8  =  A1 AWRT 53.8 (53.78116…) or 0.939 (0.938658…).\nu = 1 3 .3 A1)\nAWRT 13.3 (13.26735…) or 7745 .\n44\nTrace ID: PC-76076FFBDF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7 OR:\nAlternative Method 2\ns =10+53 [13] and\nhor 5\n© Cambridge University Press & Assessment 2026 Page 22 of 22\n s\nv e r\n=  45  5   4 \n(B1 For both unsimplified distances – may see these two\nvalues on a diagram.\n2\n5ucos 3\n   =u2sin2−2104\n 4 5\n91\n6\nu 2 c o s 2 u 2 s i n 2 8 0     = − \n1 3 c o s\n5 c o\n4\ns 3\n5 0\ns\n1\ni n\n0\n \n = u \n u\n +\nu \n1 3\n2 c\n4\no\n0\ns\n( 3 c o s 4 s i n )\n\n \n\n =\nu\n+\n\nM1 M1 for at least one equation in terms of u and only.\nAllow sin/cos mix on the  terms only (no other\nerrors allowed).\nA1 For two different correct equations in u and only.\nMight see 35 54 u c o s u s i n 1 0\nu\n1\nc\n3\no s\n \n\n−  = −  .\n8 0\nc\n1\no\n3\ns 3 c o s\n4 0\n4 s i n 1\n9\n6\nc o s 2 s i n 2  \n  \n− =\n\n+\n \n−\n M1 Attempt to combine their two equations to arrive at\nan equation in either u or  only – dependent on all\nprevious marks.\nt a n 75 12   =   5 3 .8  =  A1 AWRT 53.8 (53.78116…) or 0.939 (0.938658…).\nu = 1 3 .3 A1)\nAWRT 13.3 (13.26735…) or 7745 .\n44\nAvailable marks 6\nTrace ID: PC-76076FFBDF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-32-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 7,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-32-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-32-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-32-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-32.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_32-p20.png",
+          "/9231/answer-assets/9231_s26_ms_32-p21.png",
+          "/9231/answer-assets/9231_s26_ms_32-p22.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0667,
+              0.1306,
+              0.9322
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6511
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0667,
+              0.1306,
+              0.9322
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7252
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0667,
+              0.1306,
+              0.9322
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6511
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          20,
+          21,
+          22
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-32.pdf?download=1",
+        "mark_scheme_text": "7 EITHER:\n© Cambridge University Press & Assessment 2026 Page 20 of 22\n s\nh o r\n=  1 0 + 5  35 [  1 3 ] and  s\nv e r\n=  45  5   4 \n(*B1 For both unsimplified distances – may see these two\nvalues on a diagram.\n4 u t s i n 12 g t 2  = − and 1 3 c o s  = u t DM1 Applying s = u t + 12 a t 2 both horizontally and\nvertically.\nAllow sin/cos mix only.\nNo sign errors, must be using a=−g.\nDependent on previous B1 mark.\nucos 4\n= or\ngt−usin 3\ns i n\nc o s\n3\n4\n\n\nu\nu\n− g t\n= −\n 3 c o s 4 s i n 4     − u = u − g t\nB1 Use perpendicular condition to form a correct\nequation in u, t and . \n− 3\n 1 3\nt\n\n= 4\n 4 + 12t g t 2 \n− 4 g t\nM1 Eliminate two of u,,t to obtain an equation in one\n2gt2 =55\n  variable only – dependent on all previous marks.\nCan be implied by t=1 11=1.65831...\n2\nu c o s 21 61 1 1 , u s i n 72 12 1 1 5 3 .8     = =   =  A1 AWRT 53.8 (53.78116…) or 0.939 (0.938658…).\nu=13.3 A1)\nAWRT 13.3 (13.26735…) or 7 74 44 5 .\nTrace ID: PC-852B15CDF8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7 OR:\nAlternative Method 1\n© Cambridge University Press & Assessment 2026 Page 21 of 22\n s\nh o r\n=  1 0 + 5  35 [  1 3 ] and  s\nv e r\n=  45  5   4 \n(*B1 For both unsimplified distances – may see these two\nvalues on a diagram.\n4 1 3 t a n\n2\n1 3\n2\n2 ( 1 t a n 2 )   = − g \nu\n+ DB1 Correct trajectory equation in terms of u and  in\nany form.\nt a n g\nu\n1\n2\n3 ( 1 t a n 2 ) 34   −  + = −\n4 2 t a n 4 1 3 (1 t a n 2 ) 3 2     u − g   + = − u \nor\n4\n3 2 s i n\nc\n2\no s\n2 4\n\n\n=\nu\nu\n− g \nor 3\n4\ns i n\nc o s\n1\nc\n3\no s\n\n\n\n− =\nu\nu\n−\nu\ng\nM1 Differentiate general trajectory equation, set equal to\n− 34 and use their horizontal distance travelled to\nform an equation in u and  only. Allow a single\nslip in the differentiation of the trajectory equation.\nOR\nUse perpendicular condition to form a correct\nequation in u and .\n1 6 9\n2 6\n( 1\nt a n\nt a n 2\n8\n) 4 1\n4\n3\nt a\n( 1\nn\nt a n\n3\n2 )  \n \ng +\n−\n=\ng  +\n+\nM1 Attempt to combine their two equations to arrive at\nan equation in either u or  only – dependent on all\nprevious marks.\nMay see, if correct, 1 6 9\n1 6\nt a n 2 1 3 t a n 42 95 76 [ 0 ]   − − = .\ntan= 71\n \n52\n5 3 .8  =  A1 AWRT 53.8 (53.78116…) or 0.939 (0.938658…).\nu = 1 3 .3 A1) AWRT 13.3 (13.26735…) or 7 74 44 5 .\nTrace ID: PC-852B15CDF8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7 OR:\nAlternative Method 2\n© Cambridge University Press & Assessment 2026 Page 22 of 22\n s\nh o r\n=  1 0 + 5  35 [  1 3 ] and  s\nv e r\n=  45  5   4 \n(B1 For both unsimplified distances – may see these two\nvalues on a diagram.\n2\n5ucos 3\n =u2sin2−2104  \n 4 5\n91\n6\nu 2 c o s 2 u 2 s i n 2 8 0     = − \n1 3 c o s\n5 c o\n4\ns 3\n5 0\ns\n1\ni n\n0\n \n = u \n u\n +\nu \nM1 M1 for at least one equation in terms of u and \nonly.\nAllow sin/cos mix on the  terms only (no other\nerrors allowed).\n u2cos \n13= (3cos+4sin) \n40 A1 For two different correct equations in u and only.\n \n13\nMight see −35ucos=usin−10 .\n5 4 ucos\n8 0\nc\n1\no\n3\ns 3 c o s\n4 0\n4 s i n 1\n9\n6\nc o s 2 s i n 2  \n  \n− =\n\n+\n \n−\n M1 Attempt to combine their two equations to arrive at\nan equation in either u or  only – dependent on all\nprevious marks.\nt a n 75 12   =   =53.8 A1 AWRT 53.8 (53.78116…) or 0.939 (0.938658…).\nu = 1 3 .3 A1)\nAWRT 13.3 (13.26735…) or 7 74 44 5 .\nAvailable marks 6\nTrace ID: PC-852B15CDF8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-33-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 7,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-33-q07-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-33-q07-p02.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-33-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-33.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_33-p19.png",
+          "/9231/answer-assets/9231_s26_ms_33-p20.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2853
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2853,
+                  0.7333
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5125
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          19,
+          20
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-33.pdf?download=1",
+        "mark_scheme_text": "7(a)\n© Cambridge University Press & Assessment 2026 Page 19 of 20\ns i n  V\ny\n= u\nP\n− g t , and so 2 5 s i n 1 0  V\ny\n=  − t .\nAt impact, V\ny\n= 0 , hence, 2 5  45 − 1 0 t = 0 , t = 2\nB1\nAG, minimum working\n.\n2 5  45 − 1 0 t = 0 OR\n2 5 \ng\n45\n=\n2\n1\n0\n0\n.\nB0 if 20−10t=0 alone with no previous working shown.\nB0 if not using g = 10.\n1\n\n7(b) h=202−1g22 *M1 Use\n2\ns = u t + 12 a t 2 to find h.\nSubstitute t = 2, u = 2 5  45 or 2 5  35 and a =  g .\nMay see h = 2 5  45  2  12 g  2 2 or h = 2 5  35  2  12 g  2 2\nor 0 = 2 0 2 − 2 g h\n20\nor h= 2.\n2\nMust be clear that h = 20 is the maximum height.\n2 5 t\nQ\n− 12 g  t\nQ\n2 = '2 0 ' DM1 Use s = u t + 12 a t 2 to find the time Q takes to get to h.\nSubstitute u = 2 5 and a =  g .\nAllow their h.\nThis line fully correct implies M1M1.\nt =1, T =2−t =1 A1 Exclude\nQ Q\ntQ = 4 .\nMust distinguish between T and tQ (for example, t = 1, T = 1\nearns A1).\n3\nTrace ID: PC-202C151F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(c)\n© Cambridge University Press & Assessment 2026 Page 20 of 20\nc o s c o s  1 5    v = u\nP\n=\nleading to\ns i n\nc\n1\no\n5\ns\ns i n  \n\nv = \n*M1 Use the fact that horizontal component of the velocity is\nunchanged, meaning vcos=15, to find the vertical\ncomponent of the velocity of P after the collision, V\ny\n.\nImplied by 1 5 t a n  V\ny\n= .\n0 ( s i n ) 2 2   = v − g  y\nm a x\n\n0\nc\n1\no\n5\ns\ns i n\n2\n2 \n\n=\n \n− g  y\nm a x\nDM1 Use v 2 = u 2 + 2 a s .\nSubstitute their V\ny\nand a =  g with vertical component of\nvelocity at maximum height set to 0 to find h.\ny\nm a x\n4 54 t a n 2  = A1\nGreatest height above ground 2 0 4 54 t a n 2  = + A1 OE, for example, 2 0 1 1 .2 5 t a n 2  + .\n4\nTrace ID: PC-202C151F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-34-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 6,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-34-q06-p01.png",
+        "/9231/9231-topic-31-motion-of-a-projectile/assets/9231-2026-mj-34-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-34.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_34-p18.png",
+          "/9231/answer-assets/9231_s26_ms_34-p19.png",
+          "/9231/answer-assets/9231_s26_ms_34-p20.png",
+          "/9231/answer-assets/9231_s26_ms_34-p21.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7276
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7639
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5302
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5616
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-34.pdf?download=1",
+        "mark_scheme_text": "6(a)\n© Cambridge University Press & Assessment 2026 Page 18 of 25\nd 12 ( g s i n ) T 2  = \nor\n1mv2 =mgdsin\n2\nv 2 2 g d s i n   =\n*B1 Throughout this part allow t instead of T for\nfull marks.\nFirst line of working must be a direct\nsubstitution into s=ut+1at2 (although u = 0\n2\nand v=(gsin)T 2gdsin=(gsin)T\ncan be implied). Therefore, if the first line of\nworking is 2 d g s i n T 2  =  then award B0. If\nworking backwards from AG this is B0.\nEnergy approach – must get to a correct\nequation in T for B1.\n2d DB1 AG, at least one line of working from\n2d =gsinT2 T =\ngsin\nor\n2gdsin 2gdsin 2d\nT = = =\ngsin g2sin2 gsin\nd 12 ( g s i n ) T 2  =  to given answer OE.\nAllow d = 12 a T 2 with one line of working\nleading to T =\n2 d\na\nand then given answer\nprovided a g s i n  = is explicitly stated.\nB1 B0 for a g s i n  = , therefore d = 12 a T 2\nT\n2 d\na g\n2\ns\nd\ni n \n = = .\nEnergy: T\n2\ng\ng d\ns i\ns\nn\ni n\ng\n2\ns\nd\ni n\n\n \n= = is B0.\n2\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b) EITHER:\n© Cambridge University Press & Assessment 2026 Page 19 of 25\nd c o s u T c o s  d u T    =  =\n(*B1 Throughout this part allow t instead of T for\n2d full marks.\nor dcos=u cos Stating d=uT implies this mark.\ngsin\nh u T s i n ( 2 ) 12 g T 2   − = − −\nor\nh u\ng\n2\ns\nd\ni n\ns i n ( 2 )\n1\n2\ng\ng\n2\ns\nd\ni n\n2\n \n \n− =  − −\n \n*M1 Applying s = u t + 12 a t 2 (or other complete\nmethod) to find the vertical distance travelled\nby P. Allow s i n  for s i n ( 2 )   − .\nAllow y for the vertical height but not  d .\nAllow sign errors only.\nd s i n u\ng\n2\ns\nd\ni n\ns i n\n1\n2\ng\ng\n2\ns\nd\ni n\n2\n \n \n− =  −\n \nor\nu T s i n u T s i n\n1\n2\ng T 2   − = −\nor\nd s i n d s i n\n1\n2\ng T 2   − = −\nA1 OE, obtaining a second correct equation in two\nof d, u, and T. Can be implied by T\n4 u s i\ng\nn \n=\nor T 2\n4 d s i\ng\nn \n= .\n4 d s i\ng\nn\ng\n2\ns\nd\ni n\n2\n4 s i n\ns i\n2\nn\n\n\n \n\n=\n \n\n\n= or s i n s i n\ns i\n1\nn\n \n\n− = −\nDM1 Eliminate all given unknowns to obtain an\nequation in  only.\n=45 A1) OE, for example, 14 π or AWRT 0.785\n(0.7853981…) radians.\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b) OR:\nAlternative approach 1 – considering the motion of P parallel to the slope\n© Cambridge University Press & Assessment 2026 Page 20 of 25\nd ( u c o s 2 ) T 12 ( g s i n ) T 2   = +\n(*M1 Throughout this part allow t instead of T for\nfull marks.\nApplying s = u t + 12 a t 2 parallel to the slope.\nAllow sign errors only. Must be d on the LHS.\nA1 Fully correct equation.\nd ( u c o s 2 )\ng\n2\ns\nd\ni n\n1\n2\n( g s i n )\ng\n2\ns\nd\ni n\n2\n \n \n=  +  \n \nA1 Eliminate one of T, d or u to obtain a correct\nequation in the other two variables, for example,\nT2gsin 1\n=(ucos2)T + (gsin)T2.\n2 2\n u T c o s 2 0   =  c o s 2 0  = DM1 Eliminate all given unknowns to obtain an\nequation in  only.\n4 5  =  A1) OE, for example, 14 π or AWRT 0.785\n(0.7853981…) radians.\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b) OR:\nAlternative approach 2 – equation of the trajectory\n© Cambridge University Press & Assessment 2026 Page 21 of 25\nd c o s u T c o s  d u T    =  = or d c o s u\ng\n2\ns\nd\ni n\nc o s  \n\n=\n(*B1 Throughout this part allow t instead of T for\nfull marks.\nStating d=uT implies this mark. Or for another\ncorrect equation in at least two of d, u and T.\nd s i n d c o s t a n\ng\n2\n(\nu\nd\n2\nc\nc\no\no\ns\ns 2\n) 2 \n  \n\n− =  −\n*M1 Applying the equation of the trajectory.\nAllow sign errors only.\nLHS must be d s i n   .\ng d 4 u 2 s i n    =  A1 Fully correct unsimplified equation.\n4 u 2 s i n 2 2 u 2   =   2 s i n 2 1  = DM1 Eliminate all given unknowns to obtain an\nequation in  only.\n4 5  =  A1) OE, for example, 14 π or AWRT 0.785\n(0.7853981…) radians.\nAvailable marks 5\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

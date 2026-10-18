@@ -1,0 +1,2533 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 35,
+    "label": "Linear motion under a variable force",
+    "slug": "9231-topic-35-linear-motion-under-a-variable-force"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-31-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2021-mj-31-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_31-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4376
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_31.pdf?download=true",
+        "mark_scheme_text": "1 dv 10dt M1 Separate variables.\n=−\nv ( t+1 )2\n10 M1 A1 Attempt to integrate.\n2 v = + A\nt+1\nt =0, v=25, A=0 M1 Use correct initial condition.\n25 A1 CAO\nv=\n( t+1 )2\n5\n© UCLES 2021 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-32-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2021-mj-32-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-31-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_32-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4376
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_32.pdf?download=true",
+        "mark_scheme_text": "1 dv 10dt M1 Separate variables.\n=−\nv ( t+1 )2\n10 M1 A1 Attempt to integrate.\n2 v = + A\nt+1\nt =0, v=25, A=0 M1 Use correct initial condition.\n25 A1 CAO\nv=\n( t+1 )2\n5\n© UCLES 2021 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-33-q05",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2021-mj-33-q05-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2021-mj-33-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_33-p11.png",
+          "/9231/answer-assets/9231_s21_ms_33-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8163
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.278,
+                  0.506
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.506,
+                  0.6575
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_33.pdf?download=true",
+        "mark_scheme_text": "5(a) dv B1 Use of SUVAT implies 0 marks.\nm =−mg−2mv\ndt\nN2L, must include .\nm\n( ) ( )\nln 5+v =−2t +A M1 Separate variables and integrate 3-term N2L, condone omission\nof constant.\n( )\nln 5+v =−2t +A A1 FT FT only sign error in N2L.\nt=0, v=20, A=ln25 M1 Use correct initial condition.\n2t =ln   5 2 + 5 v    , e2t = 5 2 + 5 v M1 Remove all logs.\nv = 25e−2t −5 A1\nAlternative method for question 5(a)\ndv B1 N2L, must include .\nm =−mg−2mv m\ndt\ndv M1\n+2v=−g : Integrating factor = e2t\ndt\n( )\nd ve2t M1 Integrate both sides, condone omission of constant.\n=−ge2t, ve2t =− g e2t (+A )\ndt 2\ng A1 FT FT only sign error in N2L.\nve2t =− e2t +A\n2\n© UCLES 2021 Page 11 of 16\n\n5(a) t =0, v=20, A=25 M1 Use correct initial condition.\ng A1\nve2t =− e2t +25, v=25e −2t −5\n2\n6\n\n5(b) x=− 25 e −2t −5t (+B ) M1 Use of SUVAT implies 0 marks.\nIntegrate their expression from part (a).\n2\nt=0, x=0, B=\n25 A1 FT\nFT only expressions of the form\nv=Pekt +Q\nfor P, Q non-zero.\n2\n25( )\nx= 1−e −2t −5t\n2\n2\n\n5(c) 1 M1 Use of SUVAT in part (a) or part (b) implies 0 marks.\nGreatest height when v = 0, so t = 0.8047…or ln5\nFind value of t, may be embedded.\n2\nx = 5.98 m A1 CWO\n2\n© UCLES 2021 Page 12 of 16"
+      }
+    },
+    {
+      "id": "9231-2021-on-31-q02",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2021-on-31-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_31-p06.png",
+          "/9231/answer-assets/9231_w21_ms_31-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4625,
+                  0.6583
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.606
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_31.pdf?download=true",
+        "mark_scheme_text": "2(a) Separate variables and integrate: M1 A1 Must include logs. Condone missing modulus.\ndv 1−2t2 \n=  dt so ln v =lnt−t2 +c\nv t\n \nv = Ate −t2 , −v= Ate −t2 , v=−Ate −t2 A1 CAO.\n3\n© UCLES 2021 Page 6 of 12\n\n2(b) −Ate −t2 1−2t2\n( )\nM1 Substituting their answer to part (a) into given formula\na= =−Ae −t2 1−2t2\nt\nt =1, a=5 ( A=5e ) M1 Use initial condition.\n( )\nForce = 5me1−t2 2t2 −1 A1 Use N2L, correct work only.\nAlternative method for question 2(b)\n( )\nv 1−2t2 M1 Use initial condition.\na= substitute t=1, a=5 so v=−5 Use N2L, correct work only.\nt\nSubstituting in their answer to part (a) so ( A=5e ) M1\n( )\nForce = 5me1−t2 2t2 −1 A1\n3\n© UCLES 2021 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-on-32-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2021-on-32-q06-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2021-on-32-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_32-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4641
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4641,
+                  0.776
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_32.pdf?download=true",
+        "mark_scheme_text": "6(a) dv 128 M1 Separate variables and integrate, + c not required for M1.\n2v =8x−\ndx x3\nv2 =4x2 +64x −2 +c A1 OE.\nx = 8, v = ‒15 and c = ‒32 M1 Use initial condition.\nv2 =\n4 (\nx4 −8x2 +16\n)\nor 4x2 −32+\n64 A1 Correct expression for v2, AEF.\nx2 x2\nv2 =\n4 (\nx2 −4\n)2\ngiving v=−\n2(\nx2 −4\n) A1 Convincingly shown, e.g. v is negative initially, AG.\nx2 x\n5\n\n6(b) 1 ln(x2 −4)=−2t (+A ) M1 Use v= dx and integrate.\n2 dt\n1 DM1 Use initial condition.\nt=0, x=8, A= ln60\n2\n1 x2 −4 x2 −4 M1 Remove log.\nln  =−2t giving =e −4t\n2  60  60\nx= 4+60e −4t A1 CAO\n4\n© UCLES 2021 Page 11 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-on-33-q02",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2021-on-33-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2021-on-31-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_33-p06.png",
+          "/9231/answer-assets/9231_w21_ms_33-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4625,
+                  0.6583
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9236
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.606
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_33.pdf?download=true",
+        "mark_scheme_text": "2(a) Separate variables and integrate: M1 A1 Must include logs. Condone missing modulus.\ndv 1−2t2 \n=  dt so ln v =lnt−t2 +c\nv t\n \nv = Ate −t2 , −v= Ate −t2 , v=−Ate −t2 A1 CAO.\n3\n© UCLES 2021 Page 6 of 12\n\n2(b) −Ate −t2 1−2t2\n( )\nM1 Substituting their answer to part (a) into given formula\na= =−Ae −t2 1−2t2\nt\nt =1, a=5 ( A=5e ) M1 Use initial condition.\n( )\nForce = 5me1−t2 2t2 −1 A1 Use N2L, correct work only.\nAlternative method for question 2(b)\n( )\nv 1−2t2 M1 Use initial condition.\na= substitute t=1, a=5 so v=−5 Use N2L, correct work only.\nt\nSubstituting in their answer to part (a) so ( A=5e ) M1\n( )\nForce = 5me1−t2 2t2 −1 A1\n3\n© UCLES 2021 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-mj-31-q03",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 3,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-mj-31-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_31-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4529
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_31.pdf?download=true",
+        "mark_scheme_text": "3 dv 4000 400 M1 A1 Integrate.\n ; v A\ndt 5t43 5t42 Constant of integration needed for A1.\nt 0, v25 A25250 M1 Find constant.\ndx M1 Integrate and find constant.\nv :\nx805t41\nB\ndt\nx0, t0 B20\n80  100t  A1\nx 20  \n5t4  5t4\n5\n© UCLES 2022 Page 7 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-32-q03",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 3,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-mj-32-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-31-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_32-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4529
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_32.pdf?download=true",
+        "mark_scheme_text": "3 dv 4000 400 M1 A1 Integrate.\n ; v A\ndt 5t43 5t42 Constant of integration needed for A1.\nt 0, v25 A25250 M1 Find constant.\ndx M1 Integrate and find constant.\nv :\nx805t41\nB\ndt\nx0, t0 B20\n80  100t  A1\nx 20  \n5t4  5t4\n5\n© UCLES 2022 Page 7 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-33-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-mj-33-q05-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-mj-33-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_33-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4851
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4851,
+                  0.8413
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_33.pdf?download=true",
+        "mark_scheme_text": "5(a) 4v dv   4ex 12  ex B1\ndx\n1 1 M1 Expression of the correct form.\nv2  e2x 3exA\n2 2\n9 A1\nv4, x0, A\n2\nv2 e2x 6ex 9  3ex2 A1 AG\nMust see the factorisation.\n13ex Condone lack of justification for taking positive square root.\nv3ex \nex\n4\n\n5(b) dx 13ex ex M1* A1 Integration to obtain ln term\n so  dx1 dt\nCorrect answer with constant of integration\ndt ex 3ex 1\n1 ln  3ex 1  tB\n3\n1 DM1 Find the constant and substitute into their general solution.\nt 0, x0, B ln4\n3\n3ex 1\n3t ln\n4\n4 1 A1 OE\nxln e3t  \n3 3\n4\n© UCLES 2022 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-31-q04",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-on-31-q04-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-on-31-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_31-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.2611
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2611,
+                  0.3433
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3433,
+                  0.4118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4118,
+                  0.5085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5085,
+                  0.589
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.589,
+                  0.6301
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6301,
+                  0.6737
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6737,
+                  0.7147
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_31.pdf?download=true",
+        "mark_scheme_text": "4(a) m dv =50−2v2 dv =4 ( 25−v2) B1 N2L\ndt dt\n1 1 1 M1 Separate variables and use partial fractions.\n + dv=4dt\n10 5−v 5+v\n1 M1 A1 Integrate into log terms.\n(−ln(5−v)+ln(5+v))=4t+A\n(Note: formula on MF19).\n10\n1 M1 Use initial condition.\nUse t=0, v=3 to give A= ln4\n10\n1 5+v 5+v M1 Rearrange to make v the subject.\n4t = ln leading to =e40t\n10 4(5−v) 20−4v\n5\n( 4−e−40t) A1\nv=\n4+e−40t\n7\n\n4(b) As t→, v→5 B1\n1\n© UCLES 2022 Page 8 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-on-32-q04",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-on-32-q04-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-on-32-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_32-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.2659
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2659,
+                  0.3344
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3344,
+                  0.4037
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4037,
+                  0.4738
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4738,
+                  0.5431
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5431,
+                  0.5842
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5842,
+                  0.6253
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6253,
+                  0.6664
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_32.pdf?download=true",
+        "mark_scheme_text": "4(a) dv 500 1 B1 Sight of m or 5 is required.\n5v = − v2\ndx v 2\n10v2dv M1 Separate variables and attempt to integrate into a log term.\n=dx\n1000−v3\n− 10 ln ( 1000−v3) =x(+A) A1\n3\n10 M1 Evaluate constant: correct initial condition used.\nx=0, v=5, A=− ln875\n3\n10 875 M1 Make v the subject: correct use of logs.\nx= ln\n3 1000−v3\n1 A1 1\nv=(1000−875e−0.3x3 v=5(8−7e−0.3x3 : A0 if eln terms.\n   \n6\n\n4(b) Maximum value of v is 10 B1 No FT: result can be found from initial equation.\n1\n© UCLES 2022 Page 10 of 15"
+      }
+    },
+    {
+      "id": "9231-2022-on-33-q04",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-on-33-q04-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2022-on-33-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2022-on-31-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_33-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.2611
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2611,
+                  0.3433
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3433,
+                  0.4118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4118,
+                  0.5085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5085,
+                  0.589
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.589,
+                  0.6301
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6301,
+                  0.6737
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6737,
+                  0.7147
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_33.pdf?download=true",
+        "mark_scheme_text": "4(a) m dv =50−2v2 dv =4 ( 25−v2) B1 N2L\ndt dt\n1 1 1 M1 Separate variables and use partial fractions.\n + dv=4dt\n10 5−v 5+v\n1 M1 A1 Integrate into log terms.\n(−ln(5−v)+ln(5+v))=4t+A\n(Note: formula on MF19).\n10\n1 M1 Use initial condition.\nUse t=0, v=3 to give A= ln4\n10\n1 5+v 5+v M1 Rearrange to make v the subject.\n4t = ln leading to =e40t\n10 4(5−v) 20−4v\n5\n( 4−e−40t) A1\nv=\n4+e−40t\n7\n\n4(b) As t→, v→5 B1\n1\n© UCLES 2022 Page 8 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-31-q06",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-mj-31-q06-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-mj-31-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_31-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3795
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3795,
+                  0.8034
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_31.pdf?download=true",
+        "mark_scheme_text": "6(a) dv M1\nv 6v v9 and attempt to separate variables and integrate\ndx\n2 v9 6xA A1\nx2, v72 A6 M1 Use initial condition to find constant.\nv9x12\n9\nA1 Correct, AEF.\n4\n\n6(b)    d d x t 9  x2 2x  , xx dx 2 9dt    1 2    1 x  x 1 2    dx9dt M1 S   e a pa  rate b va   r d ia x b  le d s t a n d write in the form\n x xc\n1  x  A1 Integrate, any correct form.\nln 9tB\n2 x2\n1 1 M1 Use initial condition to find constant.\nt 0, x2 B ln\n2 2\n 2x  2x M1 Take logarithms\n18t ln  e18t \nx2 x2\n2e18t 2 A1 Any correct form\nx or x\n2e18t 2e18t 1\n5\n© UCLES 2023 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-32-q06",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-mj-32-q06-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-mj-32-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-31-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_32-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0678,
+              0.1436,
+              0.9311
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3795
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3795,
+                  0.8034
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_32.pdf?download=true",
+        "mark_scheme_text": "6(a) dv M1\nv 6v v9 and attempt to separate variables and integrate\ndx\n2 v9 6xA A1\nx2, v72 A6 M1 Use initial condition to find constant.\nv9x12\n9\nA1 Correct, AEF.\n4\n\n6(b)    d d x t 9  x2 2x  , xx dx 2 9dt    1 2    1 x  x 1 2    dx9dt M1 S   e a pa  rate b va   r d ia x b  le d s t a n d write in the form\n x xc\n1  x  A1 Integrate, any correct form.\nln 9tB\n2 x2\n1 1 M1 Use initial condition to find constant.\nt 0, x2 B ln\n2 2\n 2x  2x M1 Take logarithms\n18t ln  e18t \nx2 x2\n2e18t 2 A1 Any correct form\nx or x\n2e18t 2e18t 1\n5\n© UCLES 2023 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-33-q06",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-mj-33-q06-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-mj-33-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_33-p11.png",
+          "/9231/answer-assets/9231_s23_ms_33-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3779
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4472,
+                  0.7623
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8195
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_33.pdf?download=true",
+        "mark_scheme_text": "6(a) dv B1 Mass must be seen at this point or earlier.\nm mg1kv\n[SUVAT does not apply.]\ndt\n1 M1 Separate variables and integrate to logarithm.\n ln1kvgt A\nk\nA1 Correct, with constant of integration.\nt0, v0 [A0] M1 Use initial condition to evaluate their constant.\nv\n1 1ekgt A1 Any correct form with v as subject.\nFinal A0 if numerical value of g present.\nk\n5\n© UCLES 2023 Page 11 of 14\n\n6(b)\nk 0.05 and so\ndx\n20\n 1e0.5t *M1 Attempt to integrate if expression contains a term of\ndt the form bect .\nIntegrate: x20  t2e0.5t B A1 1 1 \nx t ekgt B\nk gk \nt0, x0 B40 DM1 Use initial condition to evaluate their constant.\nWhen v12, from part (a), e0.5t 10.05120.4, t2ln0.4 M1 1.83…\nx40ln0.4400.440 12.7 A1 5\n40ln 24\n2\nAlternative method for question 6(b)\ndv  1  *M1 Separate variables and write in integrable form\nv g1kv leading to  1  dvkgdx\ndx  1kv\n1 DM1 A1 Dependent on previous M1. Attempt to integrate.\nv ln1kvkgxB\nk\nv0, x0 B0 and k 0.05, v12 1 220ln0.40.5x M1 Dependent on both previous M1s.\nUse initial condition to evaluate their constant and\nuse v12\nx12.7 A1 5\n40ln 24\n2\n5\n© UCLES 2023 Page 12 of 14"
+      }
+    },
+    {
+      "id": "9231-2023-on-31-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-on-31-q02-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-on-31-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_31-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6068
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6068,
+                  0.689
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_31.pdf?download=true",
+        "mark_scheme_text": "2(a) dv B1\n2 =2g−0.2v2\ndt\ndv M1 Integrate to a ln term of the correct form.\nSeparate variables and attempt to integrate =dt\n0.1\n( 100−v2)\n1 10+v A1\nln\n \n=0.1t+c\n20 10−v\n1 M1 Use initial condition.\nt=0, v=5, c= ln3\n20\n10+v 10+v M1 Rearrange, removing ln.\n2t =ln , e2t =\n3(10−v) 3(10−v)\n30−10e−2t A1 AEF\nv=\n3+e−2t\n6\n\n2(b) v→10 B1FT FT from expression of correct form.\n1\n© UCLES 2023 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-32-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-on-32-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_32-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1374,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.382
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4416,
+                  0.8775
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_32.pdf?download=true",
+        "mark_scheme_text": "2 dv 150 450 M1 Allow sign errors.\n0.5v = −\ndx (x+1)2 (x+1)3\n300 450 M1A1 Correct powers, allow sign errors.\nIntegrate: 0.5v2 =− + + A\nx+1 (x+1)2\nx=0, v=20; A=50 M1 Use initial condition.\n100(x2 −4x+4) A1 AEF\nRearrange: v2 =\n(x+1)2\n100(x−2)2 10(x−2) A1\nv2 = so v=\n(x+1)2 (x+1)\n20−10x\nFrom initial condition, sign must be negative, v= Signs dealt with convincingly.\nx+1\n6\n© UCLES 2023 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-33-q02",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-on-33-q02-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2023-on-33-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2023-on-31-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_33-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6068
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6068,
+                  0.689
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_33.pdf?download=true",
+        "mark_scheme_text": "2(a) dv B1\n2 =2g−0.2v2\ndt\ndv M1 Integrate to a ln term of the correct form.\nSeparate variables and attempt to integrate =dt\n0.1\n( 100−v2)\n1 10+v A1\nln\n \n=0.1t+c\n20 10−v\n1 M1 Use initial condition.\nt=0, v=5, c= ln3\n20\n10+v 10+v M1 Rearrange, removing ln.\n2t =ln , e2t =\n3(10−v) 3(10−v)\n30−10e−2t A1 AEF\nv=\n3+e−2t\n6\n\n2(b) v→10 B1FT FT from expression of correct form.\n1\n© UCLES 2023 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-31-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-mj-31-q06-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-mj-31-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_31-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5254,
+                  0.8276
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_31.pdf?download=true",
+        "mark_scheme_text": "6(a) dv 1 dv 1 *M1 Separate variables and attempt to integrate both\n2  2v12 et so  etdt\ndt 10 2v12 20 sides.\nWhere p and q are constants.\np\nqet  A\n2v1\n1 1 A1 AEF\n  et  A\n22v1 20\n 3  DM1 Substituting the boundary condition and obtain a\nt0, v3, A\n\n\n value.\n 20\n1 5et *M1 A1 Find v in terms of t . AEF.\nv \n2 3et 1\n5\n\n6(b) Integrate: x ptqln(ret s) B *M1\n1 5 A1 AEF\nx t ln(3et 1) B\n2 3\n5 DM1 Substituting the boundary condition and obtain a\nt 0, x1, B1 ln2\nvalue.\n3\n1 5 (3et 1) A1 AEF\nx1 t ln\n2 3 2\n4\n© Cambridge University Press & Assessment 2024 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-32-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-mj-32-q06-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-mj-32-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-31-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_32-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5254
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5254,
+                  0.8276
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_32.pdf?download=true",
+        "mark_scheme_text": "6(a) dv 1 dv 1 *M1 Separate variables and attempt to integrate both\n2  2v12 et so  etdt\ndt 10 2v12 20 sides.\nWhere p and q are constants.\np\nqet  A\n2v1\n1 1 A1 AEF\n  et  A\n22v1 20\n 3  DM1 Substituting the boundary condition and obtain a\nt0, v3, A\n\n\n value.\n 20\n1 5et *M1 A1 Find v in terms of t . AEF.\nv \n2 3et 1\n5\n\n6(b) Integrate: x ptqln(ret s) B *M1\n1 5 A1 AEF\nx t ln(3et 1) B\n2 3\n5 DM1 Substituting the boundary condition and obtain a\nt 0, x1, B1 ln2\nvalue.\n3\n1 5 (3et 1) A1 AEF\nx1 t ln\n2 3 2\n4\n© Cambridge University Press & Assessment 2024 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-33-q07",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-mj-33-q07-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-mj-33-q07-p02.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-mj-33-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_33-p14.png",
+          "/9231/answer-assets/9231_s24_ms_33-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4899
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4899,
+                  0.7454
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2909
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_33.pdf?download=true",
+        "mark_scheme_text": "7(a) dv B1 No marks in this part if suvat used.\nm m10v\ndt\nMust have sight of m (for example in F = ma).\nln10v t A or lnv10t A *M1 A1 Separate variables and integrate to obtain a ln\nterm. Constant may be omitted.\nConstant needed for A1\nUse t 0, v50: Aln 40 DM1 Find constant, dependent on previous M1.\nMay use limits instead.\n0.1vet 4et M1 Remove all logs .\nv1040et A1 Correct work only .\n6\n\n7(b) x10t40et B M1 No marks in this part if suvat used in part (a) or\npart (b).\nIntegrate their answer to part (a).\nConstant may be omitted.\nUse t 0, x0: B40 M1 Use initial condition in their expression for x in\nterms of t .\nx10t40et 40 A1\n3\n© Cambridge University Press & Assessment 2024 Page 14 of 15\n\n7(c) 1 M1 No marks in this part if suvat used in part (a) part\nWhen v15, et  , t 2.08 or ln 8\n(b) or part (c).\n8\nFind value of t from their answer to part (a).\nx 55.8 (metres) A1 Note 35 + 10 ln 8 scores A0.\n2\n© Cambridge University Press & Assessment 2024 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-on-31-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 5,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-on-31-q05-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-on-31-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_31-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5912,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1974
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1974,
+                  0.2482
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2482,
+                  0.2917
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2917,
+                  0.3449
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3449,
+                  0.386
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.386,
+                  0.4883
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4883,
+                  0.5415
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5415,
+                  0.5947
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5947,
+                  0.6438
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6438,
+                  0.6849
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_31.pdf?download=true",
+        "mark_scheme_text": "5(a) dx  4  M1 Separate variables, obtain RHS in integrable form.\n= −1dt\nx t+1 \nln x =4ln t+1−t+ A A1\nt=0, x=5: A=ln5 M1\nx=5(t+1)4 e−t A1\n4\n\n5(b) v=(3−t)5(t+1)3 e−t M1\nAcceleration = dv =5e−t ( −(t+1)3 +(3−t)3(t+1)2 −(3−t)(t+1)3)\ndt\nAcceleration =\n5e−t(t+1)2(5−t)(1−t) AEF\nF=2acceleration, so at F =10e−t(t+1)2(5−t)(1−t) M1\nAt t=3, magnitude of force is 640e−3 N A1 31.9 N\n3\n© Cambridge University Press & Assessment 2024 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2024-on-32-q07",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-on-32-q07-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-on-32-q07-p02.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-on-32-q07-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_32-p18.png",
+          "/9231/answer-assets/9231_w24_ms_32-p19.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2506
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2506,
+                  0.4907
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4907,
+                  0.5342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5342,
+                  0.5753
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5753,
+                  0.6978
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2699,
+                  0.3392
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.3852
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3852,
+                  0.4891
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          18,
+          19
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_32.pdf?download=true",
+        "mark_scheme_text": "7(a) dv B1 Use of suvat means 0 marks in this part\nm =mg−0.1mv2\nNote that no mg term means 0 marks in this part.\ndt\ndv\nMust see m, may be cancelled before a = used\ndt\ndv =10−0.1v2 = 1 ( 100−v2) M1*\ndt 10\ndv 1\n= dt\n100−v2 10\nSeparate variables and integrate. May see partial\nfractions, but integral is on Formula sheet,\nv+10 allow missing +A for M1 only\nln\n \n=2t+A\n10−v\nA1 Must see modulus sign\nUse t=0, v=0, A=0 DM1\nRemove logs to obtain v in terms of t M1\n10 ( e2t −1 ) A1 10 ( 1−e−2t)\nv= aef v=\ne2t +1 1+e−2t\n6\n© Cambridge University Press & Assessment 2024 Page 18 of 19\n\n7(b)\nv\ndv\n=\n1 ( 100−v2) M1* Use of suvat means 0 marks in this part\ndx 10\nSeparate variables and integrate, allow missing\n+A for M1 only.\n1 ( ) 1\n− ln 100−v2 = x+B\n2 10\nA1 For A1, allow missing modulus sign\n1 DM1\nUse x=0, v=0, B=− ln100\n2\nRemove logs to obtain v2 in terms of x M1\nx A1 AEF\n−\nv2 =100(1−e 5) Allow 10g instead of 100.\n5\n© Cambridge University Press & Assessment 2024 Page 19 of 19"
+      }
+    },
+    {
+      "id": "9231-2024-on-33-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 5,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-on-33-q05-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2024-on-33-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2024-on-31-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_33-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5912,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1974
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1974,
+                  0.249
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.249,
+                  0.2925
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2925,
+                  0.3465
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3465,
+                  0.3868
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3868,
+                  0.4891
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4891,
+                  0.5431
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5431,
+                  0.5963
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5963,
+                  0.6446
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6446,
+                  0.6857
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_33.pdf?download=true",
+        "mark_scheme_text": "5(a) dx  4  M1 Separate variables, obtain RHS in integrable form.\n= −1dt\nx t+1 \nln x =4ln t+1−t+ A A1\nt=0, x=5: A=ln5 M1\nx=5(t+1)4 e−t A1\n4\n\n5(b) v=(3−t)5(t+1)3 e−t M1\nAcceleration = dv =5e−t ( −(t+1)3 +(3−t)3(t+1)2 −(3−t)(t+1)3)\ndt\nAcceleration =\n5e−t(t+1)2(5−t)(1−t) AEF\nF=2acceleration, so at F\n=10e−t(t+1)2(5−t)(1−t) M1\nAt t=3, magnitude of force is 640e−3 N A1 31.9 N\n3\n© Cambridge University Press & Assessment 2024 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2025-mj-31-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-mj-31-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_31-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5077
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5077,
+                  0.7309
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_31.pdf?download=true",
+        "mark_scheme_text": "1(a) dv B1 Correct use of N2L.\nx3 +4x=8v\ndx\n(x3+4x) dx=8v dv M1 Attempt to integrate by separating variables.\ndv\nMust have v .\n4v2 = 1x4 +2x2 +c dx\n4\nMust include +c.\nv2 = 1 x4 + 1x2 +1  = ( 1x2 +1 )2 A1 Use initial conditions to find c and rearrange to\n16 2  4  obtain an expression for v in terms of x.\nv= 1x2 +1 x2 +4\n4 Condone v= .\n4\nCondone omitted explanation for choosing\npositive v.\n3\n\n1(b) dx  1 M1 Separate variables and integrate totan−1 form.\n= 1x2 +1 leading to  dx=dt .\ndt 4  1x2 +1 Only FT their v of the form ax2 +b.\n4\nt=4   1 dx=2tan−1(1x )+C\n x2 +4 2\nC=0 so x=2tan (1t ) A1 Must have +C and statement that C=0.\n2\n2\n© Cambridge University Press & Assessment 2025 Page 9 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-32-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-mj-32-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_32.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-31-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_32-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5077
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5077,
+                  0.7309
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_32.pdf?download=true",
+        "mark_scheme_text": "1(a) dv B1 Correct use of N2L.\nx3 +4x=8v\ndx\n(x3+4x) dx=8v dv M1 Attempt to integrate by separating variables.\ndv\nMust have v .\n4v2 = 1x4 +2x2 +c dx\n4\nMust include +c.\nv2 = 1 x4 + 1x2 +1  = ( 1x2 +1 )2 A1 Use initial conditions to find c and rearrange to\n16 2  4  obtain an expression for v in terms of x.\nv= 1x2 +1 x2 +4\n4 Condone v= .\n4\nCondone omitted explanation for choosing\npositive v.\n3\n\n1(b) dx  1 M1 Separate variables and integrate totan−1 form.\n= 1x2 +1 leading to  dx=dt .\ndt 4  1x2 +1 Only FT their v of the form ax2 +b.\n4\nt=4   1 dx=2tan−1(1x )+C\n x2 +4 2\nC=0 so x=2tan (1t ) A1 Must have +C and statement that C=0.\n2\n2\n© Cambridge University Press & Assessment 2025 Page 9 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-33-q03",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-mj-33-q03-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-mj-33-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_33.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_33-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4577
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4577,
+                  0.8106
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_33.pdf?download=true",
+        "mark_scheme_text": "3(a) dv B1 Correct use of N2L with m seen.\n−mg−mkv2 =mv\ndx\ndx=−   v dv leading to x=− 1 ln ( g+kv2)+c. M1 A Co tt r e r m ec p t t f t o o r m in . t e A g l r l a o t w e b m y i s s s e i p n a g r a + ti c ng . variables.\n g+kv2 2k\nv=U when x=0, so c=\n1\nln\n( g+kU2)\n.\nM1\n2k\n1 g+kU2  A1 AG, shown convincingly.\nx= ln  (metres)\n2k\n\ng+kv2\n\n4\n\n3(b) dv *M1 Attempt to integrate by separating variables.\n10+ 1 v2 =−\n40 dt\n 40\ndt=− dv\n400+v2\nt=−40tan−1( 1 v )(+C) A1 Correct integration.\n20 20\nWhen t =0,v=20, so C = 1π DM1 Find C and substitute v=0 to find value for t.\n2\nt =−2tan−1(0)+ 1π\n2\nt=1.57 (seconds) A1 CWO, accept final answer of 1π.\n2\n4\n© Cambridge University Press & Assessment 2025 Page 11 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-34-q02",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-mj-34-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_34.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_34-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.473
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.473,
+                  0.892
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_34.pdf?download=true",
+        "mark_scheme_text": "2(a) dv M1 N2L (m must be seen, possibly as F = ma), no extra terms.\nm =−2mv3\nAttempt to integrate by separating variables, allow sign errors.\ndt\nv−3dv=−2dt Allow errors in coefficient of v−2.\nAllow missing +A.\n−1v−2 =−2t+ A A1 Any correct equivalent form.\n2\nWhen t =0, v=1 leading to A=−1 . M1 Use correct initial conditions to find value for A.\n2\n1 A1 1\nv= AEF, A0 for  .\n4t+1 4t+1\nSC B2 for complete solution except for m not seen.\n4\n\n2(b) dx 1 M1 FT FT their answer to part 2(a).\n= so x= 1 4t+1 [+B]\ndt 4t+1 2 Allow missing +B for this mark.\nWhen t =0, x=0 leading to B=−1 . M1 Use correct initial conditions to find value for B.\n2\nWhen t =6, x=2(metres). A1 CAO\nAlternative method for question 2(b)\n 6 1 6 M1 FT Integration attempt, FT their answer to part 2(a).\nx= dt=1 4t+1 Ignore limits.\n 4t+1\n2 \n0\n0\nx= 1 25−1 1 M1 Substitute correct limits.\n2 2\nx= 2 (metres) A1 CAO\n3\n© Cambridge University Press & Assessment 2025 Page 10 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-31-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-31-q03-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-31-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_31.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_31-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5987
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5987,
+                  0.747
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_31.pdf?download=true",
+        "mark_scheme_text": "3(a) dv =−1 ( v2 +4 ) *M1 Forming differential equation and integrating to a term\ndt 2 involving an inverse tangent. Condone omission of +A.\n1tan−1(1v ) =−1t +A Allow M1 for integrating dv = 1 ( v2 +4 ) to obtain a term\n2 2 2 dt 2\ninvolving an inverse tangent.\nA1 CWO, condone omission of +A.\nt=0, v=2 : A=1tan−1(2) =1π DM1 Use initial condition to find constant.\n2 2 8\ndx DM1 Integrate into term involving ln of cosine or sine.\nv= =2tan\n(1π−t )\ndt 4 Accept modulus in ln term.\nOE, for example\nx=2ln ( cos(t−1π)) +B\n4 v=−2tan(t−1π), x=2ln cos(t−1π) +B.\n4 4\nx=0, t=0: B=ln2 A1 Use initial condition and obtain correct expression.\nAEF, may see an expression in terms of sec.\nx=2ln ( cos(t−1π)) +ln2 =ln ( 2cos2(t−1π))\n4  4  Accept modulus in ln term.\n5\n\n3(b)\n2ln\n( cos(t−1π))\n+ln2=0\nM1 Solve equation to find a value for t.\n4\nt = 1π A1 CWO\n2\n2\n© Cambridge University Press & Assessment 2025 Page 11 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-32-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-32-q07-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-32-q07-p02.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-32-q07-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_32.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_32-p15.png",
+          "/9231/answer-assets/9231_w25_ms_32-p16.png",
+          "/9231/answer-assets/9231_w25_ms_32-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5987
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.8912
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5036
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5036,
+                  0.6906
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_32.pdf?download=true",
+        "mark_scheme_text": "7(a) dv B1 Must have m.\n−mgkv−mg =m\ndt\n1 1 *M1 Separate variables and integrate to a natural\nt=−  dv\nlogarithm term.\ngkv+\nIgnore modulus signs in this part.\n1\nt=− ln(kv+) +C\ngk\n1 DM1 Use initial condition to find constant OR use\nWhen v = u, t = 0: C = ln(kU +)\ncorrect limits.\ngk\nDependent on having integrated to obtain a\nnatural logarithm term.\n1 1 A1 AG, shown convincingly.\nt=− ln(kv+)+ ln(kU +)\nMust see an intermediate step before reaching\ngk gk\ngiven result.\n1 kU + Not dependent on B1.\nt = ln \ngk  kv+\n4\n© Cambridge University Press & Assessment 2025 Page 15 of 17\n\n7(b) dv M1 Three terms in equation of motion, separating\n−2v−2=v\n5 dx variables and expressing integrand in a form\nthat can be directly integrated.\n v  5 \nx=−5 dv=−51− dv May be in terms of k,U and , for example\n2v+5 2 v+5\n1   \nx=− gk      1− v+ k  k    dv.\nUse of suvat in this part cannot be awarded\nany credit.\nx=−5v+ 25ln(v+5) +C M1 Correct form.\n2 2\nMay be in terms of k,U and , for example\n1   \nx=− v+ lnv+ +C .\ngk gk2  k \nWhen x=0, v=10: C =25− 25ln(15) M1 Use initial condition to find constant OR use\n2\ncorrect limits in a definite integral.\nWhen v=0, x=25− 25ln(15)+ 25ln(5)=11.3 [m] A1\n2 2\nAlternative method for question 7(b)\n2 M1 Rearrange answer to part 7(a) in the form\n 15  − t\nFrom part (a), t= 5ln   , v=15e 5 −5 v=aebt +c.\n2 v+5\nUse of suvat in this part cannot be awarded\nany credit.\nx=−75e− 5 2t −5t +B M1 Integrate to correct form.\n2\nWhen t=0, x=0, B=75, x=−75e− 5 2t −5t+75 M1 Use initial condition to find constant OR use\n2 2 2 correct limits in a definite integral.\nWhen v=0, t =2.5ln3, x=25− 25ln3=11.3 [m] A1\n2\n© Cambridge University Press & Assessment 2025 Page 16 of 17\n\n7(b) Alternative method for question 7(b)\nFrom part (a), t= 5 2 ln   v 1 + 5 5    , v=15e− 5 2t −5 M1 R v e = ar a r e a b n t g + e c a . n swer to part 7(a) in the form\nUse of suvat in this part cannot be awarded\nany credit.\nWhen v=0, t=2.5ln3 so x= 2.5ln3( 15e− 5 2t −5 ) dt M1\n0\n2.5ln3 M1 Integrate to correct form.\nx=−75e−\n5\n2t −5t\n 2 \n0\nx=−751−512.5ln3− ( −75) =25−25ln3=11.3 [m] A1\n2 3 2 2\n4\n\n7(c) \"11.3\" \"11.3\" M1 Divide their x from part 7(b) by the value of t\nAverage speed = =\n1 0.0410+0.2 2.5ln3 when v = 0 using the given answer from part\nln  7(a). Condone if their x from part 7(b) is\n100.04  0.2 \nobtained using suvat.\n4.10 [ms–1] A1 4.102, accept values in the range 4.10 – 4.11.\n2\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-33-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-33-q03-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-33-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_33.pdf?download=true",
+      "duplicate_of": "9231-2025-on-31-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_33-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5987
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5987,
+                  0.747
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_33.pdf?download=true",
+        "mark_scheme_text": "3(a) dv =−1 ( v2 +4 ) *M1 Forming differential equation and integrating to a term\ndt 2 involving an inverse tangent. Condone omission of +A.\n1tan−1(1v ) =−1t +A Allow M1 for integrating dv = 1 ( v2 +4 ) to obtain a term\n2 2 2 dt 2\ninvolving an inverse tangent.\nA1 CWO, condone omission of +A.\nt=0, v=2 : A=1tan−1(2) =1π DM1 Use initial condition to find constant.\n2 2 8\ndx DM1 Integrate into term involving ln of cosine or sine.\nv= =2tan\n(1π−t )\ndt 4 Accept modulus in ln term.\nOE, for example\nx=2ln ( cos(t−1π)) +B\n4 v=−2tan(t−1π), x=2ln cos(t−1π) +B.\n4 4\nx=0, t=0: B=ln2 A1 Use initial condition and obtain correct expression.\nAEF, may see an expression in terms of sec.\nx=2ln ( cos(t−1π)) +ln2 =ln ( 2cos2(t−1π))\n4  4  Accept modulus in ln term.\n5\n\n3(b)\n2ln\n( cos(t−1π))\n+ln2=0\nM1 Solve equation to find a value for t.\n4\nt = 1π A1 CWO\n2\n2\n© Cambridge University Press & Assessment 2025 Page 11 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-34-q05",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-34-q05-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2025-on-34-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_34.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_34-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.8719
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_34.pdf?download=true",
+        "mark_scheme_text": "5(a) dv B1 m must be seen.\nmv =−0.025v2m−10m\ndx\n v *M1 Separate variables and integrate to a term involving\n dv=−dx\n10+0.025v2\nln ( av2 +b ) or ln\n\n\nav+b\n .\n pv+q\n−0.025x+c= 1ln ( v2 +400 )\n2\nA1 Ignore modulus signs.\nCondone missing +c.\nOE, for example −x+c=20ln ( v2 +400 ) .\nc= 1ln800 DM1 Use initial condition to find constant of integration.\n2\nA1 AEF\nv=20 2e− 2 1 0 x −1\n5\n\n5(b) dv M1 Equation and integration to a term involving tan−1.\nm =−0.025v2m−10m\ndt Accept missing m.\n 1\n−dt= dv\n10+0.025v2 A1 Condone missing +k .\nv\n−t+k=2tan−1\n20\nk=2tan−120 =1π M1 v\n20 2 Use initial condition with a term involving tan−1  .\na\nv=20tan (1π−1t ) A1\n4 2\n4\n© Cambridge University Press & Assessment 2025 Page 14 of 18"
+      }
+    },
+    {
+      "id": "9231-2026-mj-31-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2026-mj-31-q03-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2026-mj-31-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-31.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_31-p12.png",
+          "/9231/answer-assets/9231_s26_ms_31-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9401
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8074
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9401
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8961
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-31.pdf?download=1",
+        "mark_scheme_text": "3(a)\n© Cambridge University Press & Assessment 2026 Page 12 of 22\n8 − 0 .5 v 2 = 6 .4 v\nd\nd\nv\nx\n*B1 Correct use of Newton’s second law – acceleration\nmust be v\nd\nd\nv\nx\n.\n 6.4v *M1 Separate variables correctly (from a differential\nx= dv=−6.4ln8−0.5v2 +c\n8−0.5v2\nequation of the form\nor\n 6.4v\nx=− dv=−6.4ln 0.5v2 −8 +c\n0.5v2 −8\n2\nd\nd\n   + v = v\nv\nx\n) and obtain an\nequation of the form x = k\n1\nln ( k\n2\n+ k\n3\nv 2 ) where k\n1\n, k\n2\nand k\n3\nare non-zero constants OR\nx= Aln(k +k v)+Bln(k +k v) where A and B\n1 2 3 4\nmust have the same sign. Condone lack of +c.\nx=−6.4ln8−0.5v2 +c (*) A1\nOE, for example,\nor\nx=−6.4ln 0.5v2 −8 +c (**)\n− 12 ln ( 4 − v ) − 12 ln ( 4 + v ) =\n1\nx\n2 .8\n+ c .\nCondone lack of modulus signs in (*). However, if\nsolving x = −\n\n0\n6\n.5\n.4\n2 v\nv\n− 8\nd v then modulus must be\nincluded in (**). Condone lack of +c.\nx = 0 , v = 0  c = 6 .4 ln 8 DM1 Use correct initial conditions to find c.\nNote that 0 = − 6 .4 ln ( 0 − 8 ) + c leading to a value of c\nis DM0.\n1 .3 7 m s–1 A1 WWW\nAWRT 1.37 (1.3711489…) – or exact, for example,\nv = 4 1 − e\n−\n18\n.\n5\nTrace ID: PC-76076FFBDF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(b) dv B1 Correct use of Newton’s second law – acceleration\n8−0.5v2 =6.4\ndt\nmust be\n© Cambridge University Press & Assessment 2026 Page 13 of 22\nd\nd\nv\nt\n.\n 12.8 4+v M1 Separate variables correctly (from a differential\nt= dv=1.6ln +c\n16−v2 4−v equation of the form 2 d\nd\n   + v = v\nt\n) and obtain an\nequation of the form\nt = A ln ( k\n1\nv + k\n2\n) + B ln ( k\n3\nv + k\n4\n) where\nA , B , k\n1\n, k\n2\n, k\n3\nand k are non-zero constants but A\n4\nand B must have different signs.\nAllow a r t a n h ( )   t = v for any , 0   where\n1 .   \n4+v\nt =1.6ln +c(*)\n4−v\nor\nt = − 1 .6 ( ln v − 4 − ln v + 4 ) + c\nA1 Allow unsimplified and\n(**)\nt = 3 .2 a r t a n h ( 14 v ) + c .\nCondone lack of +c. Condone lack of modulus signs\nin (*), but in (**) must see modulus sign on at least\nthe ln ( v − 4 ) term.\nFind c: t = 0 when v = 0  c = 0\nt = 1 .6 ln\n4\n4\n+\n−\nv\nv\n(*)\nor\nt = 1 .6 ln\n4\nv\n+\n−\nv\n4\nA1 As a minimum must state, ‘\n(**)\nt = 0 , v = 0  c = 0 ’.\nISW if re-arranged to make v the subject.\nAllow as two separate log terms.\nAllow t = 3 .2 a r t a n h ( 14 v ) .\nCondone lack of modulus sign for (*) but required in\n(**) in at least the ln ( v − 4 ) term.\nIf answer is in terms of x, for example\n4+x\nt =1.6ln , then maximum B1 M1 A0 A0\n4−x\npossible. Allow recovery for full marks.\n4\nTrace ID: PC-76076FFBDF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-32-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 3,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2026-mj-32-q03-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2026-mj-32-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-32.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_32-p12.png",
+          "/9231/answer-assets/9231_s26_ms_32-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0667,
+              0.1306,
+              0.9322
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8074
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0667,
+              0.1306,
+              0.9322
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8952
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-32.pdf?download=1",
+        "mark_scheme_text": "3(a)\n© Cambridge University Press & Assessment 2026 Page 12 of 22\n8 − 0 .5 v 2 = 6 .4 v\nd\nd\nv\nx\n*B1 Correct use of Newton’s second law – acceleration\nmust be v\nd\nd\nv\nx\n.\nx = \n8\n6\n−\n.4 v\n0 .5 v 2\nd v = − 6 .4 ln 8 − 0 .5 v 2 + c\nor\nx = − \n0\n6\n.5\n.4\n2 v\nv\n− 8\nd v = − 6 .4 ln 0 .5 v 2 − 8 + c\n*M1 Separate variables correctly (from a differential\nequation of the form 2 d\nd\n   + v = v v\nx\n) and obtain an\nequation of the form x = k 1 ln ( k 2 + k 3 v 2 ) where k 1 , k 2\nand k\n3\nare non-zero constants OR\nx = A ln ( k\n1\n+ k\n2\nv ) + B ln ( k\n3\n+ k\n4\nv ) where A and B\nmust have the same sign. Condone lack of +c.\nx = − 6 .4 ln 8 − 0 .5 v 2 + c (*)\nor\nx = − 6 .4 ln 0 .5 v 2 − 8 + c\nA1\nOE, for example,\n(**)\n− 12 ln ( 4 − v ) − 12 ln ( 4 + v ) =\n1\nx\n2 .8\n+ c .\nCondone lack of modulus signs in (*). However, if\nsolving x = −\n\n0\n6\n.5\n.4\n2 v\nv\n− 8\nd v then modulus must be\nincluded in (**). Condone lack of +c.\nx=0,v=0c=6.4ln8 DM1 Use correct initial conditions to find c.\nNote that 0=−6.4ln(0−8)+c leading to a value of\nc is DM0.\n1 .3 7 m s–1 A1 WWW\nAWRT 1.37 (1.3711489…) – or exact, for example,\nv = 4 1 − e\n−\n18\n.\n5\nTrace ID: PC-852B15CDF8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(b)\n© Cambridge University Press & Assessment 2026 Page 13 of 22\n8 − 0 .5 v 2 = 6 .4\nd\nd\nv\nt\nB1 Correct use of Newton’s second law – acceleration\nmust be\nd\nd\nv\nt\n.\n 12.8 4+v M1 Separate variables correctly (from a differential\nt= dv=1.6ln +c\n16−v2 4−v equation of the form 2 d\nd\n   + v = v\nt\n) and obtain an\nequation of the form\nt = A ln ( k\n1\nv + k\n2\n) + B ln ( k\n3\nv + k\n4\n) where\nA , B , k\n1\n, k\n2\n, k\n3\nand k\n4\nare non-zero constants but A\nand B must have different signs.\nAllow a r t a n h ( )   t = v for any ,0 where\n1 .   \n4+v\nt =1.6ln +c(*)\n4−v\nor\nt = − 1 .6 ( ln v − 4 − ln v + 4 ) + c\nA1 Allow unsimplified and t=3.2artanh (1v ) +c.\n4\nCondone lack of +c. Condone lack of modulus signs\nin (*), but in (**) must see modulus sign on at least\nthe (**) ln ( v − 4 ) term.\nFind c: t = 0 when v = 0  c = 0\nt = 1 .6 ln\n4\n4\n+\n−\nv\nv\nA1 As a minimum must state, ‘t=0,\n(*)\nor\n4+v\nt =1.6ln (**)\nv−4\nv = 0  c = 0 ’.\nISW if re-arranged to make v the subject.\nAllow as two separate log terms.\nAllow t = 3 .2 a r t a n h ( 14 v ) .\nCondone lack of modulus sign for (*) but required in\n(**) in at least the ln ( v − 4 ) term.\nIf answer is in terms of x, for example\nt = 1 .6 ln\n4\n4\n+\n−\nx\nx\n, then maximum B1 M1 A0 A0\npossible. Allow recovery for full marks.\n4\nTrace ID: PC-852B15CDF8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-33-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2026-mj-33-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-33.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_33-p10.png",
+          "/9231/answer-assets/9231_s26_ms_33-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.9911
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.801
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-33.pdf?download=1",
+        "mark_scheme_text": "2 EITHER:\n© Cambridge University Press & Assessment 2026 Page 10 of 20\nm v\nd\nd\nv\nx\n= − k\n1\nx 2\n(*B1\nN2L to form a differential equation in terms of v\nd\nd\nv\nx\n.\nAccept k.\nB0 for m v\nd\nd\nv\nx\n= − k\n1\nd 2\n.\n m v d v = −\n k\nx 2\nd x leading to\nm v\n2\n2\n=\nk\nx\n+ c\n*M1 Separate variables correctly and integrate to obtain an\nequation of the form m v 2\nx\n( c )\n\n= + where 0.\nCondone omission of +c.\n 1212 m\nm\nv\nu\n2\n2\n=\n1\n4\n *B1 Use kinetic energy loss to find v when x= 1d.\nv2 =1u2 or v=1u 2\n4 2 Implied by x = 12 d and v= 1u as a boundary condition.\n2\nx=d, v=u \nm u\n2\n2\n=\nk\nd\n+ c\nDM1 Use both sets of boundary conditions correctly to obtain two\nequations in c, k and d using their\nmu2 2k\nx= 1d, v= 1u  = +c\n2 2 8 d\nm v\n2\n2\n=\nk\nx\n+ c .\nBe aware k can be negative here, k =  38 m d u 2 .\nc may already have been found, c =  78 m u 2 .\n1\n4\n k\nd\n+ c\n\n=\n2\nd\nk\n+ c implies B1M1.\n−3mdu2 7mu2 DM1 Dependent on all marks so far.\n0= 8 + Substitute\nx 8\nv = 0 .\nc = −\n7\n3\nk\nd\nk 7k\n0= −\nd 3d\n3d A1) SC B3 for correct answer if m is not present throughout.\n7\nTrace ID: PC-202C151F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2 OR:\nAlternative method with x measured from A.\n© Cambridge University Press & Assessment 2026 Page 11 of 20\nm v\nd\nd\nv\nx\n= − k\n( d\n1\n− x ) 2\n(*B1\nN2L to form a differential equation in terms of v\nd\nd\nv\nx\n.\nAccept k.\n m v d v = −\n\n( d\nk\n− x ) 2\nd x leading to\nm v\n2\n2\n= −\n( d\nk\n− x )\n+ c\n*M1 Separate variables correctly and integrate to obtain an\n\nequation of the form mv2 = (+c) where 0.\n(d −x)\nCondone omission of +c.\n 1212 m\nm\nv\nu\n2\n2\n=\n1\n4\n *B1 Use kinetic energy loss to find v when\nv2 =1u2 or v=1u\n4 2\nx = 12 d .\nImplied by x = 12 d and v= 1u as a boundary condition.\n2\nx = 0 , v = u\nmu2 k\n =− +c\n2 d\nx= 1d, v= 1u\n2 2\n\nm u\n8\n2\n= −\n( d −\nk\n12 d )\n+ c\nDM1 Use both sets of boundary conditions correctly to obtain two\nmv2 k\nequations in c, k and d using their =− +c.\n2 (d −x)\nBe aware k can be negative here, k =  38 m d u 2 .\nc may already have been found, c=7mu2.\n8\n3mdu2 7mu2 M1 Dependent on all marks so far.\n0= 8 + Substitute v=0.\n(d−x) 8\nx = 47 d , minimum distance = d − 47 d = 37 d A1) SC B3 for correct answer if m is not present throughout.\nAvailable marks 6\nTrace ID: PC-202C151F9E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-34-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "34",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2026-mj-34-q05-p01.png",
+        "/9231/9231-topic-35-linear-motion-under-a-variable-force/assets/9231-2026-mj-34-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-34.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_34-p15.png",
+          "/9231/answer-assets/9231_s26_ms_34-p16.png",
+          "/9231/answer-assets/9231_s26_ms_34-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4198
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8187
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.9089
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-34.pdf?download=1",
+        "mark_scheme_text": "5(a) The initial velocity u > 0 and the initial acceleration\n© Cambridge University Press & Assessment 2026 Page 15 of 25\nu 2 − k u 2  0 . B1 The following three parts are all required:\n• u > 0 or initial velocity > 0 or in words (for\nexample, initial velocity is positive).\nHowever, ‘velocity is > 0’ only is B0.\n• The expression u2 −ku2explicitly seen\n(OE, for example, − u 2 ( k − 1 ) not with m).\n• a < 0 OE (for example, u 2 − k u 2 < 0, ‘the\nacceleration is negative’ condone lack of\n‘initial’ as this is covered by seeing the\ncorrect expression).\n1\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n5(b) mv dv =m ( v2 −ku2) or v dv =v2 −ku2 B1 Acceleration must be v dv .\ndx dx dx\n v\nx= dvx= 1ln v2 −ku2 +c\nv2 −ku2 2\nor\n© Cambridge University Press & Assessment 2026 Page 16 of 25\nx = − \nk u 2\nv\n− v 2\nd v  x = 12 ln k u 2 − v 2 + c\n*M1 Separate variables correctly and obtain an\nequation of the form x = A ln B v 2 + C k u 2 where\nA, B and C are non-zero constants.\nOr x = A ln ( B v + C k u ) + D ln ( E v + F k u ) where\nA, B, C, D, E and F are non-zero constants, but\nA and D must have the same sign.\nCondone lack of modulus and condone no +c.\nx\n\n=\nc\n0 ,\n=\nv\n−\n=\n12\nu\nln\n\nu\n0\n2\n=\n− k\n12\nu\nln\n2\nu 2\no\n−\nr\nk u\nc\n2\n=\n+\n−\nc\n12 ln ( k u 2 − u 2 ) o r c = − 12 ln k u 2 − u 2\nDM1 Use correct initial conditions of x = 0 and v = u\ncorrectly to find c.\nNote that c=−1ln ( u2 −ku2) is M0 (as this\n2\ngives an undefined value for c).\nISW after seeing a correct c.\nNote that these values of c are dependent on\nthe side in which the candidate added +c (so\nmay see c being the opposite sign).\n\nx =\n1\n2\nln\nk\nu\nu\n2\n2\n−\n−\nk\nv\nu\n2\n2\n, v = 0 \n\nx =\n1\n2\nln\n\nk\nk\n− 1\n 1 k A1 1 k\nor x= ln WWW, OE, for example, ln ,\n2 k−1 2 1−k\n1  k \nln  etc.\n \n2 1−k\n \n1  k \nNote: ln  is A0.\n2 1−k\n4\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n5(c) m dv =m ( v2 −ku2) or dv =v2 −ku2 B1 Acceleration must be dv .\ndt dt dt\n© Cambridge University Press & Assessment 2026 Page 17 of 25\nt =\n\nv 2 −\n1\nk u 2\nd v =\n2 u\n1\nk\nln\nv\nv\n−\n+\nu\nu\nk\nk\n+ c\nM1 Separate variables correctly and obtain an\nequation of the form\nor\n 1 1 u k +v\nt=− dv=− ln +c \nku2 −v2 2u k u k −v\nt =\nu\nK\nk\nln\n\n\nv\nv\n\n\nu\nu\nk\nk\nwhere K is a non-zero constant (or equivalent as\ntwo separate log terms). Condone lack of\nmodulus and condone no +c.\n[When t = 0, v = u  ]\n1 1− k\nc=− ln\n2u k 1+ k\nor\nc =\n2 u\n1\nk\nln\nk\nk\n+\n−\n1\n1\nA1\nOE, for example, c = −\n2 u\n1\nk\nln\n k\nk\n−\n+\n1\n1\n\nor\n−\n2 u\n1\nk\nln\n 1\n1\n−\n+\nk\nk\n\nbut −\n2 u\n1\nk\nln\n 1\n1\n−\n+\nk\nk\n\n(or any other undefined expression) is A0.\nAward even if u appears in all terms in the\nfraction in the argument of the natural logarithm.\nNote that these values of c are dependent on\nthe side in which the candidate added +c (so\nmay see c being the opposite sign).\n\nt =\n2 u\n1\nk\nln\nv\nv\n−\n+\nu\nu\nk\nk\n−\n2 u\n1\nk\nln\n1\n1\n−\n+\nk\nk\ns o w h e n v = 0 \n\n[ t = ]\n2 u\n1\nk\nln\n k\nk\n+\n−\n1\n1\n\nA1 1− k \n1\nWWW OE, for example, − ln \n2u k 1+ k \n \n1  k −1 1  k +k\nor − ln  or ln  1 1− k \n2u k   k +1   2u k  k− k   but A0 for − ln    etc.\n2u k 1+ k \nMust have scored the previous A1 mark.\nAllow u in all terms in the fraction in the\nargument of the natural logarithm.\n4\nTrace ID: PC-051B44EFC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/3a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/34 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

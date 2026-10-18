@@ -1,0 +1,1802 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 21,
+    "label": "Hyperbolic functions",
+    "slug": "9231-topic-21-hyperbolic-functions"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-21-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-mj-21-q07-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-mj-21-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_21-p11.png",
+          "/9231/answer-assets/9231_s21_ms_21-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.357
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.357,
+                  0.8969
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3602,
+                  0.5367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_21.pdf?download=true",
+        "mark_scheme_text": "7(a)\nsech y =\n1\n= x+ 1  cosh y =\n(\nx+ 1\n)−1 B1 Relates to cosh y,\ncosh y 2 2\ndy B1 Differentiates LHS.\nsinhy\ndx\n− ( x+ 1 )−2 B1 Differentiates RHS. AG.\n2\n3\n\n7(b) d2y dy 2  1 −3 M1 A1 M1 A1 for LHS.\nsinh +coshy   =2  x+  B1 for RHS.\ndx2 dx  2\nB1\ny(0)=sech −1 ( 1 ) =cosh −1(2)=ln ( 2+ 3 ) M1 A1 Relates to cosh−1 and uses logarithmic form.\n2\n4 16 M1 Evaluates derivatives at x=0.\ny'(0)=− y''(0)=\n3 3 3\n( ) 4 8 A1\ny =ln 2+ 3 − x+ x2\n3 3 3\nAlternative method for question 7(b)\ndy 1 1 B1\n= − = −\ndx ( x+ 1 )2 ( x+ 1 )−2 −1 ( x+ 1 ) 3 − x− x2\n2 2 2 4\nd2y = 1 ( x+ 1 )−1 ( 3 − x− x2 )−3 2 (−1−2x )+ ( 3 − x− x2 )−1 2 ( x+ 1 )−2 M1 A1\ndx2 2 2 4 4 2\ny(0)=sech −1 ( 1 ) =cosh −1(2)=ln ( 2+ 3 ) M1 A1 Relates to cosh−1 and uses logarithmic form.\n2\n© UCLES 2021 Page 11 of 13\n\n7(b) 4 16 M1 Evaluates derivatives at x=0.\ny'(0)=− y''(0)=\n3 3 3\n( ) 4 8 A1\ny =ln 2+ 3 − x+ x2\n3 3 3\n7\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-mj-22-q07",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-mj-22-q07-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-mj-22-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-21-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_22-p11.png",
+          "/9231/answer-assets/9231_s21_ms_22-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.357
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.357,
+                  0.8969
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3602,
+                  0.5367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_22.pdf?download=true",
+        "mark_scheme_text": "7(a)\nsech y =\n1\n= x+ 1  cosh y =\n(\nx+ 1\n)−1 B1 Relates to cosh y,\ncosh y 2 2\ndy B1 Differentiates LHS.\nsinhy\ndx\n− ( x+ 1 )−2 B1 Differentiates RHS. AG.\n2\n3\n\n7(b) d2y dy 2  1 −3 M1 A1 M1 A1 for LHS.\nsinh +coshy   =2  x+  B1 for RHS.\ndx2 dx  2\nB1\ny(0)=sech −1 ( 1 ) =cosh −1(2)=ln ( 2+ 3 ) M1 A1 Relates to cosh−1 and uses logarithmic form.\n2\n4 16 M1 Evaluates derivatives at x=0.\ny'(0)=− y''(0)=\n3 3 3\n( ) 4 8 A1\ny =ln 2+ 3 − x+ x2\n3 3 3\nAlternative method for question 7(b)\ndy 1 1 B1\n= − = −\ndx ( x+ 1 )2 ( x+ 1 )−2 −1 ( x+ 1 ) 3 − x− x2\n2 2 2 4\nd2y = 1 ( x+ 1 )−1 ( 3 − x− x2 )−3 2 (−1−2x )+ ( 3 − x− x2 )−1 2 ( x+ 1 )−2 M1 A1\ndx2 2 2 4 4 2\ny(0)=sech −1 ( 1 ) =cosh −1(2)=ln ( 2+ 3 ) M1 A1 Relates to cosh−1 and uses logarithmic form.\n2\n© UCLES 2021 Page 11 of 13\n\n7(b) 4 16 M1 Evaluates derivatives at x=0.\ny'(0)=− y''(0)=\n3 3 3\n( ) 4 8 A1\ny =ln 2+ 3 − x+ x2\n3 3 3\n7\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-mj-23-q02",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-mj-23-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_23-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9117
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5657
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_23.pdf?download=true",
+        "mark_scheme_text": "2 dy B1 Finds first derivative.\n=tanhx\ndx\nd2y B1 Finds second derivative.\n=sech2x\ndx2\nd3y sinhx M1 A1 Finds third derivative.\n=−2tanhxsech2x=−2\ndx3 cosh3x\nd4y cosh2 ( x )−3sinh2 ( x ) B1 Finds fourth derivative. Alternative:\ndx4 =−2 cosh4 ( x ) =−2sech4 x+4tanh2 xsech2 x 6tanh2 xsech2 x−2sech2 x.\ny(0)= y(1)(0)= y(3)(0)=0 y(2)(0)=1 y(4)(0)=−2 M1 Evaluates derivatives at x=0.\ny= 1 x2 − 1 x4 A1 CWO\n2 12\n7\n© UCLES 2021 Page 7 of 15"
+      }
+    },
+    {
+      "id": "9231-2021-on-22-q01",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-on-22-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_22-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2796
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2796,
+                  0.3715
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3715,
+                  0.5399
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_22.pdf?download=true",
+        "mark_scheme_text": "1(a) sinh x2 +cosh x2 M1 Combines using correct power series. Or sensible\nattempt at all four derivatives of y.\n1+x2 +1x4 A1\n2\n2\n\n1(b) 1×4!=12 B1\n2\n1\n\n1(c)  1 21+x2 + 1x4 dx M1 Substitutes their power series, must be at least a+bx2.\n2\n0\n1 A1\n=x+1x3 + 1 x52 = 523\n 3 10  0 960\n2\n© UCLES 2021 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-22-q08",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 8,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-on-22-q08-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-on-22-q08-p02.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2021-on-22-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_22-p13.png",
+          "/9231/answer-assets/9231_w21_ms_22-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3844
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3844,
+                  0.4835
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4835,
+                  0.7969
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2901
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_22.pdf?download=true",
+        "mark_scheme_text": "8(a) ex −e −x 2 B1 Writes in exponential form.\ntanhx= sechx=\nex +e −x ex +e −x\nex −e −x  2 ( ex +e −x )2 − ( ex −e −x )2 4 M1 Writes over common denominator.\n1−\n ex +e −x  \n=\n( ex +e −x )2\n=\n( ex +e −x )2\nsech2 x A1 AG\n3\n\n8(b) u2 du= 1tanh3x+C M1 A1 Uses substitution correctly. Allow by inspection.\n3\n2\n\n8(c) I = ln3 sechn−2 xsech2 xtanh2 xdx B1 Separates into correct structure.\nn\n0\n1sechn−2 xtanh3x ln3 +1(n−2) ln3 sechn−2 xtanh4 xdx M1 Uses integration by parts correctly.\n3  0 3 0\n1 ( 3 )n−2( 4 )3 + 1(n−2) ( I −I ) M1 A1 Uses 1−sech2x=tanh2x.\n3 5 5 3 n−2 n\n( 3+n−2 ) I = ( 3 )n−2( 4 )3 +(n−2)I leading to A1 AG\nn 5 5 n−2\n(n+1)I =\n(\n3\n)n−2(\n4\n)3\n+(n−2)I\nn 5 5 n−2\n5\n© UCLES 2021 Page 13 of 14\n\n8(d) I = 1 ( 4 )3 = 64 B1\n2 3 5 375\n(4+1)I =\n(\n3\n)2(\n4\n)3\n+2I leading to I =\n4928\n=0.105\nM1 A1 Applies reduction formula with n=4.\n4 5 5 2 4 46875\n3\n© UCLES 2021 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-21-q02",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2022-mj-21-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3529
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.423,
+                  0.5818
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5818,
+                  0.7679
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_21.pdf?download=true",
+        "mark_scheme_text": "2(a) coshx 1  ex ex sinhx 1  ex ex B1\n2 2\n1  ex ex2 1 1  e2x e2x cosh2x M1 A1 Expands, AG.\n2 2\n3\n\n2(b) 2sinh2 xksinhx10 M1 A1 Applies identity.\nk2 80 M1 A1 Sets discriminant positive.\nA1\nk  8, k  8\n5\n© UCLES 2022 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-22-q02",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2022-mj-22-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-21-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_22-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3529
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.423,
+                  0.5818
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5818,
+                  0.7679
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_22.pdf?download=true",
+        "mark_scheme_text": "2(a) coshx 1  ex ex sinhx 1  ex ex B1\n2 2\n1  ex ex2 1 1  e2x e2x cosh2x M1 A1 Expands, AG.\n2 2\n3\n\n2(b) 2sinh2 xksinhx10 M1 A1 Applies identity.\nk2 80 M1 A1 Sets discriminant positive.\nA1\nk  8, k  8\n5\n© UCLES 2022 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-21-q04",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 4,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2022-on-21-q04-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2022-on-21-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_21-p07.png",
+          "/9231/answer-assets/9231_w22_ms_21-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3078
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3683,
+                  0.6382
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6986,
+                  0.8525
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3054
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3054,
+                  0.5375
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5375,
+                  0.7196
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7196,
+                  0.8292
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_21.pdf?download=true",
+        "mark_scheme_text": "4(a) coshx= 1 ( ex +e−x) sinhx= 1 ( ex −e−x) B1\n2 2\n1 ( e2x +2+e−2x −e2x +2−e−2x) =1 M1 A1 Expands, AG. Clear LHS to RHS for A1.\n4\n3\n© UCLES 2022 Page 7 of 13\n\n4(b) d ( tan−1sinhx ) = coshx M1 A1 Applies d ( tan−1u ) = 1 .\ndx sinh2x+1 du u2 +1\ncoshx A1 AG.\n= =sechx\ncosh2x\n3\ny\n\n4(c) B1 Correct shape, symmetrical about x=0.\ny=0 B1 Accept labels on their sketch.\n2\n\n4(d) n M1 A1 Compares sum with integral. Limits correct for\nn\nsechr sechxdx A1.\n0\nr=1\nn A1 AG.\n=tan−1sinhx =tan−1sinhn\n \n0\n3\n\n4(e) 1 B1\nπ\n2\n1\n© UCLES 2022 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-23-q04",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 4,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2022-on-23-q04-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2022-on-23-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2022-on-21-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_23-p07.png",
+          "/9231/answer-assets/9231_w22_ms_23-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3078
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3683,
+                  0.6382
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6986,
+                  0.8525
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3054
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3054,
+                  0.5375
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5375,
+                  0.7196
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7196,
+                  0.8292
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_23.pdf?download=true",
+        "mark_scheme_text": "4(a) coshx= 1 ( ex +e−x) sinhx= 1 ( ex −e−x) B1\n2 2\n1 ( e2x +2+e−2x −e2x +2−e−2x) =1 M1 A1 Expands, AG. Clear LHS to RHS for A1.\n4\n3\n© UCLES 2022 Page 7 of 13\n\n4(b) d ( tan−1sinhx ) = coshx M1 A1 Applies d ( tan−1u ) = 1 .\ndx sinh2x+1 du u2 +1\ncoshx A1 AG.\n= =sechx\ncosh2x\n3\ny\n\n4(c) B1 Correct shape, symmetrical about x=0.\ny=0 B1 Accept labels on their sketch.\n2\n\n4(d) n M1 A1 Compares sum with integral. Limits correct for\nn\nsechr sechxdx A1.\n0\nr=1\nn A1 AG.\n=tan−1sinhx =tan−1sinhn\n \n0\n3\n\n4(e) 1 B1\nπ\n2\n1\n© UCLES 2022 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-21-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2023-on-21-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_21-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2369
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2369,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3626,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5044
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5044,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.614
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6745,
+                  0.7204
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7204,
+                  0.7776
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7776,
+                  0.8276
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8276,
+                  0.8727
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_21.pdf?download=true",
+        "mark_scheme_text": "3 1 B1\nex\ndy 2\n=\ndx 1\n1− e2x\n4\n 1 1  1  1  B1\n1− e2x  ex − ex − e2x \nd2y  4 2  2  2 \n=\ndx2\n 1 \n2\n1− e2x \n 4 \n2 10 M1 Evaluates derivatives at x=0.\nf '(0)= f ''(0)=\n3 9\n1 1 3  M1 Uses logarithmic form of tanh−1.\nf(0)=tanh−1\n \n= ln\n\n2\n\n2 2 2 \n1 2 5 M1 A1 1\nln3+ x+ x2 Applies f(x)= f(0)+ f '(0)x+ f ''(0)x2\n2 3 9 2!\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-22-q05",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2023-on-22-q05-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2023-on-22-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_22-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.6625,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2297
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2297,
+                  0.2756
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2756,
+                  0.3594
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3594,
+                  0.4005
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4005,
+                  0.4762
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4762,
+                  0.5407
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5407,
+                  0.5955
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5955,
+                  0.6583
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6583,
+                  0.6994
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7591,
+                  0.8034
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8034,
+                  0.8445
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_22.pdf?download=true",
+        "mark_scheme_text": "5(a) dy M1 A1 Differentiating using product rule\n=−2xsech2xtanhx+sech2x\nand chain rule for M1.\ndx\n=1−tanh2x−2xtanhx+2xtanh3x\n \nsech2x02xtanhx−1=0 A1 AG.\n2(0.7)tanh(0.7)−1=−0.1540 B1 Shows sign change. Must write\n2(0.8)tanh(0.8)−1=0.0620 down values correct to at least 1dp\nfor B1.\n4\n\n5(b) n M1 A1 Compares sum with integral.\nn\nrsech2r xsech2xdx\nConsistent limits for M1.\n1\nr=2\n n xsech2xdx=xtanhxn − n tanhxdx M1 A1 Integrates by parts.\n1 1 1\n=xtanhx+lnsechxn A1\n1\n=ntanhn+lnsechn−(tanh1+lnsech1) A1 AG. Must have gained all previous\nmarks.\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-23-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2023-on-23-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2023-on-21-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_23-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2369
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2369,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3626,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5044
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5044,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.614
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6745,
+                  0.7204
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7204,
+                  0.7776
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7776,
+                  0.8276
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8276,
+                  0.8727
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_23.pdf?download=true",
+        "mark_scheme_text": "3 1 B1\nex\ndy 2\n=\ndx 1\n1− e2x\n4\n 1 1  1  1  B1\n1− e2x  ex − ex − e2x \nd2y  4 2  2  2 \n=\ndx2\n 1 \n2\n1− e2x \n 4 \n2 10 M1 Evaluates derivatives at x=0.\nf '(0)= f ''(0)=\n3 9\n1 1 3  M1 Uses logarithmic form of tanh−1.\nf(0)=tanh−1\n \n= ln\n\n2\n\n2 2 2 \n1 2 5 M1 A1 1\nln3+ x+ x2 Applies f(x)= f(0)+ f '(0)x+ f ''(0)x2\n2 3 9 2!\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-23-q02",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2024-mj-23-q02-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2024-mj-23-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_23-p06.png",
+          "/9231/answer-assets/9231_s24_ms_23-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4504,
+                  0.7429
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4915,
+                  0.7865
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_23.pdf?download=true",
+        "mark_scheme_text": "2(a) xsinht y cosht B1 Differentiates x and y with respect to t.\nx2  y2 sinh2tcosh2t cosh2t M1 A1 Applies cosh2tsinh2tcosh2t. May use\nexponential form or\n dy 2 1 2  cosh2t 1 2\n1   dx1  sinhtdt.\n\n\ndx \n \nsinh2t\n\n3 A1 AG\ns5 cosh2tdt\n0\n4\n© Cambridge University Press & Assessment 2024 Page 6 of 15\n\n2(b) d \ncosh2t\n\nsinh2t sech2t\nsinh2t(cosh2t)1\n2\nB1 Finds first derivative.\ndt\nd2\n cosh2t  2 cosh2t tanh22t cosh2t 2 cosh2t sinh22tcosh2t3 2\nB1 Finds second derivative\ndt2\n3 3 M1 A1 Applies Maclaurin’s series.\ns51t2dt t1t35\n0  3  0\n 84 0.672 A1 CWO.\n125\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-mj-21-q06",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2025-mj-21-q06-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2025-mj-21-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_21-p13.png",
+          "/9231/answer-assets/9231_s25_ms_21-p14.png",
+          "/9231/answer-assets/9231_s25_ms_21-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3989,
+                  0.7293
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5818
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5818,
+                  0.7671
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3505
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_21.pdf?download=true",
+        "mark_scheme_text": "6(a) eu −e−u 2 B1 Writes in exponential from.\ntanhu= sechu=\neu +e−u eu +e−u\neu −e−u  2 ( eu +e−u)2 − ( eu −e−u)2 4 M1 Writes over common denominator.\n1−  = =\neu +e−u  ( eu +e−u)2 ( eu +e−u)2\n=sech2u A1 Withold this mark if working with LHS and RHS\nsimultaneously.\n3\n\n6(b) du M1 A1 Differentiates implicitly.\nu=sech−1tsechu=t−tanhusechu =1\ndt\ndu 1 1 M1 A1 Uses identity from (a), AG.\n=− =−\ndt tanhusechu t 1−t2\nFirst alternative method for question 6(b)\n1 du 1 M1 A1 Differentiates implicitly.\nu=sech−1tcoshu= sinhu =−\nt dt t2\ndu 1 1 1 M1 A1 Uses cosh2u−sinh2u=1, AG.\n=− =− =−\ndt t2 cosh2u−1 t2 t−2 −1 t 1−t2\n© Cambridge University Press & Assessment 2025 Page 13 of 18\n\n6(b) Second alternative method for question 6(b)\n1 1 M1 A1 1\nu=sech−1tcoshu= u=cosh−1\n \nDifferentiatescosh−1\n \n.\nt t t\ndu\n=\n1\n\n( −t−2)\n=−\n1 M1 A1 Applies formula with chain rule and simplifies, AG.\ndt (1)2 −1 t 1−t2\nt\nThird alternative method for question 6(b)\n1 1 1   1+ 1−t2  M1 A1 Uses logarithmic form of sech−1t\nsechu=tcoshu= u=ln + −1=ln \nt  t t2   t \n   \ndu  −1− 1−t2  t  1 M1 A1 Differentiates logarithmic form using chain and\n=  =− quotient rules, AG.\ndt   t2 1−t2    1+ 1−t2   t 1−t2\n4\n\n6(c) dy 1 dx 1 B1 B1\n=sech−1t− , =\ndt 1−t2 dt 1−t2\ndy = dy  dt =− 1−t2 + ( 1−t2) sech−1t M1 A1 Uses chain rule, AG.\ndx dt dx\n4\n© Cambridge University Press & Assessment 2025 Page 14 of 18\n\n6(d) d dy t 1−t2 M1 A1 Applies product rule. Might see\ndt  dx   = 1−t2 − t 1−t2 −2tsech−1t 2t2 −1 −2tsech−1t.\nt 1−t2\nd2y\n=t 1−t2 −\n( 1−t2)3\n2\n−2t ( 1−t2) sech−1t\nM1 A1 Uses chain rule.\ndx2 t\n4\n© Cambridge University Press & Assessment 2025 Page 15 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-22-q06",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 6,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2025-mj-22-q06-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2025-mj-22-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-21-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_22-p13.png",
+          "/9231/answer-assets/9231_s25_ms_22-p14.png",
+          "/9231/answer-assets/9231_s25_ms_22-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3989
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3989,
+                  0.7293
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5818
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5818,
+                  0.7671
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3505
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_22.pdf?download=true",
+        "mark_scheme_text": "6(a) eu −e−u 2 B1 Writes in exponential from.\ntanhu= sechu=\neu +e−u eu +e−u\neu −e−u  2 ( eu +e−u)2 − ( eu −e−u)2 4 M1 Writes over common denominator.\n1−  = =\neu +e−u  ( eu +e−u)2 ( eu +e−u)2\n=sech2u A1 Withold this mark if working with LHS and RHS\nsimultaneously.\n3\n\n6(b) du M1 A1 Differentiates implicitly.\nu=sech−1tsechu=t−tanhusechu =1\ndt\ndu 1 1 M1 A1 Uses identity from (a), AG.\n=− =−\ndt tanhusechu t 1−t2\nFirst alternative method for question 6(b)\n1 du 1 M1 A1 Differentiates implicitly.\nu=sech−1tcoshu= sinhu =−\nt dt t2\ndu 1 1 1 M1 A1 Uses cosh2u−sinh2u=1, AG.\n=− =− =−\ndt t2 cosh2u−1 t2 t−2 −1 t 1−t2\n© Cambridge University Press & Assessment 2025 Page 13 of 18\n\n6(b) Second alternative method for question 6(b)\n1 1 M1 A1 1\nu=sech−1tcoshu= u=cosh−1\n \nDifferentiatescosh−1\n \n.\nt t t\ndu\n=\n1\n\n( −t−2)\n=−\n1 M1 A1 Applies formula with chain rule and simplifies, AG.\ndt (1)2 −1 t 1−t2\nt\nThird alternative method for question 6(b)\n1 1 1   1+ 1−t2  M1 A1 Uses logarithmic form of sech−1t\nsechu=tcoshu= u=ln + −1=ln \nt  t t2   t \n   \ndu  −1− 1−t2  t  1 M1 A1 Differentiates logarithmic form using chain and\n=  =− quotient rules, AG.\ndt   t2 1−t2    1+ 1−t2   t 1−t2\n4\n\n6(c) dy 1 dx 1 B1 B1\n=sech−1t− , =\ndt 1−t2 dt 1−t2\ndy = dy  dt =− 1−t2 + ( 1−t2) sech−1t M1 A1 Uses chain rule, AG.\ndx dt dx\n4\n© Cambridge University Press & Assessment 2025 Page 14 of 18\n\n6(d) d dy t 1−t2 M1 A1 Applies product rule. Might see\ndt  dx   = 1−t2 − t 1−t2 −2tsech−1t 2t2 −1 −2tsech−1t.\nt 1−t2\nd2y\n=t 1−t2 −\n( 1−t2)3\n2\n−2t ( 1−t2) sech−1t\nM1 A1 Uses chain rule.\ndx2 t\n4\n© Cambridge University Press & Assessment 2025 Page 15 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-23-q02",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2025-mj-23-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_23-p09.png",
+          "/9231/answer-assets/9231_s25_ms_23-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5958,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1257,
+                  0.1805
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1805,
+                  0.2595
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2595,
+                  0.3497
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3497,
+                  0.4053
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4053,
+                  0.4488
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5205,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.726
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.726,
+                  0.7695
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.5958,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1257,
+                  0.195
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.195,
+                  0.2651
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2651,
+                  0.3723
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3723,
+                  0.415
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.415,
+                  0.4585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5302,
+                  0.5987
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5987,
+                  0.6777
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6777,
+                  0.755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.755,
+                  0.7985
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_23.pdf?download=true",
+        "mark_scheme_text": "2(a) et −e−t 2 B1\ntanht= secht=\net +e−t et +e−t\n2 M1 Writes in a single fraction over common\net −e−t  4 e2t +e−2t +2\n  + = =1 denominator, AG.\net +e−t  ( et +e−t)2 ( et +e−t)2\nA1 Withold A1 mark if they used mixed\nvariables within a single line of working.\n3\n© Cambridge University Press & Assessment 2025 Page 9 of 17\n\n2(b) dx B1\n=tanht\ndt\ndy cosht M1 A1\n= =secht\ndt 1+sinh2t Applies 1+sinh2t=cosh2t.\n1 1 M1 Substitutes their derivatives into a correct\n tanh2t+sech2t dt = 1dt\n0 0 2 2\ndx dy\nformula for arc length eg. + dt\n   \ndt  dt \n=1 A1\n5\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-24-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2025-on-24-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_24.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_24-p10.png",
+          "/9231/answer-assets/9231_w25_ms_24-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0428,
+              0.114,
+              0.9572
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4658
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0428,
+              0.114,
+              0.9572
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6108
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_24.pdf?download=true",
+        "mark_scheme_text": "2(a) 1+2sinh2 x=6sinh2 xsinhx=1 M1 A1 Sets equal and uses\n2\ncosh2x=1+2sinh2 x.\nAcceptcoshx= 1 5 or tanhx= 1\n2 5\nor substituting exponential form to reach\ne4x −3e2x +1=0 ore2x −3+e−2x =0\nx=sinh−1(1)=ln ( 1 + 1 +1 ) M1 Uses logarithmic form or\n2 2 4 ( )\ne2x = 1 3 5 .\n2\nx=ln ( 1 + 15 ) A1 Must be exact and in the form lna,\n2 2\nwhere a is simplified.\n4\n© Cambridge University Press & Assessment 2025 Page 10 of 19\n\n2(b) B1 C or C correct.\n1 2\nB1 C andintersections with C correct.\n2 1\n2\n© Cambridge University Press & Assessment 2025 Page 11 of 19"
+      }
+    },
+    {
+      "id": "9231-2026-mj-21-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2026-mj-21-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-21.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_21-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.61
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-21.pdf?download=1",
+        "mark_scheme_text": "1\n© Cambridge University Press & Assessment 2026 Page 9 of 18\nf '( x ) = ( 1 + ( x + 1 ) 2 ) − 12 B1 Finds first derivative. Accept\nx + 1 +\n1\n( x + 1 ) 2 + 1\n\n1 +\n2 (\n2\nx\nx\n+\n+\n1\n2\n2 ) + 1\n\nor implicit\ny 'c o s h y = 1 .\nf ''( x ) = − ( 1 + ( x + 1 ) 2 ) − 32 ( x + 1 ) B1 Finds second derivative. Allow not simplified or\nimplicit\ny ''c o s h y + ( y )' 2 s i n h y = 0 .\nsinh−11=ln ( 1+ 2 ) B1\n1\nf '(0)=\n2\nf ''( 0 ) = −\n2\n1\n2\nM1 Evaluates their derivatives at zero only. Must have\nattempted both derivatives.\ns i n h − 1 ( x + 1 ) = ln ( 1 + 2 ) + 1\n2\nx −\n4\n1\n2\nx 2 A1 CWO.\n5\nTrace ID: PC-80D328BA4A\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/21 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-22-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2026-mj-22-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-22.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_22-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.61
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-22.pdf?download=1",
+        "mark_scheme_text": "1\n© Cambridge University Press & Assessment 2026 Page 9 of 18\nf '( x ) = ( 1 + ( x + 1 ) 2 ) − 12 B1 Finds first derivative. Accept\nx + 1 +\n1\n( x + 1 ) 2 + 1\n\n1 +\n2 (\n2\nx\nx\n+\n+\n1\n2\n2 ) + 1\n\nor implicit\ny 'c o s h y = 1 .\nf ''( x ) = − ( 1 + ( x + 1 ) 2 ) − 32 ( x + 1 ) B1 Finds second derivative. Allow not simplified or\nimplicit\ny ''c o s h y + ( y )' 2 s i n h y = 0 .\nsinh−11=ln ( 1+ 2 ) B1\n1\nf '(0)=\n2\nf ''( 0 ) = −\n2\n1\n2\nM1 Evaluates their derivatives at zero only. Must have\nattempted both derivatives.\ns i n h − 1 ( x + 1 ) = ln ( 1 + 2 ) + 1\n2\nx −\n4\n1\n2\nx 2 A1 CWO.\n5\nTrace ID: PC-45F835F92B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/22 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-23-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 5,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2026-mj-23-q05-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2026-mj-23-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-23.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_23-p12.png",
+          "/9231/answer-assets/9231_s26_ms_23-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3699,
+                  0.6189
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6591
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-23.pdf?download=1",
+        "mark_scheme_text": "5(a)\n© Cambridge University Press & Assessment 2026 Page 12 of 19\ns e c h t =\ne t\n2\n+ e − t\nt a n h t =\ne\ne\nt\nt\n−\n+\ne\ne\n−\n−\nt\nt\nB1\n1 −\n\ne t\n2\n+ e − t\n 2\n=\n( e t +\n( t e\ne\n+\n− t\ne\n)\n−\n2\nt\n−\n2 )\n4\n=\ne 2 t +\n( e\n2\nt\n+\n+\n− 2 t e\n2 ) − t e\n− 4\n=\n(\n(\ne\ne\nt\nt\n−\n+\ne\ne\n−\n−\nt\nt\n)\n)\n2\n2\nM1 A1 Expands, gets to e 2 t +\n( e\n2\nt\n+\n+\n− 2 t e\n2 ) − t e\n− 4 for M1, AG.\nVariable used must be consistent throughout. A0\nif a mixture of variables is used.\n3\n\n5(b) d\nd\ny\nt\n= t s i n h t + c o s h t ,\nd\nd\nx\nt\n= t c o s h t + s i n h t\nB1 CAO\nd\nd\ny\nx\n=\nd\nd\ny\nt\n\nd\nd\nt\nx\n=\nt\nt\ns\nc\ni n\no\nh\ns h\nt\nt\n+\n+\nc\ns\no\ni\ns\nn\nh\nh\nt\nt\nM1 Uses chain rule.\nt\nt\ns\nc\ni n\no\nh\ns h\nt\nt\n+\n+\nc\ns\no\ni\ns\nn\nh\nh\nt\nt\n\ns\ns\ne\ne\nc\nc\nh\nh\nt\nt\n=\nt t a\nt +\nn h\nt a\nt\nn\n+\nh\n1\nt\nA1 Divides numerator and denominator by c o s h t ,\nAG.\n3\nTrace ID: PC-D4137E1CBF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/23 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n5(c)\n© Cambridge University Press & Assessment 2026 Page 13 of 19\nd\nd t\n d\nd\ny\nx\n\n=\n( t + t a n h t ) ( t s e c h 2 t +\n(\nt a\nt\nn\n+\nh\nt\n) t\na n\n−\nh\n( t\n2 ) t\nt a n h t + 1 ) ( 1 + s e c h 2 t ) *M1 A1 Applies quotient rule.\n t 2 s e c h 2 t + t t a n h t + t s e c h 2 t t a n h t +\n( t\nt a\n+\nn\nt\nh\na\n2 t\nn h\n−\nt )\nt\n2\nt a n h t − t t a n h t s e c h 2 t − 1 − s e c h 2 t \n t 2 s e c h 2 t +\n( t\nt a\n+\nn\nt\nh\na\n2\nn\nt\nh\n−\nt )\ns\n2\ne c h 2 t − 1 \nt 2 s e c h 2 t + ( 1\n( t\n−\n+\ns e c h\nt a n h\n) 2 t\n2 ) t\n− s e c h 2 t − 1\nM1 Simplifies numerator to the form ( t2 −2 ) sechnt\nby applying t a n h 2 t = 1 − s e c h 2 t .\n=\n( 2 t\n( t\n−\n+\n2\nt\n) s\na n\ne\nh\nc\nt\nh\n)\n2\n2\nt A1\nd\nd\n2\nx\ny\n2\n=\n( 2 t\n( t\n−\n+\n2\nt\n) s\na n\ne\nh\nc\nt\nh\n)\n2\n2\nt\n\nt c o s h\n1\nt + s i n h t\n=\n( 2 t\n( t\n−\n+\n2\nt\n) s\na n\ne\nh\nc\nt\nh\n)\n3\n3\nt dM1 A1 dt Uses chain rule, multiplies by their for M1.\ndx\nConvincing argument to final result for A1\n6\nTrace ID: PC-D4137E1CBF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/23 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-24-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2026-mj-24-q04-p01.png",
+        "/9231/9231-topic-21-hyperbolic-functions/assets/9231-2026-mj-24-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-24.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_24-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3924
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3924,
+                  0.8509
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-24.pdf?download=1",
+        "mark_scheme_text": "4(a)\n© Cambridge University Press & Assessment 2026 Page 13 of 19\nx = 4 s i n h 2 t + 3 , y = 3 s i n h 2 t − 4 B1 Differentiates x and y with respect to t.\nx 2 + y 2 = ( 4 s i n h 2 t + 3 ) 2 + ( 3 s i n h 2 t − 4 ) 2 = 2 5 ( s i n h 2 2 t + 1 ) M1 Expands and simplifies x 2 + y 2 . Must be in\nterms of t.\n=25cosh22t A1\n5  1\n0\nc o s h 2 t d t = 52  s i n h 2 t 1\n0\n= 54 ( e 2 − e − 2 ) M1A1 Applies correct formula for arc length. M1 for\nintegrating the correct form a c o s h 2 t .\n5\n\n4(b) y\nx\n=\n3\n4\ns\ns\ni n\ni n\nh\nh\n2\n2\nt\nt\n−\n+\n4\n3\nB1 Finds first derivative.\nd 3sinh2t−4 (4sinh2t+3)(6cosh2t)−(3sinh2t−4)(8cosh2t) *M1\n = Differentiates\ndt4sinh2t+3 (4sinh2t+3)2\nd\nd\ny\nx\nwith respect to t.\nd\nd\ny\nx\nmust\nhave the correct form\na\nc\ns\ns\ni n\ni n\nh\nh\n2\n2\nt\nt\n+\n+\nb\nd\n.\n24sinh2tcosh2t+18cosh2t−24sinh2tcosh2t+32cosh2t A1 Correct numerator expanded showing that\n(4sinh2t+3)2 24sinh2tcosh2twill cancel.\n \n50cosh2t\n= \n\n(4sinh2t+3)2\n\n \nd\nd\n2\nx\ny\n2\n=\nd\nd t\n 3\n4\ns\ns\ni n\ni n\nh\nh\n2\n2\nt\nt\n−\n+\n4\n3\n\n\nd\nd\nt\nx\n=\n( 4\n5\ns\n0\ni n\nc\nh\no s\n2\nh\nt\n2\n+\nt\n3 ) 3\nDM1A1 Applies chain rule.\n5\nTrace ID: PC-F3F6C8368E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/24 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4770 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 42,
+    "label": "Inference using normal and t-distributions",
+    "slug": "9231-topic-42-inference-using-normal-and-t-distributions"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-41-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-41-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_41-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.6551
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_41.pdf?download=true",
+        "mark_scheme_text": "1(a) 56.56 B1 Accept unsimplified.\nx = =8.08\n7\ns2 = 1 457.275− 56.562   = 0.045033  = 1351  M1 Accept unsimplified.\n \n6  7   30000\n8.08−8.22 M1 A1 1.74 – 1.75\nt = = − 1.745\ns2\n7\nTabular value 1.440 M1 Comparison with 1.440 and correct FT conclusion.\n1.745 > 1.440 , so reject H\n0\nThere is insufficient evidence to support the hypothesis that the A1 Correct conclusion, in context, following correct work. Level\n(population) mean is 8.22 OR sufficient evidence to suggest mean of uncertainty in language is used.\nis less than 8.22 OR sufficient evidence to suggest μ<8.22 OE\n6\n\n1(b) Underlying distribution is normal/ population is normal B1 X is normal distributed.\n1\n© UCLES 2021 Page 6 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-41-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-41-q04-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-41-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7067
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_41.pdf?download=true",
+        "mark_scheme_text": "4 s 2 = 1  1596− 2822   = 0.11265  = 138  M1 One correct, unsimplified.\nx 49  50    1225  \ns y 2 = 5 1 9    1808− 3 6 2 0 82    = 0.25311    = 8 2 8 2 5 4   A1 Both correct to 3sf.\n0.11265 0.25312 M1 A1 May be implied.\ns2 = + =0.006471…\n50 60\n282 328 M1\n−\nz= 50 60\ntheir s\n[z] = 2.155 A1 Tolerance 2.15 – 2.16\nComparison with tabular value 1.96 OE M1 Comparison with 1.96 OE and conclusion.\n2.155 > 1.96\nReject H\n0\nSufficient evidence to reject population means are equal OR A1 Correct conclusion following correct work. Level of\nsufficient evidence to accept population means are not equal OR uncertainty in language is used.\nsufficient evidence to suggest μ ≠μ OE\nA B\n8\n© UCLES 2021 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-42-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-42-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_42-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5729
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5729,
+                  0.6551
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_42.pdf?download=true",
+        "mark_scheme_text": "1(a) 56.56 B1 Accept unsimplified.\nx = =8.08\n7\ns2 = 1 457.275− 56.562   = 0.045033  = 1351  M1 Accept unsimplified.\n \n6  7   30000\n8.08−8.22 M1 A1 1.74 – 1.75\nt = = − 1.745\ns2\n7\nTabular value 1.440 M1 Comparison with 1.440 and correct FT conclusion.\n1.745 > 1.440 , so reject H\n0\nThere is insufficient evidence to support the hypothesis that the A1 Correct conclusion, in context, following correct work. Level\n(population) mean is 8.22 OR sufficient evidence to suggest mean of uncertainty in language is used.\nis less than 8.22 OR sufficient evidence to suggest μ<8.22 OE\n6\n\n1(b) Underlying distribution is normal/ population is normal B1 X is normal distributed.\n1\n© UCLES 2021 Page 6 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-42-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-42-q04-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-42-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-41-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_42-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7067
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_42.pdf?download=true",
+        "mark_scheme_text": "4 s 2 = 1  1596− 2822   = 0.11265  = 138  M1 One correct, unsimplified.\nx 49  50    1225  \ns y 2 = 5 1 9    1808− 3 6 2 0 82    = 0.25311    = 8 2 8 2 5 4   A1 Both correct to 3sf.\n0.11265 0.25312 M1 A1 May be implied.\ns2 = + =0.006471…\n50 60\n282 328 M1\n−\nz= 50 60\ntheir s\n[z] = 2.155 A1 Tolerance 2.15 – 2.16\nComparison with tabular value 1.96 OE M1 Comparison with 1.96 OE and conclusion.\n2.155 > 1.96\nReject H\n0\nSufficient evidence to reject population means are equal OR A1 Correct conclusion following correct work. Level of\nsufficient evidence to accept population means are not equal OR uncertainty in language is used.\nsufficient evidence to suggest μ ≠μ OE\nA B\n8\n© UCLES 2021 Page 9 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-43-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-43-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_43-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0729,
+              0.1487,
+              0.9248
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6527
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_43.pdf?download=true",
+        "mark_scheme_text": "1 1 1522  M1 13\ns2 = 2313−\n\n=0.28889 , accept unsimplified.\n45\n9 10\n \nH : μ = 14.8 H : μ > 14.8 B1 If μ not used, ‘population mean’ required.\n0 1\nMust see 14.8, must be = and >.\n152 M1 Using unbiased estimate.\n−14.8\n[ t= ] 10 p-value is 0.0215.\ns/ 10\n[ ]\nt= 2.35 A1 Rounds to 2.35.\nTabular value = 1.833 M1 Comparison with 1.833 and correct FT conclusion.\n‘2.35’ > 1.833\nReject H\n0\nSufficient evidence to accept Farmer B’s claim oe A1 Correct conclusion, in context, following correct work. Level\nof uncertainty in language is used.\nAllow ±1 difference in third significant figure of their t for this\nmark.\n6\n© UCLES 2021 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-43-q03",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-43-q03-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-mj-43-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_43-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0729,
+              0.1487,
+              0.9248
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6753
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_43.pdf?download=true",
+        "mark_scheme_text": "3 89 67.2 B1 Implied by 0.1 in the CI formula.\nx = =1.78 y = =1.68\n50 40\nσ x 2 = 4 1 9    159.4− 8 5 9 0 2    = 0.02    = 5 1 0    M1 One variance correct unsimplified.\nσ y 2 = 3 1 9    113.1− 67 4 . 0 22    = 0.0052308    = 3 1 2 7 50    A1 Both correctly calculated.\n0.02 0.0052308  69  M1 Unsimplified expression must be seen, 40 and 50 in correct\nσ2 = + =   places.\n50 40 130000\n[σ2 =] 0.0005308 A1 May be implied by correct final answer.\nCI : 1.78 – 1.68 ± z × 0.0005308 M1 Correct form for CI with a z-value.\nwith z = 1.96 A1\n0.10 ± 0.0452 or [0.0548, 0.145] A1 Allow either form.\n8 SC Assuming equal variances award B1M0A0, M1A1 (for use\nof pooled variance formula, gives 0.0135), M1A1A0.\n© UCLES 2021 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-41-q01",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-41-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_41-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4013,
+                  0.6253
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_41.pdf?download=true",
+        "mark_scheme_text": "1(a) 78.5 B1 157\ns2 = =8.7222\n9 18\ns2 M1 Correct expression with a t value.\nCI: 25.6±t\n10\nWith t = 1.833 A1 With correct t value.\n25.6±1.71 ( 2 ) or [23.9, 27.3] A1 Accept in either form, ISW. Accept inequality form.\n4\n\n1(b) 25.6−k M1\nt\ns2\n10\nWith t = −1.383 A1 Allow 1.383.\n26.9 A1 CAO\n3\n© UCLES 2021 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-41-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-41-q04-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-41-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6358
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_41.pdf?download=true",
+        "mark_scheme_text": "4 H :μ −μ =2 and H :μ −μ >2 B1 Or use of μ.\n0 B A 1 B A d\nDifferences: 5 8 2 0 4 7 −2 1 10 −3 M1 Allow one error.\nd =32, d2 =272 M1 Sample mean and variance.\n1 322   848\nd =3.2, s2 = 272−  =18.84  = \n9  10   45 \n3.2−2 M1 A1\nt = =0.874\ns2\n10\nCompare with tabular value 1.833: 0.874 < 1.833. M1 Compare their value with 1.833 and conclusion.\nAccept H .\n0\nInsufficient evidence to support claim. A1 Correct conclusion, in context, following correct work.\nLevel of uncertainty in language is used.\nAssumption: population differences are normally distributed B1\n8\n© UCLES 2021 Page 10 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-42-q01",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-42-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_42-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6414
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_42.pdf?download=true",
+        "mark_scheme_text": "1 1  7522  304 M1 One correct unsimplified.\ns 2 = 14320−  =4.677 =\nx 39 40  65\n1  15482  1308 A1 Both correct to at least 3sf.\ns 2 = 40200−  =4.434 =\ny 59 60  295\n4.6769 4.4339 M1\ns2 = +\n40 60\n 3659  A1\n=\n0.1908  \n 19175\n752 1548 M1A1 Correct form with a z-value with 1.96 s can be unsimplified.\nCI = \n−\n\n±1.96s\n 40 60 \n− 7.0 ±0.856 = [−7.86, −6.14] A1 Accept in either form, ISW.\nAccept [6.14, 7.86].\nAccept inequality form.\n7\n© UCLES 2021 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-42-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-42-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-42-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-42-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_42-p12.png",
+          "/9231/answer-assets/9231_w21_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8292
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6978
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_42.pdf?download=true",
+        "mark_scheme_text": "6 H : μ = μ and H : μ > μ B1\n0 A B 1 A B\nx = 21.2 x2 = 47.92 M1 A1\n1 21.22  124\ns 2 = 47.92−  =0.33067 =\nx 9 10  375\n1  24.482  9527\ns 2 = 53.75−  =0.34644 =\ny 11 12  27500\n9×0.33067+11×0.34644 M1 A1\ns2 = = 0.3393\n10+12−2\n2.12−2.04 M1 A1 Accept 0.321 – 0.322.\nt = =0.321\n1 1\ns +\n10 12\nCritical value: 1.325 M1 Compare their value with 1.325 and correct FT conclusion.\n0.321 < 1.325 accept H .\n0\nInsufficient evidence that mean of A is greater than mean of B A1 Correct conclusion, in context, following correct work. Level of\nuncertainty in language is used.\nEITHER: Distributions are normal and equal variances B1 Assumptions consistent with method used.\nOR: Distributions are normal Accept ‘population is normal’.\n‘Distribution of difference of means is normal’.\nAlternative method for question 6\nH : μ = μ and H : μ > μ B1\n0 A B 1 A B\n© UCLES 2021 Page 12 of 13\n\n9231/42 Cambridge International AS & A Level – Mark Scheme October/November 2021\nPUBLISHED\nQuestion Answer Marks Guidance\nx = 21.2 x2 = 47.92 M1 For one correct unsimplified.\n1 21.22  124\ns 2 = 47.92−  =0.33067 = A1 For both correct.\nx 9 10  375\n1  24.482  9527\ns 2 = 53.75−  =0.34644 =\ny 11 12  27500\n0.33067 0.34644 M1 A1\ns2 = + = 0.061936\n10 12\nt = 2.12−2.04 =0.321 ( 5 ) M1 A1 Accept 0.321 – 0.322.\ns\nCritical value: 1.325 M1 Compare their value with 1.325 and correct FT conclusion.\n0.321 < 1.325 accept H .\n0\nInsufficient evidence that mean of A is greater than mean of B. A1 Correct conclusion, in context, following correct work. Level of\nuncertainty in language is used.\nEITHER: Distributions are normal and equal variances B1 Assumptions consistent with method used.\nOR: Distributions are normal. Accept ‘population is normal’.\n‘Distribution of difference of means is normal’.\n10\n© UCLES 2021 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-43-q01",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-43-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2021-on-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_43-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4013,
+                  0.6253
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_43.pdf?download=true",
+        "mark_scheme_text": "1(a) 78.5 B1 157\ns2 = =8.7222\n9 18\ns2 M1 Correct expression with a t value.\nCI: 25.6±t\n10\nWith t = 1.833 A1 With correct t value.\n25.6±1.71 ( 2 ) or [23.9, 27.3] A1 Accept in either form, ISW. Accept inequality form.\n4\n\n1(b) 25.6−k M1\nt\ns2\n10\nWith t = −1.383 A1 Allow 1.383.\n26.9 A1 CAO\n3\n© UCLES 2021 Page 6 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-43-q04",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-43-q04-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2021-on-43-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2021-on-41-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6358
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_43.pdf?download=true",
+        "mark_scheme_text": "4 H :μ −μ =2 and H :μ −μ >2 B1 Or use of μ.\n0 B A 1 B A d\nDifferences: 5 8 2 0 4 7 −2 1 10 −3 M1 Allow one error.\nd =32, d2 =272 M1 Sample mean and variance.\n1 322   848\nd =3.2, s2 = 272−  =18.84  = \n9  10   45 \n3.2−2 M1 A1\nt = =0.874\ns2\n10\nCompare with tabular value 1.833: 0.874 < 1.833. M1 Compare their value with 1.833 and conclusion.\nAccept H .\n0\nInsufficient evidence to support claim. A1 Correct conclusion, in context, following correct work.\nLevel of uncertainty in language is used.\nAssumption: population differences are normally distributed B1\n8\n© UCLES 2021 Page 10 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-41-q01",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-41-q01-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-41-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_41-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6825
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6825,
+                  0.7647
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_41.pdf?download=true",
+        "mark_scheme_text": "1(a) Differences: M1 Attempt at differences, allow one error.\n0.6 1.3 0.0 0.7 0.6 0.6 1.8 –0.2 –0.2 0.4\nd 5.6 d2 6.74 M1\n1 5.62 \ns2  6.74 0.4004\n9 10\n \nH :   0.4 and H :   0.4 B1 Allow use of \n0 B A 1 B A d\n0.560.4 M1\nt  (0.800)\n0.4004\n10\nt =0.7996 (0.800) A1\nCritical value = t (9) = 1.383 M1 Compare calculated value with 1.383 and correct FT conclusion.\n0.90\nCompare: ‘0.7996’ < 1.383\nAccept H\n0\nInsufficient evidence to support manager’s claim. A1 Correct conclusion, in context.\nLevel of uncertainty in language is used.\n7\n\n1(b) Distribution of population differences is normal B1\n1\n© UCLES 2022 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-41-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-41-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-41-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_41-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4738
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4738,
+                  0.7953
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) x44.4, x2 247.48 B1\n1 44.42   53  M1\ns2  247.48 0.1514\n\n\n\n7  8   350\nM1 Correct formula with a t value.\n44.4 0.1514\nCI: 1.895\n8 8\n1.895 B1 1.895 used.\n5.550.2615.29, 5.81 A1 Either form.\n5\n\n5(b) H : 5.9 and H : 5.9 B1\n0 1\n5.555.9 M1\nt  2.544\ns2\n8\nCritical value t (7) = 2.365 M1 Compare calculated value with 2.365 and correct FT\n0.975\nCompare ‘– 2.544’ < – 2.365, reject H . conclusion.\n0\nSufficient evidence to support Raman’s claim. A1 Correct conclusion, in context.\nLevel of uncertainty in language is used.\n4\n© UCLES 2022 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-42-q01",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-42-q01-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-42-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_42-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6825
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6825,
+                  0.7647
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_42.pdf?download=true",
+        "mark_scheme_text": "1(a) Differences: M1 Attempt at differences, allow one error.\n0.6 1.3 0.0 0.7 0.6 0.6 1.8 –0.2 –0.2 0.4\nd 5.6 d2 6.74 M1\n1 5.62 \ns2  6.74 0.4004\n9 10\n \nH :   0.4 and H :   0.4 B1 Allow use of \n0 B A 1 B A d\n0.560.4 M1\nt  (0.800)\n0.4004\n10\nt =0.7996 (0.800) A1\nCritical value = t (9) = 1.383 M1 Compare calculated value with 1.383 and correct FT conclusion.\n0.90\nCompare: ‘0.7996’ < 1.383\nAccept H\n0\nInsufficient evidence to support manager’s claim. A1 Correct conclusion, in context.\nLevel of uncertainty in language is used.\n7\n\n1(b) Distribution of population differences is normal B1\n1\n© UCLES 2022 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-42-q05",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-42-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-42-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_42-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4738
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4738,
+                  0.7953
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) x44.4, x2 247.48 B1\n1 44.42   53  M1\ns2  247.48 0.1514\n\n\n\n7  8   350\nM1 Correct formula with a t value.\n44.4 0.1514\nCI: 1.895\n8 8\n1.895 B1 1.895 used.\n5.550.2615.29, 5.81 A1 Either form.\n5\n\n5(b) H : 5.9 and H : 5.9 B1\n0 1\n5.555.9 M1\nt  2.544\ns2\n8\nCritical value t (7) = 2.365 M1 Compare calculated value with 2.365 and correct FT\n0.975\nCompare ‘– 2.544’ < – 2.365, reject H . conclusion.\n0\nSufficient evidence to support Raman’s claim. A1 Correct conclusion, in context.\nLevel of uncertainty in language is used.\n4\n© UCLES 2022 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-43-q01",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-43-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_43-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3674
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_43.pdf?download=true",
+        "mark_scheme_text": "1 94.5 B1\ns2  13.5\n7\ns2 M1 Correct formula with a t value, must be 33.8.\nCI: 33.82.365\n8\nB1 2.365 used.\n33.83.072 30.7, 36.9 A1 Either form.\n4\n© UCLES 2022 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-43-q06",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-43-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-43-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-mj-43-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_43-p12.png",
+          "/9231/answer-assets/9231_s22_ms_43-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7994
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3626
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_43.pdf?download=true",
+        "mark_scheme_text": "6(a) 1  11202  M1 40\ns 2  31400 1.0256\nx 39 40 39\n \n1  13702 \ns\ny\n2 \n49\n37600\n50\n1.2653 62\nBoth required\n  49\n1.0256 1.2653 M1 2434\ns2  \n40 50 47775\n1.03 1.27\nCondone s2   or 0.05115.\n40 50\ns2 0.050947 A1 May be implied by 2.66 as z value.\nH :   0 and H :   0 B1\n0 a b 1 a b\n1120 1370 M1\n\n40 50 0.6\nz \ns 0.050947\nz = 2.66 A1\nCritical value of z = 2.326 M1 Compare their z value with 2.326 and correct FT conclusion.\n2.66 > 2.326\nReject H\n0\nSufficient evidence to support difference in population means oe A1 Correct conclusion, in context.\nLevel of uncertainty in language is used.\n8\n© UCLES 2022 Page 12 of 13\n\n6(b) 0.60.25 M1 Condone 1.54.\nz\ns\nz 1 .55 A1\n0.9392 – 0.9395 or 0.0605 – 0.0608 A1\n6.05 A1 Condone 6.05 – 6.08, accept \n4\n© UCLES 2022 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-41-q01",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-41-q01-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-41-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_41-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.3006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3006,
+                  0.3723
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3723,
+                  0.4263
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4263,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.5214
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_41.pdf?download=true",
+        "mark_scheme_text": "1  1625  1  16252  M1 775\n  x = 50 =32.5   s x 2 = 49   53200− 50   =7.908 98\n 1854  1  18542  A1 3057\n  y = 60 =30.9   s y 2 = 59   57900− 60   =10.3627 295\nBoth correct\n7.908 10.3627 M1 A1\ns2 = + [=0.33087]\n50 60\nCI: (32.5−30.9)1.96s M1 A1 Correct form with a z-value. Correct with 1.96.\n1.61.1274=0.473, 2.73 A1 At least 3sf.\n7 Pooled variance used: M1A1 M0A0 M1A1A0 max 4/7\n© UCLES 2022 Page 6 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-on-41-q06",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-41-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-41-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-41-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2885
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2885,
+                  0.3594
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3594,
+                  0.4867
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4867,
+                  0.5367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.6205
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6205,
+                  0.7035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7035,
+                  0.7446
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_41.pdf?download=true",
+        "mark_scheme_text": "6 1  6.242  M1 19\ns 2 = 3.26− =0.001382\nx 11 12  13750\n19\n1 5.12 \ns 2 = 2.6124− =0.001267 15000\ny 9 10 \nA1 Both correct.\n110.001382+90.001267 M1 A1 Find pooled variance.\ns2 = =0.001330\n12+10−2\n6.24 5.1 M1 A1 Use correct formula for t.\n−\n12 10\nt = =0.640\n1 1\ns +\n12 10\nH :  = H :   B1\n0 a b 1 a b\nCritical value is 2.086 (t (20)) M1 Compare their calculated value with 2.086 and conclusion.\n0.975\n0.640 < 2.086\nAccept H\n0\nThere is insufficient evidence to support inspector’s claim A1 All correct except possibly B1, in context, level of uncertainty in\nlanguage.\n‘Prove’ scores A0\n9 Pooled variance not used: M1A1 M0A0 M0A0 B1 M1A0 max 4/9\n© UCLES 2022 Page 12 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-on-42-q01",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-42-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_42-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3086
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3086,
+                  0.3537
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3537,
+                  0.4319
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4319,
+                  0.494
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.494,
+                  0.5697
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5697,
+                  0.6406
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6406,
+                  0.6817
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6817,
+                  0.7228
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_42.pdf?download=true",
+        "mark_scheme_text": "1 M1\ns2\n2.02=x+1.833\n10\ns2\n1.78=x−1.833\n10\n2.02+1.78\nAdd, x = =1.90 Add.\n2\nx=19 A1\nM1 Allow 1.372, 1.383, 1.812 instead of 1.833.\ns2\nSubtract: 2.02−1.78=21.833\n10\ns2 =0.042859 A1 May be implied.\ns = 0.20702\n1\n(x)2 M1\nBut s2 = (x2 − )\n9 10\n192 A1 36.486\nx2 =9s2 + =36.5\n10\nUsing 1.645: maximum M1A1 M0A0 M1A0 3/6\n6\n© UCLES 2022 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-42-q03",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-42-q03-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-42-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_42-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2836
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2836,
+                  0.3521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3521,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.4835
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4835,
+                  0.5455
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5455,
+                  0.6293
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6293,
+                  0.693
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_42.pdf?download=true",
+        "mark_scheme_text": "3 1  75.52  M1 239\ns 2 = 115.2− =0.02439\nx 49 50 9800\n \n259\n1  116.82 \ns 2 = 172.6− =0.02623 9875\ny 79 80\n \nA1 Both correct\n0.02439 0.02623 M1 A1 May be implied by 1.75 for z\ns2 = + =0.00081565\n50 80\n75.5 116.8 M1\n−\n50 80\nz=\ns\n1.75 A1\nCompare with 1.645: 1.75 >1.645 M1\nReject null hypothesis Using areas, 0.04 < 0.05.\nSufficient evidence to suggest that population mean in country X A1 Correct conclusion in context, following correct work, level of\nis greater than population mean in country Y uncertainty in language.\n‘Prove’ gives A0.\n8 Pooled variance: z=1.74\nM1A1 M0A0M0A0 M1A0 max 3/8\n© UCLES 2022 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-43-q01",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-43-q01-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-43-q01-p02.png"
+      ],
+      "source_pages": [
+        2,
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2022-on-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_43-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.3006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3006,
+                  0.3723
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3723,
+                  0.4263
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4263,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.5214
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_43.pdf?download=true",
+        "mark_scheme_text": "1  1625  1  16252  M1 775\n  x = 50 =32.5   s x 2 = 49   53200− 50   =7.908 98\n 1854  1  18542  A1 3057\n  y = 60 =30.9   s y 2 = 59   57900− 60   =10.3627 295\nBoth correct\n7.908 10.3627 M1 A1\ns2 = + [=0.33087]\n50 60\nCI: (32.5−30.9)1.96s M1 A1 Correct form with a z-value. Correct with 1.96.\n1.61.1274=0.473, 2.73 A1 At least 3sf.\n7 Pooled variance used: M1A1 M0A0 M1A1A0 max 4/7\n© UCLES 2022 Page 6 of 12"
+      }
+    },
+    {
+      "id": "9231-2022-on-43-q06",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-43-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-43-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2022-on-43-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2022-on-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_43-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2885
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2885,
+                  0.3594
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3594,
+                  0.4867
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4867,
+                  0.5367
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5367,
+                  0.6205
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6205,
+                  0.7035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7035,
+                  0.7446
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_43.pdf?download=true",
+        "mark_scheme_text": "6 1  6.242  M1 19\ns 2 = 3.26− =0.001382\nx 11 12  13750\n19\n1 5.12 \ns 2 = 2.6124− =0.001267 15000\ny 9 10 \nA1 Both correct.\n110.001382+90.001267 M1 A1 Find pooled variance.\ns2 = =0.001330\n12+10−2\n6.24 5.1 M1 A1 Use correct formula for t.\n−\n12 10\nt = =0.640\n1 1\ns +\n12 10\nH :  = H :   B1\n0 a b 1 a b\nCritical value is 2.086 (t (20)) M1 Compare their calculated value with 2.086 and conclusion.\n0.975\n0.640 < 2.086\nAccept H\n0\nThere is insufficient evidence to support inspector’s claim A1 All correct except possibly B1, in context, level of uncertainty in\nlanguage.\n‘Prove’ scores A0\n9 Pooled variance not used: M1A1 M0A0 M0A0 B1 M1A0 max 4/9\n© UCLES 2022 Page 12 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-41-q01",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-mj-41-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_41-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4102
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_41.pdf?download=true",
+        "mark_scheme_text": "1 91.2 1  91.22    67  M1 Both.\nx  12 7.6 s x 2  11   695.8 12     0.2436  275    \n0.2436 M1 With a t-value.\nCI: 7.6t 0.975\n11 12\n2.201 seen B1\n7.60.3136=7.29, 7.91 A1\n4\n© UCLES 2023 Page 6 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-41-q02",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-mj-41-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7059
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_41.pdf?download=true",
+        "mark_scheme_text": "2 99.6 21.5 43  M1 Both SOI.\nx  8.3 s 2  1.9545 or\n12 x 11   22  \nH :   H :   B1\n0 P Q 1 P Q\n92.16111.9545 M1 FT FT their 1.9545 only\nPooled estimate =\n10122\n2.047 (2.05) A1 May be implied, allow 2.04\n9.128.3 M1 FT FT their pooled estimate\nt\n1 1\n2.047 \n10 12\n1.339 (or 1.338) A1 Accept 1.34\n'1.339'1.725 M1 Compare with correct tabular value 1.725 and\nAccept H / not significant conclusion without context. Condone ‘reject H ’.\n0 1\nInsufficient evidence to suggest that the (mean) time taken at P is greater than A1 Correct conclusion in context, following correct\nthe (mean) time taken at Q. work, level of uncertainty in language (not ‘prove’,\nnot ‘there is no evidence’), no contradictions.\nA0 if H and H reversed.\n0 1\n8\n© UCLES 2023 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-42-q01",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-mj-42-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_42-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4102
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_42.pdf?download=true",
+        "mark_scheme_text": "1 91.2 1  91.22    67  M1 Both.\nx  12 7.6 s x 2  11   695.8 12     0.2436  275    \n0.2436 M1 With a t-value.\nCI: 7.6t 0.975\n11 12\n2.201 seen B1\n7.60.3136=7.29, 7.91 A1\n4\n© UCLES 2023 Page 6 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-42-q02",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-mj-42-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7059
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_42.pdf?download=true",
+        "mark_scheme_text": "2 99.6 21.5 43  M1 Both SOI.\nx  8.3 s 2  1.9545 or\n12 x 11   22  \nH :   H :   B1\n0 P Q 1 P Q\n92.16111.9545 M1 FT FT their 1.9545 only\nPooled estimate =\n10122\n2.047 (2.05) A1 May be implied, allow 2.04\n9.128.3 M1 FT FT their pooled estimate\nt\n1 1\n2.047 \n10 12\n1.339 (or 1.338) A1 Accept 1.34\n'1.339'1.725 M1 Compare with correct tabular value 1.725 and\nAccept H / not significant conclusion without context. Condone ‘reject H ’.\n0 1\nInsufficient evidence to suggest that the (mean) time taken at P is greater than A1 Correct conclusion in context, following correct\nthe (mean) time taken at Q. work, level of uncertainty in language (not ‘prove’,\nnot ‘there is no evidence’), no contradictions.\nA0 if H and H reversed.\n0 1\n8\n© UCLES 2023 Page 7 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-43-q02",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-mj-43-q02-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_43-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6035
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_43.pdf?download=true",
+        "mark_scheme_text": "2 M1 SOI\ns2 s2\nx 1.771 1.14 or x 1.771 1.11 Allow incorrect t-value, not z-value.\n14 14\n1 B1 Does not depend on use of a t-value.\n[Add: x  1.141.11 1.125] x15.75\n2\ns2 11.141.11 M1 Allow incorrect t-value, but not a z-value.\nSubtract or substitute:   \n14 2 1.771 \ns2 0.001004 or s = 0.0316[9] A1 450\n, implied by correct final answer.\n448063\nx2 M1 OE\nx2 13s2 \n14\nx2 17.7(3) A1 CWO\n6\n© UCLES 2023 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-mj-43-q04",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-mj-43-q04-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-mj-43-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_43-p09.png",
+          "/9231/answer-assets/9231_s23_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.834
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2063
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2756,
+                  0.5568
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5568,
+                  0.7446
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_43.pdf?download=true",
+        "mark_scheme_text": "4(a) H :   H :   B1\n0 x y 1 x y\n1  1642  B1\ns 2  338.1  0.02405 and\nx 79 80\n  19 379\nBoth. Implied by , or 3sf.\n1  124.82  790 14750\ns 2  261.1  0.02569\ny 59 60\n \n0.02405 0.02569 M1\ns2  \n80 60\ns2 0.0007289 or s 0.026998 or 0.0270 A1 Implied by z  1.11\n164.0 124.8 M1 FT their value for s.\n\n80 60\nz \ns\n1.11 A1\n‘1.11’ < 1.282 M1 Compare with correct z-value 1.282 and consistent signs. Condone\nAccept H / not significant ‘reject H ’.\n0 1\nUsing probabilities, P(Z >1.11) = 0.1333 > 0.1.\nInsufficient evidence to support the inspector’s suspicion/ A1 Correct conclusion in context, following correct work, level of\nInsufficient evidence that the (mean) lengths of rods from uncertainty in language (not ‘prove’, not ‘there is no evidence’),\nmachine X are shorter than the (mean) lengths of rods from no contradictions.\nmachine Y e.g. proves that the inspector is incorrect scores A0\nA0 if hypotheses wrong way round.\n8\n© UCLES 2023 Page 9 of 13\n\n4(b) Large sample sizes OR central limit theorem applies. B1\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-41-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-41-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_41-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.5431
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_41.pdf?download=true",
+        "mark_scheme_text": "1 H : =4.22 H : 4.22 B1\n0 1\n42.05 1 42.052  13  M1\nx = =4.205, s2 = 176.83−  = = 0.0010833 \n10 9  10  12000 \n4.205−4.22 M1 Their 4.205, their s2.\nt =\ns2\n10\nt=−1.44 A1 Condone sign.\nTabular value = 1.833: ‘1.44’ < 1.833, accept H M1 Compare their value with correct tabular value, signs\n0\nconsistent, allow ‘not significant’.\nThere is insufficient evidence to support Maya’s belief. A1 Correct conclusion in context, following correct work,\nlevel of uncertainty in language.\nA0 if hypotheses wrong way round or missing.\n6\n© UCLES 2023 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-41-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-41-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_41-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.6197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6197,
+                  0.6922
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_41.pdf?download=true",
+        "mark_scheme_text": "3(a) H :  − =2 H :  − 2 B1 May use  , but must be consistent with direction of\n0 B E 1 B E d\ndifferences found.\nM1 Differences, at most 2 errors.\n8 8 15 –2 –3 20 –3 0 5 4\n1 522  2728  M1 Their values but must see 9 and 10 used correctly.\nd =52, d2 =816, s2 = 816−  = =60.62 \n9  10  45 \n52 M1\n−2\n10\nt =\ns2\n10\nt=1.29967, 1 .30 A1\nTabular value = 2.262. ‘1.30’ < 2.262, accept H M1 Allow ‘not significant’.\n0\nInsufficient evidence to suggest that cholesterol level has reduced by more A1 CWO. Correct conclusion in context, following correct\nthan 2. work, level of uncertainty in language.\nA0 if hypotheses wrong way round or missing.\n7\n\n3(b) Population differences are normally distributed B1\n1\n© UCLES 2023 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-42-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-42-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_42-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.552
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_42.pdf?download=true",
+        "mark_scheme_text": "1 243.8 1219  384.9 3849  B1 Implied by correct sor pooled estimate\ns2 = = =4.132 , s2 = = =5.201\nx 59   295   y 74   740   243.8+384.9 =4.727\n60+75−2\n4.132 5.201 M1 Using their sample variances.\ns2 = + =0.1382 or s=0.3718\nPooled estimate M0.\n60 75\nA1\n6345 7614 M1 With a z-value\nCI: − 1.96'0.3718'\n60 75\nA1 With 1.96 (with their s)\n6345 7614 1 1\nPooled − 1.962.174 +\n60 75 60 75\n3.50, 4.96 or (3.5, 4.96) A1 4.230.729 is A0, condone 4.96, 3.5 etc.\n \n6\n© UCLES 2023 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-42-q05",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-42-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-42-q05-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-42-q05-p03.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-42-q05-p04.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_42-p12.png",
+          "/9231/answer-assets/9231_w23_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8654
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7671
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7671,
+                  0.892
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) H : population medians are equal or m = m B1 Do not accept ‘difference between population\n0 x y\nH : population median for X < population median for Y or m < m medians < 0’ without X or Y oe specified.\n1 x y\nM1 Rankings, allow at most 3 errors.\nX Y\n4.0 1 4.5 2\n4.6 3 4.9 6\n4.7 4 5.1 8\n4.8 5 5.3 10\n5.0 7 5.4 11\n5.2 9 5.7 13\n5.6 12 5.9 15\n5.8 14 6.3 16\n6.4 17\nSum: 55 98\nTest statistic = 55 A1\nTabular value for m=8, n=9 is 54 B1\n‘55’ > ‘54’, accept H /not significant M1 Ft their ‘55’ Must come from ranks.\n0\nFt their ‘54’, must come from table.\nInsufficient evidence to support manager’s claim. A1 Correct conclusion in context, following correct\nInsufficient evidence to suggest that the median time of machine X is less than the work, level of uncertainty in language.\nmedian time of machine Y. A0 if hypotheses the wrong way round or\nmissing.\n6\n© UCLES 2023 Page 12 of 13\n\n5(b) H : 𝜇 = 𝜇 H : 𝜇 < 𝜇 B1\n0 𝑥 𝑦 1 𝑥 𝑦\nx=39.7 x2 =199.33 y=49.5 y2 =275.47 B1\n1 39.72 \ns\nx\n2 =\n7  \n199.33−\n8  \n=0.33125\n1 49.52  B1\ns2\ny\n=\n8  \n275.47−\n9  \n=0.4025\n70.33125+80.4025 M1\nPooled variance s2 =\n8+9−2\n0.36925 A1\n39.7 −49.5 M1\nt = 8 9\ns 1+1\n8 9\nt=−1.82 A1\nTabular value = 1.753: 1.82 > 1.753 M1\nReject H , sufficient evidence that mean for machine X is less than mean for machine A1 CWO\n0\nY. Correct conclusion in context, following correct\nwork, level of uncertainty in language.\n9\n\n5(c) t-test is assuming a normal distribution, and with equal variances. This may not be B1 Not specific to data in question.\ntrue. So, no reason to expect results to be the same. Mention of normal distribution is not enough.\nOutliers affect part (b) but not part (a).\n1\n© UCLES 2023 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-43-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-43-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2023-on-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_43-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.5431
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_43.pdf?download=true",
+        "mark_scheme_text": "1 H : =4.22 H : 4.22 B1\n0 1\n42.05 1 42.052  13  M1\nx = =4.205, s2 = 176.83−  = = 0.0010833 \n10 9  10  12000 \n4.205−4.22 M1 Their 4.205, their s2.\nt =\ns2\n10\nt=−1.44 A1 Condone sign.\nTabular value = 1.833: ‘1.44’ < 1.833, accept H M1 Compare their value with correct tabular value, signs\n0\nconsistent, allow ‘not significant’.\nThere is insufficient evidence to support Maya’s belief. A1 Correct conclusion in context, following correct work,\nlevel of uncertainty in language.\nA0 if hypotheses wrong way round or missing.\n6\n© UCLES 2023 Page 6 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-43-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2023-on-43-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2023-on-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_43-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.6197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6197,
+                  0.6922
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a) H :  − =2 H :  − 2 B1 May use  , but must be consistent with direction of\n0 B E 1 B E d\ndifferences found.\nM1 Differences, at most 2 errors.\n8 8 15 –2 –3 20 –3 0 5 4\n1 522  2728  M1 Their values but must see 9 and 10 used correctly.\nd =52, d2 =816, s2 = 816−  = =60.62 \n9  10  45 \n52 M1\n−2\n10\nt =\ns2\n10\nt=1.29967, 1 .30 A1\nTabular value = 2.262. ‘1.30’ < 2.262, accept H M1 Allow ‘not significant’.\n0\nInsufficient evidence to suggest that cholesterol level has reduced by more A1 CWO. Correct conclusion in context, following correct\nthan 2. work, level of uncertainty in language.\nA0 if hypotheses wrong way round or missing.\n7\n\n3(b) Population differences are normally distributed B1\n1\n© UCLES 2023 Page 8 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-41-q01",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-41-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_41-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4263
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_41.pdf?download=true",
+        "mark_scheme_text": "1 s2  941.5 B1 72.423.\n13\ns2 M1 A1 Correct formula with a t value.\nCI: 42.82.160 2.160 seen in a CI formula for A1.\n14\n[37.9, 47.7] A1 (37.9, 47.7) A1\n37.9'x'47.7 A1 (ignore symbol used inside\nthe inequality)\nCondone [47.7, 37.9] A1\nFinal answer 42.84.91 A0\n4\n© Cambridge University Press & Assessment 2024 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-41-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-41-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-41-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_41-p13.png",
+          "/9231/answer-assets/9231_s24_ms_41-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8219
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.635
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_41.pdf?download=true",
+        "mark_scheme_text": "6(a) Signed differences: M1 Allow one error, must be signed differences.\n4.1 1 .1 0.4 0.2 3.9 2.6 0.6 3.5 0.1 0\n1 14.52  M1\nd 14.5, d2 52.81 s2  52.81 3.532\n9 10\n \nH :   1 B1\n0 B A\nAccept H :  1, H :  1.\nH 1 :  B  A 1 0 d 1 d\n1.451 M1 The – 1 must be present in the numerator.\nt \ns2\n10\n0.757 A1\nCritical value is 1.383: ‘0.757’ < 1.383 Accept H M1 ‘0.757’ must come from a paired sample t-\n0\ncalculation, 1.383 must be correct\nCorrect ft conclusion for their 0.757 and 1.383\nCondone Reject H\n1\n‘Accept H ’ can be implied by a conclusion that is\n0\nconsistent with their 0.757 and 1.383\nInsufficient evidence to support Jade’s claim A1 Correct work only, ignoring their hypotheses,\nconclusion in context with level of uncertainty in\nlanguage. Not ‘prove’\nCondone ‘no sufficient’ ‘not enough’\nDo not accept statements such as ‘there is\nsufficient evidence to suggest…..’\n7\n© Cambridge University Press & Assessment 2024 Page 13 of 15\n\n6(b) Distribution of population differences is normal B1 Underlying distribution of differences normal B1\n‘data’ implies B0.\n1"
+      }
+    },
+    {
+      "id": "9231-2024-mj-42-q01",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-42-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_42-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4263
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_42.pdf?download=true",
+        "mark_scheme_text": "1 s2  941.5 B1 72.423.\n13\ns2 M1 A1 Correct formula with a t value.\nCI: 42.82.160 2.160 seen in a CI formula for A1.\n14\n[37.9, 47.7] A1 (37.9, 47.7) A1\n37.9'x'47.7 A1 (ignore symbol used inside\nthe inequality)\nCondone [47.7, 37.9] A1\nFinal answer 42.84.91 A0\n4\n© Cambridge University Press & Assessment 2024 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-42-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-42-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-42-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_42-p13.png",
+          "/9231/answer-assets/9231_s24_ms_42-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8219
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2272,
+                  0.635
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_42.pdf?download=true",
+        "mark_scheme_text": "6(a) Signed differences: M1 Allow one error, must be signed differences.\n4.1 1 .1 0.4 0.2 3.9 2.6 0.6 3.5 0.1 0\n1 14.52  M1\nd 14.5, d2 52.81 s2  52.81 3.532\n9 10\n \nH :   1 B1\n0 B A\nAccept H :  1, H :  1.\nH 1 :  B  A 1 0 d 1 d\n1.451 M1 The – 1 must be present in the numerator.\nt \ns2\n10\n0.757 A1\nCritical value is 1.383: ‘0.757’ < 1.383 Accept H M1 ‘0.757’ must come from a paired sample t-\n0\ncalculation, 1.383 must be correct\nCorrect ft conclusion for their 0.757 and 1.383\nCondone Reject H\n1\n‘Accept H ’ can be implied by a conclusion that is\n0\nconsistent with their 0.757 and 1.383\nInsufficient evidence to support Jade’s claim A1 Correct work only, ignoring their hypotheses,\nconclusion in context with level of uncertainty in\nlanguage. Not ‘prove’\nCondone ‘no sufficient’ ‘not enough’\nDo not accept statements such as ‘there is\nsufficient evidence to suggest…..’\n7\n© Cambridge University Press & Assessment 2024 Page 13 of 15\n\n6(b) Distribution of population differences is normal B1 Underlying distribution of differences normal B1\n‘data’ implies B0.\n1"
+      }
+    },
+    {
+      "id": "9231-2024-mj-43-q02",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-43-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_43-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6221
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6221,
+                  0.7897
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_43.pdf?download=true",
+        "mark_scheme_text": "2(a) 1 M1\nx  68.6664.2266.44\n2\nx1266.44797.28 A1 May come from use of incorrect t value.\nAccept AWRT 797.\nts 1 M1 Must be with a t value (not z value).\n 68.6664.22\n12 2\nWith t  2.718 gives s2 8.0055 A1 Accept AWRT 8.01; may be recovered by final answer exactly 53059(.34).\ns 2.8294.\n1\n x2  M1 Must see an expression for x2.\nUse s2  x2   to find an\n11 12 \n \nexpression for x2\nx2 53059 A1 AWRT 53100 but not from wrong working.\n6\n\n2(b) Population is normally distributed B1 Underlying distribution is normal B1.\nPulse rates are normal B1.\nPopulation mean is normally distributed B0.\n(Underlying) data is normal B0.\n1\n© Cambridge University Press & Assessment 2024 Page 8 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-43-q06",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-43-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-43-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-mj-43-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_43-p14.png",
+          "/9231/answer-assets/9231_s24_ms_43-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7212
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5721
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_43.pdf?download=true",
+        "mark_scheme_text": "6(a) 1  10802  M1 152\ns 2  23480  (= 3.102) 9\nx 49  50  10\n3\n1  9402  Both.\ns 2  22220  (= 3.333)\ny 39 40\n \n3.102 3.333 M1\ns2   0.1454\n50 40\ns2  2137 0.1454 A1\n14700\n1080 940 M1 B1 Use of correct formula with a z value.\nCI:  1.645 s2 or\nB1 for 1.645 ( accept 1.64 or 1.65) used in CI formula.\n50 40\n940 1080\n 1.645 s2\n40 50\n1.27, 2.53 or [–2.53, –1.27] A1 (1.27, 2.53) A1.\n1.27  2.53 A1 (ignore symbol used inside the inequality).\nY X\nCondone [2.53, 1.27] or [–1.27, –2.53] A1.\nFinal answer 1.90.627 A0.\nPooled estimate: max score M1 M0A0 M1B1A0.\nFirst M1 for correct form of pooled estimate.\n6\n© Cambridge University Press & Assessment 2024 Page 14 of 15\n\n6(b) 1.91.1 M1 1.91.1\nz  z  or 7.87 implies M1.\ns s\n2.098 A1 AWRT 2.10\n‘2.098’ > 1.28(2) Reject H M1 ‘2.098’ from their attempt at z, 1.28(2) must be correct.\n0\nConsistent signs in comparison.\nor\nΦ2.098\n0.9821 > 0.9 Reject H\nFT conclusion from their 2.098.\n0\nCondone ‘Accept H ’.\n1\nor 1 \nΦ2.098\n= 0.0179 < 0.1 Reject H 0 ‘Reject H 0 ’ can be implied by a conclusion in context that is consistent with their\n2.098.\nSufficient evidence to suggest that the lengths of A1 Correct work only, conclusion in context with level of uncertainty in language. Not\ntails of wallabies in region Y are, on average, ‘prove’ or equivalent.\nmore than 1.1 cm longer than the tails of\nwallabies in region X Accept ‘enough evidence’.\nCondone ‘some evidence’.\n4 Note that it is possible to use part (a) but it must be made clear explicitly that\nrejection at 5% level implies rejection at 10% level.\n© Cambridge University Press & Assessment 2024 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-on-41-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-41-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_41-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2047
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2047,
+                  0.2732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2732,
+                  0.3554
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3554,
+                  0.4464
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5157,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.5995
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5995,
+                  0.6406
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6406,
+                  0.7035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7035,
+                  0.7446
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7446,
+                  0.7857
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7857,
+                  0.8888
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_41.pdf?download=true",
+        "mark_scheme_text": "1 1  16542  B1 3392\ns 2 = 54850−  =2.769\nx 49 50 1225\n \n4.95 2.769 M1 A1\ns2 = + =0.1379\n60 50\n1654 M1 Correct formula with a z value.\nCI: 35.6− 1.96s\n50\nB1 1.96 seen.\n1.79, 3.25 A1 Accept inequality.\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-41-q06",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-41-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-41-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-41-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_41-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2861,
+                  0.3546
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3546,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.5689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5689,
+                  0.6938
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_41.pdf?download=true",
+        "mark_scheme_text": "6 1 64.22  M1 851\ns 2 = 519.46−  =0.607857\nx 7 8 1400\n \n17\n1 71.12  , both.\ns 2 = 567.13−  =0.680 25\ny 8 9\n \n80.680 + 70.607857 M1 A1 1939\ns2 = =0.64633 Correct formula for pooled variance used, .\n9+8−2 3000\nH :  − =0 B1\n0 X Y\nH :  − 0\n1 X Y\n8.025−7.9 0.125 M1 A1 Dependent on pooled variance being used\nt = = =0.320\n1 1 0.3906\ns +\n8 9\n‘0.320’ < 1.341 accept H M1 Compare with 1.341 and conclusion\n0\nInsufficient evidence to support Ansal’s suspicion A1 Correct work only, except possibly B1, in\nInsufficient evidence to suggest that wingspan from region X is greater than context, level of uncertainty in language\nwingspan from region Y.\n8\n© Cambridge University Press & Assessment 2024 Page 11 of 11"
+      }
+    },
+    {
+      "id": "9231-2024-on-42-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-42-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_42-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2329
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2329,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.419
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4883,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.6261
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6261,
+                  0.6994
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6994,
+                  0.809
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_42.pdf?download=true",
+        "mark_scheme_text": "1 x=30.6 x2 =120.52 M1\n139\n1 30.62  With their x, x2, .\ns2 = 120.52−  =0.49643 280\n7 8\n \n30.6 s2 M1 Use correct formula with a t value.\nCI = 1.895\n8 8\nB1 1.895 seen.\n3.35, 4.30 A1 Accept with inequality signs or open brackets.\n.\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-42-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-42-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-42-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_42-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3272
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3272,
+                  0.3965
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3965,
+                  0.4762
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4762,
+                  0.6197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6197,
+                  0.6608
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6608,
+                  0.7107
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7107,
+                  0.7937
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_42.pdf?download=true",
+        "mark_scheme_text": "5 1  30.82  B1 237\ns 2 = 29.0−  =0.055765\nx 34 35 4250\n \n1488\n1  62.42 \ns 2 = 76.8−  =0.201763 7375\ny 59 60\n \nAllow B1 for correct expression for pooled\nvariance.\n0.055765 0.201763 M1 Pooled variance M0A0.\ns2 = + =0.004956\nA1\n35 60\nH :  = B1\n0 x y\nH  \n1: x y\n30.8 62.4 M1\n−\n35 60\nz=\nA1 Pooled variance M0A0.\ns\n0.25\n− = −2.27\n0.004956\nCorresponding probability is 0.9885 M1 FT their z .\nOne tail: 100(1−'0.9885')=1.15 M1 Allow for 1 – ‘0.9885’.\n1.15 A1 Allow ⩾.\n9\n© Cambridge University Press & Assessment 2024 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-on-43-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-43-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2024-on-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_43-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2047
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2047,
+                  0.2732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2732,
+                  0.3554
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3554,
+                  0.4464
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5157,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.5995
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5995,
+                  0.6406
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6406,
+                  0.7035
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7035,
+                  0.7446
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7446,
+                  0.7857
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7857,
+                  0.8888
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_43.pdf?download=true",
+        "mark_scheme_text": "1 1  16542  B1 3392\ns 2 = 54850−  =2.769\nx 49 50 1225\n \n4.95 2.769 M1 A1\ns2 = + =0.1379\n60 50\n1654 M1 Correct formula with a z value.\nCI: 35.6− 1.96s\n50\nB1 1.96 seen.\n1.79, 3.25 A1 Accept inequality.\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-43-q06",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-43-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-43-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2024-on-43-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2024-on-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_43-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2861,
+                  0.3546
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3546,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.5689
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5689,
+                  0.6938
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_43.pdf?download=true",
+        "mark_scheme_text": "6 1 64.22  M1 851\ns 2 = 519.46−  =0.607857\nx 7 8 1400\n \n17\n1 71.12  , both.\ns 2 = 567.13−  =0.680 25\ny 8 9\n \n80.680 + 70.607857 M1 A1 1939\ns2 = =0.64633 Correct formula for pooled variance used, .\n9+8−2 3000\nH :  − =0 B1\n0 X Y\nH :  − 0\n1 X Y\n8.025−7.9 0.125 M1 A1 Dependent on pooled variance being used\nt = = =0.320\n1 1 0.3906\ns +\n8 9\n‘0.320’ < 1.341 accept H M1 Compare with 1.341 and conclusion\n0\nInsufficient evidence to support Ansal’s suspicion A1 Correct work only, except possibly B1, in\nInsufficient evidence to suggest that wingspan from region X is greater than context, level of uncertainty in language\nwingspan from region Y.\n8\n© Cambridge University Press & Assessment 2024 Page 11 of 11"
+      }
+    },
+    {
+      "id": "9231-2025-mj-41-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-41-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8493
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_41.pdf?download=true",
+        "mark_scheme_text": "1 H : = H :   B1 If in words, must contain ‘population means’.\n0 x y 1 x y\nAllow H : =0, H :  0.\n0 d 1 d\ns2 =103.218... M1 SOI, one unbiased estimate correct to 3sf or\nx\nbetter.\ns2 =171.139...\ny Do not accept biased estimates (102.4, 169.0).\ns2 s2 A1 A0 for pooled s .\nx + y =2.999 Accept 3, 3.0, 3.00.\n120 80\nMay be implied by z=3.03.\n10470−6560 M1 Value of z obtained using correct form with their\nz= 120 80 =3.03\ns2 s2 s x 2 and their s y 2.\nx + y\nUse of pooled s scores M0 A0.\n120 80\nA1 Use of pooled s scores M0 A0.\n'3.03' > 2.576, reject H (significant). M1 Compare their z with 2.576 and appropriate\n0\nOR conclusion (may be in terms of H ).\n1\nP(Z '3.03')=0.001220.005, reject H (significant). Reject H 0 can be implied by an attempt at an\n0\nappropriate conclusion in context.\nMay see 0.002440.01, reject H (significant).\n0\nAllow M1 for comparison of their 3.03 with\n2.326 and appropriate conclusion.\nThere is sufficient evidence to suggest the mean spend of customers is different on A1 Correct conclusion in context from correct\nweekends compared to weekdays. working ignoring hypotheses.\nLevel of uncertainty in language used (for\nexample, not ‘prove’).\nMust refer to mean or average spend.\n7\n© Cambridge University Press & Assessment 2025 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-41-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-41-q04-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-41-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_41-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5761
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5761,
+                  0.6583
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_41.pdf?download=true",
+        "mark_scheme_text": "4(a) (x−x)2 =40104− 1 6122 =2649.6 M1 Either expression, may be embedded.\n10 May be implied, for example, by 294.4 or\n(y−y)2 =27460−14442 =2818 402.57 seen.\n8\n2649.6+2818 A1 SOI\ns2 = =341.725\np 10+8−2\n(61.2−55.5)2.120 's2' (1 +1)=5.72.128.7686 B1 2.120, SOI.\np 10 8\nM1 Correct form, must be a t value.\nA1 Correct un-simplified confidence interval, SOI.\n−12.9, 24.3 A1 Accept with inequality signs or open brackets\nor −24.3, 12.9 from Y −X .\nCondone 24.3, −12.9.\nDo not accept 5.718.6.\n6\n\n4(b) Because zero lies inside the confidence interval. B1\n1\n© Cambridge University Press & Assessment 2025 Page 13 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-42-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 1,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-42-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_42-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8461
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_42.pdf?download=true",
+        "mark_scheme_text": "1 H : = H :   B1 If in words, must contain ‘population means’.\n0 x y 1 x y\nAllow H : =0, H :  0.\n0 d 1 d\ns2 =103.218... M1 SOI, one unbiased estimate correct to 3sf or\nx\nbetter.\ns2 =171.139...\ny Do not accept biased estimates (102.4, 169.0).\ns2 s2 A1 A0 for pooled s.\nx + y =2.999 Accept 3, 3.0, 3.00.\n120 80\nMay be implied by z=3.03.\n10470−6560 M1 Value of z obtained using correct form with their\nz= 120 80 =3.03\ns2 s2\ns\nx\n2 and their s\ny\n2.\nx + y\nUse of pooled s scores M0 A0.\n120 80\nA1 Use of pooled s scores M0 A0.\n'3.03' > 2.576, reject H (significant). M1 Compare their z with 2.576 and appropriate\n0\nOR conclusion (may be in terms of H ).\n1\nP(Z '3.03')=0.001220.005, reject H (significant). Reject H 0 can be implied by an attempt at an\n0\nappropriate conclusion in context.\nMay see 0.002440.01, reject H (significant).\n0\nAllow M1 for comparison of their 3.03 with\n2.326 and appropriate conclusion.\nThere is sufficient evidence to suggest the mean spend of customers is different on A1 Correct conclusion in context from correct\nweekends compared to weekdays. working ignoring hypotheses.\nLevel of uncertainty in language used (for\nexample, not ‘prove’).\nMust refer to mean or average spend.\n7\n© Cambridge University Press & Assessment 2025 Page 9 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-mj-42-q04",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-42-q04-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-42-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-41-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5721
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5721,
+                  0.6543
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_42.pdf?download=true",
+        "mark_scheme_text": "4(a) (x−x)2 =40104− 1 6122 =2649.6 M1 Either expression, may be embedded.\n10 May be implied, for example, by 294.4 or\n(y−y)2 =27460−14442 =2818 402.57 seen.\n8\n2649.6+2818 A1 SOI\ns2 = =341.725\np 10+8−2\n(61.2−55.5)2.120 's2' (1 +1)=5.72.128.7686 B1 2.120, SOI.\np 10 8\nM1 Correct form, must be a t value.\nA1 Correct un-simplified confidence interval, SOI.\n−12.9, 24.3 A1 Accept with inequality signs or open brackets\nor −24.3, 12.9 from Y −X .\nCondone 24.3, −12.9.\nDo not accept 5.718.6.\n6\n\n4(b) Because zero lies inside the confidence interval. B1\n1\n© Cambridge University Press & Assessment 2025 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-mj-43-q02",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-43-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9379
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5536
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_43.pdf?download=true",
+        "mark_scheme_text": "2 s2 = 1 ( 720−1682) =0.36923 = 24 M1 Correct method to find one unbiased estimate,\nx 39 40  65 may be un-simplified.\ns2 = 1\n( 900−2282)\n=0.56949 =168\ny 59 60  295\nA1 Both unbiased estimates correct to 3sf or better.\ns2 = '0.36923'+ '0.56949' M1 M0 for pooled estimate.\n40 60\ns2 =0.0187 = 359  A1 SOI\n \n19175\nCI= (168−228) 1.645's' M1 Correct form with any z-value, FT their s.\n40 60\nB1 1.645 (accept 1.64 or 1.65) used in CI formula.\n0.175, 0.625 A1 Accept with inequality signs or open brackets.\nCondone 0.625,0.175.\nDo not accept 0.40.225.\n7\n© Cambridge University Press & Assessment 2025 Page 10 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-43-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-43-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-43-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_43-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9379
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6414
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6414,
+                  0.7663
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_43.pdf?download=true",
+        "mark_scheme_text": "5(a) H :  − = k , H :  − k B1 Allow H :  = k , H :  k if defined or\n0 B A 1 B A 0 d 1 d\nconsistent with working.\nDifferences, d : 19, 17, 8, 16, 9, 23, 6, 5. M1 Allow one error.\nd =103, d2 =1641, M1 Sample mean and variance for differences.\nd =12.875, s2 = 1 ( 1641−1 ( 1032)) =44.982 = 2519\nd 7 8  56 \n12.875−k M1 Correct form for t with their d and their s2.\nt= d\ns2 M0 if k is omitted.\nd\n8\nA1\n12.875−k M1 Accept ≥, > or =.\n≥1.895\ns2\nd\n8\n0≤ k≤8.38 A1 Accept k8.38.\n7\n\n5(b) Population of differences are normally distributed. B1 Accept underlying distribution or population.\nB0 for \"population mean normally distributed\".\nB0 for \"(underlying) data is normal\".\n1\n© Cambridge University Press & Assessment 2025 Page 14 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-44-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-44-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_44-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5745
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_44.pdf?download=true",
+        "mark_scheme_text": "1 10.24−10.6 M1 0.52\nt= Must be in correct form, allow in denominator.\n0.52 12\n12\n()1.729 A1 CWO, AWRT ()1.73.\n'−1.729 ' −1.363 (or 1.729 1.363), reject H (significant). M1 Compare their t with 1.363 (consistent signs) and appropriate\n0\nconclusion (may be in terms of H ).\n1\nReject H can be implied by an attempt at an appropriate\n0\nconclusion in context.\nAllow M1 for comparison of their t with 1.356 , 1.796, or\n1.782 (consistent signs) and appropriate conclusion.\nSufficient evidence to support/suggest that the [population] mean A1 Correct conclusion in context from correct working ignoring\nis less than 10.6. hypotheses.\nLevel of uncertainty in language used (for example, not ‘prove’).\nAllow  or mean for population mean.\n4\n© Cambridge University Press & Assessment 2025 Page 9 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-mj-44-q06",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 6,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-44-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-44-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-mj-44-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_44-p14.png",
+          "/9231/answer-assets/9231_s25_ms_44-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4762
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7575
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_44.pdf?download=true",
+        "mark_scheme_text": "6(a) x=30.4 B1\n2.262 B1 2.26 or 2.262 seen.\n10(3.13−2.95) M1 Subtracting, or substituting, to find an equation involving s .\nx\nSubtract: s =\nx (22.262) Allow M1 for any of the following t values seen instead of 2.262:\n1.812, 1.833, 2.228 or 3.690.\ns2 = 0.0158 or s =0.126 A1 FT FT their 2.262 following M1.\nx x\nImplied by AWRT 92.6 following M1.\n30.42 A1 FT FT their 2.262.\nx2 =90.0158307+ =92.6 CWO\n10\n5\n© Cambridge University Press & Assessment 2025 Page 14 of 15\n\n6(b) H :  = B1 If in words, must contain ‘population means’.\n0 Y X\nAllow H :  =0, H :  0 if defined or consistent with\nH :   0 d 1 d\n1 Y X\nworking.\n24.82 M1 May be embedded, for example s2 = 1 ( 76.98−1 ( 24.82)) .\n76.98− y 7 8\n8\n9s2 +7s2 M1 Correct form using their s2 and their s2, may be embedded.\ns2 = x y =0.015155 x y\np 10+8−2\nA1 SOI, can be implied by any t that rounds to 1.02 or 1.03.\n3.04−3.1 M1 Correct form using their s .\nt= =−1.028 p\ns 1 +1\np 10 8\nA1 AWRT 1.02 or 1.03implies M1 A1.\n[18 degrees of freedom, so critical value is 1.746.] M1 Compare their t with 1.746 (consistent signs) and appropriate\n'1.028 '1.746, accept H (not significant). conclusion (may be in terms of H ).\n0 1\nAccept H can be implied by an attempt at an appropriate\n0\nconclusion in context.\nAllow M1 for comparison of their t with 1.740 or 2.120and\nappropriate conclusion.\nInsufficient evidence to support Mona’s claim. A1 Correct conclusion in context from correct working ignoring\nhypotheses.\nLevel of uncertainty in language used (for example, not ‘prove’).\n8\n© Cambridge University Press & Assessment 2025 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-41-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-41-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_41-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5745
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5745,
+                  0.7647
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_41.pdf?download=true",
+        "mark_scheme_text": "1(a) s2 =1 ( '71314'−'844'2) =134 =8.933 M1 Correct expression, implied by AWRT 8.93.\n \n9 10 15\n2.262 B1 2.262 or 2.26 seen.\nM1 Correct form, must be a t-value.\n'844''2.262' '8.933'\n10 10\n[82.3, 86.5] A1 Accept with inequality signs or open brackets.\nCondone [86.5, 82.3].\nDo not accept 84.42.1.\nThe distribution of estimates of angles is normal. B1\nOR\nThe estimates are a random sample from some population.\nOR\nThe estimates are independent.\nOR\nUnderlying distribution is normal.\n5\n\n1(b) Population unlikely to be normal as  is close to right-angle / data B1 Must refer to the context.\nis skewed.\nOR\nEstimates may not be independent, for example due to collusion.\nOR\nNo indication that sample is random.\n1\n© Cambridge University Press & Assessment 2025 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-41-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-41-q03-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_41-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4706,
+                  0.8421
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_41.pdf?download=true",
+        "mark_scheme_text": "3 (x−x)2\n=90.36=3.24\nB1\n'16.6'2 M1 Can be implied by 0.172 ( = 43 ) or 0.688 ( = 86).\n'55.8'− 250 125\n5\n3.24+0.688 M1 Correct use of formula for pooled variance using their values.\n(=0.302)\n10+5−2\ns=0.550 A1 CAO\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-41-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-41-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-41-q06-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_41-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6728
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6728,
+                  0.7977
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7977,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_41.pdf?download=true",
+        "mark_scheme_text": "6(a) H : = H:   B1 If in words, must contain ‘population means’.\n0 B A 1 B A\nAllow H : =0,H:  0 if defined or consistent with working.\n0 d 1 d\nDifferences: 5, 0, −1, 6,1 , −2, 8, 7, 15 M1 Attempt at signed differences.\ns2 =1 ( '405'−'39'2) =29.5 M1 Correct form for s2, note that s =5.43.\nd 8 9 d d\n'39' M1 Correct form.\n9 =2.393\n'29.5'\n9 A1 AWRT 2.39.\n'2.393'1.860, reject H / significant. M1 Compare their 2.393 with 1.860 and appropriate result (may be in\n0\nterms of H ).\n1\nAllow M1 for comparison from 2-sample test using 1.746.\nTest result may be implied by an attempt at an appropriate\nconclusion in context ignoring hypotheses.\nSufficient evidence to suggest new training programme results in A1 Correct conclusion from correct working ignoring hypotheses.\nreduced times. In context.\nOR Level of uncertainty in language is used (for example, not ‘prove’).\nSufficient evidence to support the coach’s belief. Do not accept statements such as “there is insufficient evidence to\nsuggest…”.\n7\n\n6(b) The population of differences may not be normally distributed. B1 Must mention population/distribution and differences.\nThe population of differences may not be symmetrical (and hence Accept “the sample may not be random” or “times may not be\nnot normal). independent”.\n1\n\n6(c) A Wilcoxon matched-pairs signed-rank test. B1 Must refer to pairs / paired.\nOR A paired-sample sign test. Accept “paired Wilcoxon test” or “paired sign test”.\n1\n© Cambridge University Press & Assessment 2025 Page 14 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-42-q02",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-42-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1505,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4118,
+                  0.6632
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_42.pdf?download=true",
+        "mark_scheme_text": "2(a) s2 = 1 ( '476117'−'2390'2) = 326 =9.8788 M1 Correct expression, implied by AWRT 9.88.\n \n11 12 33\n3.106 B1 3.106 or 3.11 seen.\n'2390''3.106' '9.8788'\nM1 Correct form, must be a t-value.\n12 12\n196, 202 A1 Accept with inequality signs or open brackets.\nCondone [202, 196].\nDo not accept 1993.\n4\n\n2(b) −1.796 B1 1.796 or 1.80 seen.\n'199.17'−k '199.17'−k M1 Correct form, must be a t-value, consistent signs.\n'−1.796' or '1.796' Condone non-strict inequality.\n'9.8788' '9.8788'\n12 12\n200.8 A1 Accept 200.7, 200 or 201 from correct working.\nCondone final answer of the form k < 200.8 OE.\nCondone non-strict inequalities.\n3\n© Cambridge University Press & Assessment 2025 Page 10 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-42-q05",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-42-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-42-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_42-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1505,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.805
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_42.pdf?download=true",
+        "mark_scheme_text": "5 H :  = H:   B1 If in words, must have population means.\n0 A B 1 A B\nAllow H : =0 , H : 0.\n0 d 1 d\n'1331848'−'3264'2 [=136] M1 OE, may be implied by s2 =19.43.\n8 A\nBiased estimate of 17 earns M0 unless recovered.\n'964964'−'2406'2 [=158] M1 OE, may be implied by s2 =31.6.\n6 B\nBiased estimate of 26 earns M0 unless recovered.\n'136'+'158' M1 Correct form using their values, may be embedded.\ns2 = = 24.5\np 8+6−2\nA1 OE, for example 49 .\n2\n'3264'−'2406' M1 Correct form using their values.\nt= 8 6 =2.62\n's ' 1+1\np 8 6 A1 AWRT 2.62.\n'2.62'2.179, reject H / significant. M1 Compare their 2.62 with 2.179 and appropriate result (may be in terms\n0\nof H ).\n1\nTest result may be implied by an attempt at an appropriate conclusion\nin context ignoring hypotheses.\nSufficient evidence to suggest that there is a difference in the A1 Correct conclusion from correct working ignoring hypotheses.\nmean tensile strengths of steel rods produced by the two In context.\nmachines. Level of uncertainty in language is used (for example, not ‘prove’).\nAllow “(Some/enough) evidence that / to show / conclude that…”.\nDo not accept statements such as “there is insufficient evidence to\nsuggest…”.\n9\n© Cambridge University Press & Assessment 2025 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-43-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-43-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2025-on-41-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5745
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5745,
+                  0.7647
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_43.pdf?download=true",
+        "mark_scheme_text": "1(a) s2 =1 ( '71314'−'844'2) =134 =8.933 M1 Correct expression, implied by AWRT 8.93.\n \n9 10 15\n2.262 B1 2.262 or 2.26 seen.\nM1 Correct form, must be a t-value.\n'844''2.262' '8.933'\n10 10\n[82.3, 86.5] A1 Accept with inequality signs or open brackets.\nCondone [86.5, 82.3].\nDo not accept 84.42.1.\nThe distribution of estimates of angles is normal. B1\nOR\nThe estimates are a random sample from some population.\nOR\nThe estimates are independent.\nOR\nUnderlying distribution is normal.\n5\n\n1(b) Population unlikely to be normal as  is close to right-angle / data B1 Must refer to the context.\nis skewed.\nOR\nEstimates may not be independent, for example due to collusion.\nOR\nNo indication that sample is random.\n1\n© Cambridge University Press & Assessment 2025 Page 9 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-43-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-43-q03-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2025-on-41-q03",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_43-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4013
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4706,
+                  0.8421
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_43.pdf?download=true",
+        "mark_scheme_text": "3 (x−x)2\n=90.36=3.24\nB1\n'16.6'2 M1 Can be implied by 0.172 ( = 43 ) or 0.688 ( = 86).\n'55.8'− 250 125\n5\n3.24+0.688 M1 Correct use of formula for pooled variance using their values.\n(=0.302)\n10+5−2\ns=0.550 A1 CAO\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-43-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-43-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-43-q06-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2025-on-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_43-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6728
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6728,
+                  0.7977
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7977,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_43.pdf?download=true",
+        "mark_scheme_text": "6(a) H : = H:   B1 If in words, must contain ‘population means’.\n0 B A 1 B A\nAllow H : =0,H:  0 if defined or consistent with working.\n0 d 1 d\nDifferences: 5, 0, −1, 6,1 , −2, 8, 7, 15 M1 Attempt at signed differences.\ns2 =1 ( '405'−'39'2) =29.5 M1 Correct form for s2, note that s =5.43.\nd 8 9 d d\n'39' M1 Correct form.\n9 =2.393\n'29.5'\n9 A1 AWRT 2.39.\n'2.393'1.860, reject H / significant. M1 Compare their 2.393 with 1.860 and appropriate result (may be in\n0\nterms of H ).\n1\nAllow M1 for comparison from 2-sample test using 1.746.\nTest result may be implied by an attempt at an appropriate\nconclusion in context ignoring hypotheses.\nSufficient evidence to suggest new training programme results in A1 Correct conclusion from correct working ignoring hypotheses.\nreduced times. In context.\nOR Level of uncertainty in language is used (for example, not ‘prove’).\nSufficient evidence to support the coach’s belief. Do not accept statements such as “there is insufficient evidence to\nsuggest…”.\n7\n\n6(b) The population of differences may not be normally distributed. B1 Must mention population/distribution and differences.\nThe population of differences may not be symmetrical (and hence Accept “the sample may not be random” or “times may not be\nnot normal). independent”.\n1\n\n6(c) A Wilcoxon matched-pairs signed-rank test. B1 Must refer to pairs / paired.\nOR A paired-sample sign test. Accept “paired Wilcoxon test” or “paired sign test”.\n1\n© Cambridge University Press & Assessment 2025 Page 14 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-44-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-44-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_44-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5318
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5318,
+                  0.6551
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_44.pdf?download=true",
+        "mark_scheme_text": "1(a) x=723, x2 =42261 B1 x=723 implied by AWRT 55.6 for x.\nx2 =42261 implied by AWRT 171 for s2(or 158 if biased).\ns2 = 1 ( '42261'−'723'2) = 2222 =170.9231 M1 Correct form, must be unbiased, s=13.07.\n \n12 13 13 Implied by AWRT 171.\n1.782 B1 1.782 or 1.78 seen.\n'723' '170.9231' M1 Correct form, must be a t-value.\n'1.782'\n13 13\n49.2, 62.1 A1 Accept with inequality signs or open brackets.\nCondone 62.1,49.2.\nDo not accept 55.66.5.\n5\n\n1(b) The population (of car speeds) is normally distributed. B1 Population mean normally distributed earns B0.\nOR (Underlying) data is normal earns B0.\nUnderlying distribution is normal. It is normal distribution earns B0.\n1\n© Cambridge University Press & Assessment 2025 Page 9 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-44-q03",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 3,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-44-q03-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2025-on-44-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_44-p12.png",
+          "/9231/answer-assets/9231_w25_ms_44-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.8654
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3554
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3554,
+                  0.585
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_44.pdf?download=true",
+        "mark_scheme_text": "3(a) H : = H:   B1 If in words, must have population means.\n0 Y X 1 Y X\nAllow H : =0, H:  0 if d defined or consistent with\n0 d 1 d\nworking.\nDifferences: 3, –1, 6, 2, 3, 3, –1, –2, 3, 3 M1 Attempt at signed differences, SOI.\ns2 = 1 ( '91'−'19'2) =6.1 M1 Correct form, unbiased, implied by s2 =6.1 or s =2.47 seen.\nd 9 10 d d\n'19' M1 Correct form using their s2.\n10 =2.43 d\n'6.1' '696'−'677'\n10 Allow M1 for 10 10 =0.666 from 2-sample t-test.\n's ' 1 + 1\np 10 10\nA1 AWRT 2.43.\n'2.43'2.821, accept H / do not reject H / not significant. M1 Compare their 2.43 with 2.821 and appropriate result (may be in\n0 0\nterms of H ).\n1\nAllow M1 for comparing their 0.666 with 2.552 and appropriate\nresult from 2-sample t-test.\nTest result may be implied by an attempt at an appropriate\nconclusion in context ignoring hypotheses.\nTheir 2.43 must come from an attempt at standardising.\nInsufficient evidence to support the manufacturer’s claim. A1 Correct conclusion from correct working ignoring hypotheses.\nOR In context.\nInsufficient evidence to support that (on average) machine Y Level of uncertainty in language is used (for example, not ‘prove’).\nextracts more juice than machine X. Allow ‘Not enough evidence / no sufficient evidence that / to show\n/ conclude that…’.\nDo not accept ‘No evidence…’.\nDo not accept statements such as ‘there is sufficient evidence to\nsuggest…’.\n7\n© Cambridge University Press & Assessment 2025 Page 12 of 17\n\n3(b) Population of differences is normally distributed. B1 Population mean normally distributed earns B0.\nOR (Underlying) data is normal earns B0.\nUnderlying distribution of differences is normal. Must mention population/distribution and differences.\nFollowing 2-sample test in part 3(a), allow either of the following:\nPopulations/underlying distributions are normal.\nPopulations have equal variances.\nMust refer to both populations.\n1\n\n3(c) The difference remains the same for pair 4. The set of differences *B1 Comment that recognises that the differences remain unchanged.\nhas not changed.\nOR OR\nRedo the test: Compare their 2.43 from part 3(a) with 2.821.\n2.432.821 Following 2-sample test in part 3(a), compare their 0.653 with\n2.552.\nThe conclusion remains the same. DB1\n2\n© Cambridge University Press & Assessment 2025 Page 13 of 17"
+      }
+    },
+    {
+      "id": "9231-2026-mj-41-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-41-q03-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-41-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-41.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6495
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-41.pdf?download=1",
+        "mark_scheme_text": "3 (x−x)2 =29144−1 ( 4452) =854.7 M1 Either expression, may be embedded.\n7\nMay be implied by\n(y−y)2 =11622−1 ( 3102) =944.2\n9\n© Cambridge University Press & Assessment 2026 Page 12 of 17\n5 94 82 3 or 4 23 46 9 or 142.45 or\n118.03 seen.\ns 2p =\n'8 5 4 .7 '\n7 +\n+\n9\n'9\n−\n4\n2\n4 .2 ' M1 Correct form for pooled variance.\n128.495 A1 1 1 3 3 3\n8 8 2\n3 , SOI, may be implied by s = 1 1 .3 3 6 .\n(445−310)\n2.145 '128.5'\n(1 +1) B1 B1 for 2.145 seen.\n7 9 7 9\nM1 Correct form, must be a t-value.\nFT their s. If variances combined, must use\n( 4 47 5 − 3 19 0 )  2 .1 4 5 5 94 82 3 + 4 23 46 9 .\n1 6 .9 , 4 1 .4  A1 Accept with inequality signs or open brackets\nor  − 4 1 .4 , − 1 6 .9  from Y − X .\nCondone  4 1 .4 , 1 6 .9  .\nDo not accept 2 9 .1 5  1 2 .2 5 .\n6\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-41-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-41-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-41-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-41.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_41-p15.png",
+          "/9231/answer-assets/9231_s26_ms_41-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.9009
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.6946
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6946,
+                  0.855
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-41.pdf?download=1",
+        "mark_scheme_text": "5(a) H :\n0\n© Cambridge University Press & Assessment 2026 Page 15 of 17\nd\n5  = , H :\n1 d\n5  \nOR\nH :\n0 A B\n5   − = , H :\n1 A B\n5   − \nB1 If  not used, must have population means.\nAllow use of  in place of \nd\n.\nM1 Calculates differences, at most 2 errors.\nd 6 24 12 8 5 26 13 2\ns 2d =\n1\n7\n\n'1 6 9 4 '−\n'9 6\n8\n2'  \n=\n5 4\n7\n2\n= 7 7 .4 3\n M1 Must be unbiased.\ns=8.799\n t = \n'9 6\n8'7\n'\n−\n7 .4\n8\n5\n3 '\nM1 M0 if 5 omitted.\n2.25 A1 AWRT 2.25\n‘2.25’ > 1.415, reject H / significant. M1 Compare their 2.25 with 1.415 and appropriate\n0\nconclusion (may be in terms of H ). Their 2.25\n1\nmust come from an attempt at standardising.\nTest result can be implied by an attempt at an\nappropriate conclusion in context ignoring\nhypotheses.\nFor 2-sample t-test allow comparison with 1.345.\nSufficient evidence to support Margaret’s claim. A1 Correct conclusion from correct working, ignoring\nOR hypotheses.\nSufficient evidence to suggest that the course will improve a student’s score by more In context. Level of uncertainty in language is\nthan 5 marks (on average). used (for example, not ‘prove’).\nDo not accept statements such as “there is\ninsufficient evidence to suggest…”.\n7 Biased variance: max 4/7 (B1M1M0M1A0M1A0)\n2-sample: max 2/7 (B1M0M0M0A0M1A0)\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n5(b) Population of differences are normally distributed. B1 B1 for underlying/parent distribution of\ndifferences is normal.\nB0 for population mean is normally distributed.\nB0 for (underlying) data is normal.\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-42-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-42-q03-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-42-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-42.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_42-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6511
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-42.pdf?download=1",
+        "mark_scheme_text": "3 (x−x)2 =29144−1 ( 4452) =854.7\n7\n© Cambridge University Press & Assessment 2026 Page 12 of 17\n ( y − y ) 2 = 1 1 6 2 2 − 19 ( 3 1 0 2 )  = 9 4 4 .2 \nM1 Either expression, may be embedded.\nMay be implied by 5 94 82 3 or 4 23 46 9 or 142.45 or\n118.03 seen.\ns 2p =\n'8 5 4 .7 '\n7 +\n+\n9\n'9\n−\n4\n2\n4 .2 ' M1 Correct form for pooled variance.\n128.495 A1 1 1 3 3 3\n8 8 2\n3 , SOI, may be implied by s = 1 1 .3 3 6 .\n( 4 47 5 − 3 19 0 )  2 .1 4 5 '1 2 8 .5 (' 17 + 19 ) B1 B1 for 2.145 seen.\nM1 Correct form, must be a t-value.\nFT their s. If variances combined, must use\n( 4 47 5 − 3 19 0 )  2 .1 4 5 5 94 82 3 + 4 23 46 9 .\n1 6 .9 , 4 1 .4  A1 Accept with inequality signs or open brackets\nor  − 4 1 .4 , − 1 6 .9  from Y − X .\nCondone  4 1 .4 , 1 6 .9  .\nDo not accept 2 9 .1 5  1 2 .2 5 .\n6\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-42-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-42-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-42-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-42.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_42-p15.png",
+          "/9231/answer-assets/9231_s26_ms_42-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8993
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.6946
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6946,
+                  0.855
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-42.pdf?download=1",
+        "mark_scheme_text": "5(a) H :\n0\n© Cambridge University Press & Assessment 2026 Page 15 of 17\nd\n5  = , H : 5\n1 d\nOR\nH :\n0 A B\n5   − = , H :\n1 A B\n5   − \nB1 If  not used, must have population means.\nAllow use of  in place of \nd\n.\nM1 Calculates differences, at most 2 errors.\nd 6 24 12 8 5 26 13 2\ns 2d =\n1\n7\n\n'1 6 9 4 '−\n'9 6\n8\n2'  \n=\n5 4\n7\n2\n= 7 7 .4 3\n M1 Must be unbiased.\ns=8.799\n t = \n'9 6\n8'7\n'\n−\n7 .4\n8\n5\n3 '\nM1 M0 if 5 omitted.\n2.25 A1 AWRT 2.25\n‘2.25’ > 1.415, reject H / significant. M1 Compare their 2.25 with 1.415 and appropriate\n0\nconclusion (may be in terms of H ). Their 2.25\n1\nmust come from an attempt at standardising.\nTest result can be implied by an attempt at an\nappropriate conclusion in context ignoring\nhypotheses.\nFor 2-sample t-test allow comparison with 1.345.\nSufficient evidence to support Margaret’s claim. A1 Correct conclusion from correct working, ignoring\nOR hypotheses.\nSufficient evidence to suggest that the course will improve a student’s score by more In context. Level of uncertainty in language is\nthan 5 marks (on average). used (for example, not ‘prove’).\nDo not accept statements such as “there is\ninsufficient evidence to suggest…”.\n7 Biased variance: max 4/7 (B1M1M0M1A0M1A0)\n2-sample: max 2/7 (B1M0M0M0A0M1A0)\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n5(b) Population of differences are normally distributed. B1 B1 for underlying/parent distribution of\ndifferences is normal.\nB0 for population mean is normally distributed.\nB0 for (underlying) data is normal.\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-43-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-43-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-43.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7365
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-43.pdf?download=1",
+        "mark_scheme_text": "1\n© Cambridge University Press & Assessment 2026 Page 9 of 15\nx =\n1 9 2\n9\n.2 B1 OE, for example, 21.356 or 9 6 1\n4 5\n.\nAccuracy must be 3 significant figures or better.\ns 2 =\n1\n8\n\n4 1 2 7 .6 4 −\n1 9 2\n9\n.2 2  M1 Correct form with their values. May be implied by sight of\n2.887… or 2 5 9 9\n9 0 0\nfor s2 or 1.69934… for s.\nt =\n1 9 2\n9\n.2\ns\n9\n−\n2\n2 0\nM1 Correct form with their values.\n2.39 A1 AWRT 2.39 or 2.40. Accept ± here.\n'2 .3 9 '  2 .3 0 6 , reject H / significant. M1 Compare their 2.39 with 2.306 and appropriate conclusion (may\n0\nbe in terms of H ).\n1\nTest result can be implied by an attempt at an appropriate\nconclusion in context.\nTheir 2.39 must come from an attempt at standardising.\nThere is sufficient evidence to support that 2 0   . A1 Correct conclusion from correct working. No contradictions.\nLevel of uncertainty in language used (for example, not ‘prove’).\nAllow , or (population) mean.\nDo not accept statements such as ‘there is insufficient evidence to\nsuggest…’.\n6\nTrace ID: PC-1E62B2C2D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/43 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-43-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-43-q05-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-43-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-43.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_43-p13.png",
+          "/9231/answer-assets/9231_s26_ms_43-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8961
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4472
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5173,
+                  0.664
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-43.pdf?download=1",
+        "mark_scheme_text": "5(a)\n© Cambridge University Press & Assessment 2026 Page 13 of 15\nH\n0\n:\nx y\nH :1\nx y\n    =  B1 If  not used, must have population means.\n1  6.632 \ns x 2 = 43 1.21− 44    =4.906510−3 \n \nor s 2y =\n1\n5 1\n\n1 .6 5 −\n8 .5\n5\n6\n2\n2 \n = 4 .7 2 3 4  1 0 − 3 \nM1 Either expression, may be embedded.\nImplied by 2.02310−4.\ns2 s2 4.906510−3 4.723410−3 M1 Correct form with their sample variances.\nx + y = + For pooled s, award this M1 for correct form of pooled estimate.\n44 52 44 52\n2 .0 2 3  1 0 − 4 A1 May be implied by s = 0 .0 1 4 2 2 .\nAccept 3 significant figure accuracy or better.\nA0 for pooled s.\nz =\n6 .6 3\n4 4\n2 s\nx\n4 4\n−\n+\n8 .5\n5 2\n2 s\ny\n5 2\n6\n= − 0 .9 8 ( 0 )\nM1 Value of z obtained using correct form with their sample\nvariances. Order of numerator may be reversed.\nA1 Accept –0.977 to –0.980.\nMay see 0.980 for opposite order of numerator.\nUse of pooled s scores M0 A0.\n' − 0 .9 8 0 '  − 1 .2 8 2 , accept H\n0\n/ do not reject H\n0\n/ not significant.\nOR\nP ( Z  − 0 .9 8 0 ) = 0 .1 6 3 5  0 .1 , accept H\n0\n/ do not reject H\n0\nM1 Compare their z with\n/ not\nsignificant.\n 1 .2 8 2 (consistent signs) and appropriate\nconclusion (may be in terms of H ). 1\nAccept 0.1637.\nTest result can be implied by a conclusion that is consistent with\ntheir − 0 .9 8 0 or 0.1635.\nInsufficient evidence to support Rhiannon’s claim. A1 Correct conclusion from correct working ignoring hypotheses.\nIn context. Level of uncertainty in language used (for example,\nnot ‘prove’). Condone ‘no sufficient evidence’. Do not accept\nstatements such as ‘there is sufficient evidence to suggest…’.\n8 Use of pooled s scores max 3/8 B1 M1 M0 A0 M0 A0 M1 A0.\nTrace ID: PC-1E62B2C2D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/43 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n5(b) M1 Accept their s (may be pooled).\n6.63 8.56 s2 s2\n − 1.645 x + y Use correct formula with any z-value.\n 44 52  44 52 May subtract the means in opposite order.\nB1 1.645 SOI. Allow 1.64 or 1.65.\n© Cambridge University Press & Assessment 2026 Page 14 of 15\n[ − 0 .0 3 7 3 , 0 .0 0 9 4 7 ] A1 Accept 0.00947 to 0.0095.\nAccept with inequality signs or open brackets or\n − 9 .4 7  1 0 − 3 , 0 .0 3 7 3 \n\nfrom Y − X .\nCondone  9 .4 7  1 0 − 3 , − 0 .0 3 7 3 \n\n.\nDo not accept − 0 .0 1 3 9  0 .0 2 3 4 .\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-44-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-44-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-44.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_44-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2643
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2643,
+                  0.4118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4118,
+                  0.5536
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5536,
+                  0.6688
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6688,
+                  0.7317
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-44.pdf?download=1",
+        "mark_scheme_text": "1 934.3 B1 Either expression, may be embedded.\ns2 = =23.956\nx 39 Accuracy must be 3 significant figures or better.\nMay be implied by\n756.2\ns2 = =12.817 y 59 17.25,\n© Cambridge University Press & Assessment 2026 Page 9 of 18\n6 94 , 0.71875, 23 32 , 18 4 6 or 0.84779 seen.\nAllow B1 for correct form of pooled estimate.\ns 2 =\n'2 3 .9\n4 0\n5 6 '\n+\n'1 2 .8\n6 0\n1 7 '[\n= 0 .8 1 2 5 ]\nM1 Correct form using their values.\nM0 for pooled estimate.\nA1 For fully correct expression SOI.\nImplied by AWRT 0.812 or 0.813 or s = 0 .9 0 1\nor fully correct interval.\n6 7\n4\n.1\n0\n−\n8 4\n6\n.1\n0\n 1 .9 6 '0 .8 1 2 5  ' = 0 .2 7 5 8  1 .7 6 6 7 \nM1 Correct form with any z-value.\nCondone t = 1.98.\nFT their s. If pooled must use s2( 1 + 1 ) .\np 40 60\nB1 1.96 seen.\n − 1 .4 9 , 2 .0 4  A1 CWO\nAccept with inequality signs or open brackets.\nCondone  2 .0 4 , − 1 .4 9  .\nDo not accept 0 .2 7 6  1 .7 6 7 .\n6 Use of pooled s scores max 3/6 B1 M0 A0 M1\nB1 A0 leading to [–1.39, 1.94].\nTrace ID: PC-1430F78DC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-44-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-44-q06-p01.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-44-q06-p02.png",
+        "/9231/9231-topic-42-inference-using-normal-and-t-distributions/assets/9231-2026-mj-44-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-44.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_44-p17.png",
+          "/9231/answer-assets/9231_s26_ms_44-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1732,
+                  0.3409
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3409,
+                  0.4134
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4134,
+                  0.4633
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4633,
+                  0.5665
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5665,
+                  0.6076
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6076,
+                  0.7832
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3143,
+                  0.3763
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3763,
+                  0.6084
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6084,
+                  0.6495
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-44.pdf?download=1",
+        "mark_scheme_text": "6(a) H :  =, H:   B1 If in words, must have population means.\n0 A B 1 A B\n© Cambridge University Press & Assessment 2026 Page 17 of 18\n ( x − x ) 2 = '9 7 7 8 '−\n'2 7\n8\n0 2'\n = 6 6 5 .5 \nB1 For correct sum and sum of squares for either x\nor y.\nMay be implied, for example, by either 95.1 or\n56.75 seen.\n'225'2\n(y− y)2 ='6079'− =454.0\nM1 Correct form for both expressions using their\n9\nvalues. May be embedded.\n'665.5'+'454.0' M1 Correct form of pooled variance using their\ns2 =\np 8+9−2 values.\n2 23 30 9  = 7 4 .6 3 3  A1 AWRT 74.6, implied by 2.08.\n( t = )\n'2\n'7\n7\n8\n4\n0\n.6\n'\n3\n−\n3\n'2\n('\n2\n9\n18\n5\n+\n'\n19 )\nM1 Must be in correct form using their s.\n2 .0 8 4 A1 AWRT 2.08\n'2.084' > 1.753, reject H / significant. M1 Compare their\n0\n 2 .0 8 4 with  1 .7 5 3 (consistent\nsigns) and appropriate conclusion (may be in\nterms of H\n1\n).\nTheir  2 .0 8 4 must come from an attempt at\nstandardising.\nTest result can be implied by an attempt at an\nappropriate conclusion in context.\nTrace ID: PC-1430F78DC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(a) Sufficient evidence to suggest that there is a difference in the (average) percentage A1 Correct conclusion from correct working,\nof waste (that is recycled in City A and City B). ignoring hypotheses.\nIn context. Level of uncertainty in language used\n(for example, not ‘prove’).\nAllow ‘(Some/enough) evidence that/to\nshow/conclude that…’.\nDo not accept statements such as ‘there is\ninsufficient evidence to suggest…’.\n9 Combined s max 5/9\nB1B1M1M0A0M1A0M1A0\n\n6(b) Population of percentage of household waste recycled in each city are normal. B1 B1 for underlying/parent distributions are\nnormal.\nB0 for population mean normally distributed.\nB0 for (population of/underlying) data/sample\nis normal.\nAllow singular, for example, population is\nnormal.\nAllow use of A and B to denote population /\nrandom variable.\nMust not refer to differences.\n1\n© Cambridge University Press & Assessment 2026 Page 18 of 18\nTrace ID: PC-1430F78DC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

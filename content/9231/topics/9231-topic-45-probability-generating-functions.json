@@ -1,0 +1,3314 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 45,
+    "label": "Probability generating functions",
+    "slug": "9231-topic-45-probability-generating-functions"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-41-q06",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-mj-41-q06-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-mj-41-q06-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-mj-41-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_41-p11.png",
+          "/9231/answer-assets/9231_s21_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.303,
+                  0.4819
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4819,
+                  0.6745
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6745,
+                  0.8856
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.299
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_41.pdf?download=true",
+        "mark_scheme_text": "6(a) 1 3 1 M1 At least 2 correct probabilities used in a polynomial.\nP(3R, 2R, 1R, 0R) = , , , 0\n5 5 5\nG ( t )= 1 t+ 3 t2 + 1 t3 A1\nX 5 5 5\n2\n\n6(b) 1 6 9 M1 One correct probability and all three adding to 1 used in a\nP(2H, 1H, 0H) = , ,\npolynomial.\n16 16 16\nG ( t )= 9 + 6 t+ 1 t2 A1\nY 16 16 16\n2\n\n6(c) Attempt to multiply results from part (a) and part (b) M1\nObtain polynomial M1\n9 33 28 9 1 A1 Accept exact equivalent decimals.\nt+ t2 + t3 + t4 + t5\n80 80 80 80 80\n3\n\n6(d) E(Z) = G ' ( 1 )= 1 ( 9+66+84+36+5 ) M1 Differentiate and put t = 1.\nZ 80\n200 A1\n= =2.5\n80\nG ' ' ( 1 )= 1 ( 66+168+108+20 )=4.525= 362 M1\nZ 80   80  \n© UCLES 2021 Page 11 of 12\n\n6(d)\nVar (Z) = G\n′′(\n1\n)+G ′(\n1\n)− (\nG'\n(\n1\n))2 M1 Use result.\n2 A1\n362 200 200 31\n+ −   = 0.775=  \n80 80  80  40\n5\n© UCLES 2021 Page 12 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-42-q06",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-mj-42-q06-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-mj-42-q06-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-mj-42-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_42-p11.png",
+          "/9231/answer-assets/9231_s21_ms_42-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.303,
+                  0.4819
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4819,
+                  0.6745
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6745,
+                  0.8856
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0786,
+              0.1544,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.299
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_42.pdf?download=true",
+        "mark_scheme_text": "6(a) 1 3 1 M1 At least 2 correct probabilities used in a polynomial.\nP(3R, 2R, 1R, 0R) = , , , 0\n5 5 5\nG ( t )= 1 t+ 3 t2 + 1 t3 A1\nX 5 5 5\n2\n\n6(b) 1 6 9 M1 One correct probability and all three adding to 1 used in a\nP(2H, 1H, 0H) = , ,\npolynomial.\n16 16 16\nG ( t )= 9 + 6 t+ 1 t2 A1\nY 16 16 16\n2\n\n6(c) Attempt to multiply results from part (a) and part (b) M1\nObtain polynomial M1\n9 33 28 9 1 A1 Accept exact equivalent decimals.\nt+ t2 + t3 + t4 + t5\n80 80 80 80 80\n3\n\n6(d) E(Z) = G ' ( 1 )= 1 ( 9+66+84+36+5 ) M1 Differentiate and put t = 1.\nZ 80\n200 A1\n= =2.5\n80\nG ' ' ( 1 )= 1 ( 66+168+108+20 )=4.525= 362 M1\nZ 80   80  \n© UCLES 2021 Page 11 of 12\n\n6(d)\nVar (Z) = G\n′′(\n1\n)+G ′(\n1\n)− (\nG'\n(\n1\n))2 M1 Use result.\n2 A1\n362 200 200 31\n+ −   = 0.775=  \n80 80  80  40\n5\n© UCLES 2021 Page 12 of 12"
+      }
+    },
+    {
+      "id": "9231-2021-mj-43-q04",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-mj-43-q04-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-mj-43-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0729,
+              0.1487,
+              0.9248
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4972
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4972,
+                  0.772
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_43.pdf?download=true",
+        "mark_scheme_text": "4(a) 4t M1 kt\nG’(t) = Differentiate to obtain OE.\n(\n3−2t2\n)2 (\n3−2t2\n)2\nso E(X) = G’(1) = 4 A1 CAO WWW\nG’’(t) =\n12+24t2\nor 4\n(\n3−2t2\n)−2\n+32t2\n(\n3−2t2\n)−3 M1 OE. Differentiate, allow only numerical or sign slips.\n(\n3−2t2\n)3\n( ( ))2 M1 Substitute their values into correct formula, dependent on\nVar(X) = G' '(1) + G'(1) – G' 1 = 36 + 4 – 16\nattempt at G' '(t).\n[Var(X)] = 24 A1 CAO WWW\n5\n\n4(b) G ( t )= 1 = ( 3−2t2 )−1 M1 Expand given expression or give expression for the term in t4 .\nX 3−2t2\n1 2 4 \n= 1+ t2 + t4 +….\n3 3 9 \nP(X = 4) = their coefficient of t4 M1 Found from legitimate method.\n4 A1 WWW\n[P(X = 4) =]\n27\n3\n© UCLES 2021 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-41-q05",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-on-41-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-on-41-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_41-p11.png",
+          "/9231/answer-assets/9231_w21_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4521,
+                  0.7244
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.4915
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) 3 2 1 6 B1 At least 2 probabilities correct.\nP(3, 6, 9) = × × =\n9 8 7 504\n3 2 6 108\nP(Two of 3, 6, 9) = × × ×3=\n9 8 7 504\n3 6 5 270\nP(one of 3, 6, 9) = × × ×3=\n9 8 7 504\n6 5 4 120\nP(none of 3, 6, 9) = × × =\n9 8 7 504\nG ( t )= 20 + 45 t+ 18 t2 + 1 t3 M1 Attempt with at least 3 probabilities in a polynomial,\nX 84 84 84 84 A1 CAO.\n3\n\n5(b) 12 M1\nP(both even ) =\n72\n40\nP(one even) =\n72\n20\nP(no even) =\n72\nG ( t )= 5 + 10 t+ 3 t2 A1 CAO\nY 18 18 18\n2\n© UCLES 2021 Page 11 of 14\n\n5(c) 1 20 45 18 1   5 10 3  M1 Method and attempt to multiply.\n+ t+ t2 + t3 + t+ t2\n   \n151284 84 84 84  18 18 18 \nM1 Multiplication to obtain single quintic polynomial.\n1 A1 CAO\n(100+425t+600t2 +320t3 +64t4 +3t5)\n1512\n3\n\n5(d) G'(1) = 1 ( 425+1200+960+256+15 ) M1\n1512\n17 A1 CWO\n9\n2\n© UCLES 2021 Page 12 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-42-q05",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-on-42-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-on-42-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_42-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2361
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2361,
+                  0.3489
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3489,
+                  0.5391
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5391,
+                  0.8259
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) ( 1+4+9+16 ) k =1 so k = 1 B1\n30\n1\n\n5(b) G ( t )= 1 t+ 4 t2 + 9 t3 + 16 t4 M1A1 Using their k in a polynomial, at least two terms correct for their k.\nX 30 30 30 30\n2\n\n5(c)  1 4 9 16 1 1 1  M1 Method and attempt to multiply.\n\nt+ t2 + t3+ t4\n\n+ t+ t2\n\n30 30 30 30 4 2 4 \n1 ( ) M1A1 Multiplication to obtain single polynomial of order 6.\nt+6t2 +18t3 +38t4 +41t5 +16t6\n120\n3\n\n5(d) Given: G'(1) = 13/3 M1 Differentiate twice.\n1\nG''(t) =\n(12+108t+456t2 +820t3 +480t4)\n120\n2 M1 Use correct formula.\n13 13\n−\nVar(X) = G''(1) +  \n3  3 \n1876 13 169 107 A1 CAO\n+ − =\nor 1.19\n120 3 9 90\n3\n© UCLES 2021 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-on-43-q05",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-on-43-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2021-on-43-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2021-on-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_43-p11.png",
+          "/9231/answer-assets/9231_w21_ms_43-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4521,
+                  0.7244
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.4915
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_43.pdf?download=true",
+        "mark_scheme_text": "5(a) 3 2 1 6 B1 At least 2 probabilities correct.\nP(3, 6, 9) = × × =\n9 8 7 504\n3 2 6 108\nP(Two of 3, 6, 9) = × × ×3=\n9 8 7 504\n3 6 5 270\nP(one of 3, 6, 9) = × × ×3=\n9 8 7 504\n6 5 4 120\nP(none of 3, 6, 9) = × × =\n9 8 7 504\nG ( t )= 20 + 45 t+ 18 t2 + 1 t3 M1 Attempt with at least 3 probabilities in a polynomial,\nX 84 84 84 84 A1 CAO.\n3\n\n5(b) 12 M1\nP(both even ) =\n72\n40\nP(one even) =\n72\n20\nP(no even) =\n72\nG ( t )= 5 + 10 t+ 3 t2 A1 CAO\nY 18 18 18\n2\n© UCLES 2021 Page 11 of 14\n\n5(c) 1 20 45 18 1   5 10 3  M1 Method and attempt to multiply.\n+ t+ t2 + t3 + t+ t2\n   \n151284 84 84 84  18 18 18 \nM1 Multiplication to obtain single quintic polynomial.\n1 A1 CAO\n(100+425t+600t2 +320t3 +64t4 +3t5)\n1512\n3\n\n5(d) G'(1) = 1 ( 425+1200+960+256+15 ) M1\n1512\n17 A1 CWO\n9\n2\n© UCLES 2021 Page 12 of 14"
+      }
+    },
+    {
+      "id": "9231-2022-mj-41-q02",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-mj-41-q02-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-mj-41-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_41-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4029
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4029,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_41.pdf?download=true",
+        "mark_scheme_text": "2(a) G ' (t) = 0.20.74t0.9t2 0.36t3 M1 PGF differentiated twice.\nY\nG \"(t) = 0.741.8t1.08t2\nY\nG '(1) = 2.2 A1\nY\nG \"(1) = 3.62\nY\nVar(Y) = G \"(1) + G '(1) – (G '(1))2 M1 Correct formula used and attempt at Var(Y).\nY Y Y\n3.62 + 2.2 – 2.22\n0.98 A1\n4\n\n2(b)\nG (t) =\n abtct22 M1* Correct method.\nY\nSo a2 0.04, a0.2 depM1 Attempt to find all coefficients.\nc2 0.09, c0.3\n0.1\n2ab0.2, b 0.5\n0.2\nG X (t) = 0.20.5t0.3t2 A1 Note: G = 1 1t223t2 M1, accept without 1 .\nY\n100 100\n1 1\nSo G = 1t23t dep M1, must have .\nX\n10 10\nFinal answer A1.\n3\n© UCLES 2022 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-42-q02",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-mj-42-q02-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-mj-42-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-41-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1453,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4029
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4029,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_42.pdf?download=true",
+        "mark_scheme_text": "2(a) G ' (t) = 0.20.74t0.9t2 0.36t3 M1 PGF differentiated twice.\nY\nG \"(t) = 0.741.8t1.08t2\nY\nG '(1) = 2.2 A1\nY\nG \"(1) = 3.62\nY\nVar(Y) = G \"(1) + G '(1) – (G '(1))2 M1 Correct formula used and attempt at Var(Y).\nY Y Y\n3.62 + 2.2 – 2.22\n0.98 A1\n4\n\n2(b)\nG (t) =\n abtct22 M1* Correct method.\nY\nSo a2 0.04, a0.2 depM1 Attempt to find all coefficients.\nc2 0.09, c0.3\n0.1\n2ab0.2, b 0.5\n0.2\nG X (t) = 0.20.5t0.3t2 A1 Note: G = 1 1t223t2 M1, accept without 1 .\nY\n100 100\n1 1\nSo G = 1t23t dep M1, must have .\nX\n10 10\nFinal answer A1.\n3\n© UCLES 2022 Page 7 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-43-q03",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-mj-43-q03-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-mj-43-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_43-p08.png",
+          "/9231/answer-assets/9231_s22_ms_43-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.552
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.552,
+                  0.7526
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4166
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4859,
+                  0.7607
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_43.pdf?download=true",
+        "mark_scheme_text": "3(a) 6 5 1 M1 Obtain two correct equations and attempt to solve.\nG (t) =  t t2\nX\n12 12 12\n6\nP(0 heads) = 1a1b\n12\n5\nP(1 head) = a1b1ab\n12\n1\nP(2 heads) = ab\n12\n 7 1 \nab , ab \n 12 12\nSolve to give A1 Correct value for a.\n1  1\na b \n3  4\n2\n\n3(b) 2 M1 Square their G (t).\n 6 5 1  X\nG Y (t) =   t t2 \n12 12 12 \n1  3660t37t2 10t3t4 M1 Obtain quartic polynomial from 3-term G X (t).\n144\nA1\n3\n© UCLES 2022 Page 8 of 13\n\n3(c) G '(t) = 1  6074t30t2 4t3 M1 Differentiate their G Y (t) twice.\nY\n144\nG \"(t) =\n1  7460t12t2\nY\n144\nVar(Y) = G \" (1) + G ' (1) – (G ' (1))2 M1 Use correct formula and attempt at Var(Y).\nY Y Y\n1 7 49 59\n146   0.819\n144 6 36 72\n0.819 A1\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-on-41-q04",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-on-41-q04-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-on-41-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_41-p09.png",
+          "/9231/answer-assets/9231_w22_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2474,
+                  0.3183
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3183,
+                  0.39
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.39,
+                  0.4714
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4714,
+                  0.5125
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5125,
+                  0.5842
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5842,
+                  0.6559
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6559,
+                  0.7268
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7268,
+                  0.7679
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2474,
+                  0.3594
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3594,
+                  0.4311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4311,
+                  0.4722
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4722,
+                  0.5133
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5834,
+                  0.6543
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6543,
+                  0.7333
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7333,
+                  0.7744
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_41.pdf?download=true",
+        "mark_scheme_text": "4(a) 1 1 1 1 2 1 1 6 M1\nP(0 H) =   = P(1 H) =   3=\nAt least 2 probabilities correct.\n3 3 3 27 3 3 3 27\n1 2 2 12 2 2 2 8\nP(2 H) =   3= P(3 H) =   =\n3 3 3 27 3 3 3 27\n1 6 12 8 M1A1 Correct form, ft their probabilities.\nG (t) = + t+ t2 + t3\nX\n27 27 27 27\n1 2 M1\nOR: PGF for one coin is + t\n3 3\n3 M1A1\n1 2 \nFor 3 coins, PGF is  + t \n3 3 \n3\n\n4(b) 1 M1 Correct method.\nG (t) = ( 1+2t+t2)( 1+6t+12t2 +8t3)\nZ\n108\n1 M1 Obtain quintic polynomial.\n( 1+8t+25t2 +38t3+28t4 +8t5)\n108\n1 2 25 19 7 2 A1\n+ t+ t2 + t3+ t4 + t5\n108 27 108 54 27 27\n3\n© UCLES 2022 Page 9 of 12\n\n4(c) 1 M1\nG ’ (t) = ( 8+50t+114t2 +112t3+40t4)\nZ Differentiate and evaluate at t = 1\n108\n1\nE(Z) = (8+50+114+112+40)\n108\n324 A1\n=3\n108\nAlternative method for questions 4(c)\n2 2 2 1 1 M1 Summing expected values for each coin\n+ + + +\n3 3 3 2 2\n3 A1\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-on-42-q05",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-on-42-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-on-42-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_42-p10.png",
+          "/9231/answer-assets/9231_w22_ms_42-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2055
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2055,
+                  0.3086
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3086,
+                  0.386
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.386,
+                  0.4553
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4553,
+                  0.4964
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5657,
+                  0.635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.635,
+                  0.6761
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1966
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1966,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.3562
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3562,
+                  0.4738
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4738,
+                  0.5431
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5431,
+                  0.6124
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6124,
+                  0.6809
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6809,
+                  0.7502
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7502,
+                  0.7913
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7913,
+                  0.8324
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8324,
+                  0.8735
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) 9 6 1 M1 A1 2 probabilities correct, in a polynomial\nG (t) = + t+ t2\nX\n16 16 16\n2\n© UCLES 2022 Page 10 of 13\n\n5(b)  9 6 1 25 10 1  M1 Second PGF correct and multiplied by part (a).\nG Z (t) =  + t+ t2  + t+ t2 \n16 16 16 36 36 36 \n1 ( 225+240t+94t2 +16t3+t4) M1 Obtains a quartic polynomial.\n576\nA1 1\nOr 25 + 5 t+ 47 t2 + 1 t3+ 1 t4 Note: (t+3)2(t+5)2 scores M1M1A0.\n576\n64 12 288 36 576\n3\n\n5(c) G ’ (t) = 1 ( 240+188t+48t2 +4t3) M1 Differentiate twice.\nZ\n576\nG ’’ (t) =\n1 ( 188+96t+12t3)\nZ\n576\n1 5 25 M1 Use correct formula.\nVar (Z) = (188+96+12)+ −\n576 6 36\n47 A1\n72\n1 3 1 5 M1 One term correct.\nOR: Var(Z) = 2  +2 \nM1 Two terms present and added.\n4 4 6 6\n47 A1\n72\n3\n\n5(d) 1 B1 FT FT their power with greatest coefficient in part (b).\n1\n© UCLES 2022 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-43-q04",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 4,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-on-43-q04-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2022-on-43-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2022-on-41-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_43-p09.png",
+          "/9231/answer-assets/9231_w22_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2474,
+                  0.3183
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3183,
+                  0.39
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.39,
+                  0.4714
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4714,
+                  0.5125
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5125,
+                  0.5842
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5842,
+                  0.6559
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6559,
+                  0.7268
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7268,
+                  0.7679
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0707,
+              0.508,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2474
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2474,
+                  0.3594
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3594,
+                  0.4311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4311,
+                  0.4722
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4722,
+                  0.5133
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5834,
+                  0.6543
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6543,
+                  0.7333
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7333,
+                  0.7744
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_43.pdf?download=true",
+        "mark_scheme_text": "4(a) 1 1 1 1 2 1 1 6 M1\nP(0 H) =   = P(1 H) =   3=\nAt least 2 probabilities correct.\n3 3 3 27 3 3 3 27\n1 2 2 12 2 2 2 8\nP(2 H) =   3= P(3 H) =   =\n3 3 3 27 3 3 3 27\n1 6 12 8 M1A1 Correct form, ft their probabilities.\nG (t) = + t+ t2 + t3\nX\n27 27 27 27\n1 2 M1\nOR: PGF for one coin is + t\n3 3\n3 M1A1\n1 2 \nFor 3 coins, PGF is  + t \n3 3 \n3\n\n4(b) 1 M1 Correct method.\nG (t) = ( 1+2t+t2)( 1+6t+12t2 +8t3)\nZ\n108\n1 M1 Obtain quintic polynomial.\n( 1+8t+25t2 +38t3+28t4 +8t5)\n108\n1 2 25 19 7 2 A1\n+ t+ t2 + t3+ t4 + t5\n108 27 108 54 27 27\n3\n© UCLES 2022 Page 9 of 12\n\n4(c) 1 M1\nG ’ (t) = ( 8+50t+114t2 +112t3+40t4)\nZ Differentiate and evaluate at t = 1\n108\n1\nE(Z) = (8+50+114+112+40)\n108\n324 A1\n=3\n108\nAlternative method for questions 4(c)\n2 2 2 1 1 M1 Summing expected values for each coin\n+ + + +\n3 3 3 2 2\n3 A1\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-mj-41-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-mj-41-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-mj-41-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3586
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3586,
+                  0.6245
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6245,
+                  0.8034
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) 1 9 26 24 B1 Two probabilities correct, seen anywhere.\nP(3H) = P(2H) = P(1H) = P(0H) =\n60 60 60 60\n24 26 9 1 M1 Cubic polynomial with 4 probabilities as\nG (t) =  t t2  t3\nX coefficients with the correct powers of t from their\n60 60 60 60\nworking. Equivalent forms are acceptable.\nA1 Correct, AEF.\n3\n\n5(b) 1 1 1 B1\nG (t) =  t t2\nY\n4 2 4\n24 26 9 1  1 1 1  M1 Attempt to multiply their two PGFs.\nG Z (t) =   t t2  t3   t t2 \n60 60 60 60  4 2 4 \n1  2474t85t2 45t311t4 t5 M1 Obtain quintic expression and collect terms\n240\nA1 Correct, AEF.\n4\n\n5(c) Differentiate: G' (t) = 1  74170t135t2 44t3 5t4 M1 Differentiate their G.\nZ\n240\n428 107 A1 Any correct form.\nG' (1) =  1.78\nZ\n240 60\n2\n© UCLES 2023 Page 10 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-42-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-mj-42-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-mj-42-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0718,
+              0.1476,
+              0.9271
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3586
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3586,
+                  0.6245
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6245,
+                  0.8034
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_42.pdf?download=true",
+        "mark_scheme_text": "5(a) 1 9 26 24 B1 Two probabilities correct, seen anywhere.\nP(3H) = P(2H) = P(1H) = P(0H) =\n60 60 60 60\n24 26 9 1 M1 Cubic polynomial with 4 probabilities as\nG (t) =  t t2  t3\nX coefficients with the correct powers of t from their\n60 60 60 60\nworking. Equivalent forms are acceptable.\nA1 Correct, AEF.\n3\n\n5(b) 1 1 1 B1\nG (t) =  t t2\nY\n4 2 4\n24 26 9 1  1 1 1  M1 Attempt to multiply their two PGFs.\nG Z (t) =   t t2  t3   t t2 \n60 60 60 60  4 2 4 \n1  2474t85t2 45t311t4 t5 M1 Obtain quintic expression and collect terms\n240\nA1 Correct, AEF.\n4\n\n5(c) Differentiate: G' (t) = 1  74170t135t2 44t3 5t4 M1 Differentiate their G.\nZ\n240\n428 107 A1 Any correct form.\nG' (1) =  1.78\nZ\n240 60\n2\n© UCLES 2023 Page 10 of 12"
+      }
+    },
+    {
+      "id": "9231-2023-mj-43-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-mj-43-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-mj-43-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_43-p10.png",
+          "/9231/answer-assets/9231_s23_ms_43-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2063
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2756,
+                  0.5568
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5568,
+                  0.7446
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4464
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4464,
+                  0.5415
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_43.pdf?download=true",
+        "mark_scheme_text": "5(a) 1 B1 Working required.\nG (t)k  13t4t2 k1341, k \n X  8\nG' (t) = k38t, M1 1 3 4 11\nX Or  px 0 1 2 \n \n8 8 8  8 \n11 A1 AG\nE(X) = G' (1) =\nX Evidence of using t 1 or  px required.\n8\nCWO\n3\n\n5(b) 1 1 M1 Multiply the two PGFs to obtain a single polynomial of degree 5.\nG (t) =  13t4t2  t212t\nZ\n8 3\n1  t2 5t310t4 8t5 A1 May have t2 as a factor.\n24\n2\n© UCLES 2023 Page 10 of 13\n\n5(c) 1 M1 Differentiate twice, allow one slip.\nG' (t) =  2t15t2 40t340t4\nZ\n24\n1\nG'' (t) =  230t120t2 160t3\nZ\n24\n2 M1 Use correct formula.\n1 97 97\nVar(X) = G'' Z (1) + G' Z (1) – (G' Z (1))2 = 312   \n24 24 24\n0.707 A1 407\n576\n3\n\n5(d) Z  4 B1 FT FT their final polynomial in part (b)\n1\n© UCLES 2023 Page 11 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-41-q05",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-on-41-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-on-41-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_41-p11.png",
+          "/9231/answer-assets/9231_w23_ms_41-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.3344
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3344,
+                  0.6753
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.3207
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) P(X = r) = p(1− p)r−1 = pqr−1 B1 Implied by G(t) = pqr−1 tr .\nG(t) =\npt(qt)r−1 M1 (Infinite summation) with common ratio (qt) and first\nterm or common factor pt indicated or GP identified.\n 1  pt A1 AG\nG(t) = pt = Convincingly obtained.\n1−qt 1−qt\n3\n\n5(b)\nG'(t) =\npqt(1−qt)−2\n+\np(1−qt)−1\n[=\np(1−qt)−2\n]\nM1 Attempt to differentiate as a product/quotient.\nG''(t) =\n2pq2t(1−qt)−3 +2pq(1−qt)−2 [=2qp(1−qt)−3\n]\nM1 Attempt to differentiate their G'(t).\n1 M1 Substitute t=1 into their G'(t) and G''(t) and use formula\nG'(1) =\np(1−q)−2\n= , G''(1) =\n2𝑞\np 𝑃2 for Var(X) (at some point).\n2𝑞 1 1 2 M1 (1−q) replaced by p in denominator throughout, and\nVar(X) = + −( )\n𝑃2 𝑝 𝑝\nsome cancellation seen (at some point).\nq A1 AG\np2 Convincingly obtained.\n5\n© UCLES 2023 Page 11 of 13\n\n5(c) 1t\n t \nB1 Implied by correct final answer.\nG (t) = 6 =\nX 1−5t   6−5t  \n6\n2 B1 2\n t   1t \nG (t) = (G (t))2 =\nZ X   Allow  6  .\n6−5t 1−5t\n \n6\n2\n© UCLES 2023 Page 12 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-42-q03",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 3,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-on-42-q03-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-on-42-q03-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_42-p08.png",
+          "/9231/answer-assets/9231_w23_ms_42-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3723
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3723,
+                  0.6205
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5036
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_42.pdf?download=true",
+        "mark_scheme_text": "3(a) 120 270 108 6 B1 2 correct probabilities.\nP(3R) = P(2R) = P(1R) = P(0R) =\n504 504 504 504\nG (t) = 1 ( 6+108t+270t2 +120t3) = 1 ( 1+18t+45t2 +20t3) M1 Cubic polynomial with their probabilities.\nX\n504 84\n1 3 15 5 A1 Correct.\n+ t+ t2 + t3\n84 14 28 21\n3\n\n3(b) G (t) = 1 ( 1+18t+45t2 +20t3)  1 ( 1+6t+5t2) M1 Attempt to multiply out the brackets.\nZ\n84 12\n1 ( 1+24t+158t2 +380t3+345t4 +100t5) M1 Obtain quintic polynomial (may not be\nsimplified).\n1008\n1 1 79 95 115 25 A1 Correct.\n+ t+ t2 + t3+ t4 + t5\n1008 42 504 252 336 252\n3\n© UCLES 2023 Page 8 of 13\n\n3(c) G' = 1 ( 24+316t+1140t2 +1380t3+500t4) M1 Differentiate twice. May not see derivatives in\nterms of t.\n1008\nG'' = 1 ( 316+2280t+4140t2 +2000t3)\n1008\n 3360 10 B1 Seen or implied, NFWW (e.g. sampling with\n\nE(Z)=\n replacement).\n 1008 3\n8736 10 10 2  26 10 100 M1 Use formula with their G(1) and G'(1).\nVar(Z) = + − = − −\n   \n1008 3  3   3 3 9 \n8 A1 Or 0.889\n9\n4\n© UCLES 2023 Page 9 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-on-43-q05",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-on-43-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2023-on-43-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2023-on-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_43-p11.png",
+          "/9231/answer-assets/9231_w23_ms_43-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.3344
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3344,
+                  0.6753
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.138,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1193,
+                  0.3207
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_43.pdf?download=true",
+        "mark_scheme_text": "5(a) P(X = r) = p(1− p)r−1 = pqr−1 B1 Implied by G(t) = pqr−1 tr .\nG(t) =\npt(qt)r−1 M1 (Infinite summation) with common ratio (qt) and first\nterm or common factor pt indicated or GP identified.\n 1  pt A1 AG\nG(t) = pt = Convincingly obtained.\n1−qt 1−qt\n3\n\n5(b)\nG'(t) =\npqt(1−qt)−2\n+\np(1−qt)−1\n[=\np(1−qt)−2\n]\nM1 Attempt to differentiate as a product/quotient.\nG''(t) =\n2pq2t(1−qt)−3 +2pq(1−qt)−2 [=2qp(1−qt)−3\n]\nM1 Attempt to differentiate their G'(t).\n1 M1 Substitute t=1 into their G'(t) and G''(t) and use formula\nG'(1) =\np(1−q)−2\n= , G''(1) =\n2𝑞\np 𝑃2 for Var(X) (at some point).\n2𝑞 1 1 2 M1 (1−q) replaced by p in denominator throughout, and\nVar(X) = + −( )\n𝑃2 𝑝 𝑝\nsome cancellation seen (at some point).\nq A1 AG\np2 Convincingly obtained.\n5\n© UCLES 2023 Page 11 of 13\n\n5(c) 1t\n t \nB1 Implied by correct final answer.\nG (t) = 6 =\nX 1−5t   6−5t  \n6\n2 B1 2\n t   1t \nG (t) = (G (t))2 =\nZ X   Allow  6  .\n6−5t 1−5t\n \n6\n2\n© UCLES 2023 Page 12 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-mj-41-q04",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-mj-41-q04-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-mj-41-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_41-p09.png",
+          "/9231/answer-assets/9231_s24_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.382,
+                  0.6326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6326,
+                  0.7526
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3417
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_41.pdf?download=true",
+        "mark_scheme_text": "4(a) t2 43t42t12t243t3 M1 ‘Two’ terms obtained, correct denominator(s).\nG (t) = , G’ (t) = or\nY Y\n43t4 43t8\n2t 12t2\n\n43t4 43t5\nE(Y) = G’ (1) = 14 M1 A1 t = 1 in their expression.\nY\nCWO\n3\n\n4(b) t B1\nG (t) =\nX 43t2\n1\n© Cambridge University Press & Assessment 2024 Page 9 of 15\n\n4(c) G X (t) = t43t2  t  1 3 t   2  t  1 3 t3 9 t2 4 27 t3    M1 Expansion as far as t3 OR term in t4 calculated.\n16 4  16 2 16 64 \nUse P(X = 4) = their coefficient of t4 M1 Find the numerical value of their coefficient of t4.\n27 A1 Accept 0.105.\n256\n3\n© Cambridge University Press & Assessment 2024 Page 10 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-42-q04",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 4,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-mj-42-q04-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-mj-42-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-41-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_42-p09.png",
+          "/9231/answer-assets/9231_s24_ms_42-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.382,
+                  0.6326
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6326,
+                  0.7526
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3417
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_42.pdf?download=true",
+        "mark_scheme_text": "4(a) t2 43t42t12t243t3 M1 ‘Two’ terms obtained, correct denominator(s).\nG (t) = , G’ (t) = or\nY Y\n43t4 43t8\n2t 12t2\n\n43t4 43t5\nE(Y) = G’ (1) = 14 M1 A1 t = 1 in their expression.\nY\nCWO\n3\n\n4(b) t B1\nG (t) =\nX 43t2\n1\n© Cambridge University Press & Assessment 2024 Page 9 of 15\n\n4(c) G X (t) = t43t2  t  1 3 t   2  t  1 3 t3 9 t2 4 27 t3    M1 Expansion as far as t3 OR term in t4 calculated.\n16 4  16 2 16 64 \nUse P(X = 4) = their coefficient of t4 M1 Find the numerical value of their coefficient of t4.\n27 A1 Accept 0.105.\n256\n3\n© Cambridge University Press & Assessment 2024 Page 10 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-mj-43-q04",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-mj-43-q04-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-mj-43-q04-p02.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_43-p10.png",
+          "/9231/answer-assets/9231_s24_ms_43-p11.png",
+          "/9231/answer-assets/9231_s24_ms_43-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3127
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.382,
+                  0.4948
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4948,
+                  0.6898
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6753
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1368,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.386
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4553,
+                  0.7881
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_43.pdf?download=true",
+        "mark_scheme_text": "4(a) 1 B1 Accept 0.03125 or 0.0313.\nc \n32\n1\n\n4(b)\nG (t) =\nct1t5\n, G’ (t) =\nM1 Must use product rule OR differentiate their expansion of G\nX X\nAllow one error in their differentiation.\nc  5t1t4 1t5 Condone missing c.\nE(X) = G’ (1) = c80323.5 A1 Correct work only.\nX\n2\n© Cambridge University Press & Assessment 2024 Page 10 of 15\n\n4(c)\nG (t) =\nc2t21t10 *M1 Or\nY\nc2 t2 10t3 45t4 120t5 210t6 252t7 210t8 120t9 45t10 10t11t12\nG' (t) = c2  10t21t9 2t1t10 DM1\nY Differentiate their G (t) twice, allow one error.\nY\nG'' (t) =\nY\nc2  90t21t8 40t1t9 21t10 )\nG' (1) = 7, G’’ (1) = 44.5 M1 A1 Use correct formula and substitute values for t = 1 (may be in terms of c).\nY Y\nVar(Y) = G’’ (1) + G’ (1) \n G’12\n= 2.5\nA1 for correct work only.\nY Y\nAlternative solution for question 4(c)\nVar (Y) = 2Var(X) *M1\nDifferentiate G (t) twice DM1 Note that G' (t) has already been found in part (b).\nX X\nVar(X)G'' (1)G' (1)\n\nG'\n12 M1 Use correct formula and substitute values for t = 1.\nX X X\n1.25  2 = 2.5 A1\n4\n© Cambridge University Press & Assessment 2024 Page 11 of 15\n\n4(d) P(Y = 5) = coefficient of t5 in expansion of their M1 Identify required term.\nc2t21t10\nRequired term is c2120\nExpansion = c2t2 110t45t2 120t3  \n15 A1 0.117, 120 or any equivalent fraction.\n128 1024\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-41-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-on-41-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-on-41-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_41-p09.png",
+          "/9231/answer-assets/9231_w24_ms_41-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.3199
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3199,
+                  0.3674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3674,
+                  0.477
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5463,
+                  0.6156
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6156,
+                  0.7389
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.2659
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2659,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3755,
+                  0.4448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4448,
+                  0.5544
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_41.pdf?download=true",
+        "mark_scheme_text": "5(a) 8 14 7 1 B1 All correct.\nP(0 heads) = , P(1 head) = , P(2 heads) = , P(3 heads) =\n30 30 30 30\n8 14 7 1 M1 Cubic polynomial.\nG (t) = + t+ t2 + t3\nX\n30 30 30 30\nA1 FT FT their probabilities that sum to one.\n3\n© Cambridge University Press & Assessment 2024 Page 9 of 11\n\n5(b) 25 10 1 B1\nG (t) = + t+ t2\nY\n36 36 36\nG Z (t) = 1   8 + 14 t+ 7 t2 + 1 t3   ( 25 +1 0t +t2) M1 With attempt to multiply.\n303630 30 30 30 \n1 ( 200+430t+323t2 +109t3+17t4 +t5) M1 A1 Obtain quintic polynomial.\n1080\n4\n\n5(c) 1 M1 Differentiate and substitute t = 1.\nG ’ (1) = (430+646+327+68+5)\nZ\n1080\n1476 41 A1\n= =1.37\n1080 30\n2\n© Cambridge University Press & Assessment 2024 Page 10 of 11"
+      }
+    },
+    {
+      "id": "9231-2024-on-42-q02",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 2,
+      "marks": 8,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-on-42-q02-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-on-42-q02-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_42-p06.png",
+          "/9231/answer-assets/9231_w24_ms_42-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2329
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2329,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3151,
+                  0.419
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4883,
+                  0.5576
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5576,
+                  0.6261
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6261,
+                  0.6994
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6994,
+                  0.809
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5958,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.3175
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3175,
+                  0.4279
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4279,
+                  0.531
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6003,
+                  0.7107
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_42.pdf?download=true",
+        "mark_scheme_text": "2(a) 1 B1\n[G (t) = + pt+qt2, G’ (t) = p+2qt, ] p+2q=1.1\nX X\n5\n1 4 M1\n+ p+q=1, p+q= and solve\n5 5\n 1  3 A1\np= , q=\n \n 2  10\n3 A1\nG’’ (t) = 2q = , Var(X) = 0.6+1.1−1.12 =0.49\nX\n5\n4\n© Cambridge University Press & Assessment 2024 Page 6 of 13\n\n2(b) 1 1 3  2  1  M1 Wrong p and q (or swapped) or missing t, M1A0.\nG Z (t) =  + t+ t2  t1+ t2  p and q must have their numerical values from\n5 2 10  3  2 \npart (a).\n1 ( 4t+10t2 +8t3+5t4 +3t5) A1 Accept answer in any equivalent form.\n30\n2\n\n2(c) 16 8 B1 FT FT their fully expanded form of PGF.\n= oe\n30 15\n1\n\n2(d) (Z =) 2 B1 Correct work only, must see correct fully\nexpanded polynomial form of PGF.\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-43-q05",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 5,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-on-43-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2024-on-43-q05-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2024-on-41-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_43-p09.png",
+          "/9231/answer-assets/9231_w24_ms_43-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.3199
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3199,
+                  0.3674
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3674,
+                  0.477
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5463,
+                  0.6156
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6156,
+                  0.7389
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.138,
+              0.5924,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1926
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1926,
+                  0.2659
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2659,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3755,
+                  0.4448
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4448,
+                  0.5544
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_43.pdf?download=true",
+        "mark_scheme_text": "5(a) 8 14 7 1 B1 All correct.\nP(0 heads) = , P(1 head) = , P(2 heads) = , P(3 heads) =\n30 30 30 30\n8 14 7 1 M1 Cubic polynomial.\nG (t) = + t+ t2 + t3\nX\n30 30 30 30\nA1 FT FT their probabilities that sum to one.\n3\n© Cambridge University Press & Assessment 2024 Page 9 of 11\n\n5(b) 25 10 1 B1\nG (t) = + t+ t2\nY\n36 36 36\nG Z (t) = 1   8 + 14 t+ 7 t2 + 1 t3   ( 25 +1 0t +t2) M1 With attempt to multiply.\n303630 30 30 30 \n1 ( 200+430t+323t2 +109t3+17t4 +t5) M1 A1 Obtain quintic polynomial.\n1080\n4\n\n5(c) 1 M1 Differentiate and substitute t = 1.\nG ’ (1) = (430+646+327+68+5)\nZ\n1080\n1476 41 A1\n= =1.37\n1080 30\n2\n© Cambridge University Press & Assessment 2024 Page 10 of 11"
+      }
+    },
+    {
+      "id": "9231-2025-mj-41-q06",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-41-q06-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-41-q06-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-41-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_41-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.7059
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7059,
+                  0.9138
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_41.pdf?download=true",
+        "mark_scheme_text": "6(a) k=1−a B1\n1\n\n6(b) ( 1−at2)−1 =1+at2(+) *M1 Attempt at series for ( 1−at2)−1 with\n1+at2 seen or implied.\nP(Y 2)=1−k(1+a) DM1 Correct un-simplified expression in terms of\ntheir k and/or a.\nP(Y 2)=1−(1−a)(1+a)=a2 A1 AG, shown convincingly.\nAlternative method for question 6(b)\nP(Y =0)=G (0)=k P(Y =1)=G ' (0)=0 *M1 Attempt at G '' (0) with their k .\nY  Y  Y\nP(Y =2)= 1G '' (0)= 1(2ak).\n2 Y 2\nP(Y 2)=1−k−ak DM1 Correct un-simplified expression in terms of\ntheir k and/or a.\nP(Y 2)=1−(1−a)−a(1−a)=a2 A1 AG, shown convincingly.\n3\n\n6(c) G ' (t)= 0.32t M1 Attempt to differentiate G Y (t) with their k ,\nY ( 1−0.2t2)2 may be in terms of a and/or k .\nE(Y)=G ' (1)= 0.32 =0.5 A1 CWO\nY (1−0.2)2\n2\n© Cambridge University Press & Assessment 2025 Page 15 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-42-q06",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-42-q06-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-42-q06-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-42-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_42.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-41-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_42-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.7059
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7059,
+                  0.913
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_42.pdf?download=true",
+        "mark_scheme_text": "6(a) k=1−a B1\n1\n\n6(b) ( 1−at2)−1 =1+at2(+) *M1 Attempt at series for ( 1−at2)−1 with\n1+at2 seen or implied.\nP(Y 2)=1−k(1+a) DM1 Correct un-simplified expression in terms of\ntheir k and/or a.\nP(Y 2)=1−(1−a)(1+a)=a2 A1 AG, shown convincingly.\nAlternative method for question 6(b)\nP(Y =0)=G (0)=k P(Y =1)=G ' (0)=0 *M1 Attempt at G '' (0) with their k .\nY  Y  Y\nP(Y =2)= 1G '' (0)= 1(2ak).\n2 Y 2\nP(Y 2)=1−k−ak DM1 Correct un-simplified expression in terms of\ntheir k and/or a.\nP(Y 2)=1−(1−a)−a(1−a)=a2 A1 AG, shown convincingly.\n3\n\n6(c) G ' (t)= 0.32t M1 Attempt to differentiate G Y (t) with their k ,\nY ( 1−0.2t2)2 may be in terms of a and/or k .\nE(Y)=G ' (1)= 0.32 =0.5 A1 CWO\nY (1−0.2)2\n2\n© Cambridge University Press & Assessment 2025 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-mj-43-q06",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 6,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-43-q06-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-43-q06-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-43-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_43.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_43-p15.png",
+          "/9231/answer-assets/9231_s25_ms_43-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9379
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4255,
+                  0.5085
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9379
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5479
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5479,
+                  0.7784
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_43.pdf?download=true",
+        "mark_scheme_text": "6(a) Probabilities: 1 , 7 , 7 for 0, 1, 2 heads. B1\n15 15 15\nG (t)= 1 + 7 t+ 7 t2 B1 FT FT their probabilities provided p=1.\nX 15 15 15\nProbabilities: 8 , 7 for 1, 2 colours. B1 SC B1 for 8 , 7 for 0,1 colours or 0,2 colours.\n15 15 15 15\nG (t)= 8 t+ 7 t2 B1 FT FT their probabilities provided p=1.\nY 15 15\nSC B1 for G (t)= 8 + 7 t from 0,1 colours or\nY 15 15\nG (t)= 8 + 7 t2 from 0,2 colours.\nY 15 15\n4\n\n6(b) X and Y are not independent. B1\n1\n© Cambridge University Press & Assessment 2025 Page 15 of 16\n\n6(c) B1 Correct 3 cases identified correctly where\nx 0 1 2\nprobabilities are not zero from 1,2 colours.\ny 1 2 1\n(x,y)=(0,1), (1,2) or (2,1).\nAward SC B1 for either of the following:\nz=x+y 1 3 3 (x,y)=(0,0), (1,1) or (2,0) from 0,1 colours.\nP(Z =z) 1 7 7 (x,y)=(0,0), (1,2) or (2,0) from 0,2 colours.\n15 15 15\nM1 At least one non-zero probability correct. Allow\nfor 1 , 7 , or 14.\n15 15 15\nA1 All probabilities correct.\nG (t)= 1 t+14t3 A1 FT FT their probabilities provided p=1.\nZ 15 15\nAllow A1 FT for either of the following:\nG (t)= 1 +14t2 from 0,1 colours.\nZ 15 15\nG (t)= 1 + 7 t2 + 7 t3 from 0, 2 colours.\nZ 15 15 15\n\n6(d) G ' (t)= 1 +42t2 M1 Attempt to differentiate G (t) and find G ' (1).\nZ 15 15 Z Z\nG ' (1)= 1 +42 FT their G (t).\nZ 15 15 Z\n43 =2.87 A1 Allow A1 FT for either of the following:\n15\n28 =1.87 from 0,1 colours.\n15\n35 =2.33 from 0,2 colours.\n15\n2\n© Cambridge University Press & Assessment 2025 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-mj-44-q05",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-44-q05-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-mj-44-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_44-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3006
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3006,
+                  0.4803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4803,
+                  0.8026
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_44.pdf?download=true",
+        "mark_scheme_text": "5(a) Probabilities: 8 , 12, 6 , 1 for 0, 1, 2, 3 heads B1\n27 27 27 27\n8 +12t+ 6 t2 + 1 t3 B1 FT FT their probabilities to form a 4-term cubic. Must have p=1.\n27 27 27 27\n(2 + 1t )3 scores B2.\n3 3\n2\n\n5(b) ( 8 +12t+ 6 t2 + 1 t3)( 25+10t+ 1 t2) M1 Attempt to multiply their G (t) and their G (t).\n27 27 27 27 36 36 36 X Y\n1 ( 200+380t+278t2 +97t3+16t4 +t5) M1 Expand to form polynomial of degree 5 (need not be simplified).\n972\nA1 CWO\n3\n\n5(c) G' (t)= 1 ( 380+556t+291t2 +64t3+5t4) M1 Attempt at differentiating their G (t) .\nZ 972 Z\nE(Z)=G' (1)=1296 = 4 A1 FT FT their G (t).\nZ 972 3 Z\nG'' (t)= 1 ( 556+582t+192t2 +20t3) M1 Attempt at differentiating their G' (t).\nZ 972 Z\nVar (Z) =1 9 3 7 5 2 0+ 3 4− ( 3 4)2  = 1 2 8 5+ 3 4− ( 3 4)2  M1 Use correct formula using their G' Z (1) and their G' Z ' (1).\n17 =0.944 A1 CWO\n18\n5\n© Cambridge University Press & Assessment 2025 Page 13 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-41-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-41-q07-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-41-q07-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-41-q07-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_41.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_41-p15.png",
+          "/9231/answer-assets/9231_w25_ms_41-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.307
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.307,
+                  0.8034
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3683
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3683,
+                  0.5238
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_41.pdf?download=true",
+        "mark_scheme_text": "7(a) G (t)=a+2at+bt2 B1\nX\nG ' (t)=2a+2bt B1\nX\nE(X)=G ' (1)=2a+2b\nX\n2\n\n7(b)\nG\n''(t)=2b B1\nX\nVar(X)=2b+(2a+2b)−(2a+2b)2 M1 Use correct formula with their expressions.\n2b+(2a+2b)−(2a+2b)2 =2b+(2a+2b)(1−(2a+2b)) A1 AG, shown convincingly.\n=2b+2(a+b)(1−2a−2b)\nAlternative method for question 7(b)\nE ( X2) =02a+122a+22b=2a+4b B1\nVar(X)=(2a+4b)−(2a+2b)2 M1 Use correct formula with their expressions.\n(2a+4b)−(2a+2b)2 =2b+2a+2b−(2a+2b)2 A1 AG, shown convincingly.\n=2b+(2a+2b)(1−(2a+2b))\n=2b+2(a+b)(1−2a−2b)\n3\n© Cambridge University Press & Assessment 2025 Page 15 of 16\n\n7(c) G (t)= ( a+2at+bt2)10 B1 FT FT their G X (t).\nY\nG\n'(t)=20(a+bt)( a+2at+bt2)9 M1 Attempt to differentiate their G\nY\n(t) and evaluate at t =1.\nY\nE(Y)=20(a+b)(3a+b)9\n3a + b =1 , hence E(Y)=20(a+b)=10E(X). A1 3a+b=1 since total probability is 1, OE.\n3\n\n7(d) Binomial *B1 Uses PGF to identify binomial.\n 2 DB1 Identifies binomial with correct parameters.\nB10, \n 3\n2\n© Cambridge University Press & Assessment 2025 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-42-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-42-q06-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-42-q06-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-42-q06-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_42.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_42-p14.png",
+          "/9231/answer-assets/9231_w25_ms_42-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1505,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.5117
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1505,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.581
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_42.pdf?download=true",
+        "mark_scheme_text": "6(a) G ' (t)= (3−2t)2 +4(3−2t)t   = 3+2t   M1 Attempt to differentiate G X (t).\nX (3−2t)4  (3−2t)3  May be implied by expressions for G ' (1).\n  X\nE(X)=G ' (1)=5 A1\nX\n2(3−2t)3 +6(3+2t)(3−2t)2  24+8t  M1 Attempt to differentiate G ' (t).\nG\n''(t)=\n= \nX\nX (3−2t)6  (3−2t)4  May be implied by expressions for G ''(1).\n  X\nVar(X)=G ''(1)+G ' (1)− ( G ' (1) )2 =32+5−25 M1 Use correct formula using their values.\nX X X\nVar(X)=12 A1 CWO\n \n5\n© Cambridge University Press & Assessment 2025 Page 14 of 15\n\n6(b)\nG (t)=\nt3\n= 1 t3( 1+(−4)( −2t ) + )\nM1 Multiply and attempt at binomial expansion.\nZ (3−2t)4 81 3\nP(Z =4) = their coefficient of t4. M1 Attempt at finding their coefficient of t3 or t4.\nEither seen earns M1.\nOR P(Z =3) = their coefficient of t3.\nP(Z =4)= 8 and P(Z =3)= 1 A1 Both values seen.\n   \n243 81\nP(Z 4)=1−' 8 '−' 1 ' M1 Attempt to find P(Z 4) using their values.\n243 81\nP(Z 4)= 232 A1 AWRT 0.955.\n243 Note: considering the expansions of the probability generating\nfunctions for X and Y separately, then finding P(Z 4)=1−P(Z≤4)\nwith P(Z≤4)=P(X =1,Y =2)+P(X =1,Y =3)+P(X =2,Y =2)\nearns full credit.\n5\n© Cambridge University Press & Assessment 2025 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2025-on-43-q07",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 7,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-43-q07-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-43-q07-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-43-q07-p03.png"
+      ],
+      "source_pages": [
+        10,
+        11,
+        12
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_43.pdf?download=true",
+      "duplicate_of": "9231-2025-on-41-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_43-p15.png",
+          "/9231/answer-assets/9231_w25_ms_43-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.307
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.307,
+                  0.8034
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3683
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3683,
+                  0.5238
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_43.pdf?download=true",
+        "mark_scheme_text": "7(a) G (t)=a+2at+bt2 B1\nX\nG ' (t)=2a+2bt B1\nX\nE(X)=G ' (1)=2a+2b\nX\n2\n\n7(b)\nG\n''(t)=2b B1\nX\nVar(X)=2b+(2a+2b)−(2a+2b)2 M1 Use correct formula with their expressions.\n2b+(2a+2b)−(2a+2b)2 =2b+(2a+2b)(1−(2a+2b)) A1 AG, shown convincingly.\n=2b+2(a+b)(1−2a−2b)\nAlternative method for question 7(b)\nE ( X2) =02a+122a+22b=2a+4b B1\nVar(X)=(2a+4b)−(2a+2b)2 M1 Use correct formula with their expressions.\n(2a+4b)−(2a+2b)2 =2b+2a+2b−(2a+2b)2 A1 AG, shown convincingly.\n=2b+(2a+2b)(1−(2a+2b))\n=2b+2(a+b)(1−2a−2b)\n3\n© Cambridge University Press & Assessment 2025 Page 15 of 16\n\n7(c) G (t)= ( a+2at+bt2)10 B1 FT FT their G X (t).\nY\nG\n'(t)=20(a+bt)( a+2at+bt2)9 M1 Attempt to differentiate their G\nY\n(t) and evaluate at t =1.\nY\nE(Y)=20(a+b)(3a+b)9\n3a + b =1 , hence E(Y)=20(a+b)=10E(X). A1 3a+b=1 since total probability is 1, OE.\n3\n\n7(d) Binomial *B1 Uses PGF to identify binomial.\n 2 DB1 Identifies binomial with correct parameters.\nB10, \n 3\n2\n© Cambridge University Press & Assessment 2025 Page 16 of 16"
+      }
+    },
+    {
+      "id": "9231-2025-on-44-q04",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 4,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-44-q04-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2025-on-44-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_44.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_44-p14.png",
+          "/9231/answer-assets/9231_w25_ms_44-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2168
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2168,
+                  0.3481
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3481,
+                  0.502
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1408,
+              0.9293
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.8195
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_44.pdf?download=true",
+        "mark_scheme_text": "4(a) G (t)= 2t+3t2 B1 CAO\nX 5 5\n1\n\n4(b) G (t)= 1 t4(2+3t)4  =t4(2+3t )4 M1 Attempt at 4th power of their G X (t).\nY 625  5 5 \nA1\n2\n\n4(c) Attempt at coefficient of t6intheirG (t). M1 Identify required term, coefficient must a non-zero probability.\nY\nMay be seen in part 4(b).\nP(Y =6)= 216 A1 AWRT 0.346.\n625\n2\n© Cambridge University Press & Assessment 2025 Page 14 of 17\n\n4(d) G '(t)= 4 t3(2+3t)4 + 12 t4(2+3t)3 M1 Attempt at differentiating their G (t) from part 4(b).\nY 625 625 Y\nOR G '(t)= 1 ( 64t3+480t4 +1296t5 +1512t6 +648t7)\nY 625\nG ''(t)= 12 t2(2+3t)4 + 96 t3(2+3t)3 +108t4(2+3t)2 M1 Attempt at differentiating their G '(t).\nY 625 625 625 Y\nOR G ''(t)= 1 ( 192t2 +1920t3+6480t4 +9072t5+4536t6)\nY 625\nG\n'(1)=32\n=6.4, G\n''(1)=888=35.52 B1 WWW\nY 5 Y 25\nVar(Y)=888+32− (32)2 M1 Use correct formula with their values.\n25 5 5\nVar(Y)= 24 =0.96 A1 CWO\n25\nAlternative method for question 4(d)\nE(X)=2+32=8or useG ' (t)= 2+6t. M1\n5 5 5 X 5 5\nE ( X2) = 2+34=14 or useG ''(t)= 6 M1\n5 5 5 X 5\nVar(X)=14− (8)2 or Var(X)= 6+8− (8)2 M1\n5 5 5 5 5\nVar(X)= 6 A1\n25\nVar(Y)=4Var(X)= 24 A1 CWO\n25\n5\n© Cambridge University Press & Assessment 2025 Page 15 of 17"
+      }
+    },
+    {
+      "id": "9231-2026-mj-41-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2026-mj-41-q06-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2026-mj-41-q06-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2026-mj-41-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-41.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_41-p16.png",
+          "/9231/answer-assets/9231_s26_ms_41-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.6946
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6946,
+                  0.855
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3409
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3409,
+                  0.8042
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-41.pdf?download=1",
+        "mark_scheme_text": "6(a) k(a+1)2 =1 *B1\n© Cambridge University Press & Assessment 2026 Page 16 of 17\nk a 2 + 2 a k + k = 1\nk a 2 − k = 13 *M1 Uses G  ( 1 ) = 13 to form equation in k and a.\n− k ( a + 1 ) 2 + 2 k a ( a + 1 ) = 13\n(\na\na\n2\n+\n−\n1\n1\n) 2\n=\n1\n3\nDM1 Uses their equations to eliminate k or a.\na = 2 A1 AG, convincingly obtained.\nk = 19 B1\n5\n\n6(b) EITHER:\nG ''X ( t ) =\n9\n2\nt 3\n, G ''X ( 1 ) = 2\n9\n = 2 k \n(B1FT CWO with their k.\nDifferentiates their G 'X ( t ) and evaluates at t = 1 .\nMay be in terms of k.\nVar(X)= 2+1−(1)2 = 4 B1FT) Uses their values correctly in correct formula to\n9 3 3 9 obtain positive value.\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b) OR:\n© Cambridge University Press & Assessment 2026 Page 17 of 17\nE ( X 2 ) = 59  = 5 k \n(B1FT\nx –1 0 1\nP(X =x) k 4k 4k\nVar(X)=5−(1)2\n= 4\nB1FT) Uses their values correctly in correct formula to\n9 3 9 obtain positive value.\nAvailable marks 2\n\n6(c) EITHER: (B1FT SOI\n1  k3  FT their k. May be in terms of k.\nG (t)= (2t+1)6 = (2t+1)6 \nY 729t3\n\nt3\n\nCoefficient of t 0 term:\n7\n1\n2 9\n 6\n3\n\n( 2 ) 3\n\n = k 3\n 6\n3\n\n( 2 ) 3\n M1 Identifies appropriate term and attempt to\ncalculate. May be in terms of k.\nP ( Y = 0 ) = 17 62 09 A1) AWRT 0.219\nOR:\nRelevant values for ( X\n1\n, X\n2\n, X\n3\n)\n(B1 All seven cases considered, SOI.\nare (–1, 0, 1), 6 possible orderings, and (0,0,0).\n6144+(4)3 =6k(4k)2 +(4k)3 M1 Must be correct form using their k, may be in\n9 9 9 9   terms of k.\n17 62 09 A1)\nAvailable marks 3\nTrace ID: PC-6B4604D1D5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/41 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-42-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2026-mj-42-q06-p01.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2026-mj-42-q06-p02.png",
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2026-mj-42-q06-p03.png"
+      ],
+      "source_pages": [
+        12,
+        13,
+        14
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-42.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_42-p16.png",
+          "/9231/answer-assets/9231_s26_ms_42-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3392,
+                  0.6946
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6946,
+                  0.855
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0604,
+              0.1243,
+              0.939
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3054
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3054,
+                  0.7687
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-42.pdf?download=1",
+        "mark_scheme_text": "6(a) k(a+1)2 =1 *B1\n© Cambridge University Press & Assessment 2026 Page 16 of 17\nk a 2 + 2 a k + k = 1\nk a 2 − k = 13 *M1 Uses G  ( 1 ) = 13 to form equation in k and a.\n− k ( a + 1 ) 2 + 2 k a ( a + 1 ) = 13\n(\na\na\n2\n+\n−\n1\n1\n) 2\n=\n1\n3\nDM1 Uses their equations to eliminate k or a.\na = 2 A1 AG, convincingly obtained.\nk = 19 B1\n5\n\n6(b) EITHER: (B1FT CWO with their k.\nG '' (t)= 2 , G '' (1)= 2 =2k Differentiates their\nX 9t3 X 9\nG 'X ( t ) and evaluates at t = 1 .\nMay be in terms of k.\nVar(X)= 2+1− (1)2 = 4 B1FT) Uses their values correctly in correct formula to\n9 3 3 9 obtain positive value.\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(b) OR: (B1FT x –1 0 1\nE ( X2) = 5 =5k P(X =x) k 4k 4k\n9\nVar(X)=5− (1)2 = 4 B1FT) Uses their values correctly in correct formula to\n9 3 9 obtain positive value.\nAvailable marks 2\n\n6(c) EITHER: (B1FT SOI\n1  k3  FT their k. May be in terms of k.\nG (t)= (2t+1)6 = (2t+1)6 \nY 729t3\n\nt3\n\nCoefficient of\n© Cambridge University Press & Assessment 2026 Page 17 of 17\nt 0 term:\n7\n1\n2 9\n 6\n3\n\n( 2 ) 3\n\n = k 3\n 6\n3\n\n( 2 ) 3\n M1 Identifies appropriate term and attempt to\ncalculate. May be in terms of k.\nP ( Y = 0 ) = 17 62 09 A1) AWRT 0.219\nOR:\nRelevant values for ( X\n1\n, X\n2\n, X\n3\n)\n(B1 All seven cases considered, SOI.\nare (–1, 0, 1), 6 possible orderings, and (0,0,0).\n6  19  49  49 + ( 49 ) 3 \n\n= 6  k  ( 4 k ) 2 + ( 4 k ) 3  M1 Must be correct form using their k, may be in\nterms of k.\n17 62 09 A1)\nAvailable marks 3\nTrace ID: PC-E48FEEF9A8\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/42 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-43-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2026-mj-43-q03-p01.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-43.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_43-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4827
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4827,
+                  0.606
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6873,
+                  0.9049
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-43.pdf?download=1",
+        "mark_scheme_text": "3(a)\n© Cambridge University Press & Assessment 2026 Page 11 of 15\nG 'X ( t ) = 0 .3 + 0 .8 t + 0 .6 t 2 M1 Attempt at differentiating G\nX\n( t ) .\nMay be implied by expression for G 'X ( 1 ) seen.\nE ( X ) = 1 .7 A1 CWO\nG ''X ( t ) = 0 .8 + 1 .2 t M1 Attempt at differentiating G 'X ( t ) .\nMay be implied by expression for G ''X ( 1 ) seen.\nV a r ( X ) = 2 + 1 .7 − 1 .7 2 M1 Use correct formula using their G ' (1) and\nX\nG ''X ( 1 ) .\n0.81 A1 CWO\n5\n\n3(b) G\nY\n( t ) = 0 .1 t 2 + 0 .3 t 5 + 0 .4 t 8 + 0 .2 t 1 1 B1 Correct coefficients in a 4-term polynomial.\nB1 Correct powers of t.\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2026-mj-44-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "44",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-45-probability-generating-functions/assets/9231-2026-mj-44-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-44.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_44-p10.png",
+          "/9231/answer-assets/9231_s26_ms_44-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2248
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2248,
+                  0.3344
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3344,
+                  0.3908
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3908,
+                  0.4875
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4875,
+                  0.5286
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.6026,
+              0.6562,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2288
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2288,
+                  0.3384
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3384,
+                  0.3884
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3884,
+                  0.5342
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5342,
+                  0.585
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.585,
+                  0.6253
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6954,
+                  0.7881
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7881,
+                  0.8421
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8421,
+                  0.8832
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-44.pdf?download=1",
+        "mark_scheme_text": "2(a) G ' (t)= 1 ( t2 +2 ) + 2t(t+1)= 1 ( 3t2 +2t+2 )\n X 6 6 6 \n© Cambridge University Press & Assessment 2026 Page 10 of 18\n E ( X ) =  76\nB1 AWRT 1.17\n G ''X ( t ) = t + 13 \n\nG ''X ( 1 ) = 43\nM1 Attempt to differentiate their G 'X ( t ) and\nevaluate at t = 1 . May be implied by an\nexpression for G '' (1) or 4 seen.\nX 3\nV a r ( X ) = 43 + 76 − ( 76 ) 2 M1 Use correct formula with their values.\n43 16  = 1 .1 4  A1 AWRT 1.14, NFWW (for example, an incorrect\nG ''X ( t ) , w i t h G ''X ( 1 ) = 43 scores max B1 M1 M1\nA0 XP).\n4\nTrace ID: PC-1430F78DC7\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/4a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/44 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2(b) EITHER: (*M1 SOI, must be cubed.\nG Y (t)=    1 6 (t+1)( t2 +2 )   3    =    1 6 ( t3+t2 +2t+2 )   3  \n© Cambridge University Press & Assessment 2026 Page 11 of 18\n2\n11\n6\n( 8 + 2 4 t + 3 6 t 2 +  )  = 12\n7\n+ 19 t + 16 t 2 +   DM1 Attempt to expand to form a polynomial up to at\nleast t2. May be unsimplified. May be implied\nby a sum of coefficients or AWRT 0.315.\nISW with powers of t that are 3 or above.\nP(Y 2)= 8 + 24 + 36 = 1 + 1+ 1 =17 =0.315 A1) AWRT 0.315\n216 216 216 27 9 6 54\nOR:\nAlternative method for X\n1\n, X\n2\n, X\n3\n:\nP(all zero)= (1)3 , P( two 0s, one 1)=3 (1)2  (1)\n3 3 3\nP ( t w o 0 s , o n e 2 ) = 3  ( 13 ) 2  ( 16 ) , P ( o n e 0 , t w o 1 s ) = 3  13  ( 13 ) 2\n(M1 Consider all 4 cases.\nM1 Correct probability calculations for at least 2\ncases.\nOnly 2 cases considered can score a maximum\nof M0 M1 A0.\n15 74 A1) AWRT 0.315, CWO\nAvailable marks 3\nQuestion Answer Marks Guidance"
+      }
+    }
+  ]
+}

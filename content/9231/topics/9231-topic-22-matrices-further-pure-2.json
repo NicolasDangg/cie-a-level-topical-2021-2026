@@ -1,0 +1,4463 @@
+{
+  "schema": "topicalpaper-content/v2",
+  "subject": "9231",
+  "topic": {
+    "number": 22,
+    "label": "Matrices (Further Pure 2)",
+    "slug": "9231-topic-22-matrices-further-pure-2"
+  },
+  "questions": [
+    {
+      "id": "9231-2021-mj-21-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-21-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3965
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3965,
+                  0.4819
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5415,
+                  0.8703
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_21.pdf?download=true",
+        "mark_scheme_text": "1(a) a 3 1 M1 A1 Finds determinant. If solving equations x, y, z in\n2 1 3 =−11a+26 terms in a.\n−1 2 −5\ndetA≠0 leads to unique solution. A1 States that detA≠0. (Since a is an integer.)\n(M1 A0 A0 if one of x, y, z found in terms of a.)\n(M1 A1 A0 if two of x, y, z found in terms of a.)\nThe three planes intersect at a single point. B1\n4\n\n1(b) a=4 B1\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-mj-21-q06",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 6,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-21-q06-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-21-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_21-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5995
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5995,
+                  0.8413
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_21.pdf?download=true",
+        "mark_scheme_text": "6(a) Eigenvalues of A are 5, −6and 1. B1 Upper diagonal matrix or characteristic equation.\ni j k 88 1 M1 Uses vector product (or equations) to find\nλ=5: 0 −22 8 =  0    0  corresponding Eigenvectors.\n3    \n0 −11 0  0    0   A1 A1 A1 for each correct Eigenvector.\ni j k\n−154\n2\nA1\n3\n   \nλ=−6: 11 −2 3 2 8 =  −77  3 \n   \n0 0 7 0 0\n   \ni j k  56   2 \n   \nλ=1: 4 −22 8 = 0  0\n3    \n0 −7 0   −28     −1  \n1 2 2  25 0 0 M1 A1 Or correctly matched permutations of columns.\nThus P=  0 3 0  and D=  0 36 0  (Accept scalar multiples of the eigenvectors\n   \nshown here.) P must have at least two non-zero\n 0 0 −1     0 0 1   columns.\n7\n\n6(b) (λ−5 )(λ+6 )(λ−1 )=λ3−31λ+30=0 =0 B1 Finds characteristic equation.\nA3 −31A +30I = 0 A3 =31A −30I M1 Finds A3 in terms of A. Allow missing I.\n125 −682 248 M1A1 Substitutes for A.\n 3 \nA3 = 0 −216 0\n \n 0 0 1 \n \n4\n© UCLES 2021 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-22-q01",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-22-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_22-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3965
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3965,
+                  0.4819
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5415,
+                  0.8703
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_22.pdf?download=true",
+        "mark_scheme_text": "1(a) a 3 1 M1 A1 Finds determinant. If solving equations x, y, z in\n2 1 3 =−11a+26 terms in a.\n−1 2 −5\ndetA≠0 leads to unique solution. A1 States that detA≠0. (Since a is an integer.)\n(M1 A0 A0 if one of x, y, z found in terms of a.)\n(M1 A1 A0 if two of x, y, z found in terms of a.)\nThe three planes intersect at a single point. B1\n4\n\n1(b) a=4 B1\n1\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-mj-22-q06",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 6,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-22-q06-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-22-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2021-mj-21-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_22-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5995
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5995,
+                  0.8413
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_22.pdf?download=true",
+        "mark_scheme_text": "6(a) Eigenvalues of A are 5, −6and 1. B1 Upper diagonal matrix or characteristic equation.\ni j k 88 1 M1 Uses vector product (or equations) to find\nλ=5: 0 −22 8 =  0    0  corresponding Eigenvectors.\n3    \n0 −11 0  0    0   A1 A1 A1 for each correct Eigenvector.\ni j k\n−154\n2\nA1\n3\n   \nλ=−6: 11 −2 3 2 8 =  −77  3 \n   \n0 0 7 0 0\n   \ni j k  56   2 \n   \nλ=1: 4 −22 8 = 0  0\n3    \n0 −7 0   −28     −1  \n1 2 2  25 0 0 M1 A1 Or correctly matched permutations of columns.\nThus P=  0 3 0  and D=  0 36 0  (Accept scalar multiples of the eigenvectors\n   \nshown here.) P must have at least two non-zero\n 0 0 −1     0 0 1   columns.\n7\n\n6(b) (λ−5 )(λ+6 )(λ−1 )=λ3−31λ+30=0 =0 B1 Finds characteristic equation.\nA3 −31A +30I = 0 A3 =31A −30I M1 Finds A3 in terms of A. Allow missing I.\n125 −682 248 M1A1 Substitutes for A.\n 3 \nA3 = 0 −216 0\n \n 0 0 1 \n \n4\n© UCLES 2021 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2021-mj-23-q08",
+      "year": 2021,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 8,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-23-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-23-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-mj-23-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s21_ms_23-p13.png",
+          "/9231/answer-assets/9231_s21_ms_23-p14.png",
+          "/9231/answer-assets/9231_s21_ms_23-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9117
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2691
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2691,
+                  0.4851
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4851,
+                  0.6317
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9117
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6632
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9117
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5101
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-may-june/9231_s21_ms_23.pdf?download=true",
+        "mark_scheme_text": "8(a) 13 18 −28 M1 Finds determinant.\n−4 −a 8 =9a−24\n2 6 −5\n8 A1 24\na= Accept .\n3 9\n2\n\n8(b) 13 18 −282  −2 B1\n    \n−4 −1 8 0 = 0 λ=−1.\n    \n  2 6 −5    1   −1 \n1\n© UCLES 2021 Page 13 of 15\n\n8(c) 13−λ 18 −28 B1 Sets det ( A−λI )=0.\n−4 −1−λ 8 =0\n2 6 −5−λ\n−λ3 +7λ2 −7λ−15=0 (λ+1 )(λ−3 )(λ−5 )=0 M1 Expands determinant and factorises.\nλ=−1, λ=3, λ=5 A1\ni j k  −16 1 M1 Uses vector product (or equations) to find corresponding\nλ=3: −4 −4 8 =  −16    1  eigenvectors.\n   \n2 6 −8   −16    1   A1 A1 A1 for each correct Eigenvector.\ni j k  12   −1\n   \nλ=5: −4 −6 8 = −24  2\n   \n2 6 −10   −12    1  \n2 1 −1  −1 0 0 M1 A1 Or correctly matched permutations of columns. Accept scalar\nThus P=  0 1 2  and D=  0 3 0  multiples of eigenvectors. At least two (non-zero) Eigenvectors\n    for M1.\n   \n1 1 1   0 0 5\n8\n© UCLES 2021 Page 14 of 15\n\n8(d) −A3 +7A2 −7A−15I=0 M1 Substitutes A into characteristic equation and multiplies\nthrough by A\n−1.\nAllow missing I.\nA −1 =\n1 (\n−A2 +7A−7I\n) A1 13 18 −28\n \n15 Accept with A= −4 −1 8 and\n \n  2 6 −5  \n 41 48 −80\n \nA2 = −32 −23 64 substituted to give\n \n  −8 0 17  \n43 78 −116\nA −1 = 1  4 9 −8  .\n \n15\n 22 42 −59  \n2\n© UCLES 2021 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2021-on-21-q02",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-on-21-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4359,
+                  0.6334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.693,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_21.pdf?download=true",
+        "mark_scheme_text": "2 (λ+1 )(λ−1 )(λ−3 )=λ3−3λ2 −λ+3[=0] M1 A1 Finds characteristic equation.\nA3 −3A2 −A+3I=0A4 −3A3 −A2 +3A=0 M1 A1 Substitutes A and multiplies through by A.\n( )\nA4 =3 3A2 +A−3I +A2 −3A=10A2 −9I M1 A1 Substitutes A3.\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2021-on-22-q06",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 6,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-on-22-q06-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-on-22-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_22-p10.png",
+          "/9231/answer-assets/9231_w21_ms_22-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4255
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4948,
+                  0.7438
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4851
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4851,
+                  0.6737
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_22.pdf?download=true",
+        "mark_scheme_text": "6(a) (λ−1 ) (λ−2)(λ+3)=λ3−7λ+6[=0] M1 A1 Finds characteristic equation.\nP2 −7I+6P −1=0 M1 Substitutes P and multiplies through by P −1.\n1 18 24 1 −3 −4 M1 A1\nP2 =  0 4 −6  leading toP −1 =  0 1 1 \n   2 \n 0 0 9     0 0 −1 3 \n5\n© UCLES 2021 Page 10 of 14\n\n6(b) 4 0 0 M1 Applies A=PDP −1.\nA=P  0 5 0  P −1\n \n \n0 0 6\n \n4 30 36 1 −3 −4 1 6 6 4 −12 −16 M1 A1 Multiplies two adjacent matrices.\n     \n0 10 36 0 1 1 or 0 2 6 0 5 5\n  2    2 \n 0 0 −18     0 0 −1 3     0 0 −3     0 0 −2  \n4 3 2  A1 A1 linked to first M1.\n \n0 5 −2\n \n \n0 0 6\n \n4\n\n6(c) 1 6  6  B1 Accept any non-zero multiples of these.\n     \nEigenvectors: 0 , 2 , 6\n     \n 0    0     −3  \nEigenvalues: 64, 125, 216 B1\n2\n© UCLES 2021 Page 11 of 14"
+      }
+    },
+    {
+      "id": "9231-2021-on-23-q02",
+      "year": 2021,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2021-on-23-q02-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2021-on-21-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w21_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1379,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3755
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4359,
+                  0.6334
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.693,
+                  0.9001
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2021-oct-nov/9231_w21_ms_23.pdf?download=true",
+        "mark_scheme_text": "2 (λ+1 )(λ−1 )(λ−3 )=λ3−3λ2 −λ+3[=0] M1 A1 Finds characteristic equation.\nA3 −3A2 −A+3I=0A4 −3A3 −A2 +3A=0 M1 A1 Substitutes A and multiplies through by A.\n( )\nA4 =3 3A2 +A−3I +A2 −3A=10A2 −9I M1 A1 Substitutes A3.\n6\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-mj-21-q08",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 8,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-mj-21-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-mj-21-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-mj-21-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_21-p12.png",
+          "/9231/answer-assets/9231_s22_ms_21-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3304
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3304,
+                  0.8767
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3263
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_21.pdf?download=true",
+        "mark_scheme_text": "8(a) 3 a 0 M1 Sets determinant equal to zero.\n5 1 0 010a60\n1 3 2\na3 A1\n5\n2\n\n8(b) Eigenvalues of A are 3, 1 and 2. B1 Lower diagonal matrix or characteristic equation.\ni j k  4  M1 A1 Uses vector product (or equations) to find corresponding\n  eigenvectors.\n3: 5 4 0  5\n \n \n1 3 1 19\n \ni j k  0   0  A1\n   \n1: 4 0 0  12  1\n   \n   \n1 3 3 12 1\n   \ni j k 0 0 A1\n   \n2: 1 0 0  0  0\n   \n   \n1 3 0 3 1\n   \n 4 0 0 9 0 0 M1 A1 Or correctly matched permutations of columns.\n   \nThus P  5 1 0 and D 0 1 0\n   \n   \n19 1 1 0 0 4\n   \n7\n© UCLES 2022 Page 12 of 13\n\n8(c) 312342 60 B1 Characteristic equation.\nA6IA34A2 M1 Substitutes for A and makes A6I the subject.\nA6I2   A3 4A22  A4A4I2 M1 A1 Squares and factorises.\n4\n© UCLES 2022 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-22-q08",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 8,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-mj-22-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-mj-22-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-mj-22-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2022-mj-21-q08",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_22-p12.png",
+          "/9231/answer-assets/9231_s22_ms_22-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3304
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3304,
+                  0.8767
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0615,
+              0.135,
+              0.9373
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3263
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_22.pdf?download=true",
+        "mark_scheme_text": "8(a) 3 a 0 M1 Sets determinant equal to zero.\n5 1 0 010a60\n1 3 2\na3 A1\n5\n2\n\n8(b) Eigenvalues of A are 3, 1 and 2. B1 Lower diagonal matrix or characteristic equation.\ni j k  4  M1 A1 Uses vector product (or equations) to find corresponding\n  eigenvectors.\n3: 5 4 0  5\n \n \n1 3 1 19\n \ni j k  0   0  A1\n   \n1: 4 0 0  12  1\n   \n   \n1 3 3 12 1\n   \ni j k 0 0 A1\n   \n2: 1 0 0  0  0\n   \n   \n1 3 0 3 1\n   \n 4 0 0 9 0 0 M1 A1 Or correctly matched permutations of columns.\n   \nThus P  5 1 0 and D 0 1 0\n   \n   \n19 1 1 0 0 4\n   \n7\n© UCLES 2022 Page 12 of 13\n\n8(c) 312342 60 B1 Characteristic equation.\nA6IA34A2 M1 Substitutes for A and makes A6I the subject.\nA6I2   A3 4A22  A4A4I2 M1 A1 Squares and factorises.\n4\n© UCLES 2022 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-mj-23-q03",
+      "year": 2022,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 3,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-mj-23-q03-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-mj-23-q03-p02.png"
+      ],
+      "source_pages": [
+        4,
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s22_ms_23-p07.png",
+          "/9231/answer-assets/9231_s22_ms_23-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.049,
+              0.1248,
+              0.9499
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4214
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4907,
+                  0.7502
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.049,
+              0.1248,
+              0.9499
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.311
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3811,
+                  0.7365
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-may-june/9231_s22_ms_23.pdf?download=true",
+        "mark_scheme_text": "3(a) 6 9 5 M1 Sets determinant equal to zero.\n5 8 5 0\n1 1 2\n3760 M1 Expands.\n1,2,3 A1 A1 Award A1A0 for 2 correct solutions, A0A0 for 1\ncorrect solution.\n4\n© UCLES 2022 Page 7 of 15\n\n3(b) A37A6I0 B1 States that A satisfies its characteristic equation.\nA2 7I6A1 0 M1 Multiplies through by A1.\nA1 1A2  7I A1\n6 6\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-on-21-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-21-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_21-p06.png",
+          "/9231/answer-assets/9231_w22_ms_21-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5407,
+                  0.6873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6873,
+                  0.8743
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3078
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3683,
+                  0.6382
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6986,
+                  0.8525
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_21.pdf?download=true",
+        "mark_scheme_text": "2(a) 1 −1 2 M1 A1 Shows that determinant is zero.\n1 −1 −3 =−7−3+10−2(0)=0\n1 −1 7\n2\n\n2(b) x− y+ 2z= 4, M1 A1 M1 for row operations or eliminating one\nx− y− 3z= −5, z= 9, x− y= 2 variable.\n5 5 A1 for deriving one correct equation with two\nx− y+ 7z= 13,\nunknowns.\nThe three planes form a sheaf. B1 All three planes have the same common line.\n3\n© UCLES 2022 Page 6 of 13\n\n2(c) x− y+ 2z= 4, B1 Derives contradiction.\nx− y− 3z= a, z= 9 ,3z+a=4−2za=−5\n5\nx− y+ 7z= 13,\nThe three planes form a triangular prism. B1\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-on-21-q06",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 6,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-21-q06-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-21-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_21-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6495
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6495,
+                  0.9138
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_21.pdf?download=true",
+        "mark_scheme_text": "6(a) Eigenvalues of A are 2, 5 and −2. B1 Lower diagonal matrix or characteristic\nequation.\ni j k −12 1 M1 A1 Uses vector product (or equations) to find\n    corresponding eigenvectors.\n=2: 0 3 7 = 0 ~ 0\n   \n   \n0 0 −4  0  0\ni j k −21  1  A1\n   \n=5: −3 −3 −7 = 21 −1\n   \n   \n0 0 7  0   0 \ni j k  28   1  A1\n   \n=−2: 4 −3 −7 = −28 −1\n   \n   \n0 7 7  28   1 \n1 1 1  32 0 0  M1 A1 Or correctly matched permutations of columns.\n    Their eigenvectors must be non-zero and\nThus P= 0 −1 −1 and D= 0 3125 0\n    correctly matched to their eigenvalues raised to\n   \n0 0 1   0 0 −32 the fifth power for M1.\n7\n\n6(b) (−2)(−5)(+2)=3−52−4+20=0 B1 Characteristic equation.\nA3 =5A2 +4A−20I M1 Substitutes for A and makes A3 the subject.\nTolerate I missing.\nA4 =5A3+4A2 −20A=5 ( 5A2 +4A−20I ) +4A2 −20A M1 Multiplies by A and substitutes for A3.\nA4 =29A2 −100I A1 Has Iin answer or states the values of a and b.\n4\n© UCLES 2022 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2022-on-22-q01",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-22-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_22-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.5855,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2635,
+                  0.3046
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3046,
+                  0.3457
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3457,
+                  0.3892
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3892,
+                  0.4303
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.4714
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5318,
+                  0.6011
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6011,
+                  0.6704
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6704,
+                  0.7204
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7204,
+                  0.7615
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_22.pdf?download=true",
+        "mark_scheme_text": "1(a) 1 2 3 M1 A1 Evaluates determinant or solves system of\nequations (eliminate at least one variable for M1):\nk 4 6 =6k−12\n7 8 9\n2 4 k−8\nx=− , y= , z= .\nk−2 k−2 3(k−2)\nk2 A1\n3\n\n1(b) Two parallel planes. Other plane not parallel. B1 SC k =2,two parallel planes.\nParallel planes not identical. B1 Accept diagram.\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-on-22-q07",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 7,
+      "marks": 12,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-22-q07-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-22-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_22-p12.png",
+          "/9231/answer-assets/9231_w22_ms_22-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.5855,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1708
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1708,
+                  0.2168
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2168,
+                  0.2579
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2579,
+                  0.3634
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3634,
+                  0.4045
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4045,
+                  0.5101
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5101,
+                  0.6156
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6156,
+                  0.6567
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6567,
+                  0.7663
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7663,
+                  0.8074
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.5855,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1749
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1749,
+                  0.2216
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2216,
+                  0.2917
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2917,
+                  0.3328
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3328,
+                  0.4021
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4021,
+                  0.4786
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4786,
+                  0.5552
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5552,
+                  0.6358
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_22.pdf?download=true",
+        "mark_scheme_text": "7(a) Ae=e leading to e=A-1e M1 Multiples by A-1on LHS.\n−1e=A-1e A1\n2\n\n7(b) i j k  9   1  M1 A1 Uses vector product (or equations) to find\n    corresponding eigenvector.\n=−1: 3 0 3 = 36 ~ 4\n   \n   \n15 −3 3 −9 −1\n2\n\n7(c)  2 0 30  0  B1\n    \n15 −4 3 1 = −4 =−4\n    \n    \n 3 0 20  0 \n 2 0 31  5  B1\n    \n15 −4 3 2 = 10 =5\n    \n    \n 3 0 21  5 \n2\n\n7(d)  1 0 1 −1 0 0 M1 A1 Or correctly matched permutations of columns.\n    M1 for their eigenvectors (all three must be non-\nThus P= 4 1 2 and D= 0 −1 0\n   4  zero) correctly matched to reciprocals of their\n\n−1 0 1\n\n\n\n 0 0\n1\n eigenvalues.\n5\n2\n© UCLES 2022 Page 12 of 15\n\n7(e) (+1)(+4)(−5)=3−21−20=0 B1 Characteristic equation.\nA3−21A−20I=0 M1 Substitutes for A. Tolerate missing I.\n20A−1 =A2 −21I leading toA−1= 1 A2 −21I M1 A1 Multiplies both sides of equation byA−1, need I for\n20 20\nA1.\n4"
+      }
+    },
+    {
+      "id": "9231-2022-on-23-q02",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 2,
+      "marks": 7,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-23-q02-p01.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2022-on-21-q02",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_23-p06.png",
+          "/9231/answer-assets/9231_w22_ms_23-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5407,
+                  0.6873
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6873,
+                  0.8743
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3078
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3683,
+                  0.6382
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6986,
+                  0.8525
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_23.pdf?download=true",
+        "mark_scheme_text": "2(a) 1 −1 2 M1 A1 Shows that determinant is zero.\n1 −1 −3 =−7−3+10−2(0)=0\n1 −1 7\n2\n\n2(b) x− y+ 2z= 4, M1 A1 M1 for row operations or eliminating one\nx− y− 3z= −5, z= 9, x− y= 2 variable.\n5 5 A1 for deriving one correct equation with two\nx− y+ 7z= 13,\nunknowns.\nThe three planes form a sheaf. B1 All three planes have the same common line.\n3\n© UCLES 2022 Page 6 of 13\n\n2(c) x− y+ 2z= 4, B1 Derives contradiction.\nx− y− 3z= a, z= 9 ,3z+a=4−2za=−5\n5\nx− y+ 7z= 13,\nThe three planes form a triangular prism. B1\n2\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2022-on-23-q06",
+      "year": 2022,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 6,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-23-q06-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2022-on-23-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2022-on-21-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w22_ms_23-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0906,
+              0.1545,
+              0.9076
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6495
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6495,
+                  0.9138
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2022-oct-nov/9231_w22_ms_23.pdf?download=true",
+        "mark_scheme_text": "6(a) Eigenvalues of A are 2, 5 and −2. B1 Lower diagonal matrix or characteristic\nequation.\ni j k −12 1 M1 A1 Uses vector product (or equations) to find\n    corresponding eigenvectors.\n=2: 0 3 7 = 0 ~ 0\n   \n   \n0 0 −4  0  0\ni j k −21  1  A1\n   \n=5: −3 −3 −7 = 21 −1\n   \n   \n0 0 7  0   0 \ni j k  28   1  A1\n   \n=−2: 4 −3 −7 = −28 −1\n   \n   \n0 7 7  28   1 \n1 1 1  32 0 0  M1 A1 Or correctly matched permutations of columns.\n    Their eigenvectors must be non-zero and\nThus P= 0 −1 −1 and D= 0 3125 0\n    correctly matched to their eigenvalues raised to\n   \n0 0 1   0 0 −32 the fifth power for M1.\n7\n\n6(b) (−2)(−5)(+2)=3−52−4+20=0 B1 Characteristic equation.\nA3 =5A2 +4A−20I M1 Substitutes for A and makes A3 the subject.\nTolerate I missing.\nA4 =5A3+4A2 −20A=5 ( 5A2 +4A−20I ) +4A2 −20A M1 Multiplies by A and substitutes for A3.\nA4 =29A2 −100I A1 Has Iin answer or states the values of a and b.\n4\n© UCLES 2022 Page 10 of 13"
+      }
+    },
+    {
+      "id": "9231-2023-mj-21-q01",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-21-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3102
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3102,
+                  0.5165
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_21.pdf?download=true",
+        "mark_scheme_text": "1(a) 1 2 3 M1 A1 Shows that determinant is zero or row operations to\nobtain e.g.\n4 5 6 59862497634875\nx 2y 3z 1,\n7 8 9\ny 2z 1,\n31290\n2\n\n1(b) x 2y 3z 1, M1 A1 Uses all three equations to reduce to one equation with\n4x 5y 6z 1, z11x2y y2x1 two unknowns. Reducing to two equations scores M1\n3 A0.\n7x 8y 9z 1,\nThe three planes form a sheaf. B1 Accept clear sketch or the three planes intersect along\na common line.\n3\n© UCLES 2023 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-21-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-21-q05-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-21-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_21-p10.png",
+          "/9231/answer-assets/9231_s23_ms_21-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3328
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4029,
+                  0.7236
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5673
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_21.pdf?download=true",
+        "mark_scheme_text": "5(a) 18 5 11 M1 Sets determinant equal to zero.\n8 6 4 0\n32 10 20\n6 4 8 4 8 6 A1 Expands determinant. Can use other rows/columns.\n18 5 11\n10 20 32 20 32 10\n342 20480 A1 AG\n(2)(4)(6)0 leading to 2,4,6 B1\n4\n© UCLES 2023 Page 10 of 15\n\n5(b) i j k  24   1  M1 A1 Uses vector product (or equations) to find\n    corresponding eigenvectors. Must attempt to solve\n2: 16 5 11  24  1\n    equations for M1.\n   \n8 4 4  24   1 \ni j k 120 1 A1 A1\n   \n4: 8 10 4  0 ~ 0\n   \n   \n32 10 16 240 2\ni j k 20 1\n   \n6: 12 5 11  40 ~ 2\n   \n   \n8 0 4 40 2\n 1 1 1 32 0 0  M1 A1 Or correctly matched permutations of columns.\n    M0 if a column of zeros appears in P.\nThus P 1 0 2 and D 0 1024 0\n   \n   \n 1 2 2  0 0 7776\n6\n© UCLES 2023 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-22-q01",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-22-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_22-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3102
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3102,
+                  0.5165
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_22.pdf?download=true",
+        "mark_scheme_text": "1(a) 1 2 3 M1 A1 Shows that determinant is zero or row operations to\nobtain e.g.\n4 5 6 59862497634875\nx 2y 3z 1,\n7 8 9\ny 2z 1,\n31290\n2\n\n1(b) x 2y 3z 1, M1 A1 Uses all three equations to reduce to one equation with\n4x 5y 6z 1, z11x2y y2x1 two unknowns. Reducing to two equations scores M1\n3 A0.\n7x 8y 9z 1,\nThe three planes form a sheaf. B1 Accept clear sketch or the three planes intersect along\na common line.\n3\n© UCLES 2023 Page 6 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-22-q05",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 5,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-22-q05-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-22-q05-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2023-mj-21-q05",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_22-p10.png",
+          "/9231/answer-assets/9231_s23_ms_22-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3328
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4029,
+                  0.7236
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0701,
+              0.1459,
+              0.9288
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5673
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_22.pdf?download=true",
+        "mark_scheme_text": "5(a) 18 5 11 M1 Sets determinant equal to zero.\n8 6 4 0\n32 10 20\n6 4 8 4 8 6 A1 Expands determinant. Can use other rows/columns.\n18 5 11\n10 20 32 20 32 10\n342 20480 A1 AG\n(2)(4)(6)0 leading to 2,4,6 B1\n4\n© UCLES 2023 Page 10 of 15\n\n5(b) i j k  24   1  M1 A1 Uses vector product (or equations) to find\n    corresponding eigenvectors. Must attempt to solve\n2: 16 5 11  24  1\n    equations for M1.\n   \n8 4 4  24   1 \ni j k 120 1 A1 A1\n   \n4: 8 10 4  0 ~ 0\n   \n   \n32 10 16 240 2\ni j k 20 1\n   \n6: 12 5 11  40 ~ 2\n   \n   \n8 0 4 40 2\n 1 1 1 32 0 0  M1 A1 Or correctly matched permutations of columns.\n    M0 if a column of zeros appears in P.\nThus P 1 0 2 and D 0 1024 0\n   \n   \n 1 2 2  0 0 7776\n6\n© UCLES 2023 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-mj-23-q08",
+      "year": 2023,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 8,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-23-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-23-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-mj-23-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s23_ms_23-p14.png",
+          "/9231/answer-assets/9231_s23_ms_23-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.4085
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4085,
+                  0.6052
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0735,
+              0.1373,
+              0.9254
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.145,
+                  0.635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.635,
+                  0.7768
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-may-june/9231_s23_ms_23.pdf?download=true",
+        "mark_scheme_text": "8(a) 12a (a1)2 2a2 7a1 M1 A1 Shows that determinant is non-zero or solves\nax1 2 \nequations.\na 6a 2a2 1a 1a 1a\n2\n0 1a 0 a(a1)0 or y\n1a\n0 2a 1\n2(2a) a1\nz 3\n1a 1a\nThree planes intersect at a single point. B1 Must be clear that there is just one point where all 3\nplanes intersect.\n3\n\n8(b) a 6a 2a2 M1 Equates determinant to zero or working to find\ncharacteristic equation.\n0 1a 0 0\n0 2a 1\na(1a)(1)0a,1a,1 A1 AG. Factorisation must be clear.\n2\n© UCLES 2023 Page 14 of 15\n\n8(c) i j k 2a2 a1 1 M1 A1 Uses vector product (or equations) to find\n    corresponding eigenvectors.\na: 0 12a 0  0    0 \n   \n0 2a 1a\n\n0\n\n0\ni j k (2a)(2a2) 2 A1\n   \n1: a1 6a 2a2  0  0\n   \n   \n0 2a 0  (a1)(2a)   1 \ni j k 4a2 10a4 2 A1\n \n \n1a: 2a1 6a 2a2  2a2 5a2  1\n \n   \n0 2a 2a  2a2 5a2   1 \n \n1 2 2 a4 0 0  M1 A1 Correctly matched permutations of columns. Their\n    eigenvectors must be non-zero for M1.\nP  0 0 1  and D 0 1 0 \n 0 1 1     0 0 (1a)4  \n6\n\n8(d) a(1a)(1)3 (a2 a1)(a2 a)0 B1 Finds characteristic equation multiplied out.\nA4 (a2 a1)A2 (a2 a)A M1 A1 Multiplies through by A.\n3\n© UCLES 2023 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-21-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-on-21-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2804
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2804,
+                  0.3215
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3215,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3626,
+                  0.4037
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4633,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.6019
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6019,
+                  0.7172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7172,
+                  0.7583
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_21.pdf?download=true",
+        "mark_scheme_text": "1 14 −4 6 M1 A1 Evaluates determinant. Can expand along any row e.g.\n1 k 1 k 1 1\n−(36−36)+(−126+126)+k(84−84).\n1 1 k =14 +4 +6\n6 −9 −21 −9 −21 6\n−21 6 −9\nIf using row operations, they must show an inconsistent\n=14(−9−6k)+4(−9+21k)+6(6+21)=0\nsystem for M1. All their row operations must be correct\nfor A1.\nTwo parallel planes, not identical. B1\nOther plane not parallel. B1\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-21-q07",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-on-21-q07-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-on-21-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_21-p11.png",
+          "/9231/answer-assets/9231_w23_ms_21-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1692
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1692,
+                  0.2748
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2748,
+                  0.3803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3803,
+                  0.4851
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4851,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.635,
+                  0.6809
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6809,
+                  0.7268
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7268,
+                  0.8332
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2321
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2321,
+                  0.2732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3433,
+                  0.4158
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4158,
+                  0.4561
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4561,
+                  0.5286
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5286,
+                  0.6068
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6068,
+                  0.6914
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.7671
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7671,
+                  0.8453
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_21.pdf?download=true",
+        "mark_scheme_text": "7(a) =−6, =−2, =8 B1\ni j k 8 1 M1 A1 Uses vector product (or equations) to find corresponding\n    eigenvectors.\n=−6: 0 4 5 = 0 0\n   \n   \n0 0 2 0 0\ni j k 10 1 A1\n   \n=−2: −4 2 13 = 20 2\n   \n   \n0 0 5  0  0\ni j k 140 2 A1\n   \n=8: −14 2 13 = 70 1\n   \n   \n0 −10 5 140 2\n1 1 2 −1 0 0 M1 A1 Or correctly matched permutations of columns.\n6\n    M1 for their (non-zero) eigenvectors matched to their\nThus P= 0 2 1 and D= 0 −1 0\n   2  eigenvalues.\n 0 0 2     0 0 1 8  \n7\n\n7(b) A3−52A−96I=0 M1 Substitutes A into characteristic equation.\n96A−1 =A2 −52I M1 Multiples through by A−1.\n36 −16 36 B1\n \nA2 = 0 4 30\n \n \n 0 0 64\n© UCLES 2023 Page 11 of 14\n\n7(b) −1 −1 3  A1\n6 6 8\n \nA−1 = 0 −1 5\n 2 16\n 0 0 1 \n 8 \n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-22-q06",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-on-22-q06-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-on-22-q06-p02.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_22-p10.png",
+          "/9231/answer-assets/9231_w23_ms_22-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.6625,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2297
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2297,
+                  0.2756
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2756,
+                  0.3594
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3594,
+                  0.4005
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4005,
+                  0.4762
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4762,
+                  0.5407
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5407,
+                  0.5955
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5955,
+                  0.6583
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6583,
+                  0.6994
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7591,
+                  0.8034
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8034,
+                  0.8445
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.6625,
+              0.9253
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1861,
+                  0.2313
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2313,
+                  0.3473
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3473,
+                  0.3884
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3884,
+                  0.5028
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5028,
+                  0.6197
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6197,
+                  0.7365
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7365,
+                  0.8533
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8533,
+                  0.8944
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_22.pdf?download=true",
+        "mark_scheme_text": "6(a) 1, 2, −1 B1\n1\n© UCLES 2023 Page 10 of 15\n\n6(b) P3−2P2 −P+2I=0 B1 States that P satisfies its\ncharacteristic equation.\n2P−1 =I+2P−P2 M1 Multiplies through by P−1.\n1 −3 −1 1 1 3  M1 A1\n2 2\n   \nP2 = 0 4 1 P−1 = 0 1 1\n   2 2 \n   \n0 0 1 0 0 −1\n   \n4\n\n6(c) 1 0 0 B1\na\n \nD= 0 2 0\n \n \n0 0 1\n \n2\n1 0 0 M1 Applies A−1 =PDP−1.\na\n \nA−1 =P 0 2 0 P−1\n \n \n0 0 1\n \n2\n1 −2 1 1 1 3  M1 A1 Multiplies two adjacent matrices.\na 2 2 2\n  \n= 0 4 1 0 1 1\n 2  2 2 \n  \n0 0 −1 0 0 −1\n  \n2\n1 1−2a 3−3a A1\na 2a 2a\n \n0 2 3\n 2 \n \n0 0 1\n \n2\n5\n© UCLES 2023 Page 11 of 15"
+      }
+    },
+    {
+      "id": "9231-2023-on-23-q01",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-on-23-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2023-on-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2804
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2804,
+                  0.3215
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3215,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3626,
+                  0.4037
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4633,
+                  0.5278
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5278,
+                  0.6019
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6019,
+                  0.7172
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7172,
+                  0.7583
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_23.pdf?download=true",
+        "mark_scheme_text": "1 14 −4 6 M1 A1 Evaluates determinant. Can expand along any row e.g.\n1 k 1 k 1 1\n−(36−36)+(−126+126)+k(84−84).\n1 1 k =14 +4 +6\n6 −9 −21 −9 −21 6\n−21 6 −9\nIf using row operations, they must show an inconsistent\n=14(−9−6k)+4(−9+21k)+6(6+21)=0\nsystem for M1. All their row operations must be correct\nfor A1.\nTwo parallel planes, not identical. B1\nOther plane not parallel. B1\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2023-on-23-q07",
+      "year": 2023,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-on-23-q07-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2023-on-23-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2023-on-21-q07",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w23_ms_23-p11.png",
+          "/9231/answer-assets/9231_w23_ms_23-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1692
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1692,
+                  0.2748
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2748,
+                  0.3803
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3803,
+                  0.4851
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4851,
+                  0.5939
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5939,
+                  0.635
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.635,
+                  0.6809
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6809,
+                  0.7268
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7268,
+                  0.8332
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.5661,
+              0.927
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2321
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2321,
+                  0.2732
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3433,
+                  0.4158
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4158,
+                  0.4561
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4561,
+                  0.5286
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5286,
+                  0.6068
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6068,
+                  0.6914
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6914,
+                  0.7671
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7671,
+                  0.8453
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2023-oct-nov/9231_w23_ms_23.pdf?download=true",
+        "mark_scheme_text": "7(a) =−6, =−2, =8 B1\ni j k 8 1 M1 A1 Uses vector product (or equations) to find corresponding\n    eigenvectors.\n=−6: 0 4 5 = 0 0\n   \n   \n0 0 2 0 0\ni j k 10 1 A1\n   \n=−2: −4 2 13 = 20 2\n   \n   \n0 0 5  0  0\ni j k 140 2 A1\n   \n=8: −14 2 13 = 70 1\n   \n   \n0 −10 5 140 2\n1 1 2 −1 0 0 M1 A1 Or correctly matched permutations of columns.\n6\n    M1 for their (non-zero) eigenvectors matched to their\nThus P= 0 2 1 and D= 0 −1 0\n   2  eigenvalues.\n 0 0 2     0 0 1 8  \n7\n\n7(b) A3−52A−96I=0 M1 Substitutes A into characteristic equation.\n96A−1 =A2 −52I M1 Multiples through by A−1.\n36 −16 36 B1\n \nA2 = 0 4 30\n \n \n 0 0 64\n© UCLES 2023 Page 11 of 14\n\n7(b) −1 −1 3  A1\n6 6 8\n \nA−1 = 0 −1 5\n 2 16\n 0 0 1 \n 8 \n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-mj-21-q08",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 8,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-21-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-21-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-21-q08-p03.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-21-q08-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_21-p13.png",
+          "/9231/answer-assets/9231_s24_ms_21-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3118,
+                  0.6954
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6495
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6495,
+                  0.8646
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_21.pdf?download=true",
+        "mark_scheme_text": "8(a) 6 a 0 M1 Finds determinant or solves equations.\n2 1 0 8a24\n1 5 4\na3 A1\n2\n\n8(b) If a3 then system has unique solution (so consistent). B1 FT\n6x 3y  3, M1 Eliminates variable using all 3 equations. Or\nstates there are two distinct equations and three\nIf a3 then 2x y  1, 11x4z7\nunknowns. Or gives accurate geometrical\nx 5y 4z 2,\ndescription with a3.\nSo the system has infinitely many solutions (so consistent). A1\nAlternative method for question 8(b)\nSetsy0. B1\n1,0,3 is a solution so system is consistent for all values of a. M1 A1 Finds a solution with y0 and states\n2 8\nconclusion.\n3\n© Cambridge University Press & Assessment 2024 Page 13 of 14\n\n8(c) Eigenvalues of A are 6, 1 and 4. B1 Lower diagonal matrix or characteristic\nequation.\ni j k 14 M1 A1 Uses vector product (or equations) to find\n  corresponding eigenvectors.\n6: 2 7 0  4\n \n \n1 5 2 17\ni j k  0   0  A1\n   \n1: 2 0 0  10  1\n   \n   \n1 5 5  10   1 \ni j k  0  0 A1\n   \n4: 2 5 0  0  0\n   \n   \n1 5 0 15 1\n14 0 0 11664 0 0  M1 A1 Or correctly matched permutations of columns.\n    Column of zeros in P gets M0.\nThus P 4 1 0 and D 0 100 0\n   \n   \n17 1 1  0 0 6400\n7\n\n8(d) 6143 92 14240 B1 Characteristic equation.\n14A24IA3 9A2 M1 Substitutes for A and makes 14A24I the\nsubject.\n14A24I2   A3 9A22 A4A9I2 M1 A1 Squares and factorises. CWO.\n4\n© Cambridge University Press & Assessment 2024 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-mj-22-q08",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 8,
+      "marks": 16,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-22-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-22-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-22-q08-p03.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-22-q08-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2024-mj-21-q08",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_22-p13.png",
+          "/9231/answer-assets/9231_s24_ms_22-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3118
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3118,
+                  0.6954
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0684,
+              0.1322,
+              0.9305
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6495
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6495,
+                  0.8646
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_22.pdf?download=true",
+        "mark_scheme_text": "8(a) 6 a 0 M1 Finds determinant or solves equations.\n2 1 0 8a24\n1 5 4\na3 A1\n2\n\n8(b) If a3 then system has unique solution (so consistent). B1 FT\n6x 3y  3, M1 Eliminates variable using all 3 equations. Or\nstates there are two distinct equations and three\nIf a3 then 2x y  1, 11x4z7\nunknowns. Or gives accurate geometrical\nx 5y 4z 2,\ndescription with a3.\nSo the system has infinitely many solutions (so consistent). A1\nAlternative method for question 8(b)\nSetsy0. B1\n1,0,3 is a solution so system is consistent for all values of a. M1 A1 Finds a solution with y0 and states\n2 8\nconclusion.\n3\n© Cambridge University Press & Assessment 2024 Page 13 of 14\n\n8(c) Eigenvalues of A are 6, 1 and 4. B1 Lower diagonal matrix or characteristic\nequation.\ni j k 14 M1 A1 Uses vector product (or equations) to find\n  corresponding eigenvectors.\n6: 2 7 0  4\n \n \n1 5 2 17\ni j k  0   0  A1\n   \n1: 2 0 0  10  1\n   \n   \n1 5 5  10   1 \ni j k  0  0 A1\n   \n4: 2 5 0  0  0\n   \n   \n1 5 0 15 1\n14 0 0 11664 0 0  M1 A1 Or correctly matched permutations of columns.\n    Column of zeros in P gets M0.\nThus P 4 1 0 and D 0 100 0\n   \n   \n17 1 1  0 0 6400\n7\n\n8(d) 6143 92 14240 B1 Characteristic equation.\n14A24IA3 9A2 M1 Substitutes for A and makes 14A24I the\nsubject.\n14A24I2   A3 9A22 A4A9I2 M1 A1 Squares and factorises. CWO.\n4\n© Cambridge University Press & Assessment 2024 Page 14 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-mj-23-q08",
+      "year": 2024,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 8,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-23-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-23-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-23-q08-p03.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-mj-23-q08-p04.png"
+      ],
+      "source_pages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s24_ms_23-p13.png",
+          "/9231/answer-assets/9231_s24_ms_23-p14.png",
+          "/9231/answer-assets/9231_s24_ms_23-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6358
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.7059,
+                  0.8872
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3425
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3425,
+                  0.6591
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0564,
+              0.1276,
+              0.9419
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6156
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14,
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-may-june/9231_s24_ms_23.pdf?download=true",
+        "mark_scheme_text": "8(a) 12630d or 32630d M1 Substitutes point into x2y3z.\n1 2\nx2y3z13 A1\nx2y3z9 A1\n3\n© Cambridge University Press & Assessment 2024 Page 13 of 15\n\n8(b) x 1  2  x 1  1  M1 Forms vector equation of line.\n           \ny  6  12 or y  6  6\n           \n\nz\n \n0\n \n0\n \nz\n \n0\n \n0\n\n           \ny6 A1 AG. CWO.\n x1 ,z0  1x 1 y1,z0\n6 2 12\n2\n\n8(c) 1 2 3 M1 Uses det(AI) (attempt an expansion).\n1 2 3\n1 1 \n2 12\n(1) 21 2  3 3 1 12 0 A1 Expands determinant, expansion of brackets\n4 2 12 2 shown, AG. CWO. (Must have ‘0’ here or\n3 32 71 23 1 3 30\nabove.)\n4 4 4 2\n3 32  70\n4\n0, 7,1 B1\n2 2\n3\n© Cambridge University Press & Assessment 2024 Page 14 of 15\n\n8(d) i j k 1   3  M1 A1 Uses vector product (or equations) to find\n4\n    corresponding eigenvectors.\n0: 1 2 3  3\n2\n\n\n18\n\n   \n1 2 1 1 2 0   1 1 2 1   11 \ni j k 21 6 i j k 3 6 A1 A1\n 2     2   \n 7\n2\n: 5\n2\n2 3 2\n2\n1~\n\n6\n\n1\n2\n: 3\n2\n2 3 3\n2\n~\n\n6\n\n       \n1 3 2 3  7 4  1 1 5 2 3  7 4   7 \n 3 6 6 M1 A1 Or correctly matched permutations of columns.\n  Do not accept\nThus P 18 6 6\n \nn\n  0 0 0 \n 11 1 7 \n \nD 0 7 0 .\n0 0 0   2 \n \n\n0 0\n1\n \nand D  0 7n 0  2\n 2  M1 is for matching their eigenvectors correctly\n\n0 0\n1n with their eigenvalues.\n 2  M0 if a column of zeros appears in P.\n6\n© Cambridge University Press & Assessment 2024 Page 15 of 15"
+      }
+    },
+    {
+      "id": "9231-2024-on-21-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-21-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_21-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3602
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4303,
+                  0.5504
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5504,
+                  0.8074
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_21.pdf?download=true",
+        "mark_scheme_text": "1 1 5 6 M1A1 Evaluates determinant.\n2 2 k 2 k 2\nk 2 2 = −5 +6 =8−5(8k+6)+6(4k+6)\n4 8 −3 8 −3 4\n−3 4 8\nk  7 A1\n8\nThree planes intersect at a unique point. B1\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-21-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-21-q04-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-21-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_21-p07.png",
+          "/9231/answer-assets/9231_w24_ms_21-p08.png",
+          "/9231/answer-assets/9231_w24_ms_21-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2353
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2353,
+                  0.5673
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6366,
+                  0.8243
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4271
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3642
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_21.pdf?download=true",
+        "mark_scheme_text": "4(a) −11 1 8 1 −2 M1 Multiplies matrix with eigenvector.\n    \n0 −2 0 1 = −2\n    \n    \n−16 1 131 −2\n=−2 A1\n2\n© Cambridge University Press & Assessment 2024 Page 7 of 14\n\n4(b) −11− 1 8 M1 Sets determinant equal to zero.\n0 −2− 0 =0\n−16 1 13−\n(−11−)(−2−)(13−)+128(−2−)=0 A1 Expands determinant, AG.\n(−2−)( 2 −2−15 ) =0\n3 −19−30=0\n=5,−3 B1\n3\n© Cambridge University Press & Assessment 2024 Page 8 of 14\n\n4(c) A3−19A−30I=0 B1 States that A satisfies its characteristic equation.\n30A−1 =A2 −19I M1 Multiplies through by A−1.\n −7 −5 16 −26 −5 16 M1A1 M1 for substituting A2.\n  1  \nA2 = 0 4 0 A−1 = 0 −15 0\n   \n30\n   \n−32 −5 41 −32 −5 22\n4\n© Cambridge University Press & Assessment 2024 Page 9 of 14"
+      }
+    },
+    {
+      "id": "9231-2024-on-22-q08",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 8,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-22-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-22-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-22-q08-p03.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-22-q08-p04.png"
+      ],
+      "source_pages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_22-p12.png",
+          "/9231/answer-assets/9231_w24_ms_22-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.1448,
+              0.6163,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2305
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2305,
+                  0.3191
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3191,
+                  0.4061
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4061,
+                  0.4521
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4521,
+                  0.5471
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.1448,
+              0.6163,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2305
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2305,
+                  0.3368
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3368,
+                  0.5463
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_22.pdf?download=true",
+        "mark_scheme_text": "8(a) −2− 0 0 B1 Sets determinant equal to zero.\n0 7− 9 =0\n4 1 7−\n(−2−) ( (7−)2 −9 ) =0(−2−)( 49−14+2 −9 ) M1A1 Expands, AG\n3−122 +12+80=0\n=−2,4,10 B1\n4\n\n8(b) A3−12A2 +12A+80I=0A4 −12A3+12A2 +80A=0 M1A1 Substitutes A and multiplies through by A.\nA4 =12 ( 12A2 −12A−80I ) −12A2 −80A=132A2 −224A−960I M1A1 Substitutes A3.\n4\n© Cambridge University Press & Assessment 2024 Page 12 of 13\n\n8(c) i j k  72   2  *M1A1 Uses vector product (or equations) to find\n    corresponding eigenvectors.\n=−2: 0 9 9 = 36 1\n   \n   \n4 1 9 −36 −1\ni j k  0   0  i j k  0  0 A1A1\n       \n=4: 0 3 9 = 36 ~ 3 =10: −12 0 0 = 108 ~ 3\n       \n       \n4 1 3 −12 −1 0 −3 9  36  1\n 2 0 0 625 0 0  DM1A1 Or correctly matched permutations of\n    columns.\nThus P= 1 3 3 and D= 0 1 0\n   \n   \n−1 −1 1  0 0 2401 Correctly matched but eigenvalues not\nchanged scores M1 A0.\nM0 if a column of zeros appears in P.\n6\n© Cambridge University Press & Assessment 2024 Page 13 of 13"
+      }
+    },
+    {
+      "id": "9231-2024-on-23-q01",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 4,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-23-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2024-on-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_23-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.361
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4311,
+                  0.5512
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5512,
+                  0.809
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_23.pdf?download=true",
+        "mark_scheme_text": "1 1 5 6 M1A1 Evaluates determinant.\n2 2 k 2 k 2\nk 2 2 = −5 +6 =8−5(8k+6)+6(4k+6)\n4 8 −3 8 −3 4\n−3 4 8\nk  7 A1\n8\nThree planes intersect at a unique point. B1\n4\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2024-on-23-q04",
+      "year": 2024,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 4,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-23-q04-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2024-on-23-q04-p02.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2024-on-21-q04",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w24_ms_23-p07.png",
+          "/9231/answer-assets/9231_w24_ms_23-p08.png",
+          "/9231/answer-assets/9231_w24_ms_23-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2353
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2353,
+                  0.5665
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6358,
+                  0.8251
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4287
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3634
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7,
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2024-oct-nov/9231_w24_ms_23.pdf?download=true",
+        "mark_scheme_text": "4(a) −11 1 8 1 −2 M1 Multiplies matrix with eigenvector.\n    \n0 −2 0 1 = −2\n    \n    \n−16 1 131 −2\n=−2 A1\n2\n© Cambridge University Press & Assessment 2024 Page 7 of 14\n\n4(b) −11− 1 8 M1 Sets determinant equal to zero.\n0 −2− 0 =0\n−16 1 13−\n(−11−)(−2−)(13−)+128(−2−)=0 A1 Expands determinant, AG.\n(−2−)( 2 −2−15 ) =0\n3 −19−30=0\n=5,−3 B1\n3\n© Cambridge University Press & Assessment 2024 Page 8 of 14\n\n4(c) A3−19A−30I=0 B1 States that A satisfies its characteristic equation.\n30A−1 =A2 −19I M1 Multiplies through by A−1.\n −7 −5 16 −26 −5 16 M1A1 M1 for substituting A2.\n  1  \nA2 = 0 4 0 A−1 = 0 −15 0\n   \n30\n   \n−32 −5 41 −32 −5 22\n4\n© Cambridge University Press & Assessment 2024 Page 9 of 14"
+      }
+    },
+    {
+      "id": "9231-2025-mj-21-q08",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 8,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-21-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-21-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-21-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_21-p17.png",
+          "/9231/answer-assets/9231_s25_ms_21-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2844
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2844,
+                  0.5149
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5149,
+                  0.8727
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5036
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_21.pdf?download=true",
+        "mark_scheme_text": "8(a) Ae=eA3e=A(Ae) M1 Multiples by A2on LHS. Trying to invert an\neigenvector or missing eigenvector is M0.\n A3e=A(e)=2(Ae)=3e A1\n2\n\n8(b) −1− 3 4 M1 Forms det(A−I)=0. Do not accept checking each\n0 1− 0 =0 given value is an eigenvalue. Do not accept row\noperations on A.\n0 −2 5−\n(−1−)((1−)(5−)−0 )\n−3(0)+4(0)=0\n(−1−)(1−)(5−)=0=−1,1 and 5. A1 AG.\n2\n\n8(c) i j k −8 1 M1 A1 Uses vector product (or equations) of rows of A−I\n    to find corresponding eigenvectors.\n=−1: 0 3 4 = 0 0\n   \n   \n0 2 0  0  0\ni j k 20 5 i j k 16 2 A1 A1\n       \n=1: −2 3 4 = 8 ~ 2 =5: −6 3 4 = 0 ~ 0\n       \n       \n0 −2 4  4  1 0 −4 0 24 3\n1 5 2 −3 0 0 M1 A1 Or correctly matched permutations of columns.\n    A column of zeros is M0. Repeated eigenvalues in D is\nThus P= 0 2 0 and D= 0 −1 0\n    M0.\n   \n0 1 3  0 0 3\n6\n© Cambridge University Press & Assessment 2025 Page 17 of 18\n\n8(d) (A−2I)3 =A3−6A2 +12A−8I B1 Expands.\n=5A2+A−5I−6A2+12A−8I M1 Substitutes A3 =5A2+A−5I .\n=−A2+13A−13I A1\nAlternative method for 8(d)\n(+3)(+1)(−3)=3+2 −9−9=0 B1 Finds characteristic equation of A−2I.\n(A−2I)3 =−(A−2I)2 +9(A−2I)+9I M1 SubstitutesA−2I and makes (A−2I)3 the subject.\n=−A2+13A−13I A1\n3\n© Cambridge University Press & Assessment 2025 Page 18 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-22-q08",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 8,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-22-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-22-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-22-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_22.pdf?download=true",
+      "duplicate_of": "9231-2025-mj-21-q08",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_22-p17.png",
+          "/9231/answer-assets/9231_s25_ms_22-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2844
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2844,
+                  0.5149
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5149,
+                  0.8727
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5036
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_22.pdf?download=true",
+        "mark_scheme_text": "8(a) Ae=eA3e=A(Ae) M1 Multiples by A2on LHS. Trying to invert an\neigenvector or missing eigenvector is M0.\n A3e=A(e)=2(Ae)=3e A1\n2\n\n8(b) −1− 3 4 M1 Forms det(A−I)=0. Do not accept checking each\n0 1− 0 =0 given value is an eigenvalue. Do not accept row\noperations on A.\n0 −2 5−\n(−1−)((1−)(5−)−0 )\n−3(0)+4(0)=0\n(−1−)(1−)(5−)=0=−1,1 and 5. A1 AG.\n2\n\n8(c) i j k −8 1 M1 A1 Uses vector product (or equations) of rows of A−I\n    to find corresponding eigenvectors.\n=−1: 0 3 4 = 0 0\n   \n   \n0 2 0  0  0\ni j k 20 5 i j k 16 2 A1 A1\n       \n=1: −2 3 4 = 8 ~ 2 =5: −6 3 4 = 0 ~ 0\n       \n       \n0 −2 4  4  1 0 −4 0 24 3\n1 5 2 −3 0 0 M1 A1 Or correctly matched permutations of columns.\n    A column of zeros is M0. Repeated eigenvalues in D is\nThus P= 0 2 0 and D= 0 −1 0\n    M0.\n   \n0 1 3  0 0 3\n6\n© Cambridge University Press & Assessment 2025 Page 17 of 18\n\n8(d) (A−2I)3 =A3−6A2 +12A−8I B1 Expands.\n=5A2+A−5I−6A2+12A−8I M1 Substitutes A3 =5A2+A−5I .\n=−A2+13A−13I A1\nAlternative method for 8(d)\n(+3)(+1)(−3)=3+2 −9−9=0 B1 Finds characteristic equation of A−2I.\n(A−2I)3 =−(A−2I)2 +9(A−2I)+9I M1 SubstitutesA−2I and makes (A−2I)3 the subject.\n=−A2+13A−13I A1\n3\n© Cambridge University Press & Assessment 2025 Page 18 of 18"
+      }
+    },
+    {
+      "id": "9231-2025-mj-23-q08",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 8,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-23-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-23-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-23-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_23.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_23-p16.png",
+          "/9231/answer-assets/9231_s25_ms_23-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.5958,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1257,
+                  0.2353
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2353,
+                  0.2941
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2941,
+                  0.3376
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3376,
+                  0.3916
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3916,
+                  0.4424
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4424,
+                  0.5117
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5117,
+                  0.5552
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.5958,
+              0.6631,
+              0.9327
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1257,
+                  0.1918
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1918,
+                  0.3038
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3038,
+                  0.4093
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4093,
+                  0.5222
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5222,
+                  0.5649
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_23.pdf?download=true",
+        "mark_scheme_text": "8(a) 3 3 8 M1 A1 Sets determinant equal to zero and forms 3\n2\nterm quadratic equation.\na 3 4 =08a2 −3a−9 =0\n2\n0 a −1\na= 3 ( 1 17 ) A1\n16\n3\n\n8(b) ( −3) (−3)(+1)=3−72 +9 =0 B1 Finds characteristic equation.\n2 2 2\n9I= 7A2 −A3  9B= 7A−A2 M1 Using C-H Theorem and replaces  with A.\n2 2 2 2\nB2 = 7I− 2A M1 A1 Multiplies by B2 = A−2\n9 9\nCAO\n4\n© Cambridge University Press & Assessment 2025 Page 16 of 17\n\n8(c) Eigenvalues of A are 3,3 and −1. B1 Upper diagonal matrix or characteristic\n2\nequation.\ni j k −9 1 M1 A1 Uses vector product (or equations) to find\n2\n    corresponding eigenvectors.\n= 3 2 : 0 3 8 = 0   0 \n0 3 2 5 2   0    0  \ni j k 12 2 i j k −20  2  A1 A1\n       \n=3: −3 3 8 = 6 ~ 1 =−1: 5 3 8 = −10 ~ 1\n2     2    \n       \n0 0 4  0  0 0 4 4  10  −1\n1 2 2  2 0 0  M1 A1 Or correctly matched permutations of\n3\n    columns. Column of zeros or repeated\nThus P= 0 1 1 and D= 0 1 0\n   3  column in P, or repeated eigenvalues in D is\n   \n0 0 −1\n\n0 0 −1\n M0.\n7\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-24-q01",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-24-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_24.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_24-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3175
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3175,
+                  0.5721
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_24.pdf?download=true",
+        "mark_scheme_text": "1(a) 1 2 3 M1 Expands determinant and forms quadratic\nk 5 6 =45−12k−2(9k−42)+3 ( 2k2 −35 ) expression.\n7 2k 9\n6k2 −30k+24=0k=1,4 M1 A1 Solves quadratic. Need both values for A1.\n3\n\n1(b) x+ 2y+3z =1, M1 A1 For M1 must use all three equations and reduce to\n3y+3z=1 e.g. y = x. Accept explicit solution using a\nx+ 5y+6z =2, \n3x+3z=1 parameter. Accept row echelon form (with clear\n7x+2y+9z =3,\n1 2 3 1\n \noperations on all three rows) 0 3 3 1 .\n \n \n0 0 0 0\nThree planes meeting in a common line. B1 Sheaf.\n3\n© Cambridge University Press & Assessment 2025 Page 9 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-mj-24-q07",
+      "year": 2025,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 7,
+      "marks": 11,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-24-q07-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-mj-24-q07-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_qp_24.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s25_ms_24-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6269
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6269,
+                  0.8388
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-may-june/9231_s25_ms_24.pdf?download=true",
+        "mark_scheme_text": "7(a) Eigenvalues of A are 1, 2 and −3. B1 Upper diagonal matrix or characteristic equation.\ni j k −4 1 M1 A1 Uses vector product (or equations) to find\n    corresponding eigenvectors.\n=1: 0 1 5 = 0 0\n   \n   \n0 0 −4 0  0\ni j k 35 7 A1\n   \n=2: −1 7 11 = 5 1\n   \n   \n0 0 5  0  0\ni j k −20  1  A1\n   \n=−3: 4 7 11 = −20 1\n   \n   \n0 5 5  20  −1\n1 7 1  1 0 0  M1 A1 Or correctly matched permutations of columns.\n    OE.\nThus P= 0 1 1 and D= 0 64 0\n    A column of zeros or a repeated column is M0.\n   \n0 0 −1 0 0 729\n7\n\n7(b) (−1)(−2)(+3)=3 −7+6=0 B1 Characteristic equation. ‘=0’ can be implied later.\nA3 =7A−6I M1 Substitutes for A and makes A3 the subject.\n(Could substitute for A at the end).\nA6 =(7A−6I)(7A−6I)=49A2 −84A+36I M1 A1 Expands (7A−6I)(7A−6I).\n4\n© Cambridge University Press & Assessment 2025 Page 15 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-21-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 1,
+      "marks": 3,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-21-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_21-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.494
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.494,
+                  0.697
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.697,
+                  0.8114
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_21.pdf?download=true",
+        "mark_scheme_text": "1 1 −1 1 M1 A1 Evaluates determinant.\nk 3 1 3 1 k\n1 k 3 = + + =k2 −7\n2 k 1 k 1 2\n1 2 k\nk = 7 A1\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-21-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-21-q06-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-21-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_21.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_21-p13.png",
+          "/9231/answer-assets/9231_w25_ms_21-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2095
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2095,
+                  0.3683
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3683,
+                  0.6148
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6084
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_21.pdf?download=true",
+        "mark_scheme_text": "6(a) a, 2a, −3a B1\n1\n\n6(b)(i) a2 3a −2a−1 B1\n \nP2 = 0 4a2 a \n \n 0 0 9a2 \n \n1\n\n6(b)(ii) P3−7a2P+6a3I=0 B1 States that P satisfies its characteristic equation.\n6a3P−1 =7a2I−P2 M1 Multiplies through by P−1.\na2 3a −2a−1 6a2 −3a 2a+1 A1\n  1  \nP2 = 0 4a2 a P−1 =  0 3a2 −a \n \n6a3\n \n 0 0 9a2   0 0 −2a2 \n   \n3\n© Cambridge University Press & Assessment 2025 Page 13 of 19\n\n6(c) 1 0 0 B1\n \nD= 0 2 0\n \n \n0 0 3\n1 0 0 M1 Applies A=PDP−1.\n \nA=P 0 2 0 P−1\n \n \n0 0 3\na 2 3  6a2 −3a 2a+1 M1 A1 Multiplies two adjacent matrices. For M1, P must\n1     correct.\n= 0 4a −3  0 3a2 −a \n6a3\n\n\n \n0 0 −9a  0 0 −2a2 \n \n1 1 −4a+1 A1 OE.\n\n2a 6a2\n\n0 2 1 \n3a\n \n0 0 3 \n \n5\n© Cambridge University Press & Assessment 2025 Page 14 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-22-q08",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 8,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-22-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-22-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-22-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_22.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_22-p16.png",
+          "/9231/answer-assets/9231_w25_ms_22-p17.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.332
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.332,
+                  0.5246
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5246,
+                  0.7566
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.073,
+              0.1448,
+              0.9265
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.4907
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16,
+          17
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_22.pdf?download=true",
+        "mark_scheme_text": "8(a) 1 −1 2k M1 Finds determinant equal and forms quadratic\nequation. Condone one error in the determinant\nk 1 2 =02k2 +3k+1=0\ncalculation.\n2 −1 1\n2k2+3k+1=0k =−1,−1 A1 A1 Each value is A1.\n2\n3\n\n8(b) x− y− z = 1, M1 A1 Derives contradiction clearly.\n1 x+z =3,\n−1 x+ y+2z =2, 2\n2 x+2z =2,\n2x− y+ z = 3,\nTriangular prism. B1 Accept diagram.\n3\n\n8(c) x− y−2z =1, M1 A1 Derives contradiction.\n−x+ y+2z =2, 1=−2\n2x− y+ z = 3,\nTwo parallel planes. Other plane not parallel. B1\nParallel planes not identical. B1 Accept diagram.\n4\n© Cambridge University Press & Assessment 2025 Page 16 of 17\n\n8(d) 1− −1 −2  M1 Finds characteristic equation of A.\n \ndet −1 1− 2 =0\n \n \n2 −1 1−\n \n−3+32 −8=0 A1 Must be an equation. Could be implied by\nsubsequent working. Must be simplified.\nA3 =3A2 −8A M1 Substitutes matrix and makes A3 the subject.\nA4 =3A3−8A2 =3 ( 3A2 −8A ) −8A2 M1 Multiplies by A and substitutes for A3.\nA4 =A2 −24A A1\n5\n© Cambridge University Press & Assessment 2025 Page 17 of 17"
+      }
+    },
+    {
+      "id": "9231-2025-on-23-q01",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 1,
+      "marks": 3,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-23-q01-p01.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2025-on-21-q01",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_23-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3151
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.494
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.494,
+                  0.697
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.697,
+                  0.8114
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_23.pdf?download=true",
+        "mark_scheme_text": "1 1 −1 1 M1 A1 Evaluates determinant.\nk 3 1 3 1 k\n1 k 3 = + + =k2 −7\n2 k 1 k 1 2\n1 2 k\nk = 7 A1\n3\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9231-2025-on-23-q06",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 6,
+      "marks": 10,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-23-q06-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-23-q06-p02.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_23.pdf?download=true",
+      "duplicate_of": "9231-2025-on-21-q06",
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_23-p13.png",
+          "/9231/answer-assets/9231_w25_ms_23-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.2095
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2095,
+                  0.3683
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3683,
+                  0.6148
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0496,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6084
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_23.pdf?download=true",
+        "mark_scheme_text": "6(a) a, 2a, −3a B1\n1\n\n6(b)(i) a2 3a −2a−1 B1\n \nP2 = 0 4a2 a \n \n 0 0 9a2 \n \n1\n\n6(b)(ii) P3−7a2P+6a3I=0 B1 States that P satisfies its characteristic equation.\n6a3P−1 =7a2I−P2 M1 Multiplies through by P−1.\na2 3a −2a−1 6a2 −3a 2a+1 A1\n  1  \nP2 = 0 4a2 a P−1 =  0 3a2 −a \n \n6a3\n \n 0 0 9a2   0 0 −2a2 \n   \n3\n© Cambridge University Press & Assessment 2025 Page 13 of 19\n\n6(c) 1 0 0 B1\n \nD= 0 2 0\n \n \n0 0 3\n1 0 0 M1 Applies A=PDP−1.\n \nA=P 0 2 0 P−1\n \n \n0 0 3\na 2 3  6a2 −3a 2a+1 M1 A1 Multiplies two adjacent matrices. For M1, P must\n1     correct.\n= 0 4a −3  0 3a2 −a \n6a3\n\n\n \n0 0 −9a  0 0 −2a2 \n \n1 1 −4a+1 A1 OE.\n\n2a 6a2\n\n0 2 1 \n3a\n \n0 0 3 \n \n5\n© Cambridge University Press & Assessment 2025 Page 14 of 19"
+      }
+    },
+    {
+      "id": "9231-2025-on-24-q08",
+      "year": 2025,
+      "session": "Oct/Nov",
+      "session_code": "on",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 8,
+      "marks": 13,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-24-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-24-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2025-on-24-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_qp_24.pdf?download=true",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_w25_ms_24-p18.png",
+          "/9231/answer-assets/9231_w25_ms_24-p19.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0428,
+              0.114,
+              0.9572
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.3723
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3723,
+                  0.6044
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0428,
+              0.114,
+              0.9572
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1249,
+                  0.6873
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          18,
+          19
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2025-oct-nov/9231_w25_ms_24.pdf?download=true",
+        "mark_scheme_text": "8(a) 5 a 0 M1 Finds determinant.\n20 −5 0 =−20a−25\n2 −3 1\na  −5 A1\n4\nThree planes intersect at a single point. B1\n3\n\n8(b) 5x− 5 y =3, B1 Shows contradiction clearly.\n4\nIf a =−5 then 20x− 5y =2,2=12\n4\n2x− 3y+ z = 1,\nTwo distinct parallel planes. B1\nOther plane not parallel. B1\n3\n© Cambridge University Press & Assessment 2025 Page 18 of 19\n\n8(c) Eigenvalues of A are 5, −5 and 1. B1 Lower diagonal matrix or characteristic\nequation.\ni j k  40   1  M1 A1 Uses vector product (or equations) to find\n    corresponding eigenvectors.\n=5: 20 −10 0 = 80 ~ 2\n   \n   \n2 −3 −4 −40 −1\n   \ni j k  0  0 A1\n   \n=−5: 20 0 0 = −120  2\n   \n   \n2 −3 6 −60 1\n   \ni j k  0  0 A1\n   \n=1: 4 0 0 = 0  0\n   \n   \n20 −6 0 −24 1\n   \n 1 0 0 64 0 0  M1 A1 Or correctly matched permutations of\n    columns.\nThus P = 2 2 0 and D= 0 4 0\n   \n   \n−1 1 1 0 0 16\n   \n7\n© Cambridge University Press & Assessment 2025 Page 19 of 19"
+      }
+    },
+    {
+      "id": "9231-2026-mj-21-q08",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "21",
+      "question_number": 8,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-21-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-21-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-21-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-21.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_21-p17.png",
+          "/9231/answer-assets/9231_s26_ms_21-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.747
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3199
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3199,
+                  0.7204
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-21.pdf?download=1",
+        "mark_scheme_text": "8(a) −1 −2 1 M1 A1 Finds determinant in terms of a and b.\na 1 −1 =4a+ab−b−2\n0 b 2\na =\nb\nb\n+\n+\n2\n4\nA1\n[since b−4]\n3\nTrace ID: PC-80D328BA4A\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/21 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n8(b)\n© Cambridge University Press & Assessment 2026 Page 18 of 18\n( 1 ) ( 1 ) ( 2 ) 3 2 2 2 0       + − − = − − + = B1 Finds characteristic equation.\nA 4 − 2 A 3 − A 2 + 2 A = 0 M1 Replaces  with A and multiplies through by A .\nA4 =2 ( 2A2 +A−2I ) +A2 −2A=5A2 −4I M1 A1 Substitutes A 3 = 2 A 2 + A − 2 I . CWO\n4\n\n8(c) Eigenvalues of A are − 1 , 1 and 2 . B1 Upper diagonal matrix or characteristic equation.\n1 : 0\n0 0\n2 1\n3\n0\n0\n6 1\n0\n0\n = −\ni\n−\nj k\n=\n − \n\n  M1 A1 Uses vector product (or equations) to find\ncorresponding eigenvectors. M0 if all three vectors\nare zero vectors.\n1 :\n0\n2\n0\n2 1\n1\n2\n2\n0\n~\n1\n0\n1  = −\ni\n−\nj k\n−\n=\n\n−\n \n−\n i j k  3   1  A1 A1\n   \n=2: −3 −2 1 = −3 ~ −1\n   \n   \n0 −1 −1  3   1 \nThus P =\n 1\n0\n0\n1\n−\n0\n1\n1\n−\n1\n1\n\nand D =\n −\n0\n0\n1 0\n1\n0 1\n0\n0\n2 8\n M1 A1 Or correctly matched permutations of columns.\nA column of zeros or repeated column in P is M0.\n7\nTrace ID: PC-80D328BA4A\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/21 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-22-q08",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "22",
+      "question_number": 8,
+      "marks": 14,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-22-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-22-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-22-q08-p03.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-22.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_22-p17.png",
+          "/9231/answer-assets/9231_s26_ms_22-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4625
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5326,
+                  0.747
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0502,
+              0.1209,
+              0.9493
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3199
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3199,
+                  0.7204
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-22.pdf?download=1",
+        "mark_scheme_text": "8(a) −1 −2 1 M1 A1 Finds determinant in terms of a and b.\na 1 −1 =4a+ab−b−2\n0 b 2\na =\nb\nb\n+\n+\n2\n4\nA1\n[since b−4]\n3\nTrace ID: PC-45F835F92B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/22 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n8(b)\n© Cambridge University Press & Assessment 2026 Page 18 of 18\n( 1 ) ( 1 ) ( 2 ) 3 2 2 2 0       + − − = − − + = B1 Finds characteristic equation.\nA 4 − 2 A 3 − A 2 + 2 A = 0 M1 Replaces  with A and multiplies through by A .\nA4 =2 ( 2A2 +A−2I ) +A2 −2A=5A2 −4I M1 A1 Substitutes A 3 = 2 A 2 + A − 2 I . CWO\n4\n\n8(c) Eigenvalues of A are − 1 , 1 and 2 . B1 Upper diagonal matrix or characteristic equation.\n1 : 0\n0 0\n2 1\n3\n0\n0\n6 1\n0\n0\n = −\ni\n−\nj k\n=\n − \n\n  M1 A1 Uses vector product (or equations) to find\ncorresponding eigenvectors. M0 if all three vectors\nare zero vectors.\n1 :\n0\n2\n0\n2 1\n1\n2\n2\n0\n~\n1\n0\n1  = −\ni\n−\nj k\n−\n=\n\n−\n \n−\n i j k  3   1  A1 A1\n   \n=2: −3 −2 1 = −3 ~ −1\n   \n   \n0 −1 −1  3   1 \nThus P =\n 1\n0\n0\n1\n−\n0\n1\n1\n−\n1\n1\n\nand D =\n −\n0\n0\n1 0\n1\n0 1\n0\n0\n2 8\n M1 A1 Or correctly matched permutations of columns.\nA column of zeros or repeated column in P is M0.\n7\nTrace ID: PC-45F835F92B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/22 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-23-q08",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "23",
+      "question_number": 8,
+      "marks": 15,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-23-q08-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-23-q08-p02.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-23-q08-p03.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-23-q08-p04.png"
+      ],
+      "source_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-23.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_23-p17.png",
+          "/9231/answer-assets/9231_s26_ms_23-p18.png",
+          "/9231/answer-assets/9231_s26_ms_23-p19.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6994
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3505
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3505,
+                  0.5383
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0519,
+              0.1226,
+              0.9475
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6309
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18,
+          19
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-23.pdf?download=1",
+        "mark_scheme_text": "8(a) EITHER:\n© Cambridge University Press & Assessment 2026 Page 17 of 19\n6\na\n2\n− 1\n4\nb\n2 − 1 2\n1\n− 8\n= − 1 2 a b − 9 6 a − 6 b − 1 2 0 = 0\n(M1A1 Finds determinant in terms of a and b.\na = −\n2\nb( +\nb\n2\n+\n0\n8 )\n[ b  − 8 .\nA1)\n]\nOR:\nAlternative method for 8(a)\n( 6 + 1 2 a ) x + 3 6 y = 2 5 (R1+12R2)\n( 2 + 8 a ) x + ( b + 3 2 ) y = 1 9\n(M1 Row eliminates\n(R3+8R2)\nz from two of the equations and\nforms an equation from resulting coefficients\nbeing in ratio.\n6\n2\n+\n+\n1 2\n8\na\na\n=\nb\n3\n+\n6\n3 2\nA1 Correct ratio equation\na = −\n2\nb( +\nb\n2\n+\n0\n8 )\nA1) CAO\n[b−8.]\nAvailable marks 3\nTrace ID: PC-D4137E1CBF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/23 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n8(b)\n© Cambridge University Press & Assessment 2026 Page 18 of 19\n−\n6\n2\nx\n14x\n−\nx\n−\n+\n1 2\n4\n3 2\ny\ny\ny\n−\n+\n−\n1 2 z =\nz =\n8 z =\n1\n2\n3\n,\n,\n,\n − 8 ( 2 ) = 3\nB1 Must show an inconsistent system.\nTwo distinct parallel planes. B1 B1 Accept a clear sketch for parallel planes and\nthird plane intersecting both.\nOther plane not parallel.\n3\n\n8(c)  6 −12 −121 −6 1 M1 MultipliesAwith given eigenvector.\n      \n−1 4 1 0 = 0 =−6 0\n      \n      \n 2 −8 −8 1 −6 1\n−6 A1\n2\nTrace ID: PC-D4137E1CBF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/23 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n8(d)\n© Cambridge University Press & Assessment 2026 Page 19 of 19\n6\n2\n1 4\n1 2\n8 8\n1\n1\n2\n3 2 2 3 6 7 2\n\n   \n\n−\n−\n−\n−\n− −\n−\n−\n= − + + −\nM1 Characteristic equation.\n2 , 6 , 6  = − A1\n2 : 4\n1\n1\n2\n2 1\n1\n2\n1 2\n8\n4\n3\n2\n1\n =\n−\ni\n−\nj\n−\nk\n=\n\n−\n\n\n\n−\n M1 A1 Uses vector product (or equations) to find\ncorresponding eigenvectors.\n6 : 0\n1\n1 2\n2\n1\n1\n2 1\n3\n2\n1\n6\n2\n~ 1\n3\n1\n =\n−\ni\n−\n−\nj\n−\nk\n=\n −\n−\n  −\n−\n A1\nThus P =\n 3\n2\n− 1\n−\n1\n−\n3\n1\n1\n0\n1\n\nand D =\n 2\n0\n0\n0\n6\n0\n0\n0\n− 6\n M1 A1 Or correctly matched permutations of columns.\nM0A0 if a zero eigenvector is included.\n7\nTrace ID: PC-D4137E1CBF\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/23 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-24-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 1,
+      "marks": 6,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-24-q01-p01.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-24.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_24-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3626
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3626,
+                  0.6261
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-24.pdf?download=1",
+        "mark_scheme_text": "1(a)\n© Cambridge University Press & Assessment 2026 Page 9 of 19\n3\n8\n8\nk\n1\n2\n7\n2\n4\n= 3\n1\n2\n2\n4\n− k\n8\n8\n2\n4\n+ 7\n8\n8\n1\n2\n= 0 − k ( 1 6 ) + 7 ( 8 )\nM1A1 Evaluates determinant. For M1 allow sign\nerrors.\nk  72 A1\nThree planes intersect at a unique point. B1\n4\n\n1(b) 3x+ 7 y+ 7z= 1, B1 OE. Obtains a clear numerical contradiction.\n2 −25x+7=1\n8x+ y+ 2z= 2, y=2−2z−8x 1 = 6 CWO. Might see 1= 2 or 1=− 1 . Accept\n25 22\n−8x+4=3 8 25\n8x+ 2y+ 4z= 3, 3 7 7 1\n2\n \ncorrect row echelon form e.g. 0 1 2 2\n 25\n \n0 0 0 *\n \nwith * non zero.\nTriangular prism. B1\n2\nTrace ID: PC-F3F6C8368E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/24 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9231-2026-mj-24-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 2,
+      "variant": "24",
+      "question_number": 2,
+      "marks": 9,
+      "image_paths": [
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-24-q02-p01.png",
+        "/9231/9231-topic-22-matrices-further-pure-2/assets/9231-2026-mj-24-q02-p02.png"
+      ],
+      "source_pages": [
+        3,
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-question-paper-24.pdf?download=1",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9231/answer-assets/9231_s26_ms_24-p10.png",
+          "/9231/answer-assets/9231_s26_ms_24-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6213
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5141
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/mathematics-further-9231/2026-may-june/9231-mathematics---further-june-2026-mark-scheme-24.pdf?download=1",
+        "mark_scheme_text": "2(a) EITHER:\n© Cambridge University Press & Assessment 2026 Page 10 of 19\nd e t ( ) d e t\na\n5 1\n1\n( a ) ( 1 ) 5\n\n  \n\nA − I =\n − −\n−\n\n= − − +\n(M1A1 Finds d e t ( )  A − I\n2 ( a 2 ) ( 1 2 ) 5 0 a 7  =  − − + =  = A1\n2 8 1 2 0 6    − + =  = A1)\nOR:\nAlternative method for 2(a)\n a\n5\n−\n1\n1   x\ny\n\n= 2\n x\ny\n\n\na\n5\nx\nx\n−\n+\ny\ny\n=\n=\n2\n2\nx\ny\n ( a − 2 ) x = 5 x\n(M1A1 Uses that 2 is eigenvalue to form an equation in\na.\na = 7 A1\n7\n5 1\n1 x\ny\nx\ny\n7\n5\nx\nx\ny\ny\nx\ny\n( 7 )\n5\n1\n6\n\n  \n \n −   \n=\n \n\n−\n+\n=\n=\n − =\n−\n =\nA1) CWO.\nAvailable marks 4\nTrace ID: PC-F3F6C8368E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/24 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2(b) 7 −1x x 7x−y=2x x 1 *M1A1 M0 if both of their answers are zero vectors.\n  =2   ~  i j −1 1\n5 1 y y 5x+y=2y y 5\nAccept = ~  and\n5 −1 −5 5\n© Cambridge University Press & Assessment 2026 Page 11 of 19\ni\n1 −\nj\n1\n=\n −\n−\n1\n1\n\n~\n 1\n1\n\n.\nM1 for setting up and solving equations.\n 7\n5\n−\n1\n1   x\ny\n\n= 6\n x\ny\n\n\n7\n5\nx\nx\n−\n+\ny\ny\n=\n=\n6\n6\nx\ny\n\n x\ny\n\n~\n 1\n1\n A1\nThus P =\n 1\n5\n1\n1\n 32 0  DM1A1 Or correctly matched permutations of columns.\nand D= .\nM0 if a column of zeros appears in P. Accept\n 0 7776\n2 5\nand 6 5 in D.\n5\nTrace ID: PC-F3F6C8368E\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP92a31p/2a4 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9231/24 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    }
+  ]
+}

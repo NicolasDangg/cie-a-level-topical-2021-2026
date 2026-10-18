@@ -1,0 +1,311 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'>
+<title>9701 Chemistry — Reaction kinetics — questions</title>
+<style>
+@page { size: A4; margin: 14mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 10.5pt/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #17202a; }
+h1 { font-size: 20pt; margin: 0 0 4mm; } h2 { font-size: 14pt; margin: 0 0 2mm; } h3 { font-size: 11.5pt; margin: 0 0 2mm; }
+header { border-bottom: 1.5pt solid #17202a; padding-bottom: 4mm; margin-bottom: 6mm; }
+.meta { color: #4b5563; font-size: 9pt; } .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(55mm, 1fr)); gap: 3mm; }
+.card { border: .5pt solid #9ca3af; border-radius: 2mm; padding: 3mm; break-inside: avoid; } a { color: inherit; }
+.question { padding-bottom: 2mm; }
+.question + .question { page-break-before: always; break-before: page; }
+.question-start { page-break-inside: avoid; break-inside: avoid; }
+.question-head { display: flex; justify-content: space-between; gap: 4mm; border-bottom: .5pt solid #9ca3af; padding-bottom: 2mm; margin-bottom: 4mm; page-break-after: avoid; break-after: avoid-page; }
+.question-layout { display: block; }
+.answer-pane { display: none; }
+.answer-link { white-space: nowrap; }
+.answer-button { display: inline-block; margin-top: 2mm; padding: 1.5mm 3mm; border: .5pt solid #17202a; border-radius: 1.5mm; text-decoration: none; }
+.crop { margin: 0 0 5mm; page-break-inside: avoid; break-inside: avoid; }
+.crop img { display: block; max-width: 100%; max-height: 232mm; width: auto; height: auto; margin: 0 auto; border: .35pt solid #d1d5db; }
+.note { color: #6b7280; font-size: 8.5pt; }
+@media screen {
+  body { max-width: 190mm; margin: 12mm auto; }
+  body.answer-open { max-width: 380mm; }
+  .question { margin-bottom: 12mm; }
+  .crop img { width: 100%; max-height: none; }
+  .question-layout.has-answer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6mm; align-items: start; }
+  .question-pane { min-width: 0; }
+  .question-layout.has-answer .answer-pane { display: block; min-width: 0; position: sticky; top: 0; height: calc(100vh - 24mm); border-left: .5pt solid #9ca3af; padding-left: 6mm; }
+  .answer-pane iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+}
+@media print {
+  .question-layout, .question-pane { display: block !important; }
+  .answer-pane, .answer-link { display: none !important; }
+}
+</style>
+<script>
+function openAnswerSideBySide(link) {
+  const layout = document.querySelector('.question-layout');
+  const pane = document.getElementById('answer-pane');
+  const frame = pane && pane.querySelector('iframe');
+  if (!layout || !pane || !frame) return true;
+  const questionId = new URL(link.href, document.baseURI).hash.slice(1);
+  if (layout.dataset.answerId === questionId) {
+    frame.removeAttribute('src');
+    layout.classList.remove('has-answer');
+    document.body.classList.remove('answer-open');
+    layout.dataset.answerId = '';
+    link.setAttribute('aria-expanded', 'false');
+    link.textContent = 'View answer side by side';
+    return false;
+  }
+  const activeLink = document.querySelector('.answer-link[aria-expanded="true"]');
+  if (activeLink) {
+    activeLink.setAttribute('aria-expanded', 'false');
+    activeLink.textContent = 'View answer side by side';
+  }
+  frame.src = link.href;
+  layout.classList.add('has-answer');
+  document.body.classList.add('answer-open');
+  layout.dataset.answerId = questionId;
+  link.setAttribute('aria-expanded', 'true');
+  link.textContent = 'Hide answer';
+  const question = document.getElementById(questionId);
+  if (question) question.scrollIntoView({block: 'start'});
+  return false;
+}
+</script>
+<script>try{if(new URLSearchParams(location.search).get('view')==='classic')localStorage.setItem('tp:view','classic')}catch(e){}</script>
+<style>
+.view-switch { margin: 0 0 3mm; text-align: right; font-size: 9pt; }
+.view-switch a { color: #4b5563; }
+.framed .view-switch { display: none; }
+@media print { .view-switch { display: none !important; } }
+</style>
+</head><body>
+<div class='question-layout'><main class='question-pane'>
+<p class='view-switch'><a href='/app/9701/9701-topic-26-reaction-kinetics'>Try the new view &#8594;</a></p>
+<header><h1>Reaction kinetics</h1><div class='meta'>9701 Chemistry · A2 topical questions · 31 questions</div></header>
+<article class='question' id='9701-2021-m-42-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2021-m-42-q03</h2><div class='meta'>March 2021 · Paper 42 · Question 3 · 18 marks · <a class='answer-link' href='answers.html#9701-2021-m-42-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2021-m-42-q03-p01.png' alt='9701-2021-m-42-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2021-m-42-q03-p02.png' alt='9701-2021-m-42-q03 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2021-m-42-q03-p03.png' alt='9701-2021-m-42-q03 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2021-m-42-q03-p04.png' alt='9701-2021-m-42-q03 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2021-m-42-q03-p05.png' alt='9701-2021-m-42-q03 source crop'></figure>
+<div class='note'>Source pages: 8, 9, 10, 11, 12 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-march/9701_m21_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2021-mj-41-q05'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2021-mj-41-q05</h2><div class='meta'>May/June 2021 · Paper 41 · Question 5 · 9 marks · <a class='answer-link' href='answers.html#9701-2021-mj-41-q05' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2021-mj-41-q05-p01.png' alt='9701-2021-mj-41-q05 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2021-mj-41-q05-p02.png' alt='9701-2021-mj-41-q05 source crop'></figure>
+<div class='note'>Source pages: 10, 11 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_qp_41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2021-mj-42-q07'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2021-mj-42-q07</h2><div class='meta'>May/June 2021 · Paper 42 · Question 7 · 9 marks · <a class='answer-link' href='answers.html#9701-2021-mj-42-q07' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2021-mj-42-q07-p01.png' alt='9701-2021-mj-42-q07 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2021-mj-42-q07-p02.png' alt='9701-2021-mj-42-q07 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2021-mj-42-q07-p03.png' alt='9701-2021-mj-42-q07 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2021-mj-42-q07-p04.png' alt='9701-2021-mj-42-q07 source crop'></figure>
+<div class='note'>Source pages: 16, 17, 18, 19 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2021-mj-43-q05'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2021-mj-43-q05</h2><div class='meta'>May/June 2021 · Paper 43 · Question 5 · 9 marks · <a class='answer-link' href='answers.html#9701-2021-mj-43-q05' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2021-mj-43-q05-p01.png' alt='9701-2021-mj-43-q05 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2021-mj-43-q05-p02.png' alt='9701-2021-mj-43-q05 source crop'></figure>
+<div class='note'>Source pages: 10, 11 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2021-may-june/9701_s21_qp_43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2022-m-42-q05'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2022-m-42-q05</h2><div class='meta'>March 2022 · Paper 42 · Question 5 · 21 marks · <a class='answer-link' href='answers.html#9701-2022-m-42-q05' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2022-m-42-q05-p01.png' alt='9701-2022-m-42-q05 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2022-m-42-q05-p02.png' alt='9701-2022-m-42-q05 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2022-m-42-q05-p03.png' alt='9701-2022-m-42-q05 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2022-m-42-q05-p04.png' alt='9701-2022-m-42-q05 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2022-m-42-q05-p05.png' alt='9701-2022-m-42-q05 source crop'></figure>
+<div class='note'>Source pages: 16, 17, 18, 19, 20 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-feb-march/9701_m22_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2022-on-41-q02'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2022-on-41-q02</h2><div class='meta'>Oct/Nov 2022 · Paper 41 · Question 2 · 10 marks · <a class='answer-link' href='answers.html#9701-2022-on-41-q02' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2022-on-41-q02-p01.png' alt='9701-2022-on-41-q02 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2022-on-41-q02-p02.png' alt='9701-2022-on-41-q02 source crop'></figure>
+<div class='note'>Source pages: 4, 5 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_qp_41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2022-on-42-q02'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2022-on-42-q02</h2><div class='meta'>Oct/Nov 2022 · Paper 42 · Question 2 · 10 marks · <a class='answer-link' href='answers.html#9701-2022-on-42-q02' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2022-on-42-q02-p01.png' alt='9701-2022-on-42-q02 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2022-on-42-q02-p02.png' alt='9701-2022-on-42-q02 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2022-on-42-q02-p03.png' alt='9701-2022-on-42-q02 source crop'></figure>
+<div class='note'>Source pages: 5, 6, 7 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2022-on-43-q02'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2022-on-43-q02</h2><div class='meta'>Oct/Nov 2022 · Paper 43 · Question 2 · 10 marks · <a class='answer-link' href='answers.html#9701-2022-on-43-q02' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2022-on-43-q02-p01.png' alt='9701-2022-on-43-q02 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2022-on-43-q02-p02.png' alt='9701-2022-on-43-q02 source crop'></figure>
+<div class='note'>Source pages: 4, 5 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2022-oct-nov/9701_w22_qp_43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2023-mj-41-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2023-mj-41-q03</h2><div class='meta'>May/June 2023 · Paper 41 · Question 3 · 10 marks · <a class='answer-link' href='answers.html#9701-2023-mj-41-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2023-mj-41-q03-p01.png' alt='9701-2023-mj-41-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2023-mj-41-q03-p02.png' alt='9701-2023-mj-41-q03 source crop'></figure>
+<div class='note'>Source pages: 10, 11 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_qp_41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2023-mj-42-q04'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2023-mj-42-q04</h2><div class='meta'>May/June 2023 · Paper 42 · Question 4 · 10 marks · <a class='answer-link' href='answers.html#9701-2023-mj-42-q04' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2023-mj-42-q04-p01.png' alt='9701-2023-mj-42-q04 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2023-mj-42-q04-p02.png' alt='9701-2023-mj-42-q04 source crop'></figure>
+<div class='note'>Source pages: 9, 10 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2023-mj-43-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2023-mj-43-q03</h2><div class='meta'>May/June 2023 · Paper 43 · Question 3 · 10 marks · <a class='answer-link' href='answers.html#9701-2023-mj-43-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2023-mj-43-q03-p01.png' alt='9701-2023-mj-43-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2023-mj-43-q03-p02.png' alt='9701-2023-mj-43-q03 source crop'></figure>
+<div class='note'>Source pages: 10, 11 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-may-june/9701_s23_qp_43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2023-on-41-q01'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2023-on-41-q01</h2><div class='meta'>Oct/Nov 2023 · Paper 41 · Question 1 · 9 marks · <a class='answer-link' href='answers.html#9701-2023-on-41-q01' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2023-on-41-q01-p01.png' alt='9701-2023-on-41-q01 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2023-on-41-q01-p02.png' alt='9701-2023-on-41-q01 source crop'></figure>
+<div class='note'>Source pages: 2, 3 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_qp_41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2023-on-42-q01'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2023-on-42-q01</h2><div class='meta'>Oct/Nov 2023 · Paper 42 · Question 1 · 10 marks · <a class='answer-link' href='answers.html#9701-2023-on-42-q01' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2023-on-42-q01-p01.png' alt='9701-2023-on-42-q01 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2023-on-42-q01-p02.png' alt='9701-2023-on-42-q01 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2023-on-42-q01-p03.png' alt='9701-2023-on-42-q01 source crop'></figure>
+<div class='note'>Source pages: 2, 3, 4 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2023-on-43-q01'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2023-on-43-q01</h2><div class='meta'>Oct/Nov 2023 · Paper 43 · Question 1 · 9 marks · <a class='answer-link' href='answers.html#9701-2023-on-43-q01' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2023-on-43-q01-p01.png' alt='9701-2023-on-43-q01 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2023-on-43-q01-p02.png' alt='9701-2023-on-43-q01 source crop'></figure>
+<div class='note'>Source pages: 2, 3 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2023-oct-nov/9701_w23_qp_43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2024-mj-41-q05'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2024-mj-41-q05</h2><div class='meta'>May/June 2024 · Paper 41 · Question 5 · 8 marks · <a class='answer-link' href='answers.html#9701-2024-mj-41-q05' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2024-mj-41-q05-p01.png' alt='9701-2024-mj-41-q05 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2024-mj-41-q05-p02.png' alt='9701-2024-mj-41-q05 source crop'></figure>
+<div class='note'>Source pages: 12, 13 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_qp_41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2024-mj-42-q05'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2024-mj-42-q05</h2><div class='meta'>May/June 2024 · Paper 42 · Question 5 · 9 marks · <a class='answer-link' href='answers.html#9701-2024-mj-42-q05' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2024-mj-42-q05-p01.png' alt='9701-2024-mj-42-q05 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2024-mj-42-q05-p02.png' alt='9701-2024-mj-42-q05 source crop'></figure>
+<div class='note'>Source pages: 10, 11 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2024-mj-43-q05'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2024-mj-43-q05</h2><div class='meta'>May/June 2024 · Paper 43 · Question 5 · 8 marks · <a class='answer-link' href='answers.html#9701-2024-mj-43-q05' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2024-mj-43-q05-p01.png' alt='9701-2024-mj-43-q05 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2024-mj-43-q05-p02.png' alt='9701-2024-mj-43-q05 source crop'></figure>
+<div class='note'>Source pages: 12, 13 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-may-june/9701_s24_qp_43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2024-on-41-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2024-on-41-q03</h2><div class='meta'>Oct/Nov 2024 · Paper 41 · Question 3 · 16 marks · <a class='answer-link' href='answers.html#9701-2024-on-41-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2024-on-41-q03-p01.png' alt='9701-2024-on-41-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2024-on-41-q03-p02.png' alt='9701-2024-on-41-q03 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2024-on-41-q03-p03.png' alt='9701-2024-on-41-q03 source crop'></figure>
+<div class='note'>Source pages: 7, 8, 9 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_qp_41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2024-on-42-q01'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2024-on-42-q01</h2><div class='meta'>Oct/Nov 2024 · Paper 42 · Question 1 · 14 marks · <a class='answer-link' href='answers.html#9701-2024-on-42-q01' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2024-on-42-q01-p01.png' alt='9701-2024-on-42-q01 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2024-on-42-q01-p02.png' alt='9701-2024-on-42-q01 source crop'></figure>
+<div class='note'>Source pages: 2, 3 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2024-on-43-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2024-on-43-q03</h2><div class='meta'>Oct/Nov 2024 · Paper 43 · Question 3 · 16 marks · <a class='answer-link' href='answers.html#9701-2024-on-43-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2024-on-43-q03-p01.png' alt='9701-2024-on-43-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2024-on-43-q03-p02.png' alt='9701-2024-on-43-q03 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2024-on-43-q03-p03.png' alt='9701-2024-on-43-q03 source crop'></figure>
+<div class='note'>Source pages: 7, 8, 9 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2024-oct-nov/9701_w24_qp_43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2025-mj-41-q02'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2025-mj-41-q02</h2><div class='meta'>May/June 2025 · Paper 41 · Question 2 · 10 marks · <a class='answer-link' href='answers.html#9701-2025-mj-41-q02' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2025-mj-41-q02-p01.png' alt='9701-2025-mj-41-q02 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2025-mj-41-q02-p02.png' alt='9701-2025-mj-41-q02 source crop'></figure>
+<div class='note'>Source pages: 4, 5 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_qp_41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2025-mj-42-q04'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2025-mj-42-q04</h2><div class='meta'>May/June 2025 · Paper 42 · Question 4 · 10 marks · <a class='answer-link' href='answers.html#9701-2025-mj-42-q04' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2025-mj-42-q04-p01.png' alt='9701-2025-mj-42-q04 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2025-mj-42-q04-p02.png' alt='9701-2025-mj-42-q04 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2025-mj-42-q04-p03.png' alt='9701-2025-mj-42-q04 source crop'></figure>
+<div class='note'>Source pages: 8, 9, 10 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2025-mj-43-q02'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2025-mj-43-q02</h2><div class='meta'>May/June 2025 · Paper 43 · Question 2 · 10 marks · <a class='answer-link' href='answers.html#9701-2025-mj-43-q02' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2025-mj-43-q02-p01.png' alt='9701-2025-mj-43-q02 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2025-mj-43-q02-p02.png' alt='9701-2025-mj-43-q02 source crop'></figure>
+<div class='note'>Source pages: 4, 5 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-may-june/9701_s25_qp_43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2025-on-41-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2025-on-41-q03</h2><div class='meta'>Oct/Nov 2025 · Paper 41 · Question 3 · 11 marks · <a class='answer-link' href='answers.html#9701-2025-on-41-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2025-on-41-q03-p01.png' alt='9701-2025-on-41-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2025-on-41-q03-p02.png' alt='9701-2025-on-41-q03 source crop'></figure>
+<div class='note'>Source pages: 8, 9 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2025-on-42-q02'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2025-on-42-q02</h2><div class='meta'>Oct/Nov 2025 · Paper 42 · Question 2 · 9 marks · <a class='answer-link' href='answers.html#9701-2025-on-42-q02' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2025-on-42-q02-p01.png' alt='9701-2025-on-42-q02 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2025-on-42-q02-p02.png' alt='9701-2025-on-42-q02 source crop'></figure>
+<div class='note'>Source pages: 4, 5 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2025-on-43-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2025-on-43-q03</h2><div class='meta'>Oct/Nov 2025 · Paper 43 · Question 3 · 11 marks · <a class='answer-link' href='answers.html#9701-2025-on-43-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2025-on-43-q03-p01.png' alt='9701-2025-on-43-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2025-on-43-q03-p02.png' alt='9701-2025-on-43-q03 source crop'></figure>
+<div class='note'>Source pages: 8, 9 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2025-on-44-q04'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2025-on-44-q04</h2><div class='meta'>Oct/Nov 2025 · Paper 44 · Question 4 · 12 marks · <a class='answer-link' href='answers.html#9701-2025-on-44-q04' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2025-on-44-q04-p01.png' alt='9701-2025-on-44-q04 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2025-on-44-q04-p02.png' alt='9701-2025-on-44-q04 source crop'></figure>
+<div class='note'>Source pages: 12, 13 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2025-oct-nov/9701_w25_qp_44.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2026-mj-41-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2026-mj-41-q03</h2><div class='meta'>May/June 2026 · Paper 41 · Question 3 · 9 marks · <a class='answer-link' href='answers.html#9701-2026-mj-41-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2026-mj-41-q03-p01.png' alt='9701-2026-mj-41-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2026-mj-41-q03-p02.png' alt='9701-2026-mj-41-q03 source crop'></figure>
+<div class='note'>Source pages: 6, 7 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-question-paper-41.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2026-mj-42-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2026-mj-42-q03</h2><div class='meta'>May/June 2026 · Paper 42 · Question 3 · 10 marks · <a class='answer-link' href='answers.html#9701-2026-mj-42-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2026-mj-42-q03-p01.png' alt='9701-2026-mj-42-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2026-mj-42-q03-p02.png' alt='9701-2026-mj-42-q03 source crop'></figure>
+<figure class='crop'><img src='assets/9701-2026-mj-42-q03-p03.png' alt='9701-2026-mj-42-q03 source crop'></figure>
+<div class='note'>Source pages: 8, 9, 10 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-question-paper-42.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2026-mj-43-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2026-mj-43-q03</h2><div class='meta'>May/June 2026 · Paper 43 · Question 3 · 9 marks · <a class='answer-link' href='answers.html#9701-2026-mj-43-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2026-mj-43-q03-p01.png' alt='9701-2026-mj-43-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2026-mj-43-q03-p02.png' alt='9701-2026-mj-43-q03 source crop'></figure>
+<div class='note'>Source pages: 6, 7 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-question-paper-43.pdf?download=true'>source PDF URL</a></div></article>
+<article class='question' id='9701-2026-mj-44-q03'>
+<div class='question-start'>
+<div class='question-head'><h2>9701-2026-mj-44-q03</h2><div class='meta'>May/June 2026 · Paper 44 · Question 3 · 8 marks · <a class='answer-link' href='answers.html#9701-2026-mj-44-q03' aria-controls='answer-pane' aria-expanded='false' onclick='return openAnswerSideBySide(this)'>View answer side by side</a></div></div>
+<figure class='crop'><img src='assets/9701-2026-mj-44-q03-p01.png' alt='9701-2026-mj-44-q03 source crop'></figure>
+</div>
+<figure class='crop'><img src='assets/9701-2026-mj-44-q03-p02.png' alt='9701-2026-mj-44-q03 source crop'></figure>
+<div class='note'>Source pages: 6, 7 · <a href='https://pastpapers.co/api/file/caie/a-level/chemistry-9701/2026-may-june/9701-chemistry-june-2026-question-paper-44.pdf?download=true'>source PDF URL</a></div></article>
+</main><aside class='answer-pane' id='answer-pane' aria-label='Matching answer'><iframe title='Matching answer'></iframe></aside></div></body></html>

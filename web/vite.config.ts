@@ -20,7 +20,7 @@ export default defineConfig(({ mode }) => ({
     react(),
     tailwindcss(),
     practiceIndexServer(repoRoot),
-    repoContent(repoRoot, ['/content/', '/9618/', '/9702/', '/9990/']),
+    repoContent(repoRoot, ['/content/', '/9618/', '/9702/', '/9990/', '/9231/', '/9700/', '/9701/']),
     reviewApi(repoRoot),
   ],
   build: {

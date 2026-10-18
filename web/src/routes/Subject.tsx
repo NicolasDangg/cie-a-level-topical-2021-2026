@@ -27,7 +27,7 @@ function SubjectPage({ subject }: { subject: string }) {
             <span className="mr-3 font-mono text-lg font-normal text-ink-muted">{subject}</span>
             {name}
           </h1>
-          <p className="mt-2 text-ink-muted">2021–2026 · {subject === '9990' ? 'AS and A2' : 'A2'} topical questions, grouped by syllabus topic.</p>
+          <p className="mt-2 text-ink-muted">2021–2026 · {subject === '9990' || subject === '9231' ? 'AS and A Level' : 'A2'} topical questions, grouped by syllabus topic.</p>
           <p className="mt-3 font-mono text-[13px] text-ink-muted">
             {index.data.topics.reduce((total, t) => total + t.question_count, 0)} questions · {index.data.topics.reduce((total, t) => total + t.distinct_count, 0)} distinct
           </p>
@@ -38,7 +38,7 @@ function SubjectPage({ subject }: { subject: string }) {
                 key={t.slug}
                 className="grid grid-cols-[2rem_minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1 border-t border-rule py-3 sm:grid-cols-[2rem_minmax(0,1fr)_12rem_auto]"
               >
-                <span className="font-mono text-xs text-ink-muted">{subject === '9990' ? topicIndex + 1 : t.number ?? ''}</span>
+                <span className="font-mono text-xs text-ink-muted">{subject === '9990' ? topicIndex + 1 : subject === '9231' && t.number !== null ? (t.number / 10).toFixed(1) : t.number ?? ''}</span>
                 <Link to={`/${subject}/${t.slug}`} className="font-medium text-ink no-underline hover:text-accent">
                   {t.label}
                 </Link>
