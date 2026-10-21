@@ -2,6 +2,8 @@
 """Build topical question crops and manifest.json from downloaded CIE PDFs."""
 from __future__ import annotations
 
+import hashlib
+import io
 import json
 import re
 import sys
@@ -198,33 +200,123 @@ def extract_range(page, top, bottom):
         lines.append(" ".join(line))
     return "\n".join(lines)
 
+ARRAY_ROW_INDEX_RE = re.compile(r"^\s*(?:-?\d+\s+){3}\[\d+\]\s*$")
+
+
 def marks_in(text):
-    """Printed marks: a lone "[N]" on a line. Array index labels ("[1] [2] [3]")
-    and subscripts ("Scores[3]") are not marks."""
+    """Printed marks use [N] labels; skip bracketed indices in numeric array rows."""
     total = 0
     for line in text.splitlines():
         found = re.findall(r"(?<![\w\]])\[(\d+)\]", line)
-        if len(found) == 1:
+        if len(found) == 1 and not ARRAY_ROW_INDEX_RE.fullmatch(line):
             total += int(found[0])
     return total
+
+
+# Running header and footer. The header is the centred page number (newer
+# papers add a barcode beside it); the footer is the "© UCLES 2022" /
+# "© Cambridge University Press & Assessment 2026" line with the paper code
+# ("9702/42/O/N/22") and, on odd pages, "[Turn over".
+HEADER_GAP = FOOTER_GAP = 4
+FALLBACK_TOP, FALLBACK_BOTTOM_MARGIN = 42, 38
+PAPER_CODE_RE = re.compile(r"^\d{4}/\d{2}/(?:[A-Z]+(?:/[A-Z]+)?/\d{2})?$")  # also "9700/41/" split from "M/J/26"
+BARCODE_RE = re.compile(r"^(?:\(cid:\d+\))+$|^\*$|^\*?\d{10,}\*?$")
+# Counted per subject so a layout the detector misses is visible, not silent.
+BAND_FALLBACKS = defaultdict(lambda: {"header": 0, "footer": 0, "pages": 0})
+
+
+def page_bands(page):
+    """(header_bottom, footer_top) in PDF points, either None when not found."""
+    words = page.extract_words(x_tolerance=2, y_tolerance=2)
+    height, width = float(page.height), float(page.width)
+    header_bottom = None
+    numbers = [w for w in words if float(w["top"]) < 60 and w["text"].isdigit()
+               and abs((float(w["x0"]) + float(w["x1"])) / 2 - width / 2) < 30]
+    if numbers:
+        # The topmost centred number; a "10^6" on the first text line is not it.
+        header_bottom = float(min(numbers, key=lambda w: float(w["top"]))["bottom"])
+        # A barcode printed level with the page number belongs to the header.
+        header_bottom = max([header_bottom] + [float(w["bottom"]) for w in words
+                            if float(w["top"]) < header_bottom + 12 and BARCODE_RE.match(w["text"])
+                            and float(w["bottom"]) - float(w["top"]) < 9])
+    footer_top = None
+    bottom_words = [w for w in words if float(w["top"]) > height - 110]
+    anchors = [w for w in bottom_words if w["text"] in ("UCLES", "Assessment") or PAPER_CODE_RE.match(w["text"])]
+    if anchors:
+        row = float(max(anchors, key=lambda w: float(w["top"]))["top"])
+        keys = [w for w in bottom_words if abs(float(w["top"]) - row) < 6 and (
+            w["text"] in ("UCLES", "Assessment", "©", "[Turn", "over") or PAPER_CODE_RE.match(w["text"]))]
+        footer_top = min(float(w["top"]) for w in keys)
+        # The data-matrix code printed in the footer line (2024+ papers): rows
+        # of 5pt-high glyphs between the copyright and the paper code.
+        footer_top = min([footer_top] + [float(w["top"]) for w in bottom_words
+                         if w["text"].startswith("(cid:") and BARCODE_RE.match(w["text"])
+                         and 150 < float(w["x0"]) < 240 and float(w["bottom"]) - float(w["top"]) < 6.5
+                         and float(w["bottom"]) >= footer_top - 6 and float(w["top"]) >= footer_top - 12])
+    return header_bottom, footer_top
+
+
+# Signpost-only sheets ("Question 3 starts on page 8.") are blank pages too.
+FILLER_LINE_RE = re.compile(
+    r"(?:Question \d+ (?:starts|continues|appears|begins) on (?:the next page|[Pp]age \d+)"
+    r"|Turn over(?: for Question \d+)?)\.?")
+
+
+# Rotated "DO NOT WRITE IN THIS MARGIN" in the page margins (2024+ papers),
+# which pdfplumber reads one reversed word per line.
+MARGIN_WORDS = {"OD", "TON", "ETIRW", "NI", "SIHT", "NIGRAM", "DO", "NOT", "WRITE", "IN", "THIS", "MARGIN"}
+
+
+def is_filler(text):
+    lines = [" ".join(w for w in line.split() if w not in MARGIN_WORDS) for line in text.splitlines()]
+    lines = [line for line in lines if line]
+    if (
+        "Additional page" in lines
+        and any(line.startswith("If you use the following page to complete the answer") for line in lines)
+    ):
+        return True
+    return bool(lines) and all(FILLER_LINE_RE.fullmatch(line) for line in lines)
+
+
+def content_window(page, meta=None):
+    """Top and bottom of the area between the running header and footer."""
+    header_bottom, footer_top = page_bands(page)
+    height = float(page.height)
+    if meta is not None:
+        stats = BAND_FALLBACKS[meta["subject"]]
+        stats["pages"] += 1
+        stats["header"] += header_bottom is None
+        stats["footer"] += footer_top is None
+    top = FALLBACK_TOP if header_bottom is None else header_bottom + HEADER_GAP
+    bottom = height - FALLBACK_BOTTOM_MARGIN if footer_top is None else footer_top - FOOTER_GAP
+    return top, bottom, header_bottom
 
 
 def question_spans(meta, starts):
     spans = []
     with pdfplumber.open(meta["path"]) as doc:
+        windows = {}
         for i, start in enumerate(starts):
             nxt = starts[i + 1] if i + 1 < len(starts) else None
             first, last = start["page"], nxt["page"] if nxt else len(doc.pages)
             ranges, text_parts, marks = [], [], 0
             for page_no in range(first, last + 1):
                 page = doc.pages[page_no - 1]
-                top = start["top"] - 7 if page_no == first else 42
-                bottom = nxt["top"] - 8 if nxt and page_no == nxt["page"] else float(page.height) - 38
+                if page_no not in windows:
+                    windows[page_no] = content_window(page, meta)
+                page_top, page_bottom, header_bottom = windows[page_no]
+                if page_no == first:
+                    top = start["top"] - 7
+                    if header_bottom is not None:  # never reach up into the header band
+                        top = max(top, min(header_bottom + 1, start["top"] - 2))
+                else:
+                    top = page_top
+                bottom = nxt["top"] - 8 if nxt and page_no == nxt["page"] else page_bottom
                 bottom = max(top + 10, bottom)
                 if bottom - top < 40:
                     continue
                 text = extract_range(page, top, bottom)
-                if "BLANK PAGE" in text:
+                if "BLANK PAGE" in text or is_filler(text):
                     continue
                 ranges.append({"page": page_no, "top": top, "bottom": bottom})
                 text_parts.append(text)
@@ -437,14 +529,24 @@ def classify(subject, paper, text, question_id=None):
                 return choose(number)
         return choose(20)
 
-def render_crop(pdf_doc, page_no, top, bottom, target):
+def render_crop(pdf_doc, page_no, top, bottom, folder, stem):
+    """Save a crop as <stem>-<content hash>.png and return the filename.
+    Crops are served as immutable, so new pixels need a new name. Older crops
+    stay where they are for extracted questions whose figure boxes use them."""
     page = pdf_doc[page_no - 1]
     scale = 120 / 72
     image = page.render(scale=scale, rotation=0, optimize_mode="print").to_pil().convert("RGB")
     width, _ = page.get_size()
     left, right = int(42 * scale), min(image.width, int((width - 42) * scale))
     y0, y1 = max(0, int(top * scale)), min(image.height, int(bottom * scale))
-    image.crop((left, y0, right, max(y0 + 20, y1))).save(target, format="PNG", optimize=True)
+    buffer = io.BytesIO()
+    image.crop((left, y0, right, max(y0 + 20, y1))).save(buffer, format="PNG", optimize=True)
+    data = buffer.getvalue()
+    filename = f"{stem}-{hashlib.sha256(data).hexdigest()[:10]}.png"
+    target = folder / filename
+    if not target.is_file():
+        target.write_bytes(data)
+    return filename
 
 def source_url(meta, kind="qp"):
     report = ROOT / meta["subject"] / "download-report.json"
@@ -493,9 +595,8 @@ def build_subject(subject):
                 continue
             images = []
             for part, pr in enumerate(span["page_ranges"], 1):
-                filename = f"{qid}-p{part:02d}.png"
-                target = subject_dir / slug / "assets" / filename
-                render_crop(doc, pr["page"], pr["top"], pr["bottom"], target)
+                filename = render_crop(doc, pr["page"], pr["top"], pr["bottom"],
+                                       subject_dir / slug / "assets", f"{qid}-p{part:02d}")
                 images.append(f"{slug}/assets/{filename}")
             record = {
                 "id": qid, "subject": subject, "year": meta["year"], "session": meta["session"],
@@ -547,6 +648,11 @@ if __name__ == "__main__":
     selected = parser.parse_args().subject or list(SUBJECTS)
     ROOT.mkdir(parents=True, exist_ok=True)
     print(json.dumps([build_subject(s) for s in selected], indent=2))
+    # Pages cropped with the old fixed offsets because no header/footer was found.
+    for subject in selected:
+        stats = BAND_FALLBACKS[subject]
+        print(f"{subject}: header/footer fallback on {stats['header']} header(s) and "
+              f"{stats['footer']} footer(s) of {stats['pages']} pages examined", file=sys.stderr)
     for subject in selected:
         if (ROOT / subject / "answers-manifest.json").is_file():
             export_data.export_subject(subject)

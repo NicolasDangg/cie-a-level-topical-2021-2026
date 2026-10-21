@@ -93,7 +93,7 @@ def main():
         doc = json.loads(out.read_text(encoding="utf-8"))
         check(doc["status"] == "draft" and doc["problems"] == [], f"1: draft has problems {doc['problems']}")
         check(doc["extracted_with"]["model"] == "test/vision:free", "1: model not recorded")
-        check(doc["figures"][0]["source_size"] == [852, 1242], f"1: source size {doc['figures'][0]['source_size']}")
+        check(doc["figures"][0]["source_size"] == [852, 1229], f"1: source size {doc['figures'][0]['source_size']}")
 
         # 2. Same crops again with --redo: served from cache, no request.
         code, reqs, _ = run(tmp, [], "--redo")
@@ -112,7 +112,8 @@ def main():
         code, reqs, left = run(tmp, [reply("Sorry, the answer is below"), reply(json.dumps(pixel))], "--force")
         doc = json.loads(out.read_text(encoding="utf-8"))
         check(code == 0 and len(reqs) == 2 and not left, f"4: repair flow exit {code}, requests {len(reqs)}")
-        expected = figure_fit.fit_box(ex.ROOT / doc["figures"][0]["source_image"].lstrip("/"), [80 / 852, 222 / 1242, 760 / 852, 590 / 1242])
+        width, height = doc["figures"][0]["source_size"]
+        expected = figure_fit.fit_box(ex.ROOT / doc["figures"][0]["source_image"].lstrip("/"), [80 / width, 222 / height, 760 / width, 590 / height])
         check(doc["figures"][0]["box"] == expected and any("fractions" in n for n in doc["notes"]), "4: pixel box not normalised/flagged")
 
         # 5. The daily cap stops the run cleanly without writing.

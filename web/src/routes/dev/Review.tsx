@@ -451,7 +451,8 @@ function QuestionReview({
               </span>
             )}
           </div>
-          {q.image_paths.map((src, i) => {
+          {/* Figure boxes belong to the crops this file was extracted from, which can be older than the question's current crops. */}
+          {(doc?.source_images ?? q.image_paths).map((src, i) => {
             const figures = shown && !editing ? shown.figures.filter((f) => f.source_image === src) : []
             return (
               <CropSheet
