@@ -25,6 +25,18 @@ export class ContentError extends Error {
   }
 }
 
+// Crops and PDFs are served from R2. Content JSON keeps site-root paths
+// ("/9702/…/x.png"); the dev server still serves them from the repo.
+export const ASSET_BASE = import.meta.env.DEV ? '' : 'https://img.topicalpaper.me'
+const ASSET_PATH = /^\/\d{4}\/.+\.(png|pdf)$/
+
+/** Parses content JSON, pointing every crop and PDF path at ASSET_BASE. */
+export function parseContent(text: string): unknown {
+  return JSON.parse(text, (_key, value) =>
+    typeof value === 'string' && ASSET_PATH.test(value) ? ASSET_BASE + value : value,
+  )
+}
+
 // One request per file per page load; failures are dropped so a retry refetches.
 const cache = new Map<string, Promise<unknown>>()
 
@@ -38,7 +50,7 @@ function fetchJson<T>(url: string): Promise<T> {
       .then(async (res) => {
         if (res.status === 404) throw new ContentError('not_found', `${url} not found`)
         if (!res.ok) throw new ContentError('network', `${url} returned ${res.status}`)
-        const data = await res.json().catch(() => null)
+        const data = (await res.text().then(parseContent).catch(() => null)) as { schema?: string } | null
         if (!data || data.schema !== SCHEMA) throw new ContentError('bad_data', `${url} is not ${SCHEMA}`)
         return data as T
       })

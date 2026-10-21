@@ -66,7 +66,15 @@ See [AGENTS.md](AGENTS.md) for downloading and processing 9231 Further
 Mathematics Papers 1–4, 9700 Biology Papers 4–5 and 9701 Chemistry Papers 4–5.
 
 The pipeline runs only when new papers are added. PDFs go in; PNG crops and
-JSON come out. Existing image paths never change, so old links keep working.
+JSON come out. A crop's filename ends in a hash of its pixels, so a re-crop
+gets a new name and the old file stays where it is: old links keep working,
+and extracted questions keep the crops their figure boxes were drawn on.
+
+Crops and PDFs are not in git. They are served from Cloudflare R2 at
+`img.topicalpaper.me` under their repo paths, and only exist on the machine
+that generated them until `upload_assets.py` uploads them. The pre-push hook
+runs that upload automatically (see below), so a push never deploys pages
+that point at images R2 doesn't have.
 
 ```sh
 # Crop questions from the question papers and write each subject's manifest.json.
@@ -85,6 +93,17 @@ python3 "python files/build_classic_html.py"
 
 # Check the JSON, the PNGs it points to, and question counts.
 python3 "python files/test_content.py"
+
+# Upload new crops and PDFs to R2 (skips files already there; never deletes).
+# Needs boto3 and R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and
+# R2_BUCKET in .env. The pre-push hook runs this for you.
+python3 "python files/upload_assets.py"
+```
+
+Enable the pre-push hook once per clone:
+
+```sh
+git config core.hooksPath .githooks
 ```
 
 ### Question extraction
@@ -122,7 +141,9 @@ scripts.
 
 Vercel runs `npm run build` in `web/` and serves `web/site/`. That folder holds
 the classic pages at their original URLs, with the app under `/app/`.
-`vercel.json` sends any other `/app/...` path to the app.
+`vercel.json` sends any other `/app/...` path to the app, and redirects crop
+and PDF paths (`/9702/…/x.png`) to `img.topicalpaper.me`. The app loads those
+from R2 directly. Upload new images before pushing; the pre-push hook does.
 
 ## Credits
 

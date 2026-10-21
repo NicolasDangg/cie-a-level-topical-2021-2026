@@ -1,8 +1,11 @@
 // Assemble the deployable site in web/site/: the built app is already in
 // site/app (vite build); this hard-links the published repo files next to it
-// at their current paths, so classic pages, PNG crops and content/ JSON keep
-// their URLs. Hard links cost no disk and almost no time; if the filesystem
-// refuses (e.g. across devices) it falls back to copying.
+// at their current paths, so classic pages and content/ JSON keep their URLs.
+// PNG crops and PDFs are not deployed: they are served from R2
+// (img.topicalpaper.me, uploaded by python files/upload_assets.py) and
+// vercel.json redirects their old site paths there. Hard links cost no disk
+// and almost no time; if the filesystem refuses (e.g. across devices) it
+// falls back to copying.
 //
 // Publication is an allowlist: only the entries in PUBLISH, and inside them
 // only PUBLIC_TYPES. Source code, docs, server code, private rubrics and the
@@ -17,7 +20,7 @@ const repo = fileURLToPath(new URL('../..', import.meta.url))
 const site = fileURLToPath(new URL('../site', import.meta.url))
 // Top-level entries that are published, and the file types published inside them.
 const PUBLISH = new Set(['index.html', 'favicon.ico', 'content', '9618', '9702', '9990', '9231', '9700', '9701'])
-const PUBLIC_TYPES = new Set(['.html', '.png', '.json', '.pdf', '.ico'])
+const PUBLIC_TYPES = new Set(['.html', '.json', '.ico'])
 
 if (!statSync(path.join(site, 'app', 'index.html'), { throwIfNoEntry: false })) {
   throw new Error('site/app/index.html missing: run `vite build` first')

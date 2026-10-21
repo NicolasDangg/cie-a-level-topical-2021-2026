@@ -11,7 +11,8 @@ import { fileURLToPath } from 'node:url'
 const site = fileURLToPath(new URL('../site', import.meta.url))
 const problems = []
 
-const SITE_TYPES = new Set(['.html', '.png', '.json', '.pdf', '.ico'])
+// PNGs and PDFs are served from R2, so one in the deploy means something regressed.
+const SITE_TYPES = new Set(['.html', '.json', '.ico'])
 const APP_TYPES = new Set(['.html', '.js', '.css', '.woff', '.woff2', '.ttf'])
 const BAD_PATH = /(^|\/)(owner|private|server|api|rubrics?|python files|\.claude|node_modules)(\/|$)|IMPLE2|REDESIGN_PLAN|README|\.env|\.map$|\.py$|\.md$|\.mjs$|\.tsx?$/i
 // Anywhere in the site's text: the private plan, secrets, provider details.

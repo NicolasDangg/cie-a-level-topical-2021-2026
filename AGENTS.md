@@ -11,15 +11,23 @@ available variant for 2021–2026 using the installed `pastpaper` package:
 
 ```sh
 python3 -m venv .venv
-.venv/bin/pip install pdfplumber pypdfium2 pillow requests tqdm
+.venv/bin/pip install pdfplumber pypdfium2 pillow requests tqdm boto3
 .venv/bin/python "python files/download_subjects.py"
 .venv/bin/python "python files/classify_new_subjects.py"
 .venv/bin/python "python files/generate_question_assets.py" --subject 9231 9700 9701
 .venv/bin/python "python files/generate_answers.py" --subject 9231 9700 9701
 .venv/bin/python "python files/test_new_subjects.py"
 .venv/bin/python "python files/test_content.py" --subject 9231 9700 9701
+.venv/bin/python "python files/upload_assets.py" --subject 9231 9700 9701
 cd web && npm run build
 ```
+
+Crops and PDFs live in Cloudflare R2 (`img.topicalpaper.me`), not in git, and
+are never deployed by Vercel. Upload them before pushing, or deployed pages
+point at missing images; the `.githooks/pre-push` hook does this and blocks
+the push if the upload fails. Never re-crop into an existing filename: crop
+names carry a hash of their pixels so cached copies and extracted questions'
+figure boxes stay valid.
 
 The downloader imports the locally installed CLI from
 `~/dev/pastpaper-retrieve-aslevel`; it uses its task builder and PDF downloader

@@ -1,4 +1,4 @@
-import { ContentError } from '../content/api'
+import { ContentError, parseContent } from '../content/api'
 import type { ExtractedQuestion } from '../content/types'
 
 // Practice sets: which questions a set may use, the extracted questions
@@ -27,7 +27,7 @@ function fetchChecked<T>(url: string, schema: string): Promise<T> {
       .then(async (res) => {
         if (res.status === 404) throw new ContentError('not_found', `${url} not found`)
         if (!res.ok) throw new ContentError('network', `${url} returned ${res.status}`)
-        const data = await res.json().catch(() => null)
+        const data = (await res.text().then(parseContent).catch(() => null)) as { schema?: string } | null
         if (!data || data.schema !== schema) throw new ContentError('bad_data', `${url} is not ${schema}`)
         return data as T
       })

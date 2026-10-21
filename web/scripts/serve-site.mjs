@@ -52,6 +52,13 @@ async function toFunction(req, res) {
 
 createServer((req, res) => {
   const pathname = new URL(req.url, 'http://x').pathname
+  // vercel.json: crops and PDFs are redirected to R2, which is where they live.
+  const asset = pathname.match(/^\/(9618|9702|9990|9231|9700|9701)\/(.+\.(?:png|pdf))$/)
+  if (asset) {
+    res.writeHead(308, { location: `https://img.topicalpaper.me/${asset[1]}/${asset[2]}` })
+    res.end()
+    return
+  }
   // vercel.json: /owner and /owner/* are rewritten to the function before any file.
   if (pathname === '/owner' || pathname.startsWith('/owner/') || pathname === '/api/owner') {
     toFunction(req, res).catch(() => {
