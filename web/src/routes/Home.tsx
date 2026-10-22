@@ -1,12 +1,9 @@
-import { ArrowRight, FolderGit2, Terminal } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router'
 import { AppShell } from '../components/AppShell'
 import { SUBJECTS, loadSubject, useResource } from '../content/api'
 import { FEATURES } from '../lib/features'
 import { classicHref } from '../lib/view-choice'
-
-const REPO_URL = 'https://github.com/NicolasDangg/cie-a-level-topical-2021-2026'
-const CLI_URL = 'https://github.com/NicolasDangg/pastpaper-retrieve-aslevel'
 
 export default function Home() {
   return (
@@ -55,22 +52,6 @@ export default function Home() {
               Past papers retrieved from{' '}
               <a href="https://pastpapers.co" className="text-ink underline decoration-rule-strong underline-offset-2">
                 pastpapers.co
-              </a>
-            </span>
-            <span className="mt-2 flex flex-wrap gap-2">
-              <a
-                href={REPO_URL}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-rule-strong px-3 text-[13px] text-ink no-underline hover:bg-surface"
-              >
-                <FolderGit2 size={14} aria-hidden />
-                Source on GitHub
-              </a>
-              <a
-                href={CLI_URL}
-                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-rule-strong px-3 text-[13px] text-ink no-underline hover:bg-surface"
-              >
-                <Terminal size={14} aria-hidden />
-                Past paper retrieval CLI
               </a>
             </span>
           </section>
