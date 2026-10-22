@@ -70,6 +70,14 @@ JSON come out. A crop's filename ends in a hash of its pixels, so a re-crop
 gets a new name and the old file stays where it is: old links keep working,
 and extracted questions keep the crops their figure boxes were drawn on.
 
+Each question also gets a vector A4 PDF in `{topic}/print/`, cut from the
+same regions of the original paper at true size. The app's **Download PDF**
+button merges the questions on screen (after filters) into one file, which
+prints as sharp as the paper. `generate_question_assets.py` writes them;
+`question_pdf.py` adds them to existing manifests without re-cropping. The
+app fetches them from R2, so the bucket allows CORS from the site
+(`upload_assets.py --cors` sets the rules).
+
 Crops and PDFs are not in git. They are served from Cloudflare R2 at
 `img.topicalpaper.me` under their repo paths, and only exist on the machine
 that generated them until `upload_assets.py` uploads them. The pre-push hook

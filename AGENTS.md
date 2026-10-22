@@ -27,7 +27,7 @@ are never deployed by Vercel. Upload them before pushing, or deployed pages
 point at missing images; the `.githooks/pre-push` hook does this and blocks
 the push if the upload fails. Never re-crop into an existing filename: crop
 names carry a hash of their pixels so cached copies and extracted questions'
-figure boxes stay valid.
+figure boxes stay valid. Question PDFs (`{topic}/print/`) are named the same way.
 
 The downloader imports the locally installed CLI from
 `~/dev/pastpaper-retrieve-aslevel`; it uses its task builder and PDF downloader

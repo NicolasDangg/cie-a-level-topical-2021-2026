@@ -1,8 +1,8 @@
 // Serves the repo's existing content (content/ JSON and the subject folders'
-// PNG crops) at their real site URLs during `vite dev` and `vite preview`, so
+// PNG crops and PDFs) at their real site URLs during `vite dev` and `vite preview`, so
 // the app can fetch /content/... and /9618/... without importing or copying
-// anything. In production the same URLs are real files: scripts/assemble-site.mjs
-// hard-links the repo into the deploy directory next to the built app.
+// anything. In production the JSON is deployed and the PNGs and PDFs come from
+// R2 (img.topicalpaper.me).
 import { createReadStream, statSync } from 'node:fs'
 import path from 'node:path'
 import type { Connect, Plugin } from 'vite'
@@ -10,6 +10,7 @@ import type { Connect, Plugin } from 'vite'
 const TYPES: Record<string, string> = {
   '.json': 'application/json; charset=utf-8',
   '.png': 'image/png',
+  '.pdf': 'application/pdf',
 }
 
 export function repoContent(repoRoot: string, prefixes: string[]): Plugin {

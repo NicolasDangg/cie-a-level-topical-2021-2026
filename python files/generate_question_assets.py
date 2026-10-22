@@ -15,8 +15,9 @@ from urllib.parse import quote
 import pdfplumber
 import pypdfium2 as pdfium
 
-import export_data
 import additional_subjects
+import export_data
+import question_pdf
 
 ROOT = Path(__file__).resolve().parent.parent
 TODAY = date.today().isoformat()
@@ -608,6 +609,8 @@ def build_subject(subject):
                 "answer": {"status": "pending", "id": qid, "html": f"{slug}/answers.html"},
                 "text_excerpt": span["text"][:3000],
             }
+            record["pdf_path"] = f"{slug}/print/" + question_pdf.write_question_pdf(
+                doc, span["page_ranges"], question_pdf.caption_for(record, config["name"]), subject_dir / slug / "print", qid)
             grouped[slug].append(record)
             records.append(record)
         doc.close()

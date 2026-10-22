@@ -264,6 +264,7 @@ def question_entry(subject, record, answer, duplicate_of=None):
         "image_paths": [site_path(subject, p) for p in record["image_paths"]],
         "source_pages": record["source_pages"],
         "source_pdf_url": record["source_pdf"],
+        "pdf_path": site_path(subject, record["pdf_path"]) if record.get("pdf_path") else None,
         "duplicate_of": duplicate_of,
         "answer": answer_info(subject, answer),
     }

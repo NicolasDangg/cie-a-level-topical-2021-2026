@@ -25,6 +25,14 @@ from llm_config import ROOT, _read_dotenv
 SUBJECTS = ["9618", "9702", "9990", "9231", "9700", "9701"]
 TYPES = {".png", ".pdf"}
 CACHE = "public, max-age=31536000, immutable"  # crop names change with their pixels
+# The app fetches question PDFs to merge them for "Download PDF", which needs CORS.
+CORS = [{
+    "AllowedOrigins": ["https://topicalpaper.me", "https://www.topicalpaper.me", "https://*.vercel.app",
+                       "http://localhost:5173", "http://localhost:4173"],
+    "AllowedMethods": ["GET", "HEAD"],
+    "AllowedHeaders": ["*"],
+    "MaxAgeSeconds": 86400,
+}]
 
 
 def local_files(subjects):
@@ -65,7 +73,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--subject", nargs="+", choices=SUBJECTS, default=SUBJECTS)
     parser.add_argument("--dry-run", action="store_true", help="list what would be uploaded")
+    parser.add_argument("--cors", action="store_true", help="set the bucket's CORS rules, then exit")
     args = parser.parse_args()
+    if args.cors:
+        s3, bucket = client()
+        s3.put_bucket_cors(Bucket=bucket, CORSConfiguration={"CORSRules": CORS})
+        print(f"CORS set on {bucket}")
+        return
 
     files = local_files(args.subject)
     s3, bucket = client()

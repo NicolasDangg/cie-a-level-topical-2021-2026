@@ -50,6 +50,11 @@ def png_exists(url):
     return url.startswith("/") and url.endswith(".png") and (ROOT / url.lstrip("/")).is_file()
 
 
+def pdf_exists(url):
+    path = ROOT / url.lstrip("/")
+    return url.startswith("/") and url.endswith(".pdf") and path.is_file() and path.read_bytes()[:5] == b"%PDF-"
+
+
 # Question crops start just below the running header and end just above the
 # footer, so a crop whose only ink sits in its top or bottom few pixels shows
 # nothing but a sliver of header/footer. Crops render at 120 dpi: 18px ≈ 11pt,
@@ -174,6 +179,10 @@ def check_subject(subject):
                 if check(png_exists(url), f"{qid}: missing question PNG {url}"):
                     problem = crop_ink_problem(ROOT / url.lstrip("/"))
                     check(problem is None, f"{qid}: {url}: {problem}")
+            # The vector PDF the app merges for "Download PDF", cut from the same regions.
+            pdf = q.get("pdf_path")
+            if check(pdf == f"/{subject}/{r.get('pdf_path')}", f"{qid}: PDF path {pdf!r} differs from manifest"):
+                check(pdf_exists(pdf), f"{qid}: missing question PDF {pdf}")
             check("BLANK PAGE" not in r.get("text_excerpt", ""), f"{qid}: crop text includes a BLANK PAGE sheet")
             if subject in ("9231", "9700", "9701"):
                 check(bool(q["image_paths"]) and isinstance(q["marks"], int) and q["marks"] > 0,
