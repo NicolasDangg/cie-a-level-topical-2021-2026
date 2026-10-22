@@ -158,14 +158,36 @@ def parse_pdf(path):
         "paper": int(variant[0]), "path": path,
     }
 
+# The clean XtremePapers copy has a font map that breaks question-text extraction.
+def text_pdf_path(path):
+    candidate = path.parent.parent / "qp-text" / path.name
+    return candidate if candidate.is_file() else path
+
+def merge_year_scoped(generated, existing, years):
+    records = [record for record in existing if record["year"] not in years] + generated
+    return sorted(records, key=lambda record: (
+        record["year"], record["session_code"], record["variant"], record.get("question_number", 0)
+    ))
+
 def expected_question_count(meta):
     if meta["subject"] == "9990":
         return 8 if meta["paper"] == 3 and meta["year"] < 2024 else SUBJECTS["9990"]["expected_questions"][str(meta["paper"])]
     return SUBJECTS[meta["subject"]]["expected_questions"].get(str(meta["paper"]))
 
+def missing_reason(subject, year, raw_session, variant, checked_on=TODAY):
+    if subject == "9702" and year == 2026 and raw_session == "m":
+        available = {"4": "42", "5": "52"}[variant[0]]
+        return f"Cambridge's 2026 March series has only Paper {variant[0]} variant {available}; variant {variant} was not issued."
+    if subject == "9702" and year == 2026 and raw_session == "w":
+        return (
+            f"Not yet publicly available from the checked sources as of {checked_on}; the November 2026 "
+            "AS & A Level results release is scheduled for 2027-01-07."
+        )
+    return f"not available from the download source when checked on {checked_on}"
+
 def detect_starts(meta):
     candidates = []
-    with pdfplumber.open(meta["path"]) as doc:
+    with pdfplumber.open(text_pdf_path(meta["path"])) as doc:
         for page_no, page in enumerate(doc.pages, 1):
             for word in page.extract_words(x_tolerance=2, y_tolerance=2):
                 text, x0 = word["text"].strip(), float(word["x0"])
@@ -295,7 +317,7 @@ def content_window(page, meta=None):
 
 def question_spans(meta, starts):
     spans = []
-    with pdfplumber.open(meta["path"]) as doc:
+    with pdfplumber.open(text_pdf_path(meta["path"])) as doc:
         windows = {}
         for i, start in enumerate(starts):
             nxt = starts[i + 1] if i + 1 < len(starts) else None
@@ -424,7 +446,7 @@ def classify(subject, paper, text, question_id=None):
             (21, ["amplitude modulation", "frequency modulation", "carrier wave", "operational amplifier", "op-amp", "rectification", "rectifier", "transformer", "alternating current", "alternating voltage", "reactance", "impedance", "analogue-to-digital", "digital-to-analogue", "sampling", "quantisation"]),
             (20, ["velocity selector", "magnetic flux density", "flux linkage", "electromagnetic induction", "faraday", "lenz", "motor effect", "force on a current", "magnetic field", "solenoid", "tesla"]),
             (19, ["capacitor", "capacitance", "dielectric", "time constant", "charge and discharge", "charging", "discharging"]),
-            (18, ["electric field strength", "electric potential", "coulomb", "point charge", "electric field", "field line", "electric potential energy"]),
+            (18, ["electric field strength", "electric potential", "coulomb", "point charge", "electric field", "electric potential energy"]),
             (17, ["simple harmonic", "s.h.m", "oscillat", "resonance", "damping", "pendulum", "spring", "vibration"]),
             (16, ["first law of thermodynamics", "second law of thermodynamics", "internal energy", "entropy", "heat engine", "thermal efficiency", "work done by a gas", "isothermal", "adiabatic"]),
             (15, ["ideal gas", "kinetic theory", "kinetic model of a gas", "equation of state", "mean-square", "root-mean-square speed", "r.m.s. speed", "r.m.s speed", "molecular movement", "avogadro constant"]),
@@ -563,17 +585,25 @@ def source_url(meta, kind="qp"):
     slug = SUBJECTS[meta["subject"]]["slug"]
     return "https://pastpapers.co/api/file/caie/A-Level/" + "/".join(quote(x, safe="") for x in [slug, folder, filename]) + "?download=true"
 
-def build_subject(subject):
+def build_subject(subject, years=None):
     subject_dir, config, defs = ROOT / subject, SUBJECTS[subject], topic_defs(subject)
     subject_dir.mkdir(parents=True, exist_ok=True)
+    year_scope = set(years) if years is not None else None
+    previous = json.loads((subject_dir / "manifest.json").read_text()) if year_scope and (subject_dir / "manifest.json").is_file() else None
+    previous_papers = previous["papers"] if previous else []
     for _, _, slug in defs:
         (subject_dir / slug / "assets").mkdir(parents=True, exist_ok=True)
     metas = []
     for path in sorted((subject_dir / "_source-pdfs").glob("*/qp/*.pdf")):
         meta = parse_pdf(path)
-        if meta:
+        if meta and (year_scope is None or meta["year"] in year_scope):
             metas.append(meta)
-    available = {(m["year"], m["raw_session"], m["variant"]) for m in metas}
+    raw_sessions = {"m": "m", "mj": "s", "on": "w"}
+    available = {
+        (paper["year"], raw_sessions[paper["session_code"]], paper["variant"])
+        for paper in previous_papers if year_scope is not None and paper["year"] not in year_scope
+    }
+    available.update((m["year"], m["raw_session"], m["variant"]) for m in metas)
     grouped, papers, records = defaultdict(list), [], []
     for meta in metas:
         starts, spans = detect_starts(meta), None
@@ -614,6 +644,9 @@ def build_subject(subject):
             grouped[slug].append(record)
             records.append(record)
         doc.close()
+    if year_scope is not None:
+        papers = merge_year_scoped(papers, previous_papers, year_scope)
+        records = merge_year_scoped(records, previous["records"] if previous else [], year_scope)
     missing = []
     for year in range(2021, 2027):
         for raw_session, session in config["sessions"].items():
@@ -625,7 +658,7 @@ def build_subject(subject):
                     variants = [v for v in variants if v.endswith("2")]
             for variant in variants:
                 if (year, raw_session, variant) not in available:
-                    reason = f"not available from the download source when checked on {TODAY}"
+                    reason = missing_reason(subject, year, raw_session, variant)
                     temp = {"subject": subject, "year": year, "raw_session": raw_session, "variant": variant, "paper": int(variant[0])}
                     missing.append({"year": year, "session": session, "variant": variant, "source_pdf": source_url(temp), "reason": reason})
     for values in grouped.values():
@@ -648,9 +681,11 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--subject", nargs="+", choices=SUBJECTS)
-    selected = parser.parse_args().subject or list(SUBJECTS)
+    parser.add_argument("--year", nargs="+", type=int, choices=range(2021, 2027))
+    args = parser.parse_args()
+    selected = args.subject or list(SUBJECTS)
     ROOT.mkdir(parents=True, exist_ok=True)
-    print(json.dumps([build_subject(s) for s in selected], indent=2))
+    print(json.dumps([build_subject(s, args.year) for s in selected], indent=2))
     # Pages cropped with the old fixed offsets because no header/footer was found.
     for subject in selected:
         stats = BAND_FALLBACKS[subject]

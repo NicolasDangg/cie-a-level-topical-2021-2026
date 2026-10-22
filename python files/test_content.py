@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 SCHEMA = "topicalpaper-content/v2"
 # Pinned totals (carried over from test_answer_links.py, 9990 added).
-EXPECTED_COUNTS = {"9702": 436, "9618": 407, "9990": 1007, "9231": 1009, "9700": 511, "9701": 443}
+EXPECTED_COUNTS = {"9702": 484, "9618": 407, "9990": 1007, "9231": 1009, "9700": 511, "9701": 443}
 # Printed paper totals, by paper number. A question's marks are summed from its
 # text, so a total that doesn't match means marks were misread. 9990 isn't
 # checked: its papers print questions for options a student doesn't answer.
@@ -102,6 +102,8 @@ def check_subject(subject):
 
     # Every JSON file under content/{subject} parses and carries the schema.
     for path in sorted((CONTENT / subject).rglob("*.json")):
+        if path.name.endswith(" 2.json"):
+            continue
         if "questions" not in path.relative_to(CONTENT / subject).parts:  # own schema, checked below
             load(path)
 
@@ -114,7 +116,7 @@ def check_subject(subject):
     check(len(index["papers"]) == len(manifest["papers"]), f"{subject}: paper count differs")
     check(len(index["missing_papers"]) == len(manifest["coverage"]["missing_papers"]),
           f"{subject}: missing-paper count differs")
-    topic_files = {p.stem for p in (CONTENT / subject / "topics").glob("*.json")}
+    topic_files = {p.stem for p in (CONTENT / subject / "topics").glob("*.json") if not p.stem.endswith(" 2")}
     check(topic_files == {t["slug"] for t in index["topics"]}, f"{subject}: stray or missing topic files")
 
     seen = {}

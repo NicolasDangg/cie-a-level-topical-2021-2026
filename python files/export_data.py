@@ -12,7 +12,6 @@ from __future__ import annotations
 import json
 import posixpath
 import re
-import shutil
 from collections import defaultdict
 from pathlib import Path
 
@@ -275,6 +274,13 @@ def write_json(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def remove_stale_topic_files(topic_dir, previous_topics, current_slugs):
+    stale_slugs = {topic["slug"] for topic in previous_topics} - set(current_slugs)
+    for path in topic_dir.glob("*.json"):
+        if path.stem in stale_slugs:
+            path.unlink()
+
+
 def export_subject(subject):
     subject_dir = ROOT / subject
     manifest = json.loads((subject_dir / "manifest.json").read_text(encoding="utf-8"))
@@ -282,10 +288,13 @@ def export_subject(subject):
     answers_by_id = {a["id"]: a for a in answers["records"]}
 
     out_dir = CONTENT / subject
-    # Replace only what the export owns; content/{subject}/questions/ holds
-    # reviewed extractions and must survive every export.
-    if (out_dir / "topics").exists():
-        shutil.rmtree(out_dir / "topics")  # drop topics that no longer exist
+    topic_dir = out_dir / "topics"
+    topic_dir.mkdir(parents=True, exist_ok=True)
+    try:
+        previous_topics = json.loads((out_dir / "index.json").read_text(encoding="utf-8")).get("topics", [])
+    except (OSError, ValueError):
+        previous_topics = []
+    remove_stale_topic_files(topic_dir, previous_topics, {topic["slug"] for topic in manifest["topics"]})
 
     duplicates, cross_topic = find_duplicates(subject_dir, manifest["records"])
     by_topic = {topic["slug"]: [] for topic in manifest["topics"]}

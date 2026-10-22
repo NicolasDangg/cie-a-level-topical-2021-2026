@@ -68,7 +68,7 @@ def main():
     assert sections[3]["source_pages"] == [10, 11]
     assert sections[3]["text"].startswith("3(a) Any 2 from:")
 
-    for subject, expected_count in (("9702", 436), ("9618", 407)):
+    for subject, expected_count in (("9702", 484), ("9618", 407)):
         manifest = json.loads((ROOT / subject / "manifest.json").read_text())
         answers = json.loads((ROOT / subject / "answers-manifest.json").read_text())
         assert len(manifest["records"]) == expected_count
