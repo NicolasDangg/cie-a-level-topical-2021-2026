@@ -76,7 +76,8 @@ function DockedPanel({ question, onClose }: { question: Question; onClose: () =>
   )
 }
 
-function PanelBody({ question: q, onClose, title }: { question: Question; onClose: () => void; title: ReactNode }) {
+/** One question's mark scheme. Without `onClose` it sits in a page instead of a scrolling panel. */
+export function PanelBody({ question: q, onClose, title }: { question: Question; onClose?: () => void; title: ReactNode }) {
   const a = q.answer
   // Tape: one strip per part; peeled strips are remembered while this question is open.
   const [tapeOn, setTapeOn] = useTapePreference()
@@ -88,7 +89,7 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
   const peeledImages = [...peeled].filter((id) => !id.startsWith('text:')).length
   return (
     <>
-      <div className="flex items-start gap-3 border-b border-rule px-5 py-4">
+      <div className={`flex items-start gap-3 border-b border-rule ${onClose ? 'px-5 py-4' : 'pb-3'}`}>
         <div className="min-w-0 flex-1">
           {title}
           <p className="m-0 mt-1 text-sm text-ink-muted">
@@ -97,16 +98,18 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
             {q.marks !== null && <span className="font-mono"> · [{q.marks}]</span>}
           </p>
         </div>
-        <button
-          type="button"
-          onClick={onClose}
-          aria-label="Close mark scheme"
-          className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-rule text-ink hover:border-rule-strong"
-        >
-          <X size={16} aria-hidden />
-        </button>
+        {onClose && (
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close mark scheme"
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-rule text-ink hover:border-rule-strong"
+          >
+            <X size={16} aria-hidden />
+          </button>
+        )}
       </div>
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-5">
+      <div className={onClose ? 'min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-5' : 'pt-4'}>
         {a.status === 'available' ? (
           <div className="space-y-4">
             {imageStrips > 0 && (

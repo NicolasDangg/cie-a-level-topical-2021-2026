@@ -19,6 +19,8 @@ const Subject = lazy(() => import('./routes/Subject'))
 // oxlint-disable-next-line react/only-export-components -- entry file, never hot-swapped
 const Topic = lazy(() => import('./routes/topic/Topic'))
 // oxlint-disable-next-line react/only-export-components -- entry file, never hot-swapped
+const MarkScheme = lazy(() => import('./routes/topic/MarkScheme'))
+// oxlint-disable-next-line react/only-export-components -- entry file, never hot-swapped
 const Picker = lazy(() => import('./practice/Picker'))
 // oxlint-disable-next-line react/only-export-components -- entry file, never hot-swapped
 const SetPage = lazy(() => import('./practice/SetPage'))
@@ -35,6 +37,7 @@ const routes: RouteObject[] = [
   { path: '/practice/results', element: page(<Results />) },
   { path: '/:subject', element: page(<Subject />) },
   { path: '/:subject/:topicSlug', element: page(<Topic />) },
+  { path: '/:subject/:topicSlug/mark-scheme', element: page(<MarkScheme />) },
   { path: '*', element: <NotFound /> },
 ]
 
