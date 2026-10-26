@@ -1,10 +1,11 @@
 import * as Dialog from '@radix-ui/react-dialog'
-import { ExternalLink, X } from 'lucide-react'
+import { ExternalLink, Minus, Plus, X } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { CropSheet } from '../../components/question-card/CropSheet'
 import { TapeLayer, TapedText } from '../../components/tape/Tape'
 import { splitMarkSchemeText, tapeIds, useTapePreference } from '../../components/tape/tape-state'
 import type { Question } from '../../content/types'
+import { MAX_ZOOM, MIN_ZOOM, usePanelZoom } from './usePanelZoom'
 
 export const ANSWER_PANEL_ID = 'answer-panel'
 
@@ -86,6 +87,11 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
   const imageStrips = tapeIds(a.tape).length
   const peel = (id: string) => setPeeled((prev) => new Set(prev).add(id))
   const peeledImages = [...peeled].filter((id) => !id.startsWith('text:')).length
+  // Pinching inside the panel zooms the mark scheme pages, not the whole site.
+  const scrollRef = useRef<HTMLDivElement>(null)
+  const pagesRef = useRef<HTMLDivElement>(null)
+  const { zoom, zoomTo } = usePanelZoom(scrollRef, pagesRef)
+  const zoomable = a.status === 'available' && a.image_paths.length > 0
   return (
     <>
       <div className="flex items-start gap-3 border-b border-rule px-5 py-4">
@@ -97,6 +103,37 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
             {q.marks !== null && <span className="font-mono"> · [{q.marks}]</span>}
           </p>
         </div>
+        {zoomable && (
+          <div role="group" aria-label="Zoom" className="flex h-9 shrink-0 items-center rounded-md border border-rule text-ink">
+            <button
+              type="button"
+              onClick={() => zoomTo(zoom / 1.25)}
+              disabled={zoom <= MIN_ZOOM}
+              aria-label="Zoom out"
+              className="inline-flex h-full w-8 items-center justify-center rounded-l-md hover:bg-desk disabled:text-ink-muted disabled:hover:bg-transparent"
+            >
+              <Minus size={14} aria-hidden />
+            </button>
+            <button
+              type="button"
+              onClick={() => zoomTo(MIN_ZOOM)}
+              title="Reset zoom (pinch the pages to zoom)"
+              aria-label={`Zoom ${Math.round(zoom * 100)}%, reset`}
+              className="h-full min-w-12 px-1 font-mono text-xs tabular-nums hover:bg-desk"
+            >
+              {Math.round(zoom * 100)}%
+            </button>
+            <button
+              type="button"
+              onClick={() => zoomTo(zoom * 1.25)}
+              disabled={zoom >= MAX_ZOOM}
+              aria-label="Zoom in"
+              className="inline-flex h-full w-8 items-center justify-center rounded-r-md hover:bg-desk disabled:text-ink-muted disabled:hover:bg-transparent"
+            >
+              <Plus size={14} aria-hidden />
+            </button>
+          </div>
+        )}
         <button
           type="button"
           onClick={onClose}
@@ -106,7 +143,7 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
           <X size={16} aria-hidden />
         </button>
       </div>
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 py-5">
+      <div ref={scrollRef} className="min-h-0 flex-1 touch-pan-x touch-pan-y overflow-auto overscroll-contain px-5 py-5">
         {a.status === 'available' ? (
           <div className="space-y-4">
             {imageStrips > 0 && (
@@ -148,6 +185,7 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
                 )}
               </div>
             )}
+            <div ref={pagesRef} className="space-y-4" style={{ width: `${zoom * 100}%` }}>
             {a.image_paths.map((src, i) => {
               const tape = a.tape?.[i]
               return (
@@ -165,6 +203,7 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
                 />
               )
             })}
+            </div>
             <p className="m-0 flex flex-wrap items-center gap-x-2 text-xs text-ink-muted">
               Mark scheme page{a.source_pages.length === 1 ? '' : 's'} <span className="font-mono">{a.source_pages.join(', ')}</span>
               {a.mark_scheme_url && (
