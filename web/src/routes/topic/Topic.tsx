@@ -114,11 +114,14 @@ function TopicBody({
   }
   const closeAnswer = () => {
     const id = answerId
+    // Closing widens the questions, so their crops grow; keep the reader's place.
+    const place = readingPlace()
     openAnswer(null)
-    // Return focus to the control that opened the panel.
     requestAnimationFrame(() => {
+      restoreReadingPlace(place)
+      // Return focus to the control that opened the panel, without jumping to it.
       const trigger = document.querySelector<HTMLElement>(`button[data-question="${CSS.escape(opener.current ?? id ?? '')}"]`)
-      trigger?.focus()
+      trigger?.focus({ preventScroll: true })
     })
   }
 
@@ -225,7 +228,8 @@ function TopicBody({
                   answerControls={docked ? ANSWER_PANEL_ID : undefined}
                   onToggleAnswer={() => {
                     opener.current = q.id
-                    openAnswer(q.id === answerId ? null : q.id)
+                    if (q.id === answerId) closeAnswer()
+                    else openAnswer(q.id)
                   }}
                 />
               ))}
@@ -248,3 +252,24 @@ function TopicBody({
 }
 
 const FILTERS_OPEN_KEY = 'tp:filters-open'
+
+// Just below the sticky header (top-14).
+const READING_LINE = 72
+
+type ReadingPlace = { card: Element; progress: number } | null
+
+/** The question card at the top of the screen, and how far through it the reader is. */
+function readingPlace(): ReadingPlace {
+  for (const card of document.querySelectorAll('#main .question-card')) {
+    const rect = card.getBoundingClientRect()
+    if (rect.bottom > READING_LINE) return { card, progress: (READING_LINE - rect.top) / rect.height }
+  }
+  return null
+}
+
+/** Scroll so the same point of that card is back at the top of the screen. */
+function restoreReadingPlace(place: ReadingPlace) {
+  if (!place?.card.isConnected) return
+  const rect = place.card.getBoundingClientRect()
+  window.scrollBy(0, rect.top + place.progress * rect.height - READING_LINE)
+}
