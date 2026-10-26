@@ -13,6 +13,7 @@ import { readStorage, writeStorage } from '../../lib/storage'
 import { classicHref } from '../../lib/view-choice'
 import NotFound from '../NotFound'
 import { ANSWER_PANEL_ID, AnswerPanel } from './AnswerPanel'
+import { DownloadPdfButton } from './DownloadPdfButton'
 import { FilterControls } from './FilterControls'
 import { applyFilters, filterOptions, isFiltered, readFilters, writeFilters, type Filters } from './filters'
 
@@ -178,6 +179,11 @@ function TopicBody({
                 </span>
               )}
             </button>
+            <DownloadPdfButton
+              questions={shown}
+              title={`${subject} ${subjectName} · ${data.topic.label}`}
+              filename={`${data.topic.slug}.pdf`}
+            />
             {FEATURES.practiceSets && <PracticeLink subject={subject} slug={data.topic.slug} />}
             {activeFilters > 0 && (
               <button type="button" onClick={clearFilters} className="text-sm text-ink-muted underline decoration-rule-strong underline-offset-2 hover:text-ink">

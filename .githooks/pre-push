@@ -1,0 +1,28 @@
+#!/bin/sh
+# Upload any crops/PDFs R2 doesn't have yet before a push can deploy pages that
+# point at them. Enable once per clone: git config core.hooksPath .githooks
+# Skips files already uploaded, never deletes. Bypass (rarely!): git push --no-verify
+set -e
+
+root=$(git rev-parse --show-toplevel)
+# A worktree has no .venv or .env of its own; fall back to the main checkout's.
+main=$(cd "$(git rev-parse --path-format=absolute --git-common-dir)/.." && pwd)
+
+python="$root/.venv/bin/python"
+[ -x "$python" ] || python="$main/.venv/bin/python"
+[ -x "$python" ] || { echo "pre-push: no .venv found; see AGENTS.md for setup" >&2; exit 1; }
+
+for env in "$root/.env" "$main/.env"; do
+  if [ -f "$env" ]; then set -a; . "$env"; set +a; break; fi
+done
+
+echo "pre-push: making sure R2 has every crop and PDF…"
+if ! "$python" -c "import boto3" 2>/dev/null; then
+  echo "pre-push: boto3 is missing. Run: $python -m pip install boto3" >&2
+  exit 1
+fi
+cd "$root/python files"
+"$python" upload_assets.py || {
+  echo "pre-push: upload to R2 failed, so the push was stopped (pages would show broken images)." >&2
+  exit 1
+}

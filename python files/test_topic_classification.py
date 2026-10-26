@@ -3,6 +3,8 @@
 import json
 from pathlib import Path
 
+from generate_question_assets import classify
+
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -31,6 +33,7 @@ EXPECTED_MOVES = {
     )},
     "9702-2022-mj-42-q08": 22,
     "9702-2025-m-42-q09": 23,
+    "9702-2026-mj-42-q02": 13,
     **{qid: 24 for qid in (
         "9702-2022-m-42-q10", "9702-2023-m-42-q09",
     )},
@@ -86,6 +89,8 @@ EXPECTED_9618_MOVES = {
 
 
 def main():
+    assert classify("9702", 4, "draw gravitational field lines above the ground", "9702-2026-mj-42-q02")[0] == 13
+    assert classify("9702", 4, "state what is represented by an electric field line", "9702-2026-mj-42-q02")[0] == 18
     records = json.loads((ROOT / "9702" / "manifest.json").read_text())["records"]
     by_id = {record["id"]: record for record in records}
     for qid, topic_number in EXPECTED_MOVES.items():

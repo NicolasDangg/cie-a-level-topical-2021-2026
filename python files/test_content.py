@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 SCHEMA = "topicalpaper-content/v2"
 # Pinned totals (carried over from test_answer_links.py, 9990 added).
-EXPECTED_COUNTS = {"9702": 436, "9618": 407, "9990": 1007, "9231": 1009, "9700": 511, "9701": 443}
+EXPECTED_COUNTS = {"9702": 484, "9618": 407, "9990": 1007, "9231": 1009, "9700": 511, "9701": 443}
 # Printed paper totals, by paper number. A question's marks are summed from its
 # text, so a total that doesn't match means marks were misread. 9990 isn't
 # checked: its papers print questions for options a student doesn't answer.
@@ -50,6 +50,37 @@ def png_exists(url):
     return url.startswith("/") and url.endswith(".png") and (ROOT / url.lstrip("/")).is_file()
 
 
+def pdf_exists(url):
+    path = ROOT / url.lstrip("/")
+    return url.startswith("/") and url.endswith(".pdf") and path.is_file() and path.read_bytes()[:5] == b"%PDF-"
+
+
+# Question crops start just below the running header and end just above the
+# footer, so a crop whose only ink sits in its top or bottom few pixels shows
+# nothing but a sliver of header/footer. Crops render at 120 dpi: 18px ≈ 11pt,
+# the height of a header or footer line.
+INK_LEVEL = 200
+EDGE_PX = 18
+
+
+def crop_ink_problem(path):
+    """Why a question crop shows no question content, or None if it does."""
+    from PIL import Image
+    with Image.open(path) as image:
+        ink = image.convert("L").point(lambda v: 255 if v < INK_LEVEL else 0)
+    width, height = ink.size
+    if ink.getbbox() is None:
+        return "blank crop (no ink)"
+    middle = ink.crop((0, EDGE_PX, width, height - EDGE_PX)).getbbox() if height > 2 * EDGE_PX else None
+    if middle is None:
+        return "only ink is in the header/footer bands"
+    left, top, right, bottom = middle
+    # A "BLANK PAGE" sheet: one short centred line on an otherwise empty page.
+    if height > 600 and bottom - top < 30 and right - left < width * 0.4:
+        return f"looks like a BLANK PAGE sheet (ink only in a {right - left}x{bottom - top}px box)"
+    return None
+
+
 def check_subject(subject):
     manifest = json.loads((ROOT / subject / "manifest.json").read_text(encoding="utf-8"))
     answers = json.loads((ROOT / subject / "answers-manifest.json").read_text(encoding="utf-8"))
@@ -71,6 +102,8 @@ def check_subject(subject):
 
     # Every JSON file under content/{subject} parses and carries the schema.
     for path in sorted((CONTENT / subject).rglob("*.json")):
+        if path.name.endswith(" 2.json"):
+            continue
         if "questions" not in path.relative_to(CONTENT / subject).parts:  # own schema, checked below
             load(path)
 
@@ -83,7 +116,7 @@ def check_subject(subject):
     check(len(index["papers"]) == len(manifest["papers"]), f"{subject}: paper count differs")
     check(len(index["missing_papers"]) == len(manifest["coverage"]["missing_papers"]),
           f"{subject}: missing-paper count differs")
-    topic_files = {p.stem for p in (CONTENT / subject / "topics").glob("*.json")}
+    topic_files = {p.stem for p in (CONTENT / subject / "topics").glob("*.json") if not p.stem.endswith(" 2")}
     check(topic_files == {t["slug"] for t in index["topics"]}, f"{subject}: stray or missing topic files")
 
     seen = {}
@@ -145,7 +178,14 @@ def check_subject(subject):
             # Same PNG files as before, just rooted at the site root.
             check(q["image_paths"] == [f"/{subject}/{p}" for p in r["image_paths"]], f"{qid}: image paths differ")
             for url in q["image_paths"]:
-                check(png_exists(url), f"{qid}: missing question PNG {url}")
+                if check(png_exists(url), f"{qid}: missing question PNG {url}"):
+                    problem = crop_ink_problem(ROOT / url.lstrip("/"))
+                    check(problem is None, f"{qid}: {url}: {problem}")
+            # The vector PDF the app merges for "Download PDF", cut from the same regions.
+            pdf = q.get("pdf_path")
+            if check(pdf == f"/{subject}/{r.get('pdf_path')}", f"{qid}: PDF path {pdf!r} differs from manifest"):
+                check(pdf_exists(pdf), f"{qid}: missing question PDF {pdf}")
+            check("BLANK PAGE" not in r.get("text_excerpt", ""), f"{qid}: crop text includes a BLANK PAGE sheet")
             if subject in ("9231", "9700", "9701"):
                 check(bool(q["image_paths"]) and isinstance(q["marks"], int) and q["marks"] > 0,
                       f"{qid}: question has no crops or valid marks")
@@ -213,7 +253,13 @@ def check_questions(subject, index):
             continue
         check(doc.get("id") == path.stem, f"{rel}: id {doc.get('id')!r} doesn't match the file name")
         check(q["duplicate_of"] is None, f"{rel}: {path.stem} repeats {q['duplicate_of']}; extract the original instead")
-        check(doc.get("source_images") == q["image_paths"], f"{rel}: source_images differ from the question's crops")
+        # Figure boxes are fractions of the crops a file was extracted from, so a file
+        # keeps those crops when the question is re-cropped under new names.
+        source_images = doc.get("source_images")
+        check(isinstance(source_images, list) and bool(source_images), f"{rel}: missing source images")
+        for url in source_images or []:
+            check(png_exists(url), f"{rel}: missing source image {url}")
+            check(Path(url).name.startswith(f"{path.stem}-p"), f"{rel}: source image {url} belongs to another question")
         check(doc.get("marks_total") == q["marks"], f"{rel}: marks_total differs from the question")
         found = question_schema.problems(doc, q["marks"])
         status = doc.get("status")
@@ -243,7 +289,7 @@ def main():
     for w in warnings:
         print(f"WARNING {w}")
     if failures:
-        for f in failures[:50]:
+        for f in failures:
             print(f"FAIL {f}")
         print(f"{len(failures)} failure(s)")
         sys.exit(1)

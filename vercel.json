@@ -10,6 +10,13 @@
       "includeFiles": "{web/private/**,server/**,content/*/questions/*.json,content/*/topics/*.json}"
     }
   },
+  "redirects": [
+    {
+      "source": "/(9618|9702|9990|9231|9700|9701)/(.+\\.(?:png|pdf))",
+      "destination": "https://img.topicalpaper.me/$1/$2",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     { "source": "/owner", "destination": "/api/owner?route=" },
     { "source": "/owner/:path*", "destination": "/api/owner?route=:path*" },

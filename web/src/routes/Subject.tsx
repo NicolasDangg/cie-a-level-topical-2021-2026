@@ -36,7 +36,7 @@ function SubjectPage({ subject }: { subject: string }) {
             {index.data.topics.map((t, topicIndex) => (
               <li
                 key={t.slug}
-                className="grid grid-cols-[2rem_minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1 border-t border-rule py-3 sm:grid-cols-[2rem_minmax(0,1fr)_12rem_auto]"
+                className="grid grid-cols-[2rem_minmax(0,1fr)] items-center gap-x-4 gap-y-1 border-t border-rule py-3 sm:grid-cols-[2rem_minmax(0,1fr)_12rem_auto]"
               >
                 <span className="font-mono text-xs text-ink-muted">{subject === '9990' ? topicIndex + 1 : subject === '9231' && t.number !== null ? (t.number / 10).toFixed(1) : t.number ?? ''}</span>
                 <Link to={`/${subject}/${t.slug}`} className="font-medium text-ink no-underline hover:text-accent">
@@ -46,9 +46,12 @@ function SubjectPage({ subject }: { subject: string }) {
                   {t.question_count} questions
                   <span className="text-ink-faint"> · {t.distinct_count} distinct</span>
                 </span>
-                <span className="flex gap-3.5 text-sm max-sm:col-start-3 max-sm:row-start-1">
+                <span className="flex gap-3.5 text-sm max-sm:col-start-2 max-sm:row-start-3">
                   <Link to={`/${subject}/${t.slug}`} className="text-ink-muted underline-offset-2 hover:text-ink">
                     Browse
+                  </Link>
+                  <Link to={`/${subject}/${t.slug}/mark-scheme`} className="text-ink-muted underline-offset-2 hover:text-ink">
+                    Mark scheme
                   </Link>
                   {FEATURES.practiceSets && (
                     <Link to={`/practice?subject=${subject}&topic=${t.slug}`} className="text-accent underline-offset-2">

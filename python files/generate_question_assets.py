@@ -2,6 +2,8 @@
 """Build topical question crops and manifest.json from downloaded CIE PDFs."""
 from __future__ import annotations
 
+import hashlib
+import io
 import json
 import re
 import sys
@@ -13,8 +15,9 @@ from urllib.parse import quote
 import pdfplumber
 import pypdfium2 as pdfium
 
-import export_data
 import additional_subjects
+import export_data
+import question_pdf
 
 ROOT = Path(__file__).resolve().parent.parent
 TODAY = date.today().isoformat()
@@ -155,14 +158,36 @@ def parse_pdf(path):
         "paper": int(variant[0]), "path": path,
     }
 
+# The clean XtremePapers copy has a font map that breaks question-text extraction.
+def text_pdf_path(path):
+    candidate = path.parent.parent / "qp-text" / path.name
+    return candidate if candidate.is_file() else path
+
+def merge_year_scoped(generated, existing, years):
+    records = [record for record in existing if record["year"] not in years] + generated
+    return sorted(records, key=lambda record: (
+        record["year"], record["session_code"], record["variant"], record.get("question_number", 0)
+    ))
+
 def expected_question_count(meta):
     if meta["subject"] == "9990":
         return 8 if meta["paper"] == 3 and meta["year"] < 2024 else SUBJECTS["9990"]["expected_questions"][str(meta["paper"])]
     return SUBJECTS[meta["subject"]]["expected_questions"].get(str(meta["paper"]))
 
+def missing_reason(subject, year, raw_session, variant, checked_on=TODAY):
+    if subject == "9702" and year == 2026 and raw_session == "m":
+        available = {"4": "42", "5": "52"}[variant[0]]
+        return f"Cambridge's 2026 March series has only Paper {variant[0]} variant {available}; variant {variant} was not issued."
+    if subject == "9702" and year == 2026 and raw_session == "w":
+        return (
+            f"Not yet publicly available from the checked sources as of {checked_on}; the November 2026 "
+            "AS & A Level results release is scheduled for 2027-01-07."
+        )
+    return f"not available from the download source when checked on {checked_on}"
+
 def detect_starts(meta):
     candidates = []
-    with pdfplumber.open(meta["path"]) as doc:
+    with pdfplumber.open(text_pdf_path(meta["path"])) as doc:
         for page_no, page in enumerate(doc.pages, 1):
             for word in page.extract_words(x_tolerance=2, y_tolerance=2):
                 text, x0 = word["text"].strip(), float(word["x0"])
@@ -198,33 +223,123 @@ def extract_range(page, top, bottom):
         lines.append(" ".join(line))
     return "\n".join(lines)
 
+ARRAY_ROW_INDEX_RE = re.compile(r"^\s*(?:-?\d+\s+){3}\[\d+\]\s*$")
+
+
 def marks_in(text):
-    """Printed marks: a lone "[N]" on a line. Array index labels ("[1] [2] [3]")
-    and subscripts ("Scores[3]") are not marks."""
+    """Printed marks use [N] labels; skip bracketed indices in numeric array rows."""
     total = 0
     for line in text.splitlines():
         found = re.findall(r"(?<![\w\]])\[(\d+)\]", line)
-        if len(found) == 1:
+        if len(found) == 1 and not ARRAY_ROW_INDEX_RE.fullmatch(line):
             total += int(found[0])
     return total
 
 
+# Running header and footer. The header is the centred page number (newer
+# papers add a barcode beside it); the footer is the "© UCLES 2022" /
+# "© Cambridge University Press & Assessment 2026" line with the paper code
+# ("9702/42/O/N/22") and, on odd pages, "[Turn over".
+HEADER_GAP = FOOTER_GAP = 4
+FALLBACK_TOP, FALLBACK_BOTTOM_MARGIN = 42, 38
+PAPER_CODE_RE = re.compile(r"^\d{4}/\d{2}/(?:[A-Z]+(?:/[A-Z]+)?/\d{2})?$")  # also "9700/41/" split from "M/J/26"
+BARCODE_RE = re.compile(r"^(?:\(cid:\d+\))+$|^\*$|^\*?\d{10,}\*?$")
+# Counted per subject so a layout the detector misses is visible, not silent.
+BAND_FALLBACKS = defaultdict(lambda: {"header": 0, "footer": 0, "pages": 0})
+
+
+def page_bands(page):
+    """(header_bottom, footer_top) in PDF points, either None when not found."""
+    words = page.extract_words(x_tolerance=2, y_tolerance=2)
+    height, width = float(page.height), float(page.width)
+    header_bottom = None
+    numbers = [w for w in words if float(w["top"]) < 60 and w["text"].isdigit()
+               and abs((float(w["x0"]) + float(w["x1"])) / 2 - width / 2) < 30]
+    if numbers:
+        # The topmost centred number; a "10^6" on the first text line is not it.
+        header_bottom = float(min(numbers, key=lambda w: float(w["top"]))["bottom"])
+        # A barcode printed level with the page number belongs to the header.
+        header_bottom = max([header_bottom] + [float(w["bottom"]) for w in words
+                            if float(w["top"]) < header_bottom + 12 and BARCODE_RE.match(w["text"])
+                            and float(w["bottom"]) - float(w["top"]) < 9])
+    footer_top = None
+    bottom_words = [w for w in words if float(w["top"]) > height - 110]
+    anchors = [w for w in bottom_words if w["text"] in ("UCLES", "Assessment") or PAPER_CODE_RE.match(w["text"])]
+    if anchors:
+        row = float(max(anchors, key=lambda w: float(w["top"]))["top"])
+        keys = [w for w in bottom_words if abs(float(w["top"]) - row) < 6 and (
+            w["text"] in ("UCLES", "Assessment", "©", "[Turn", "over") or PAPER_CODE_RE.match(w["text"]))]
+        footer_top = min(float(w["top"]) for w in keys)
+        # The data-matrix code printed in the footer line (2024+ papers): rows
+        # of 5pt-high glyphs between the copyright and the paper code.
+        footer_top = min([footer_top] + [float(w["top"]) for w in bottom_words
+                         if w["text"].startswith("(cid:") and BARCODE_RE.match(w["text"])
+                         and 150 < float(w["x0"]) < 240 and float(w["bottom"]) - float(w["top"]) < 6.5
+                         and float(w["bottom"]) >= footer_top - 6 and float(w["top"]) >= footer_top - 12])
+    return header_bottom, footer_top
+
+
+# Signpost-only sheets ("Question 3 starts on page 8.") are blank pages too.
+FILLER_LINE_RE = re.compile(
+    r"(?:Question \d+ (?:starts|continues|appears|begins) on (?:the next page|[Pp]age \d+)"
+    r"|Turn over(?: for Question \d+)?)\.?")
+
+
+# Rotated "DO NOT WRITE IN THIS MARGIN" in the page margins (2024+ papers),
+# which pdfplumber reads one reversed word per line.
+MARGIN_WORDS = {"OD", "TON", "ETIRW", "NI", "SIHT", "NIGRAM", "DO", "NOT", "WRITE", "IN", "THIS", "MARGIN"}
+
+
+def is_filler(text):
+    lines = [" ".join(w for w in line.split() if w not in MARGIN_WORDS) for line in text.splitlines()]
+    lines = [line for line in lines if line]
+    if (
+        "Additional page" in lines
+        and any(line.startswith("If you use the following page to complete the answer") for line in lines)
+    ):
+        return True
+    return bool(lines) and all(FILLER_LINE_RE.fullmatch(line) for line in lines)
+
+
+def content_window(page, meta=None):
+    """Top and bottom of the area between the running header and footer."""
+    header_bottom, footer_top = page_bands(page)
+    height = float(page.height)
+    if meta is not None:
+        stats = BAND_FALLBACKS[meta["subject"]]
+        stats["pages"] += 1
+        stats["header"] += header_bottom is None
+        stats["footer"] += footer_top is None
+    top = FALLBACK_TOP if header_bottom is None else header_bottom + HEADER_GAP
+    bottom = height - FALLBACK_BOTTOM_MARGIN if footer_top is None else footer_top - FOOTER_GAP
+    return top, bottom, header_bottom
+
+
 def question_spans(meta, starts):
     spans = []
-    with pdfplumber.open(meta["path"]) as doc:
+    with pdfplumber.open(text_pdf_path(meta["path"])) as doc:
+        windows = {}
         for i, start in enumerate(starts):
             nxt = starts[i + 1] if i + 1 < len(starts) else None
             first, last = start["page"], nxt["page"] if nxt else len(doc.pages)
             ranges, text_parts, marks = [], [], 0
             for page_no in range(first, last + 1):
                 page = doc.pages[page_no - 1]
-                top = start["top"] - 7 if page_no == first else 42
-                bottom = nxt["top"] - 8 if nxt and page_no == nxt["page"] else float(page.height) - 38
+                if page_no not in windows:
+                    windows[page_no] = content_window(page, meta)
+                page_top, page_bottom, header_bottom = windows[page_no]
+                if page_no == first:
+                    top = start["top"] - 7
+                    if header_bottom is not None:  # never reach up into the header band
+                        top = max(top, min(header_bottom + 1, start["top"] - 2))
+                else:
+                    top = page_top
+                bottom = nxt["top"] - 8 if nxt and page_no == nxt["page"] else page_bottom
                 bottom = max(top + 10, bottom)
                 if bottom - top < 40:
                     continue
                 text = extract_range(page, top, bottom)
-                if "BLANK PAGE" in text:
+                if "BLANK PAGE" in text or is_filler(text):
                     continue
                 ranges.append({"page": page_no, "top": top, "bottom": bottom})
                 text_parts.append(text)
@@ -331,7 +446,7 @@ def classify(subject, paper, text, question_id=None):
             (21, ["amplitude modulation", "frequency modulation", "carrier wave", "operational amplifier", "op-amp", "rectification", "rectifier", "transformer", "alternating current", "alternating voltage", "reactance", "impedance", "analogue-to-digital", "digital-to-analogue", "sampling", "quantisation"]),
             (20, ["velocity selector", "magnetic flux density", "flux linkage", "electromagnetic induction", "faraday", "lenz", "motor effect", "force on a current", "magnetic field", "solenoid", "tesla"]),
             (19, ["capacitor", "capacitance", "dielectric", "time constant", "charge and discharge", "charging", "discharging"]),
-            (18, ["electric field strength", "electric potential", "coulomb", "point charge", "electric field", "field line", "electric potential energy"]),
+            (18, ["electric field strength", "electric potential", "coulomb", "point charge", "electric field", "electric potential energy"]),
             (17, ["simple harmonic", "s.h.m", "oscillat", "resonance", "damping", "pendulum", "spring", "vibration"]),
             (16, ["first law of thermodynamics", "second law of thermodynamics", "internal energy", "entropy", "heat engine", "thermal efficiency", "work done by a gas", "isothermal", "adiabatic"]),
             (15, ["ideal gas", "kinetic theory", "kinetic model of a gas", "equation of state", "mean-square", "root-mean-square speed", "r.m.s. speed", "r.m.s speed", "molecular movement", "avogadro constant"]),
@@ -437,14 +552,24 @@ def classify(subject, paper, text, question_id=None):
                 return choose(number)
         return choose(20)
 
-def render_crop(pdf_doc, page_no, top, bottom, target):
+def render_crop(pdf_doc, page_no, top, bottom, folder, stem):
+    """Save a crop as <stem>-<content hash>.png and return the filename.
+    Crops are served as immutable, so new pixels need a new name. Older crops
+    stay where they are for extracted questions whose figure boxes use them."""
     page = pdf_doc[page_no - 1]
     scale = 120 / 72
     image = page.render(scale=scale, rotation=0, optimize_mode="print").to_pil().convert("RGB")
     width, _ = page.get_size()
     left, right = int(42 * scale), min(image.width, int((width - 42) * scale))
     y0, y1 = max(0, int(top * scale)), min(image.height, int(bottom * scale))
-    image.crop((left, y0, right, max(y0 + 20, y1))).save(target, format="PNG", optimize=True)
+    buffer = io.BytesIO()
+    image.crop((left, y0, right, max(y0 + 20, y1))).save(buffer, format="PNG", optimize=True)
+    data = buffer.getvalue()
+    filename = f"{stem}-{hashlib.sha256(data).hexdigest()[:10]}.png"
+    target = folder / filename
+    if not target.is_file():
+        target.write_bytes(data)
+    return filename
 
 def source_url(meta, kind="qp"):
     report = ROOT / meta["subject"] / "download-report.json"
@@ -460,17 +585,25 @@ def source_url(meta, kind="qp"):
     slug = SUBJECTS[meta["subject"]]["slug"]
     return "https://pastpapers.co/api/file/caie/A-Level/" + "/".join(quote(x, safe="") for x in [slug, folder, filename]) + "?download=true"
 
-def build_subject(subject):
+def build_subject(subject, years=None):
     subject_dir, config, defs = ROOT / subject, SUBJECTS[subject], topic_defs(subject)
     subject_dir.mkdir(parents=True, exist_ok=True)
+    year_scope = set(years) if years is not None else None
+    previous = json.loads((subject_dir / "manifest.json").read_text()) if year_scope and (subject_dir / "manifest.json").is_file() else None
+    previous_papers = previous["papers"] if previous else []
     for _, _, slug in defs:
         (subject_dir / slug / "assets").mkdir(parents=True, exist_ok=True)
     metas = []
     for path in sorted((subject_dir / "_source-pdfs").glob("*/qp/*.pdf")):
         meta = parse_pdf(path)
-        if meta:
+        if meta and (year_scope is None or meta["year"] in year_scope):
             metas.append(meta)
-    available = {(m["year"], m["raw_session"], m["variant"]) for m in metas}
+    raw_sessions = {"m": "m", "mj": "s", "on": "w"}
+    available = {
+        (paper["year"], raw_sessions[paper["session_code"]], paper["variant"])
+        for paper in previous_papers if year_scope is not None and paper["year"] not in year_scope
+    }
+    available.update((m["year"], m["raw_session"], m["variant"]) for m in metas)
     grouped, papers, records = defaultdict(list), [], []
     for meta in metas:
         starts, spans = detect_starts(meta), None
@@ -493,9 +626,8 @@ def build_subject(subject):
                 continue
             images = []
             for part, pr in enumerate(span["page_ranges"], 1):
-                filename = f"{qid}-p{part:02d}.png"
-                target = subject_dir / slug / "assets" / filename
-                render_crop(doc, pr["page"], pr["top"], pr["bottom"], target)
+                filename = render_crop(doc, pr["page"], pr["top"], pr["bottom"],
+                                       subject_dir / slug / "assets", f"{qid}-p{part:02d}")
                 images.append(f"{slug}/assets/{filename}")
             record = {
                 "id": qid, "subject": subject, "year": meta["year"], "session": meta["session"],
@@ -507,9 +639,14 @@ def build_subject(subject):
                 "answer": {"status": "pending", "id": qid, "html": f"{slug}/answers.html"},
                 "text_excerpt": span["text"][:3000],
             }
+            record["pdf_path"] = f"{slug}/print/" + question_pdf.write_question_pdf(
+                doc, span["page_ranges"], question_pdf.caption_for(record, config["name"]), subject_dir / slug / "print", qid)
             grouped[slug].append(record)
             records.append(record)
         doc.close()
+    if year_scope is not None:
+        papers = merge_year_scoped(papers, previous_papers, year_scope)
+        records = merge_year_scoped(records, previous["records"] if previous else [], year_scope)
     missing = []
     for year in range(2021, 2027):
         for raw_session, session in config["sessions"].items():
@@ -521,7 +658,7 @@ def build_subject(subject):
                     variants = [v for v in variants if v.endswith("2")]
             for variant in variants:
                 if (year, raw_session, variant) not in available:
-                    reason = f"not available from the download source when checked on {TODAY}"
+                    reason = missing_reason(subject, year, raw_session, variant)
                     temp = {"subject": subject, "year": year, "raw_session": raw_session, "variant": variant, "paper": int(variant[0])}
                     missing.append({"year": year, "session": session, "variant": variant, "source_pdf": source_url(temp), "reason": reason})
     for values in grouped.values():
@@ -544,9 +681,16 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--subject", nargs="+", choices=SUBJECTS)
-    selected = parser.parse_args().subject or list(SUBJECTS)
+    parser.add_argument("--year", nargs="+", type=int, choices=range(2021, 2027))
+    args = parser.parse_args()
+    selected = args.subject or list(SUBJECTS)
     ROOT.mkdir(parents=True, exist_ok=True)
-    print(json.dumps([build_subject(s) for s in selected], indent=2))
+    print(json.dumps([build_subject(s, args.year) for s in selected], indent=2))
+    # Pages cropped with the old fixed offsets because no header/footer was found.
+    for subject in selected:
+        stats = BAND_FALLBACKS[subject]
+        print(f"{subject}: header/footer fallback on {stats['header']} header(s) and "
+              f"{stats['footer']} footer(s) of {stats['pages']} pages examined", file=sys.stderr)
     for subject in selected:
         if (ROOT / subject / "answers-manifest.json").is_file():
             export_data.export_subject(subject)

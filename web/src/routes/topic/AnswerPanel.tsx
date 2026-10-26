@@ -77,7 +77,8 @@ function DockedPanel({ question, onClose }: { question: Question; onClose: () =>
   )
 }
 
-function PanelBody({ question: q, onClose, title }: { question: Question; onClose: () => void; title: ReactNode }) {
+/** One question's mark scheme. Without `onClose` it sits in a page instead of a scrolling panel. */
+export function PanelBody({ question: q, onClose, title }: { question: Question; onClose?: () => void; title: ReactNode }) {
   const a = q.answer
   // Tape: one strip per part; peeled strips are remembered while this question is open.
   const [tapeOn, setTapeOn] = useTapePreference()
@@ -91,10 +92,11 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
   const scrollRef = useRef<HTMLDivElement>(null)
   const pagesRef = useRef<HTMLDivElement>(null)
   const { zoom, zoomTo } = usePanelZoom(scrollRef, pagesRef)
-  const zoomable = a.status === 'available' && a.image_paths.length > 0
+  // Only the side panel scrolls on its own; the full mark scheme page uses the browser's zoom.
+  const zoomable = !!onClose && a.status === 'available' && a.image_paths.length > 0
   return (
     <>
-      <div className="flex items-start gap-3 border-b border-rule px-5 py-4">
+      <div className={`flex items-start gap-3 border-b border-rule ${onClose ? 'px-5 py-4' : 'pb-3'}`}>
         <div className="min-w-0 flex-1">
           {title}
           <p className="m-0 mt-1 text-sm text-ink-muted">
@@ -134,16 +136,21 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
             </button>
           </div>
         )}
-        <button
-          type="button"
-          onClick={onClose}
-          aria-label="Close mark scheme"
-          className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-rule text-ink hover:border-rule-strong"
-        >
-          <X size={16} aria-hidden />
-        </button>
+        {onClose && (
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close mark scheme"
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-rule text-ink hover:border-rule-strong"
+          >
+            <X size={16} aria-hidden />
+          </button>
+        )}
       </div>
-      <div ref={scrollRef} className="min-h-0 flex-1 touch-pan-x touch-pan-y overflow-auto overscroll-contain px-5 py-5">
+      <div
+        ref={onClose ? scrollRef : undefined}
+        className={onClose ? 'min-h-0 flex-1 touch-pan-x touch-pan-y overflow-auto overscroll-contain px-5 py-5' : 'pt-4'}
+      >
         {a.status === 'available' ? (
           <div className="space-y-4">
             {imageStrips > 0 && (
@@ -185,7 +192,7 @@ function PanelBody({ question: q, onClose, title }: { question: Question; onClos
                 )}
               </div>
             )}
-            <div ref={pagesRef} className="space-y-4" style={{ width: `${zoom * 100}%` }}>
+            <div ref={pagesRef} className="space-y-4" style={zoomable ? { width: `${zoom * 100}%` } : undefined}>
             {a.image_paths.map((src, i) => {
               const tape = a.tape?.[i]
               return (

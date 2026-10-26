@@ -8,3 +8,7 @@ __pycache__/
 .env.*
 !.env.example
 python files/.cache/
+
+# Crops and PDFs are served from R2 (python files/upload_assets.py), not from git.
+/[0-9][0-9][0-9][0-9]/**/*.png
+/[0-9][0-9][0-9][0-9]/**/*.pdf

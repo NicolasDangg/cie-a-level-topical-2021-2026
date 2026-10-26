@@ -1,12 +1,20 @@
 """Regression checks for the additional subjects and all their paper variants."""
 from pathlib import Path
 import unittest
-from generate_question_assets import ROOT, parse_pdf, topic_defs, detect_starts, question_spans, classify
+from generate_question_assets import ROOT, parse_pdf, topic_defs, detect_starts, question_spans, classify, marks_in, is_filler
 from classify_new_subjects import validate_assignments
 from generate_answers import page_markers, ms_url, extract_sections
 
 
 class NewSubjects(unittest.TestCase):
+    def test_array_row_indices_are_not_printed_marks(self):
+        text = "1 10 2 [0]\n-1 5 -1 [1]\n-1 16 -1 [2]\n[4]\n[8]\nShow that x = 2. [3]"
+        self.assertEqual(marks_in(text), 15)
+
+    def test_additional_answer_page_is_filler(self):
+        self.assertTrue(is_filler("Additional page\nIf you use the following page to complete the answer to any question, the question number must be clearly shown."))
+        self.assertFalse(is_filler("Question 6 continues on the next page.\n(a) Continue the proof."))
+
     def test_numbered_marking_points_do_not_start_an_answer_section(self):
         path = ROOT / "9700/_source-pdfs/2022-Oct-Nov/ms/9700_w22_ms_41.pdf"
         sections = extract_sections(path, 10)

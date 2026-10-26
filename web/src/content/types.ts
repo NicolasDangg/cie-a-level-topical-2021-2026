@@ -31,6 +31,8 @@ export type Question = {
   image_paths: string[]
   source_pages: number[]
   source_pdf_url: string
+  /** This question cut from the paper as a vector A4 PDF, for "Download PDF". */
+  pdf_path: string | null
   /** Id of an earlier, identical question in another paper variant. */
   duplicate_of: string | null
   answer: AnswerInfo

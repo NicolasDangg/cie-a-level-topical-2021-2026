@@ -17,14 +17,15 @@
       "question_number": 1,
       "marks": 14,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-31-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-31-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-31-q01-p01-24c8417d69.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-31-q01-p02-545b83eb86.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-mj-31-q01-ebc8bd0374.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -121,7 +122,7 @@
           4
         ],
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_ms_31.pdf?download=true",
-        "mark_scheme_text": "1(a) Working: one mark for calculation of the mantissa and one mark for 3\ncalculation or use of the exponent\nExponent: one from:\n= 0.11101 × 23 // 0.11101 × 211 // 0.11101 × 103 // 0.11101 × 1011\n= 1.00011 × 23 // 1.00011 × 211 // 1.00011 × 103 // 1.00011 × 1011\n= appropriate shifting of binary point for +7.25\nMantissa: one from:\n= 111.01 (conversion to binary +7.25 – 10 bits)\n= 0111010000 (mantissa 10 bits for +7.25\n= 1000101111(one’s complement mantissa for –7.25)\n= 1000110000 (two’s complement mantissa for –7.25)\nCorrect Answer (Max 1)\nMantissa Exponent\n\n1 0 0 0 1 1 0 0 0 0 0 0 0 0 1 1\n\n1(b) One mark for working out the exponent 3\nOne mark for working out the mantissa\nOne mark for the correct answer\nExample answers\n• =1.011000111 × 27 (exponent is 7)\n• =10110001.11 // –128 + 32 + 16 + 1 + 0.5 + 0.25 // convert to positive\n01001110.01 (and add a minus sign to the answer)\n• –78.25\n\n1(c) One mark for working 3\nOne mark for correct mantissa\nOne mark for correct exponent\nExample answers\nNumber of places added to exponent for normalisation −6 for number to\nretain its value // mantissa moved 6 places left\nMantissa\n0 1 1 1 0 0 0 0 0 0\nExponent\n\n1 0 0 0 0 1\n\n1(d)(i) One mark for each correct marking point (Max 3) 3\n• Requires 11 bits / more than 10 bits to store (accurately) / reference to\nmaximum (positive) number that can be stored = 511\n• Denary 513 in binary is 1000000001 // Normalised: 0.1000000001\n• Results in overflow\n© UCLES 2021 Page 3 of 10\n\n1(d)(ii) One mark for each correct marking point (Max 2) 2\n• The number of bits for the mantissa must be increased\n• 11/12 bits mantissa and 5/4 bits exponent\nQuestion Answer Marks"
+        "mark_scheme_text": "1(a) Working: one mark for calculation of the mantissa and one mark for 3\ncalculation or use of the exponent\nExponent: one from:\n= 0.11101 × 23 // 0.11101 × 211 // 0.11101 × 103 // 0.11101 × 1011\n= 1.00011 × 23 // 1.00011 × 211 // 1.00011 × 103 // 1.00011 × 1011\n= appropriate shifting of binary point for +7.25\nMantissa: one from:\n= 111.01 (conversion to binary +7.25 – 10 bits)\n= 0111010000 (mantissa 10 bits for +7.25\n= 1000101111(one’s complement mantissa for –7.25)\n= 1000110000 (two’s complement mantissa for –7.25)\nCorrect Answer (Max 1)\nMantissa Exponent\n1 0 0 0 1 1 0 0 0 0 0 0 0 0 1 1\n\n1(b) One mark for working out the exponent 3\nOne mark for working out the mantissa\nOne mark for the correct answer\nExample answers\n• =1.011000111 × 27 (exponent is 7)\n• =10110001.11 // –128 + 32 + 16 + 1 + 0.5 + 0.25 // convert to positive\n01001110.01 (and add a minus sign to the answer)\n• –78.25\n\n1(c) One mark for working 3\nOne mark for correct mantissa\nOne mark for correct exponent\nExample answers\nNumber of places added to exponent for normalisation −6 for number to\nretain its value // mantissa moved 6 places left\nMantissa\n0 1 1 1 0 0 0 0 0 0\nExponent\n1 0 0 0 0 1\n\n1(d)(i) One mark for each correct marking point (Max 3) 3\n• Requires 11 bits / more than 10 bits to store (accurately) / reference to\nmaximum (positive) number that can be stored = 511\n• Denary 513 in binary is 1000000001 // Normalised: 0.1000000001\n• Results in overflow\n© UCLES 2021 Page 3 of 10\n\n1(d)(ii) One mark for each correct marking point (Max 2) 2\n• The number of bits for the mantissa must be increased\n• 11/12 bits mantissa and 5/4 bits exponent\nQuestion Answer Marks"
       }
     },
     {
@@ -134,12 +135,13 @@
       "question_number": 2,
       "marks": 8,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-31-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-31-q02-p01-d70614e461.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-mj-31-q02-6cba11302e.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -210,14 +212,15 @@
       "question_number": 1,
       "marks": 14,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-32-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-32-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-32-q01-p01-24c8417d69.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-32-q01-p02-545b83eb86.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-mj-32-q01-ff643cca25.pdf",
       "duplicate_of": "9618-2021-mj-31-q01",
       "answer": {
         "status": "available",
@@ -314,7 +317,7 @@
           4
         ],
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_ms_32.pdf?download=true",
-        "mark_scheme_text": "1(a) Working: one mark for calculation of the mantissa and one mark for 3\ncalculation or use of the exponent\nExponent: one from:\n= 0.11101 × 23 // 0.11101 × 211 // 0.11101 × 103 // 0.11101 × 1011\n= 1.00011 × 23 // 1.00011 × 211 // 1.00011 × 103 // 1.00011 × 1011\n= appropriate shifting of binary point for +7.25\nMantissa: one from:\n= 111.01 (conversion to binary +7.25 – 10 bits)\n= 0111010000 (mantissa 10 bits for +7.25\n= 1000101111(one’s complement mantissa for –7.25)\n= 1000110000 (two’s complement mantissa for –7.25)\nCorrect Answer (Max 1)\nMantissa Exponent\n\n1 0 0 0 1 1 0 0 0 0 0 0 0 0 1 1\n\n1(b) One mark for working out the exponent 3\nOne mark for working out the mantissa\nOne mark for the correct answer\nExample answers\n• =1.011000111 × 27 (exponent is 7)\n• =10110001.11 // –128 + 32 + 16 + 1 + 0.5 + 0.25 // convert to positive\n01001110.01 (and add a minus sign to the answer)\n• –78.25\n\n1(c) One mark for working 3\nOne mark for correct mantissa\nOne mark for correct exponent\nExample answers\nNumber of places added to exponent for normalisation −6 for number to\nretain its value // mantissa moved 6 places left\nMantissa\n0 1 1 1 0 0 0 0 0 0\nExponent\n\n1 0 0 0 0 1\n\n1(d)(i) One mark for each correct marking point (Max 3) 3\n• Requires 11 bits / more than 10 bits to store (accurately) / reference to\nmaximum (positive) number that can be stored = 511\n• Denary 513 in binary is 1000000001 // Normalised: 0.1000000001\n• Results in overflow\n© UCLES 2021 Page 3 of 10\n\n1(d)(ii) One mark for each correct marking point (Max 2) 2\n• The number of bits for the mantissa must be increased\n• 11/12 bits mantissa and 5/4 bits exponent\nQuestion Answer Marks"
+        "mark_scheme_text": "1(a) Working: one mark for calculation of the mantissa and one mark for 3\ncalculation or use of the exponent\nExponent: one from:\n= 0.11101 × 23 // 0.11101 × 211 // 0.11101 × 103 // 0.11101 × 1011\n= 1.00011 × 23 // 1.00011 × 211 // 1.00011 × 103 // 1.00011 × 1011\n= appropriate shifting of binary point for +7.25\nMantissa: one from:\n= 111.01 (conversion to binary +7.25 – 10 bits)\n= 0111010000 (mantissa 10 bits for +7.25\n= 1000101111(one’s complement mantissa for –7.25)\n= 1000110000 (two’s complement mantissa for –7.25)\nCorrect Answer (Max 1)\nMantissa Exponent\n1 0 0 0 1 1 0 0 0 0 0 0 0 0 1 1\n\n1(b) One mark for working out the exponent 3\nOne mark for working out the mantissa\nOne mark for the correct answer\nExample answers\n• =1.011000111 × 27 (exponent is 7)\n• =10110001.11 // –128 + 32 + 16 + 1 + 0.5 + 0.25 // convert to positive\n01001110.01 (and add a minus sign to the answer)\n• –78.25\n\n1(c) One mark for working 3\nOne mark for correct mantissa\nOne mark for correct exponent\nExample answers\nNumber of places added to exponent for normalisation −6 for number to\nretain its value // mantissa moved 6 places left\nMantissa\n0 1 1 1 0 0 0 0 0 0\nExponent\n1 0 0 0 0 1\n\n1(d)(i) One mark for each correct marking point (Max 3) 3\n• Requires 11 bits / more than 10 bits to store (accurately) / reference to\nmaximum (positive) number that can be stored = 511\n• Denary 513 in binary is 1000000001 // Normalised: 0.1000000001\n• Results in overflow\n© UCLES 2021 Page 3 of 10\n\n1(d)(ii) One mark for each correct marking point (Max 2) 2\n• The number of bits for the mantissa must be increased\n• 11/12 bits mantissa and 5/4 bits exponent\nQuestion Answer Marks"
       }
     },
     {
@@ -327,12 +330,13 @@
       "question_number": 2,
       "marks": 8,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-32-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-32-q02-p01-d70614e461.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-mj-32-q02-d73f911d23.pdf",
       "duplicate_of": "9618-2021-mj-31-q02",
       "answer": {
         "status": "available",
@@ -403,14 +407,15 @@
       "question_number": 1,
       "marks": 14,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-33-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-33-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-33-q01-p01-24c8417d69.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-33-q01-p02-545b83eb86.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-mj-33-q01-f6f6c837ff.pdf",
       "duplicate_of": "9618-2021-mj-31-q01",
       "answer": {
         "status": "available",
@@ -507,7 +512,7 @@
           4
         ],
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_ms_33.pdf?download=true",
-        "mark_scheme_text": "1(a) Working: one mark for calculation of the mantissa and one mark for 3\ncalculation or use of the exponent\nExponent: one from:\n= 0.11101 × 23 // 0.11101 × 211 // 0.11101 × 103 // 0.11101 × 1011\n= 1.00011 × 23 // 1.00011 × 211 // 1.00011 × 103 // 1.00011 × 1011\n= appropriate shifting of binary point for +7.25\nMantissa: one from:\n= 111.01 (conversion to binary +7.25 – 10 bits)\n= 0111010000 (mantissa 10 bits for +7.25\n= 1000101111(one’s complement mantissa for –7.25)\n= 1000110000 (two’s complement mantissa for –7.25)\nCorrect Answer (Max 1)\nMantissa Exponent\n\n1 0 0 0 1 1 0 0 0 0 0 0 0 0 1 1\n\n1(b) One mark for working out the exponent 3\nOne mark for working out the mantissa\nOne mark for the correct answer\nExample answers\n• =1.011000111 × 27 (exponent is 7)\n• =10110001.11 // –128 + 32 + 16 + 1 + 0.5 + 0.25 // convert to positive\n01001110.01 (and add a minus sign to the answer)\n• –78.25\n\n1(c) One mark for working 3\nOne mark for correct mantissa\nOne mark for correct exponent\nExample answers\nNumber of places added to exponent for normalisation −6 for number to\nretain its value // mantissa moved 6 places left\nMantissa\n0 1 1 1 0 0 0 0 0 0\nExponent\n\n1 0 0 0 0 1\n\n1(d)(i) One mark for each correct marking point (Max 3) 3\n• Requires 11 bits / more than 10 bits to store (accurately) / reference to\nmaximum (positive) number that can be stored = 511\n• Denary 513 in binary is 1000000001 // Normalised: 0.1000000001\n• Results in overflow\n© UCLES 2021 Page 3 of 10\n\n1(d)(ii) One mark for each correct marking point (Max 2) 2\n• The number of bits for the mantissa must be increased\n• 11/12 bits mantissa and 5/4 bits exponent\nQuestion Answer Marks"
+        "mark_scheme_text": "1(a) Working: one mark for calculation of the mantissa and one mark for 3\ncalculation or use of the exponent\nExponent: one from:\n= 0.11101 × 23 // 0.11101 × 211 // 0.11101 × 103 // 0.11101 × 1011\n= 1.00011 × 23 // 1.00011 × 211 // 1.00011 × 103 // 1.00011 × 1011\n= appropriate shifting of binary point for +7.25\nMantissa: one from:\n= 111.01 (conversion to binary +7.25 – 10 bits)\n= 0111010000 (mantissa 10 bits for +7.25\n= 1000101111(one’s complement mantissa for –7.25)\n= 1000110000 (two’s complement mantissa for –7.25)\nCorrect Answer (Max 1)\nMantissa Exponent\n1 0 0 0 1 1 0 0 0 0 0 0 0 0 1 1\n\n1(b) One mark for working out the exponent 3\nOne mark for working out the mantissa\nOne mark for the correct answer\nExample answers\n• =1.011000111 × 27 (exponent is 7)\n• =10110001.11 // –128 + 32 + 16 + 1 + 0.5 + 0.25 // convert to positive\n01001110.01 (and add a minus sign to the answer)\n• –78.25\n\n1(c) One mark for working 3\nOne mark for correct mantissa\nOne mark for correct exponent\nExample answers\nNumber of places added to exponent for normalisation −6 for number to\nretain its value // mantissa moved 6 places left\nMantissa\n0 1 1 1 0 0 0 0 0 0\nExponent\n1 0 0 0 0 1\n\n1(d)(i) One mark for each correct marking point (Max 3) 3\n• Requires 11 bits / more than 10 bits to store (accurately) / reference to\nmaximum (positive) number that can be stored = 511\n• Denary 513 in binary is 1000000001 // Normalised: 0.1000000001\n• Results in overflow\n© UCLES 2021 Page 3 of 10\n\n1(d)(ii) One mark for each correct marking point (Max 2) 2\n• The number of bits for the mantissa must be increased\n• 11/12 bits mantissa and 5/4 bits exponent\nQuestion Answer Marks"
       }
     },
     {
@@ -520,12 +525,13 @@
       "question_number": 2,
       "marks": 8,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-33-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-mj-33-q02-p01-d70614e461.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-May-June/9618_s21_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-mj-33-q02-220a2e9418.pdf",
       "duplicate_of": "9618-2021-mj-31-q02",
       "answer": {
         "status": "available",
@@ -596,12 +602,13 @@
       "question_number": 1,
       "marks": 7,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-31-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-31-q01-p01-87f523fa35.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-Oct-Nov/9618_w21_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-on-31-q01-7a9f4ddb58.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -658,12 +665,13 @@
       "question_number": 3,
       "marks": 4,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-31-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-31-q03-p01-ffb8dbb86e.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-Oct-Nov/9618_w21_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-on-31-q03-272619c1ad.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -720,12 +728,13 @@
       "question_number": 5,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-31-q05-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-31-q05-p01-18248ff9a9.png"
       ],
       "source_pages": [
         6
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-Oct-Nov/9618_w21_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-on-31-q05-c2509cc6cd.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -803,12 +812,13 @@
       "question_number": 1,
       "marks": 7,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-32-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-32-q01-p01-87f523fa35.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-Oct-Nov/9618_w21_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-on-32-q01-e7e87e60e0.pdf",
       "duplicate_of": "9618-2021-on-31-q01",
       "answer": {
         "status": "available",
@@ -865,12 +875,13 @@
       "question_number": 3,
       "marks": 4,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-32-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-32-q03-p01-ffb8dbb86e.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-Oct-Nov/9618_w21_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-on-32-q03-7c0eef9af5.pdf",
       "duplicate_of": "9618-2021-on-31-q03",
       "answer": {
         "status": "available",
@@ -927,12 +938,13 @@
       "question_number": 5,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-32-q05-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2021-on-32-q05-p01-18248ff9a9.png"
       ],
       "source_pages": [
         6
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-Oct-Nov/9618_w21_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2021-on-32-q05-ddcd0734f6.pdf",
       "duplicate_of": "9618-2021-on-31-q05",
       "answer": {
         "status": "available",
@@ -1010,14 +1022,15 @@
       "question_number": 1,
       "marks": 8,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-31-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-31-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-31-q01-p01-db0b6f31e5.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-31-q01-p02-0264dfd5a7.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-May-June/9618_s22_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2022-mj-31-q01-d6e97060e0.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1109,14 +1122,15 @@
       "question_number": 1,
       "marks": 8,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-33-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-33-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-33-q01-p01-db0b6f31e5.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-mj-33-q01-p02-0264dfd5a7.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-May-June/9618_s22_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2022-mj-33-q01-11347f1bdc.pdf",
       "duplicate_of": "9618-2022-mj-31-q01",
       "answer": {
         "status": "available",
@@ -1208,14 +1222,15 @@
       "question_number": 1,
       "marks": 9,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p01-af9ce8d510.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q01-p02-b8ea2ed63c.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-Oct-Nov/9618_w22_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2022-on-31-q01-a9391f62f2.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1279,14 +1294,15 @@
       "question_number": 3,
       "marks": 8,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q03-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q03-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q03-p01-e599d19cd4.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-31-q03-p02-2b049bc2e8.png"
       ],
       "source_pages": [
         4,
         5
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-Oct-Nov/9618_w22_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2022-on-31-q03-72e6468b74.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1375,12 +1391,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q01-p01-259273d589.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-Oct-Nov/9618_w22_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2022-on-32-q01-8fc58da700.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1431,7 +1448,7 @@
           4
         ],
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-Oct-Nov/9618_w22_ms_32.pdf?download=true",
-        "mark_scheme_text": "1(a) Mantissa Exponent 1\n0 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1\n\n1(b) Two marks for working 3\n• correct calculation of exponent seen\n• correct application of exponent to mantissa seen\nOne mark for correct answer\nWorking:\n= 1.0110010011  29 //exponent = 9\n= 1011001001.1 (moving bp 9 places to right) // evaluate two’s complement\nFor example: –512 + 128 + 64 + 8 + 1 + 0.5\nAnswer:\n–310.5 // –3101/"
+        "mark_scheme_text": "1(a) Mantissa Exponent 1\n0 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1\n\n1(b) Two marks for working 3\n• correct calculation of exponent seen\n• correct application of exponent to mantissa seen\nOne mark for correct answer\nWorking:\n= 1.0110010011  29 //exponent = 9\n= 1011001001.1 (moving bp 9 places to right) // evaluate two’s complement\nFor example: –512 + 128 + 64 + 8 + 1 + 0.5\nAnswer:\n–310.5 // –3101/\n2\n\n1(c) One mark per point 2\n• Following an arithmetic/logical operation\n• … the result is too small to be precisely represented in the available system // When the number of bits is not enough /\ntoo small for the computer’s allocated word size / to represent the binary number\nQuestion Answer Marks"
       }
     },
     {
@@ -1444,14 +1461,15 @@
       "question_number": 4,
       "marks": 10,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q04-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q04-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q04-p01-88e437ca6c.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-32-q04-p02-b79deb8527.png"
       ],
       "source_pages": [
         4,
         5
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-Oct-Nov/9618_w22_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2022-on-32-q04-b893dee6c7.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1526,14 +1544,15 @@
       "question_number": 1,
       "marks": 9,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-33-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-33-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-33-q01-p01-af9ce8d510.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-33-q01-p02-b8ea2ed63c.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-Oct-Nov/9618_w22_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2022-on-33-q01-5d844530ee.pdf",
       "duplicate_of": "9618-2022-on-31-q01",
       "answer": {
         "status": "available",
@@ -1597,14 +1616,15 @@
       "question_number": 3,
       "marks": 8,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-33-q03-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-33-q03-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-33-q03-p01-e599d19cd4.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2022-on-33-q03-p02-2b049bc2e8.png"
       ],
       "source_pages": [
         4,
         5
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2022-Oct-Nov/9618_w22_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2022-on-33-q03-21a86deafb.pdf",
       "duplicate_of": "9618-2022-on-31-q03",
       "answer": {
         "status": "available",
@@ -1693,14 +1713,15 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-31-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-31-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-31-q01-p01-db224a1e9b.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-31-q01-p02-542300970a.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-May-June/9618_s23_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-mj-31-q01-3f0385466f.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1757,12 +1778,13 @@
       "question_number": 3,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-31-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-31-q03-p01-86d3cd356d.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-May-June/9618_s23_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-mj-31-q03-51e48077c9.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1833,12 +1855,13 @@
       "question_number": 4,
       "marks": 4,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-31-q04-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-31-q04-p01-9aca070fca.png"
       ],
       "source_pages": [
         5
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-May-June/9618_s23_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-mj-31-q04-bf5ca55408.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1909,12 +1932,13 @@
       "question_number": 1,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-32-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-32-q01-p01-8885f71cd7.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-May-June/9618_s23_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-mj-32-q01-5f1ef24c00.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -1978,12 +2002,13 @@
       "question_number": 2,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-32-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-32-q02-p01-abd617691a.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-May-June/9618_s23_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-mj-32-q02-1c4c0539ab.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -2047,14 +2072,15 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-33-q01-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-33-q01-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-33-q01-p01-db224a1e9b.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-33-q01-p02-542300970a.png"
       ],
       "source_pages": [
         2,
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-May-June/9618_s23_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-mj-33-q01-bf80f9b15b.pdf",
       "duplicate_of": "9618-2023-mj-31-q01",
       "answer": {
         "status": "available",
@@ -2111,12 +2137,13 @@
       "question_number": 3,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-33-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-33-q03-p01-86d3cd356d.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-May-June/9618_s23_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-mj-33-q03-db2720ff9e.pdf",
       "duplicate_of": "9618-2023-mj-31-q03",
       "answer": {
         "status": "available",
@@ -2187,12 +2214,13 @@
       "question_number": 4,
       "marks": 4,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-33-q04-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-mj-33-q04-p01-9aca070fca.png"
       ],
       "source_pages": [
         5
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-May-June/9618_s23_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-mj-33-q04-05282b5e7f.pdf",
       "duplicate_of": "9618-2023-mj-31-q04",
       "answer": {
         "status": "available",
@@ -2263,12 +2291,13 @@
       "question_number": 1,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-31-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-31-q01-p01-bf9c62bb1c.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-31-q01-fb5a40100d.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -2332,12 +2361,13 @@
       "question_number": 3,
       "marks": 4,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-31-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-31-q03-p01-0c86dbc155.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-31-q03-989c93ac20.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -2401,12 +2431,13 @@
       "question_number": 4,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-31-q04-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-31-q04-p01-f0ae736c7d.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-31-q04-5837792b82.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -2470,12 +2501,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-32-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-32-q01-p01-ac794e367a.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-32-q01-02856b3585.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -2526,7 +2558,7 @@
           3
         ],
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_ms_32.pdf?download=true",
-        "mark_scheme_text": "1(a) One mark per mark point (Max 1) 3\n• conversion of −96.75 to binary e.g., positive 96.75, flip the bits + 1 to give\n10011111.01\n// –128 + 16 + 8 + 4 + 2 + 1 + 0.25 / ¼ seen\nOne mark per mark point (Max 2)\n• correct mantissa\n• correct exponent\nMantissa Exponent\n\n1 0 0 1 1 1 1 1 0 1 0 0 0 1 1 1\n\n1(b) One mark per mark point (Max 3) 3\nMP1 Real numbers (can) have a fractional part (such as 1/3 and ½) / (such\nas 0.4 and 0.25)\nMP2 The fixed length of the storage means that you can’t store very large /\nvery small numbers\nMP3 Binary numbers represent numbers based on powers of 2, with limited\nfractional representations such as 1/2, 1/4, 1/8, 1/16, etc.\nMP4 It isn’t possible to store all fractions with the level of precision provided\nby this system\nMP5 …the fractional part of the number is as close as possible within these\nconstraints.\nQuestion Answer Marks"
+        "mark_scheme_text": "1(a) One mark per mark point (Max 1) 3\n• conversion of −96.75 to binary e.g., positive 96.75, flip the bits + 1 to give\n10011111.01\n// –128 + 16 + 8 + 4 + 2 + 1 + 0.25 / ¼ seen\nOne mark per mark point (Max 2)\n• correct mantissa\n• correct exponent\nMantissa Exponent\n1 0 0 1 1 1 1 1 0 1 0 0 0 1 1 1\n\n1(b) One mark per mark point (Max 3) 3\nMP1 Real numbers (can) have a fractional part (such as 1/3 and ½) / (such\nas 0.4 and 0.25)\nMP2 The fixed length of the storage means that you can’t store very large /\nvery small numbers\nMP3 Binary numbers represent numbers based on powers of 2, with limited\nfractional representations such as 1/2, 1/4, 1/8, 1/16, etc.\nMP4 It isn’t possible to store all fractions with the level of precision provided\nby this system\nMP5 …the fractional part of the number is as close as possible within these\nconstraints.\nQuestion Answer Marks"
       }
     },
     {
@@ -2539,12 +2571,13 @@
       "question_number": 2,
       "marks": 4,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-32-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-32-q02-p01-e3de25837e.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-32-q02-6e488c9392.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -2608,12 +2641,13 @@
       "question_number": 3,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-32-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-32-q03-p01-d9c5ce63c3.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-32-q03-e34a8792ca.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -2716,12 +2750,13 @@
       "question_number": 1,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-33-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-33-q01-p01-bf9c62bb1c.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-33-q01-5c0bfc5aa6.pdf",
       "duplicate_of": "9618-2023-on-31-q01",
       "answer": {
         "status": "available",
@@ -2785,12 +2820,13 @@
       "question_number": 3,
       "marks": 4,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-33-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-33-q03-p01-0c86dbc155.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-33-q03-d3407a375f.pdf",
       "duplicate_of": "9618-2023-on-31-q03",
       "answer": {
         "status": "available",
@@ -2854,12 +2890,13 @@
       "question_number": 4,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-33-q04-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2023-on-33-q04-p01-f0ae736c7d.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2023-Oct-Nov/9618_w23_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2023-on-33-q04-fbfaece059.pdf",
       "duplicate_of": "9618-2023-on-31-q04",
       "answer": {
         "status": "available",
@@ -2923,12 +2960,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q01-p01-fbc6141ebc.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-31-q01-e7a28406eb.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -2965,7 +3003,7 @@
           4
         ],
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_ms_31.pdf?download=true",
-        "mark_scheme_text": "1(a) One mark per mark point (Max 3) 3\nMP1 conversion of exponent 001001 to 9\nMP2 application of exponent to mantissa to go from 0.100111100 to 100111100 // 256 + 32 + 16 + 8 + 4 seen // 64/128\n+ 8/128 + 4/128 + 2/128 + 1/128 = 79/128 // 1/2 + 1/16 + 1/32 + 1/64 + 1/128 = 79/128\nMP3 correct answer = 316\n\n1(b) One mark per mark point (Max 3) 3\nMP1 number converted to binary 10011001.01 // number converted to positive 102.75, reversed bits and 1 added.\n(0)1100110.11  10011001.00  10011001.01 // -128 + 16 + 8 + 1 + 0.25 = –102.75\nMP2 exponent = 7 // Moving binary point the correct number of places\nMP3 correct answer\nMantissa Exponent\n\n1 0 0 1 1 0 0 1 0 1 0 0 0 1 1 1\n© Cambridge University Press & Assessment 2024 Page 4 of 14"
+        "mark_scheme_text": "1(a) One mark per mark point (Max 3) 3\nMP1 conversion of exponent 001001 to 9\nMP2 application of exponent to mantissa to go from 0.100111100 to 100111100 // 256 + 32 + 16 + 8 + 4 seen // 64/128\n+ 8/128 + 4/128 + 2/128 + 1/128 = 79/128 // 1/2 + 1/16 + 1/32 + 1/64 + 1/128 = 79/128\nMP3 correct answer = 316\n\n1(b) One mark per mark point (Max 3) 3\nMP1 number converted to binary 10011001.01 // number converted to positive 102.75, reversed bits and 1 added.\n(0)1100110.11  10011001.00  10011001.01 // -128 + 16 + 8 + 1 + 0.25 = –102.75\nMP2 exponent = 7 // Moving binary point the correct number of places\nMP3 correct answer\nMantissa Exponent\n1 0 0 1 1 0 0 1 0 1 0 0 0 1 1 1\n© Cambridge University Press & Assessment 2024 Page 4 of 14"
       }
     },
     {
@@ -2978,14 +3016,15 @@
       "question_number": 3,
       "marks": 7,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q03-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q03-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q03-p01-8dbc3a28a3.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q03-p02-98b041f9a2.png"
       ],
       "source_pages": [
         3,
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-31-q03-9e90437309.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3035,12 +3074,13 @@
       "question_number": 4,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q04-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-31-q04-p01-45d0a5786e.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-31-q04-4822bda322.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3104,12 +3144,13 @@
       "question_number": 1,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-32-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-32-q01-p01-4d4f735a06.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-32-q01-8b78046b71.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3180,12 +3221,13 @@
       "question_number": 3,
       "marks": 7,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-32-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-32-q03-p01-8e9a3328e1.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-32-q03-984d470ab3.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3249,12 +3291,13 @@
       "question_number": 7,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-32-q07-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-32-q07-p01-b4fcbb3990.png"
       ],
       "source_pages": [
         8
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-32-q07-0e6dc4b8a3.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3343,12 +3386,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q01-p01-a2caf6307b.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-33-q01-dbb19a6110.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3385,7 +3429,7 @@
           4
         ],
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_ms_33.pdf?download=true",
-        "mark_scheme_text": "1(a) One mark per mark point (Max 3) 3\nMP1 conversion of exponent 001001 to 9\nMP2 application of exponent to mantissa to go from 0.100111100 to 100111100 // 256 + 32 + 16 + 8 + 4 seen // 64/128\n+ 8/128 + 4/128 + 2/128 + 1/128 = 79/128 // 1/2 + 1/16 + 1/32 + 1/64 + 1/128 = 79/128\nMP3 correct answer = 316\n\n1(b) One mark per mark point (Max 3) 3\nMP1 number converted to binary 10011001.01 // number converted to positive 102.75, reversed bits and 1 added.\n(0)1100110.11  10011001.00  10011001.01 // -128 + 16 + 8 + 1 + 0.25 = –102.75\nMP2 exponent = 7 // Moving binary point the correct number of places\nMP3 correct answer\nMantissa Exponent\n\n1 0 0 1 1 0 0 1 0 1 0 0 0 1 1 1\n© Cambridge University Press & Assessment 2024 Page 4 of 14"
+        "mark_scheme_text": "1(a) One mark per mark point (Max 3) 3\nMP1 conversion of exponent 001001 to 9\nMP2 application of exponent to mantissa to go from 0.100111100 to 100111100 // 256 + 32 + 16 + 8 + 4 seen // 64/128\n+ 8/128 + 4/128 + 2/128 + 1/128 = 79/128 // 1/2 + 1/16 + 1/32 + 1/64 + 1/128 = 79/128\nMP3 correct answer = 316\n\n1(b) One mark per mark point (Max 3) 3\nMP1 number converted to binary 10011001.01 // number converted to positive 102.75, reversed bits and 1 added.\n(0)1100110.11  10011001.00  10011001.01 // -128 + 16 + 8 + 1 + 0.25 = –102.75\nMP2 exponent = 7 // Moving binary point the correct number of places\nMP3 correct answer\nMantissa Exponent\n1 0 0 1 1 0 0 1 0 1 0 0 0 1 1 1\n© Cambridge University Press & Assessment 2024 Page 4 of 14"
       }
     },
     {
@@ -3398,14 +3442,15 @@
       "question_number": 3,
       "marks": 7,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q03-p01.png",
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q03-p02.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q03-p01-29d63d196e.png",
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q03-p02-76b3c17d00.png"
       ],
       "source_pages": [
         3,
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-33-q03-ad2b0a4a4c.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3455,12 +3500,13 @@
       "question_number": 4,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q04-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-mj-33-q04-p01-d82e0c40c0.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-May-June/9618_s24_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-mj-33-q04-086e070dc8.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3524,12 +3570,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-31-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-31-q01-p01-cad714823f.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-31-q01-4077f31969.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3579,12 +3626,13 @@
       "question_number": 5,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-31-q05-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-31-q05-p01-e346d6918e.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-31-q05-4d3d9a74b8.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3641,12 +3689,13 @@
       "question_number": 6,
       "marks": 7,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-31-q06-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-31-q06-p01-f672f8dc06.png"
       ],
       "source_pages": [
         5
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-31-q06-ca0cb1d78b.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3728,12 +3777,13 @@
       "question_number": 2,
       "marks": 3,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q02-p01-4a5209362a.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-32-q02-7aa77f938b.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3797,12 +3847,13 @@
       "question_number": 3,
       "marks": 7,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q03-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q03-p01-5ba43f0bef.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-32-q03-f8b13b2033.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3866,12 +3917,13 @@
       "question_number": 4,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q04-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-32-q04-p01-b0d208eb75.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-32-q04-ab7a6d3582.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -3921,12 +3973,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-33-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-33-q01-p01-cad714823f.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-33-q01-b414265a27.pdf",
       "duplicate_of": "9618-2024-on-31-q01",
       "answer": {
         "status": "available",
@@ -3976,12 +4029,13 @@
       "question_number": 5,
       "marks": 5,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-33-q05-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-33-q05-p01-e346d6918e.png"
       ],
       "source_pages": [
         4
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-33-q05-4aacbcc3f0.pdf",
       "duplicate_of": "9618-2024-on-31-q05",
       "answer": {
         "status": "available",
@@ -4038,12 +4092,13 @@
       "question_number": 6,
       "marks": 7,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-33-q06-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2024-on-33-q06-p01-f672f8dc06.png"
       ],
       "source_pages": [
         5
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2024-Oct-Nov/9618_w24_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2024-on-33-q06-739e52d3c1.pdf",
       "duplicate_of": "9618-2024-on-31-q06",
       "answer": {
         "status": "available",
@@ -4125,12 +4180,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-31-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-31-q01-p01-0d2aacd948.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-May-June/9618_s25_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-mj-31-q01-47ee47de24.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4180,12 +4236,13 @@
       "question_number": 2,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-31-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-31-q02-p01-8b8bfc0af0.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-May-June/9618_s25_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-mj-31-q02-ce82a2d188.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4235,12 +4292,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-32-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-32-q01-p01-d1701a08dd.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-May-June/9618_s25_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-mj-32-q01-d8dda1ab64.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4304,12 +4362,13 @@
       "question_number": 2,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-32-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-32-q02-p01-0238323006.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-May-June/9618_s25_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-mj-32-q02-81a2100ef1.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4405,12 +4464,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-33-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-33-q01-p01-b47416aa53.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-May-June/9618_s25_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-mj-33-q01-6a2474d2b7.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4460,12 +4520,13 @@
       "question_number": 2,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-33-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-mj-33-q02-p01-cfb92137b3.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-May-June/9618_s25_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-mj-33-q02-f304063569.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4522,12 +4583,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-31-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-31-q01-p01-c4859aeb25.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-on-31-q01-765fd49ecd.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4598,12 +4660,13 @@
       "question_number": 2,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-31-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-31-q02-p01-b2b3a53b53.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_qp_31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-on-31-q02-77cdd83c19.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4699,12 +4762,13 @@
       "question_number": 1,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-32-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-32-q01-p01-06bc329c3d.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-on-32-q01-aafa46e0fa.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4768,12 +4832,13 @@
       "question_number": 2,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-32-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-32-q02-p01-f0743dc268.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_qp_32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-on-32-q02-188e35995c.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4823,12 +4888,13 @@
       "question_number": 1,
       "marks": 8,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-33-q01-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-33-q01-p01-5a38428704.png"
       ],
       "source_pages": [
         2
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-on-33-q01-fc0f7019f5.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
@@ -4885,12 +4951,13 @@
       "question_number": 2,
       "marks": 6,
       "image_paths": [
-        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-33-q02-p01.png"
+        "/9618/9618-topic-13-data-representation/assets/9618-2025-on-33-q02-p01-c4a371827b.png"
       ],
       "source_pages": [
         3
       ],
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_qp_33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2025-on-33-q02-e3c695a23a.pdf",
       "duplicate_of": null,
       "answer": {
         "status": "available",
