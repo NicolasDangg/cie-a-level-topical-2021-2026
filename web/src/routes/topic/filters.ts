@@ -54,7 +54,7 @@ export function filterOptions(questions: Question[]) {
   const sessions = count((q) => q.session_code)
   const papers = count((q) => q.variant)
   return {
-    years: [...years].sort(([a], [b]) => a.localeCompare(b)).map(([value, n]) => ({ value, label: value, count: n })),
+    years: [...years].sort(([a], [b]) => b.localeCompare(a)).map(([value, n]) => ({ value, label: value, count: n })),
     sessions: SESSION_ORDER.filter((s) => sessions.has(s)).map((s) => ({ value: s, label: SESSION_LABELS[s], count: sessions.get(s)! })),
     papers: [...papers].sort(([a], [b]) => a.localeCompare(b)).map(([value, n]) => ({ value, label: value, count: n })),
   }

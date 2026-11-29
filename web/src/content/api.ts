@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import type { SubjectIndex, TopicFile } from './types'
+import type { Question, SubjectIndex, TopicFile } from './types'
 
 export const SCHEMA = 'topicalpaper-content/v2'
 
@@ -61,8 +61,22 @@ function fetchJson<T>(url: string): Promise<T> {
 }
 
 export const loadSubject = (subject: string) => fetchJson<SubjectIndex>(`/content/${subject}/index.json`)
+// Newest papers first: by year, then session (Oct/Nov, May/June, March). Within
+// a session the file's order (paper variant, then question number) is kept.
+const SESSION_RANK: Record<Question['session_code'], number> = { on: 0, mj: 1, m: 2 }
+export const newestFirst = (a: Question, b: Question) =>
+  b.year - a.year || SESSION_RANK[a.session_code] - SESSION_RANK[b.session_code]
+
+const sortedTopics = new WeakMap<TopicFile, TopicFile>()
 export const loadTopic = (subject: string, slug: string) =>
-  fetchJson<TopicFile>(`/content/${subject}/topics/${encodeURIComponent(slug)}.json`)
+  fetchJson<TopicFile>(`/content/${subject}/topics/${encodeURIComponent(slug)}.json`).then((file) => {
+    let sorted = sortedTopics.get(file)
+    if (!sorted) {
+      sorted = { ...file, questions: [...file.questions].sort(newestFirst) }
+      sortedTopics.set(file, sorted)
+    }
+    return sorted
+  })
 
 export type Resource<T> =
   | { status: 'loading' }
