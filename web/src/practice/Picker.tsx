@@ -1,12 +1,12 @@
-import { ArrowRight, FileDown, Minus, Plus } from 'lucide-react'
+import { ArrowRight, FileCheck, FileDown, Minus, Plus } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router'
 import { AppShell, PageError, PageLoading } from '../components/AppShell'
 import { SUBJECTS, isSubject, loadSubject, loadTopic, useResource } from '../content/api'
-import { mergeQuestionPdfs, savePdf } from '../lib/question-pdf'
+import { mergeMarkSchemes, mergeQuestionPdfs, savePdf } from '../lib/question-pdf'
 import { classicHref } from '../lib/view-choice'
 import { readDone } from './answers'
-import type { TopicFile } from '../content/types'
+import type { Question, TopicFile } from '../content/types'
 import { MAX_SET, MINUTES_PER_MARK, loadPractice, pickSet, setHref, topicsLabel, yearOf, type Mode, type Order } from './data'
 
 const MODES: { id: Mode; label: string; desc: string }[] = [
@@ -95,6 +95,9 @@ function SetBuilder({
   const [mode, setMode] = useState<Mode>('test')
   const [preferUnseen, setPreferUnseen] = useState(true)
   const [pdf, setPdf] = useState<PdfState>({ kind: 'idle' })
+  const [scheme, setScheme] = useState<PdfState>({ kind: 'idle' })
+  // The questions in the last PDF built, so its mark scheme matches the same random draw.
+  const [built, setBuilt] = useState<{ questions: Question[]; title: string; filename: string } | null>(null)
   const [order, setOrder] = useState<Order>('random')
   // Optional year range; both ends included.
   const [from, setFrom] = useState(years[0])
@@ -167,16 +170,33 @@ function SetBuilder({
       const label = topicsLabel(loaded.map((f) => f.topic.label)) + range
       const suffix = !yearsLimited ? '' : from === to ? `-${from}` : `-${from}-${to}`
       const filename = `${chosen.length === 1 ? chosen[0].slug : `${subject}-practice-set`}${suffix}.pdf`
-      const bytes = await mergeQuestionPdfs(questions, `${subject} ${subjectName} · ${label}`, (n) =>
-        setPdf({ kind: 'working', done: n, total: questions.length }),
-      )
+      const title = `${subject} ${subjectName} · ${label}`
+      const bytes = await mergeQuestionPdfs(questions, title, (n) => setPdf({ kind: 'working', done: n, total: questions.length }))
       savePdf(bytes, filename)
+      setBuilt({ questions, title, filename })
+      setScheme({ kind: 'idle' })
       setPdf({ kind: 'idle' })
     } catch {
       setPdf({ kind: 'error', message: "The PDF couldn't be made. Check your connection and try again." })
     }
   }
   const working = pdf.kind === 'working'
+
+  const buildMarkScheme = async () => {
+    if (!built) return
+    const total = new Set(built.questions.flatMap((q) => q.answer.image_paths)).size
+    setScheme({ kind: 'working', done: 0, total })
+    try {
+      const bytes = await mergeMarkSchemes(built.questions, `${built.title} · Mark scheme`, `${subject} ${subjectName}`, (n) =>
+        setScheme({ kind: 'working', done: n, total }),
+      )
+      savePdf(bytes, built.filename.replace(/\.pdf$/, '-mark-scheme.pdf'))
+      setScheme({ kind: 'idle' })
+    } catch {
+      setScheme({ kind: 'error', message: "The mark scheme couldn't be made. Check your connection and try again." })
+    }
+  }
+  const schemeWorking = scheme.kind === 'working'
 
   return (
     <div className="grid lg:min-h-[calc(100dvh-3.5rem)] lg:grid-cols-[15rem_minmax(0,1fr)_24rem]">
@@ -386,6 +406,26 @@ function SetBuilder({
               <span role="status" className={pdf.kind === 'error' ? 'text-center text-sm text-ink-muted' : 'sr-only'}>
                 {pdf.kind === 'error' ? pdf.message : working ? 'Preparing PDF' : ''}
               </span>
+              {built && (
+                <>
+                  <button
+                    type="button"
+                    onClick={buildMarkScheme}
+                    disabled={schemeWorking || working}
+                    aria-busy={schemeWorking}
+                    className="flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-rule-strong bg-paper text-[15px] font-medium text-ink hover:bg-desk disabled:cursor-not-allowed disabled:opacity-50 aria-busy:cursor-progress"
+                  >
+                    <FileCheck size={16} aria-hidden />
+                    {schemeWorking ? `Preparing ${scheme.done}/${scheme.total}` : 'Download mark scheme'}
+                  </button>
+                  <p className="m-0 text-center text-xs text-ink-muted">
+                    For the {built.questions.length} question{built.questions.length === 1 ? '' : 's'} in the PDF you just built.
+                  </p>
+                  <span role="status" className={scheme.kind === 'error' ? 'text-center text-sm text-ink-muted' : 'sr-only'}>
+                    {scheme.kind === 'error' ? scheme.message : schemeWorking ? 'Preparing mark scheme' : ''}
+                  </span>
+                </>
+              )}
               <button
                 type="button"
                 onClick={start}
