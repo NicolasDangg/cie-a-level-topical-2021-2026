@@ -9,7 +9,7 @@ import type { ExtractedQuestion, Question, TopicFile } from '../content/types'
 import { useMediaQuery } from '../lib/media'
 import { AnswerPanel } from '../routes/topic/AnswerPanel'
 import { markDone, partIsAnswered, readAnswers, useQuestionAnswers, useSetState, type PartAnswer, type QuestionAnswers, type SetState } from './answers'
-import { MINUTES_PER_MARK, loadQuestion, readSetSpec, setHref, type SetSpec } from './data'
+import { MINUTES_PER_MARK, loadQuestion, readSetSpec, setHref, setTopics, topicsLabel, type SetSpec } from './data'
 import { InlineAnswer } from './InlineAnswer'
 import { drawingTarget, partSummary } from './parts'
 import { PracticeQuestion } from './PracticeQuestion'
@@ -18,12 +18,22 @@ import { PracticeQuestion } from './PracticeQuestion'
 export function useSetData(spec: SetSpec | null) {
   return useResource(`set:${spec ? setHref(spec) : 'none'}`, async () => {
     if (!spec) throw new Error('no set')
-    const [topic, questions] = await Promise.all([
-      loadTopic(spec.subject, spec.topic),
+    const [topics, questions] = await Promise.all([
+      Promise.all(setTopics(spec).map((slug) => loadTopic(spec.subject, slug))),
       Promise.all(spec.ids.map((id) => loadQuestion(spec.subject, id))),
     ])
-    return { topic, questions }
+    return { topic: mergeTopics(topics), questions }
   })
+}
+
+/** A set drawn from several topics reads as one topic: their questions together, under a joined label. */
+function mergeTopics(topics: TopicFile[]): TopicFile {
+  if (topics.length === 1) return topics[0]
+  return {
+    ...topics[0],
+    topic: { number: null, label: topicsLabel(topics.map((t) => t.topic.label)), slug: topics.map((t) => t.topic.slug).join(',') },
+    questions: topics.flatMap((t) => t.questions),
+  }
 }
 
 export const setStoreKey = (spec: SetSpec) => `${spec.mode}:${spec.ids.join(',')}`
@@ -76,7 +86,7 @@ function PublicSet({ spec, topic, questions }: { spec: SetSpec; topic: TopicFile
       useAnswers={useQuestionAnswers}
       readAnswers={readAnswers}
       onSubmit={submit}
-      leaveHref={`/practice?subject=${spec.subject}&topic=${spec.topic}`}
+      leaveHref={`/practice?subject=${spec.subject}&topic=${encodeURIComponent(spec.topic)}`}
     />
   )
 }

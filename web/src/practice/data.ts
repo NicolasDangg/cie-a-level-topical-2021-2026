@@ -42,7 +42,16 @@ export const loadPractice = (subject: string) => fetchChecked<PracticeIndex>(`/c
 export const loadQuestion = (subject: string, id: string) =>
   fetchChecked<ExtractedQuestion>(`/content/${subject}/questions/${encodeURIComponent(id)}.json`, QUESTION_SCHEMA)
 
+/** `topic` is one topic slug, or several joined by commas for a set drawn from more than one. */
 export type SetSpec = { subject: string; topic: string; ids: string[]; mode: Mode }
+
+export const setTopics = (spec: Pick<SetSpec, 'topic'>) => spec.topic.split(',').filter(Boolean)
+
+/** "Kinematics", "Kinematics · Forces", or "Kinematics + 2 more topics". */
+export function topicsLabel(labels: string[]): string {
+  if (labels.length <= 2) return labels.join(' · ')
+  return `${labels[0]} + ${labels.length - 1} more topics`
+}
 
 const ID = /^\d{4}-20\d\d-(?:m|mj|on)-\d\d-q\d\d$/
 
@@ -69,5 +78,22 @@ export function drawSet(pool: { id: string }[], count: number, seen: Set<string>
     ;[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]]
   }
   const ordered = preferUnseen ? [...shuffled.filter((id) => !seen.has(id)), ...shuffled.filter((id) => seen.has(id))] : shuffled
+  return ordered.slice(0, count)
+}
+
+/** Which questions a set takes: a random draw, or the newest papers first. */
+export type Order = 'random' | 'newest'
+
+const SESSION_RANK: Record<string, number> = { on: 0, mj: 1, m: 2 }
+/** A question id's year, e.g. 2025 for 9702-2025-on-42-q01. */
+export const yearOf = (id: string) => Number(id.slice(5, 9))
+const newestIdFirst = (a: string, b: string) =>
+  yearOf(b) - yearOf(a) || (SESSION_RANK[a.split('-')[2]] ?? 9) - (SESSION_RANK[b.split('-')[2]] ?? 9) || a.localeCompare(b)
+
+/** `count` questions without repeats, at random or newest first; unseen ones first when asked. */
+export function pickSet(pool: { id: string }[], count: number, seen: Set<string>, preferUnseen: boolean, order: Order): string[] {
+  if (order === 'random') return drawSet(pool, count, seen, preferUnseen)
+  const sorted = pool.map((q) => q.id).sort(newestIdFirst)
+  const ordered = preferUnseen ? [...sorted.filter((id) => !seen.has(id)), ...sorted.filter((id) => seen.has(id))] : sorted
   return ordered.slice(0, count)
 }

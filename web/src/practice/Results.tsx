@@ -148,10 +148,10 @@ function ResultsView({ spec, topic, questions }: { spec: SetSpec; topic: TopicFi
               </button>
             )}
             <Link
-              to={`/practice?subject=${spec.subject}&topic=${spec.topic}`}
+              to={`/practice?subject=${spec.subject}&topic=${encodeURIComponent(spec.topic)}`}
               className="flex h-11 items-center justify-center rounded-lg border border-ink text-sm font-medium text-ink no-underline"
             >
-              New set from this topic
+              New set from {spec.topic.includes(',') ? 'these topics' : 'this topic'}
             </Link>
             <Link to="/practice" className="mt-1 text-center text-sm text-ink-muted underline decoration-rule-strong underline-offset-2">
               Pick another topic
