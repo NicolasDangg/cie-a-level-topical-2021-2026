@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 SCHEMA = "topicalpaper-content/v2"
 # Pinned totals (carried over from test_answer_links.py, 9990 added).
-EXPECTED_COUNTS = {"9702": 484, "9618": 407, "9990": 1007, "9231": 1009, "9700": 511, "9701": 443}
+EXPECTED_COUNTS = {"9702": 484, "9618": 449, "9990": 1007, "9231": 1009, "9700": 511, "9701": 443}
 # Printed paper totals, by paper number. A question's marks are summed from its
 # text, so a total that doesn't match means marks were misread. 9990 isn't
 # checked: its papers print questions for options a student doesn't answer.

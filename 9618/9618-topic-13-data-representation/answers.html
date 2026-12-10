@@ -25,7 +25,7 @@ header { border-bottom: 1.5pt solid #17202a; padding-bottom: 4mm; margin-bottom:
 </style>
 </head><body>
 <p class='view-switch'><a href='/app/9618/9618-topic-13-data-representation'>Try the new view &#8594;</a></p><script>if(window.self!==window.top)document.documentElement.className+=' framed';(function(){var a=document.querySelector('.view-switch a');if(a&&location.hash)a.href+='?answers='+location.hash.slice(1)})()</script>
-<header><h1>Data representation</h1><div class='meta'>9618 Computer Science · official mark-scheme answers · 67 questions</div></header>
+<header><h1>Data representation</h1><div class='meta'>9618 Computer Science · official mark-scheme answers · 76 questions</div></header>
 <article class='question' id='9618-2021-mj-31-q01'>
 <div class='question-head'><h2>9618-2021-mj-31-q01</h2><div class='meta'>May/June 2021 · Paper 31 · Question 1 · 14 marks</div></div>
 <div class='answer-images'>
@@ -1812,5 +1812,269 @@ MP3 … leading to the most significant bits of the mantissa/exponent
 being lost (which is an overflow).
 Question Answer Marks Guidance</div>
 <p class='note'>Official mark scheme pages: 7 · <a href='https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-31-q01'>
+<div class='question-head'><h2>9618-2026-mj-31-q01</h2><div class='meta'>May/June 2026 · Paper 31 · Question 1 · 5 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_31-p05.png' alt='9618-2026-mj-31-q01 official mark scheme page'>
+</div>
+<div class='answer-text'>1(a) One mark per correct data type (Max 2) 2 Do not allow record.
+set
+class / object
+
+1(b)(i) A user-defined data type that is used to reference a memory location 1 Do not allow point/pointer as the
+purpose.
+
+1(b)(ii) One mark per mark point (Max 2) 2
+MP1 TYPE Word
+MP2 = ^STRING
+Example answer:
+TYPE Word = ^STRING
+Question Answer Marks Guidance</div>
+<p class='note'>Official mark scheme pages: 5 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-31-q02'>
+<div class='question-head'><h2>9618-2026-mj-31-q02</h2><div class='meta'>May/June 2026 · Paper 31 · Question 2 · 6 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_31-p05.png' alt='9618-2026-mj-31-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_31-p06.png' alt='9618-2026-mj-31-q02 official mark scheme page'>
+</div>
+<div class='answer-text'>2(a) One mark for an appropriate use of random file organisation (Max 1) 1 Do not allow DBMS.
+Booking systems e.g. airline Do not allow definitions of random file
+Operating system file management systems organisation.
+Video games
+Encryption utilities
+Compression utilities
+
+2(b) One mark per mark point (Max 2) 2 Do not allow use of data/file instead of
+MP1 Records are stored in no particular order / any available position record
+MP2 A record key is used to determine the location where the record is to be
+stored Do not accept random as the
+MP3 … which is generated using a hash function on the key field description.
+MP4 New records are added in an empty location
+© Cambridge University Press &amp; Assessment 2026 Page 5 of 16
+Trace ID: PC-6711E7F15B
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(c) One mark per mark point (Max 3) 3 Do not allow use of data/file instead of
+MP1 Direct file access is used record
+MP2 A hashing function is used on the key field to find the location in the file
+where the record is stored Allow open or closed hashing /
+MP3 If the required record is found at the hashed location it is retrieved addressing for MP4.
+MP4 If the required record is not found, a collision resolution strategy is
+employed // Records from that point are searched linearly until the
+required record is found // Linear probing
+Question Answer Marks Guidance</div>
+<p class='note'>Official mark scheme pages: 5, 6 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-31-q03'>
+<div class='question-head'><h2>9618-2026-mj-31-q03</h2><div class='meta'>May/June 2026 · Paper 31 · Question 3 · 6 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_31-p06.png' alt='9618-2026-mj-31-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_31-p07.png' alt='9618-2026-mj-31-q03 official mark scheme page'>
+</div>
+<div class='answer-text'>3(a) One mark per mark point (Max 3) 3 Allow other methods of working
+MP1 correct method to find the binary number
+MP2 correct use of exponent
+MP3 correct answer in the space provided
+Working:
+–10.8125 converted to binary positive binary version of 10.8125 = 01010.1101 //
+two’s complement version - bits flipped and 1 added = 10101.0011
+// -8+2+0.5+0.25+0.0625 // -16+4+1+0.125+0.0625.
+Movement of binary point by 4 places
+Mantissa Exponent
+1 0 1 0 1 0 0 1 1 0 0 0 0 1 0 0
+© Cambridge University Press &amp; Assessment 2026 Page 6 of 16
+Trace ID: PC-6711E7F15B
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(b) Two marks for working (Max 2) 3 Allow other methods of working
+• correct application of exponent seen
+• correct method to find the final answer
+Working:
+10100001.11 (moving bp 7 places to right)
+Evaluation of two’s complement −128 +32 + 1 + 0.5 + 0.25
+One mark for correct answer (Max 1)
+Denary value: −94.25 // −941/
+4
+© Cambridge University Press &amp; Assessment 2026 Page 7 of 16
+Trace ID: PC-6711E7F15B
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 6, 7 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-32-q01'>
+<div class='question-head'><h2>9618-2026-mj-32-q01</h2><div class='meta'>May/June 2026 · Paper 32 · Question 1 · 5 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_32-p05.png' alt='9618-2026-mj-32-q01 official mark scheme page'>
+</div>
+<div class='answer-text'>1(a) One mark per mark point (Max 2) 2 Only allow equals sign
+MP1 TYPE Animals = Do not allow quotation marks around
+MP2 (Alpaca, Chicken, Donkey, Duck, Goat, Pony, Sheep) data elements.
+The order of the elements must be
+Example answer correct.
+TYPE Animals = (Alpaca, Chicken, Donkey, Duck, Goat, Pony, Do not allow extra punctuation, such as
+Sheep) underscore, between elements, or when
+going onto the next line.
+
+1(b)(i) Enumerated 1
+
+1(b)(ii) One mark per mark point (Max 2) 2 Do not allow chronological order for MP2
+MP1 The list is complete / contains all possible values // Cannot change
+values of list after it is defined/declared // The list is of fixed length
+MP2 The list is ordinal / ordered / in alphabetical order
+MP3 Elements are unique / not repeated</div>
+<p class='note'>Official mark scheme pages: 5 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-32-q03'>
+<div class='question-head'><h2>9618-2026-mj-32-q03</h2><div class='meta'>May/June 2026 · Paper 32 · Question 3 · 5 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_32-p06.png' alt='9618-2026-mj-32-q03 official mark scheme page'>
+</div>
+<div class='answer-text'>3(a) Two marks for working (Max 2) 3 Allow other methods of working.
+• correct use of exponent seen
+• correct conversion method from binary to denary
+One mark for correct answer (Max 1)
+Working:
+1011010.00110 (moving bp 6 places to right) // multiply by 64 / 26
+Evaluation of two’s complement −64 +16 + 8 + 2 + 0.125 + 0.0625
+// −64 +16 + 8 + 2 + 1/8 + 1/16
+// 32 + 4 + 1 + 0.5 + 0.25 + 0.0625
+// 32 + 4 + 1 + 1/2 + 1/4 + 1/16
+// –1 + 1/4 + 1/8 + 1/32 + 1/512 + 1/1024 x 64
+Answer:
+−37.8125 // −3713/
+16
+
+3(b) One mark per mark point (Max 2) 2
+MP1 When a calculation is performed on a normalised floating-point number //
+allow a specific example
+MP2 … so that the result obtained is less than the lowest possible value that
+can be stored in the system an underflow will occur // the exponent is too
+small / too negative for the number of bits in the mantissa, so the result
+becomes zero
+Question Answer Marks Guidance</div>
+<p class='note'>Official mark scheme pages: 6 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-32-q04'>
+<div class='question-head'><h2>9618-2026-mj-32-q04</h2><div class='meta'>May/June 2026 · Paper 32 · Question 4 · 6 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_32-p06.png' alt='9618-2026-mj-32-q04 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_32-p07.png' alt='9618-2026-mj-32-q04 official mark scheme page'>
+</div>
+<div class='answer-text'>4(a) One mark for an appropriate use of sequential file organisation (Max 1) 1 Do not allow examples that simply
+Batch processing tasks describe sequential file organisation,
+Recording log files such as ‘records are stored one after the
+Generating bills/payroll other’.
+Backup
+A valid example where the data is stored in a specified order
+© Cambridge University Press &amp; Assessment 2026 Page 6 of 16
+Trace ID: PC-6E24BB9ED5
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+4(b) One mark per mark point (Max 2) 2
+MP1 Records are stored in a file one after the other / linearly Chronological order is not correct for
+MP2 … in a given order MP2 – that would be serial organisation.
+MP3 … usually based on a key field / unique identifier
+
+4(c) One mark per mark point (Max 3) 3 Candidates whose answer is about
+MP1 Each record in the file is searched, one after the other / linearly // Each searching an index as for index
+record in the file is searched from the physical start of the file sequential files do not answer this
+MP2 … using the record key question.
+MP3 … until the record is found.
+MP4 … until the value of the record key being searched has been exceeded //
+… until the end of the file is reached.
+Question Answer Marks Guidance</div>
+<p class='note'>Official mark scheme pages: 6, 7 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-33-q01'>
+<div class='question-head'><h2>9618-2026-mj-33-q01</h2><div class='meta'>May/June 2026 · Paper 33 · Question 1 · 5 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_33-p05.png' alt='9618-2026-mj-33-q01 official mark scheme page'>
+</div>
+<div class='answer-text'>1(a) One mark per mark point (Max 3) 3
+MP1 The programmer may require a data type for their application that
+doesn’t exist within the programming language
+MP2 … to represent a particular set/group of data / custom data structure
+MP3 … under a single identifier
+MP4 They may wish to extend those data types that are already there using
+composite data types
+MP5 … to make the code easier to understand / read
+MP6 To produce a data type that exactly matches a program’s
+requirements.
+
+1(b) One mark per mark point (Max 2) 2 Do not allow quotation marks around data
+MP1 TYPE Fibonacci = elements.
+MP2 (0, 1, 2, 3, 5, 8, 13, 21) The order of the elements must be
+correct.
+Example answer
+TYPE Fibonacci = (0, 1, 2, 3, 5, 8, 13, 21)</div>
+<p class='note'>Official mark scheme pages: 5 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-33-q03'>
+<div class='question-head'><h2>9618-2026-mj-33-q03</h2><div class='meta'>May/June 2026 · Paper 33 · Question 3 · 6 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_33-p06.png' alt='9618-2026-mj-33-q03 official mark scheme page'>
+</div>
+<div class='answer-text'>3(a) One mark for an appropriate use of serial file organisation (Max 1) 1
+Batch processing tasks
+Creating a transaction file for a batch
+Storing bills/payroll
+Backup
+Appropriate example where data is added chronologically
+
+3(b) One mark per mark point (Max 2) 2
+MP1 Records are stored in a file one after the other
+MP2 … in chronological order
+MP3 New records are appended/added at the end of the file
+
+3(c) One mark per mark point (Max 3) 3
+MP1 Sequential file access is used
+MP2 Each record in the file is searched / checked, one after the other,
+MP3 … until the end of the file is reached
+MP4 … until the record is found.
+© Cambridge University Press &amp; Assessment 2026 Page 6 of 18
+Trace ID: PC-F9D287E06C
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 6 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-33-q05'>
+<div class='question-head'><h2>9618-2026-mj-33-q05</h2><div class='meta'>May/June 2026 · Paper 33 · Question 5 · 7 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_33-p08.png' alt='9618-2026-mj-33-q05 official mark scheme page'>
+</div>
+<div class='answer-text'>5(a) One mark per mark point for working (Max 2) 4 Allow alternative methods of working.
+• number converted to binary e.g., positive binary version of 18.5625 =
+010010.100100
+• two’s complement version
+bits flipped and 1 added = 101101.011100
+One mark per mark point (Max 2)
+• correct mantissa
+• correct exponent
+Mantissa Exponent
+1 0 1 1 0 1 0 1 1 1 0 0 0 1 0 1
+
+5(b) One mark per mark point (Max 3) 3
+MP1 If the two numbers were added together, the value would be 214.75
+MP2 This value exceeds the highest/largest number that can be stored in
+this system with an exponent of 7, (which is 127.9375)
+MP3 An exponent of 8 would be required to increase the range of possible
+numbers beyond 128
+MP4 Overflow would occur</div>
+<p class='note'>Official mark scheme pages: 8 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true'>source PDF URL</a></p>
 </article>
 </body></html>

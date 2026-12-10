@@ -25,7 +25,7 @@ header { border-bottom: 1.5pt solid #17202a; padding-bottom: 4mm; margin-bottom:
 </style>
 </head><body>
 <p class='view-switch'><a href='/app/9618/9618-practical-programming'>Try the new view &#8594;</a></p><script>if(window.self!==window.top)document.documentElement.className+=' framed';(function(){var a=document.querySelector('.view-switch a');if(a&&location.hash)a.href+='?answers='+location.hash.slice(1)})()</script>
-<header><h1>Practical programming</h1><div class='meta'>9618 Computer Science · official mark-scheme answers · 87 questions</div></header>
+<header><h1>Practical programming</h1><div class='meta'>9618 Computer Science · official mark-scheme answers · 96 questions</div></header>
 <article class='question' id='9618-2021-mj-41-q01'>
 <div class='question-head'><h2>9618-2021-mj-41-q01</h2><div class='meta'>May/June 2021 · Paper 41 · Question 1 · 24 marks</div></div>
 <div class='answer-images'>
@@ -25284,5 +25284,3333 @@ y++
 Example
 © Cambridge University Press &amp; Assessment 2025 Page 39 of 39</div>
 <p class='note'>Official mark scheme pages: 32, 33, 34, 35, 36, 37, 38, 39 · <a href='https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_43.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-41-q01'>
+<div class='question-head'><h2>9618-2026-mj-41-q01</h2><div class='meta'>May/June 2026 · Paper 41 · Question 1 · 26 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p06.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p07.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p08.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p09.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p10.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p11.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p12.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p13.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p14.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p15.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p16.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p17.png' alt='9618-2026-mj-41-q01 official mark scheme page'>
+</div>
+<div class='answer-text'>1(a) 1 mark each 3
+• (Global) array of 10 integers
+• (Global) head pointer and tail pointer both initialised to –1
+• Queue values are initialised to –1
+© Cambridge University Press &amp; Assessment 2026 Page 6 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+Queue = []
+HeadPointer = -1
+TailPointer = -1
+for x in range(10):
+Queue.append(-1)
+VB.NET
+Dim Queue(9) As Integer
+Dim HeadPointer As Integer
+Dim TailPointer As Integer
+Sub Main(args As String())
+HeadPointer = -1
+TailPointer = -1
+For x = 0 To 9
+Queue(x) = -1
+Next
+End Sub
+Java
+public static Integer[] Queue = new Integer[10];
+public static Integer HeadPointer;
+public static Integer TailPointer;
+public static void main(String args[]){
+HeadPointer = -1;
+TailPointer = -1;
+for(Integer x = 0; x &lt; 10; x++){
+Queue[x] = -1;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 7 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(b) 1 mark each 7
+• Enqueue header taking 1 (integer) parameter
+• Checking if the queue is full …
+• … returning False
+• (otherwise) Storing parameter in tail pointer +1
+• Incrementing tail pointer
+• … returning True
+• Dealing with first element and changing head pointer to be 0
+© Cambridge University Press &amp; Assessment 2026 Page 8 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def Enqueue(Data):
+global Queue
+global TailPointer
+global HeadPointer
+if TailPointer &lt; 9:
+TailPointer = TailPointer + 1
+Queue[TailPointer] = Data
+if HeadPointer == -1:
+HeadPointer = 0
+return True
+else:
+return False
+VB.NET
+Function Enqueue(DataValue As Integer)
+If TailPointer &lt; 9 Then
+TailPointer = TailPointer + 1
+Queue(TailPointer) = DataValue
+If HeadPointer = -1 Then
+HeadPointer = 0
+End If
+Return True
+Else
+Return False
+End If End
+Function
+© Cambridge University Press &amp; Assessment 2026 Page 9 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public static Boolean Enqueue(Integer DataValue){
+if (TailPointer &lt; 9){
+TailPointer++;
+Queue[TailPointer] = DataValue;
+if(HeadPointer == -1){
+HeadPointer = 0;
+}
+return true;
+}else{
+return false;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 10 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(c)(i) 1 mark each 5
+• Taking 11 (integer) values as input
+• … calling Enqueue() with each input
+• Checking/storing return value …
+• … output message if False is returned
+• Output content of array in any form
+© Cambridge University Press &amp; Assessment 2026 Page 11 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+for x in range(11):
+Returned = Enqueue(int(input(&quot;Enter a number &quot;)))
+if not(Returned):
+print(&quot;Queue full&quot;)
+print(Queue)
+VB.NET
+Dim Returned As Boolean
+For x = 0 To 10
+Console.WriteLine(&quot;Enter a number &quot;)
+Returned = Enqueue(Console.ReadLine())
+If Not Returned Then
+Console.WriteLine(&quot;Queue full&quot;)
+End If
+Next
+Java
+Scanner scanner = new Scanner(System.in);
+Boolean Returned;
+for(Integer x = 0; x &lt; 12; x++){
+System.out.println(&quot;Enter a number&quot;);
+Returned = Enqueue(Integer.parseInt(scanner.nextLine()));
+if(! Returned){
+System.out.println(&quot;Queue full&quot;);
+}
+}
+for(Integer x = 0; x &lt; 10; x++){
+System.out.println(Queue[x]);
+}
+© Cambridge University Press &amp; Assessment 2026 Page 12 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(c)(ii) 1 mark for ss showing inputs and output 1
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 13 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(d) 1 mark each 6
+• Dequeue header taking no parameter
+• Checking if queue is empty (e.g. TailPointer == -1 or HeadPointer &gt; TailPointer) …
+• … returning –1
+• (otherwise) accessing data at head pointer …
+• … and returning
+• Incrementing HeadPointer (before any return)
+© Cambridge University Press &amp; Assessment 2026 Page 14 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def Dequeue():
+global Queue
+global HeadPointer
+global TailPointer
+if HeadPointer &gt; -1 and HeadPointer &lt;= TailPointer:
+ReturnValue = Queue[HeadPointer]
+HeadPointer = HeadPointer + 1
+return ReturnValue
+else:
+return -1
+VB.NET
+Function Dequeue()
+Dim ReturnValue As Integer
+If HeadPointer &gt; -1 And HeadPointer &lt;= TailPointer Then
+ReturnValue = Queue(HeadPointer)
+HeadPointer = HeadPointer + 1
+Return ReturnValue
+Else
+Return -1
+End If End
+Function
+Java
+public static Integer Dequeue(){
+if (HeadPointer &gt; -1 &amp;&amp; HeadPointer &lt;= TailPointer){
+Integer ReturnValue = Queue[HeadPointer];
+HeadPointer++;
+return ReturnValue;
+}else{
+return -1;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 15 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(e)(i) 1 mark each 3
+• Taking 6 integers as input and storing in the queue
+• Calling Dequeue() 4 times and storing/using return value
+• Outputs each removed element from the queue
+Example program code
+Python
+for x in range(6):
+returnValue = Enqueue(int(input(&quot;Enter a number &quot;)))
+for x in range(4):
+returnValue = Dequeue()
+print(returnValue)
+VB.NET
+For x = 0 To 5
+Console.WriteLine(&quot;Enter a number &quot;)
+Returned = Enqueue(Console.ReadLine())
+Next
+Dim ReturnValue As Integer = -1
+For x = 0 To 3
+ReturnValue = Dequeue()
+Console.WriteLine(ReturnValue)
+Next
+Java
+for(Integer x = 0; x &lt; 6; x++){
+System.out.println(&quot;Enter a number&quot;);
+Returned = Enqueue(Integer.parseInt(scanner.nextLine()));
+}
+Integer ReturnValue = -1;
+for(Integer x = 0; x &lt; 4; x++){
+ReturnValue = Dequeue();
+System.out.println(ReturnValue);
+}
+© Cambridge University Press &amp; Assessment 2026 Page 16 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(e)(ii) 1 mark for ss showing inputs and output 1
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 17 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-41.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-41-q02'>
+<div class='question-head'><h2>9618-2026-mj-41-q02</h2><div class='meta'>May/June 2026 · Paper 41 · Question 2 · 28 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p18.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p19.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p20.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p21.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p22.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p23.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p24.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p25.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p26.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p27.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p28.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p29.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p30.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p31.png' alt='9618-2026-mj-41-q02 official mark scheme page'>
+</div>
+<div class='answer-text'>2(a) 1 mark each 2 Class needs a
+• Record structure / class with identifier ToyRecord constructor for
+• Four fields declared/initialised MP1
+(allow/ignore
+parameters).
+Fields can be
+attributes
+declared by
+comment
+Example program code
+Python
+class ToyRecord:
+def init (self, pName, pNumBricks, pDifficulty, pCategory):
+self.ToyName = pName #string
+self.NumberBricks = pNumBricks #integer
+self.Difficulty = pDifficulty #string
+self.Category = pCategory #string
+VB.NET
+Structure ToyRecord
+Dim ToyName As String
+Dim NumberBricks As Integer
+Dim Difficulty As String
+Dim Category As
+String End Structure
+© Cambridge University Press &amp; Assessment 2026 Page 18 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public class ToyRecord {
+public String
+ToyName;
+public Integer
+NumberBricks; public
+String Difficulty; public
+String Category;
+public ToyRecord(String pToyName, Integer pNumberBricks, String pDifficulty, String pCategory){
+ToyName = pToyName;
+NumberBricks =
+pNumberBricks; Difficulty
+= pDifficulty; Category =
+pCategory;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 19 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(b)(i) 1 mark each 8
+• Function header taking parameter and returning populated array
+• Exception handling with suitable output (all file handling inside try)
+• Opening the file
+• …closing the file in an appropriate place
+• Looping until EOF/16 times and reading in each line
+• Splitting data by comma (and removing new line)
+• Creating new ToyRecord with data // updating pre-existing record
+• Appending each record to array
+© Cambridge University Press &amp; Assessment 2026 Page 20 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def ReadData(TheToys):
+try:
+TheFile = open(&quot;Toys.txt&quot;)
+for Line in TheFile:
+DataSplit = (Line.strip()).split(&quot;,&quot;)
+TheToys.append(ToyRecord(DataSplit[0],int(DataSplit[1]), DataSplit[2], DataSplit[3]))
+TheFile.close()
+except:
+print(&quot;Cannot open file&quot;)
+return TheToys
+VB.NET
+Function ReadData(TheToys() As ToyRecord)
+Dim TempData(3) As String
+Dim TempRecord As ToyRecord
+Try
+Dim FileReader As New System.IO.StreamReader(&quot;Toys.txt&quot;)
+While Not FileReader.EndOfStream
+TempData = (FileReader.ReadLine()).Split(&quot;,&quot;)
+TempRecord.ToyName = TempData(0)
+TempRecord.NumberBricks = TempData(1)
+TempRecord.Difficulty = TempData(2)
+TempRecord.Category = TempData(3)
+TheToys(NumberToys) = TempRecord
+NumberToys = NumberToys + 1
+End While
+FileReader.Close()
+Catch ex As Exception
+Console.WriteLine(&quot;Cannot open or read from file&quot;)
+End Try
+Return TheToys
+End Function
+© Cambridge University Press &amp; Assessment 2026 Page 21 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public static ToyRecord[] ReadData(ToyRecord[] TheToys){
+String[] TempData;
+try{
+Scanner Scanner1 = new Scanner(new File(&quot;Toys.txt&quot;));
+while(Scanner1.hasNextLine()){
+TempData = Scanner1.nextLine().split(&quot;,&quot;);
+TheToys[NumberToys] = new ToyRecord(TempData[0],Integer.parseInt(TempData[1]),TempData[2],TempData[3]);
+NumberToys++;
+}
+Scanner1.close();
+} catch(FileNotFoundException ex){
+System.out.println(&quot;No file found&quot;);
+}
+return TheToys;
+}
+© Cambridge University Press &amp; Assessment 2026 Page 22 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(b)(ii) 1 mark each 3
+• Procedure header, taking array parameter
+• Looping through each array element …
+• …outputting the data
+Example program code
+Python
+def OutputToys(TheToys):
+for Item in TheToys:
+print(Item.ToyName, Item.NumberBricks, Item.Difficulty, Item.Category)
+VB.NET
+Sub OutputToys(TheToys)
+For x = 0 To NumberToys - 1
+Console.WriteLine(TheToys(x).ToyName &amp; &quot; &quot; &amp; TheToys(x).NumberBricks &amp; &quot; &quot; &amp;
+TheToys(x).Difficulty &amp; &quot; &quot; &amp; TheToys(x).Category)
+Next
+End Sub
+Java
+public static void OutputToys(ToyRecord[] TheToys){
+for(Integer x = 0; x &lt; NumberToys; x++){
+System.out.println(TheToys[x].ToyName + &quot; &quot; + TheToys[x].NumberBricks + &quot; &quot; +
+TheToys[x].Difficulty + &quot; &quot; + TheToys[x].Category);
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 23 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(b)(iii) 1 mark each 3
+• Declaring array of (16 ToyRecord elements)
+• Calling ReadData() with empty array parameter and storing return array
+• Calling OutputToys() with returned array
+Example program code
+Python
+TheToys = [] #16 elements
+TheToys = ReadData(TheToys)
+OutputToys(TheToys)
+VB.NET
+NumberToys = 0
+Dim TheToys(15) As ToyRecord
+TheToys = ReadData(TheToys)
+OutputToys(TheToys)
+Java
+NumberToys = 0;
+ToyRecord[] TheToys = new ToyRecord[16];
+TheToys = ReadData(TheToys);
+OutputToys(TheToys);
+OutputToys(TheToys)
+Java
+NumberToys = 0;
+ToyRecord[] TheToys = new ToyRecord[16];
+TheToys = ReadData(TheToys);
+OutputToys(TheToys);
+© Cambridge University Press &amp; Assessment 2026 Page 24 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(b)(iv) 1 mark for screenshot showing the toy data output 1 Ignore format
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 25 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(c)(i) 1 mark each 5
+• Function header taking array of ToyRecord and returning a populated array
+• Prompt to enter a difficulty level and reading as input …
+Allow any input as
+• … repeatedly until valid
+long as equates to
+• Iterating through each element in array and comparing difficulty to input …
+the 3 levels
+• … appending those that match to the new array
+Example program code
+Python
+def SearchToys(TheToys):
+SelectedToys = []
+Difficulty = -1
+while Difficulty &lt; 1 or Difficulty &gt; 3:
+Difficulty = int(input(&quot;Enter 1 for easy, 2 for medium and 3 for expert &quot;))
+if Difficulty == 1:
+Choice = &quot;Easy&quot;
+elif Difficulty == 2:
+Choice = &quot;Medium&quot;
+else:
+Choice = &quot;Expert&quot;
+for Item in TheToys:
+if Item.Difficulty == Choice:
+SelectedToys.append(Item)
+return SelectedToys
+© Cambridge University Press &amp; Assessment 2026 Page 26 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+VB.NET
+Function SearchToys(TheToys)
+Dim SelectedToys(16) As ToyRecord
+Dim Difficulty As Integer = -1
+Dim Choice As String
+NumberSelected = 0
+While (Difficulty &lt; 1 Or Difficulty &gt; 3)
+Console.WriteLine(&quot;Enter 1 for easy, 2 for medium and 3 for expert &quot;)
+Difficulty = Console.ReadLine()
+End While
+If Difficulty = 1 Then
+Choice = &quot;Easy&quot;
+ElseIf Difficulty = 2 Then
+Choice = &quot;Medium&quot;
+Else
+Choice = &quot;Expert&quot;
+End If
+For x = 0 To NumberToys - 1
+If TheToys(x).Difficulty = Choice Then
+SelectedToys(NumberSelected) = TheToys(x)
+NumberSelected = NumberSelected + 1
+End If
+Next
+Return SelectedToys
+End Function
+© Cambridge University Press &amp; Assessment 2026 Page 27 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public static ToyRecord[] SearchToys(ToyRecord[] TheToys){
+ToyRecord[] SelectedToys = new ToyRecord[16];
+Integer Difficulty = -1;
+String Choice = &quot;&quot;;
+NumberSelected = 0;
+Scanner Scanner1 = new Scanner(System.in);
+while(Difficulty &lt; 1 || Difficulty &gt; 3){
+System.out.println(&quot;Enter 1 for easy, 2 for medium and 3 for expert &quot;);
+try{
+Difficulty = Integer.parseInt(Scanner1.nextLine());
+}catch(NumberFormatException ex){}
+}
+if(Difficulty == 1){
+Choice = &quot;Easy&quot;;
+}else if(Difficulty == 2){
+Choice = &quot;Medium&quot;;
+}else{
+Choice = &quot;Expert&quot;;
+}
+for(Integer x = 0; x &lt; NumberToys; x++){
+if((TheToys[x].Difficulty).equals(Choice)){
+SelectedToys[NumberSelected] = TheToys[x];
+NumberSelected++;
+}
+}
+return SelectedToys;
+}
+© Cambridge University Press &amp; Assessment 2026 Page 28 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(c)(ii) 1 mark each to max 3 3
+• Procedure header taking array of type ToyRecord, opening and closing text file
+• Looping through array and formatting the data correctly
+• …writing each line to the file
+• Exception handling with suitable catch and output
+Example program code
+Python
+def WriteToys(TheToys):
+try:
+TheFile = open(&quot;SelectedToys.txt&quot;, &#x27;w&#x27;)
+for Item in TheToys:
+LineToWrite = Item.ToyName + &quot;,&quot; + str(Item.NumberBricks) + &quot;,&quot; + Item.Difficulty + &quot;,&quot; +
+Item.Category + &quot;\n&quot;
+TheFile.write(LineToWrite)
+TheFile.close()
+except:
+print(&quot;Cannot write to file&quot;)
+VB.NET
+Sub WriteToys(TheToys)
+Dim TextToWrite As String = &quot;&quot;
+Try
+Dim FileWriter As New System.IO.StreamWriter(&quot;SelectedToys.txt&quot;)
+For x = 0 To NumberSelected - 1
+TextToWrite = TheToys(x).ToyName &amp; &quot;,&quot; &amp; TheToys(x).NumberBricks &amp; &quot;,&quot; &amp;
+TheToys(x).Difficulty &amp; &quot;,&quot; &amp; TheToys(x).Category
+FileWriter.WriteLine(TextToWrite)
+Next
+FileWriter.Close()
+Catch ex As Exception
+Console.WriteLine(&quot;Cannot open or read from file&quot;)
+End Try
+End Sub
+© Cambridge University Press &amp; Assessment 2026 Page 29 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(c)(iii) 1 mark each 2
+• Calling SearchToys() with populated array and storing return array
+• Calling WriteToys() with returned array
+Example program code
+Python
+SelectedToys = []
+SelectedToys = SearchToys(TheToys)
+WriteToys(SelectedToys)
+VB.NET
+Dim SelectedToys(15) As ToyRecord
+SelectedToys = SearchToys(TheToys)
+WriteToys(SelectedToys)
+Java
+ToyRecord[] SelectedToys = new ToyRecord[16];
+SelectedToys = SearchToys(TheToys);
+WriteToys(SelectedToys);
+© Cambridge University Press &amp; Assessment 2026 Page 30 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(c)(iv) 1 mark for screenshot of text file with correct name and content 1 Ignore format,
+check content
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 31 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-41.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-41-q03'>
+<div class='question-head'><h2>9618-2026-mj-41-q03</h2><div class='meta'>May/June 2026 · Paper 41 · Question 3 · 21 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p32.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p33.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p34.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p35.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p36.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p37.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p38.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p39.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p40.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_41-p41.png' alt='9618-2026-mj-41-q03 official mark scheme page'>
+</div>
+<div class='answer-text'>3(a)(i) 1 mark each 4
+• Class declaration (and end) with attributes
+• Constructor header (and end)
+• … taking 2 parameters …
+• … assigning parameters to attributes
+Example program code
+Python
+class TheObject:
+def init (self, pType, pAmount):
+self.ObjectType = pType #string
+self.Amount = pAmount #integer
+VB.NET
+Class TheObject
+Public ObjectType As String
+Public Amount As Integer
+Sub New(pType, pAmount)
+ObjectType = pType
+Amount = pAmount
+End Sub
+End Class
+Java
+class TheObject{
+public String Type;
+public Integer Amount;
+public TheObject(String pType, Integer pAmount){
+ObjectType = pType;
+Amount = pAmount;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 32 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(a)(ii) 1 mark each 4
+• Class header (and end) and attributes including array
+• Constructor taking 1 parameter and storing in NumberSpaces…
+• … initialising empty objects to 100 spaces in BoardArray
+• Get method with no parameter, returning attribute
+Example program code
+Python
+class Path:
+def init (self, pNumberSpaces):
+self. BoardArray = [] #100 TheObject
+self. NumberSpaces = pNumberSpaces #int
+for Number in range(100):
+self. BoardArray.append(TheObject(&quot;&quot;,-1))
+def GetNumberSpaces(self):
+return self. NumberSpaces
+VB.NET
+Class Path
+Private BoardArray(99) As TheObject
+Private NumberSpaces As Integer
+Sub New(pNumberSpaces)
+For x = 0 To 99
+BoardArray(x) = New TheObject(&quot;&quot;, -1)
+Next
+NumberSpaces = pNumberSpaces
+End Sub
+Function
+GetNumberSpaces()
+Return NumberSpaces
+End Function
+End Class
+© Cambridge University Press &amp; Assessment 2026 Page 33 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+class Path{
+private static TheObject[] BoardArray = new TheObject[100];
+private static Integer NumberSpaces;
+public Path(Integer pNumberSpaces){
+for(Integer x = 0; x &lt; pNumberSpaces; x++){
+BoardArray[x] = new TheObject(&quot;&quot;,-1);
+}
+NumberSpaces = pNumberSpaces;
+}
+public Integer GetNumberSpaces(){
+return NumberSpaces;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 34 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(a)(iii) 1 mark each 3
+• Method header taking array as parameter
+• If more elements, returning FALSE
+• (otherwise) storing parameter elements in array and returning TRUE
+© Cambridge University Press &amp; Assessment 2026 Page 35 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def InitialiseData(self, TheArray):
+ALength = len(TheArray)
+if ALength &gt; self. NumberSpaces:
+return False
+for x in range(len(TheArray)):
+self. BoardArray[x] = TheArray[x]
+return True
+VB.NET
+Function InitialiseData(TheArray())
+Dim ALength As Integer = TheArray.Length
+If ALength &gt; NumberSpaces Then
+Return False
+End If
+For x = 0 To ALength - 1
+BoardArray(x) = TheArray(x)
+Next
+Return True
+End Function
+Java
+public boolean InitialiseData(TheObject[] TheArray){
+Integer ALength = TheArray.length;
+if(ALength &gt; NumberSpaces){
+return false;
+}
+for(Integer x = 0; x &lt; NumberSpaces;
+x++){ BoardArray[x] = TheArray[x];
+}
+return true;
+}
+© Cambridge University Press &amp; Assessment 2026 Page 36 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(a)(iv) 1 mark each 2
+• Method header and returning string
+• Creating string of all not null path objects type and amount
+Example program code
+Python
+def ReturnPath(self):
+ReturnString = &quot;&quot;
+for x in range(self. NumberSpaces):
+TempString = self. BoardArray[x].ObjectType + &quot;-&quot; + str(self. BoardArray[x].Amount) + &quot; &quot;
+ReturnString = ReturnString + TempString
+return ReturnString
+VB.NET
+Function ReturnPath()
+Dim ReturnString As String = &quot;&quot;
+Dim TempString As String = &quot;&quot;
+For x = 0 To NumberSpaces - 1
+TempString = BoardArray(x).ObjectType &amp; &quot;-&quot; &amp; (BoardArray(x).Amount).ToString + &quot; &quot;
+ReturnString = ReturnString + TempString
+Next
+Return ReturnString
+End Function
+Java
+public String ReturnPath(){
+String ReturnString = &quot;&quot;;
+String TempString = &quot;&quot;;
+for(Integer x = 0; x &lt; NumberSpaces; x++){
+TempString = BoardArray[x].ObjectType + &quot;-&quot; + BoardArray[x].Amount + &quot; &quot;;
+ReturnString = ReturnString + TempString;
+}
+return ReturnString;
+}
+© Cambridge University Press &amp; Assessment 2026 Page 37 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(a)(v) 1 mark each 1 Accept returning
+• Method header (and end) taking one parameter and returning array element at parameter the integer or
+integer –1.
+Solution does not
+need to check if
+valid index.
+Example program code
+Python
+def GetPathObject(self, TheIndex):
+if(TheIndex &gt;= NumberSpaces – 1):
+TheIndex = self. NumberSpaces - 1
+return self. BoardArray[TheIndex]
+VB.NET
+Function GetPathObject(TheIndex)
+If (TheIndex &gt;= NumberSpaces - 1) Then
+TheIndex = NumberSpaces - 1
+End If
+Return BoardArray(TheIndex)
+End Function
+Java
+public TheObject GetPathObject(Integer TheIndex){
+if(TheIndex &gt;= NumberSpaces - 1){
+TheIndex = NumberSpaces - 1;
+}
+return BoardArray[TheIndex];
+}
+© Cambridge University Press &amp; Assessment 2026 Page 38 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(b)(i) 1 mark each 6
+• Creating 5 objects of type TheObject
+• …with correct values …
+• … and storing in ArrayOfObjects
+• Creating new instance of Path with 5 elements
+• Calling InitialiseData for the path with ArrayOfObjects
+• Outputting the path using return path
+© Cambridge University Press &amp; Assessment 2026 Page 39 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/41 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+ArrayOfObjects = []
+ArrayOfObjects.append(TheObject(&quot;Money&quot;,50))
+ArrayOfObjects.append(TheObject(&quot;Experience&quot;,100))
+ArrayOfObjects.append(TheObject(&quot;Money&quot;,200))
+ArrayOfObjects.append(TheObject(&quot;Money&quot;,20))
+ArrayOfObjects.append(TheObject(&quot;Experience&quot;,30))
+Path1 = Path(5)
+Path1.InitialiseData(ArrayOfObjects)
+print(Path1.ReturnPath())
+VB.NET
+Dim ArrayOfObjects(4) As TheObject
+ArrayOfObjects(0) = New TheObject(&quot;Money&quot;, 50)
+ArrayOfObjects(1) = New TheObject(&quot;Experience&quot;, 100)
+ArrayOfObjects(2) = New TheObject(&quot;Money&quot;, 200)
+ArrayOfObjects(3) = New TheObject(&quot;Money&quot;, 20)
+ArrayOfObjects(4) = New TheObject(&quot;Experience&quot;, 30)
+Dim Path1 As Path = New Path(5)
+Path1.InitialiseData(ArrayOfObjects)
+Console.WriteLine(Path1.ReturnPath())
+Java
+TheObject[] ArrayOfObjects = new TheObject[5];
+ArrayOfObjects[0] = new TheObject(&quot;Money&quot;,50);
+ArrayOfObjects[1] = new TheObject(&quot;Experience&quot;,100);
+ArrayOfObjects[2] = new TheObject(&quot;Money&quot;,200);
+ArrayOfObjects[3] = new TheObject(&quot;Money&quot;,20);
+ArrayOfObjects[4] = new TheObject(&quot;Experience&quot;,30);
+Path Path1 = new Path(5);
+Path1.InitialiseData(ArrayOfObjects);
+System.out.println(Path1.ReturnPath());
+© Cambridge University Press &amp; Assessment 2026 Page 40 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(b)(ii) 1 mark for screenshot showing the path 1
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 41 of 41
+Trace ID: PC-250D51A797
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/41 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 32, 33, 34, 35, 36, 37, 38, 39, 40, 41 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-41.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-42-q01'>
+<div class='question-head'><h2>9618-2026-mj-42-q01</h2><div class='meta'>May/June 2026 · Paper 42 · Question 1 · 18 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p06.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p07.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p08.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p09.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p10.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p11.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p12.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p13.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p14.png' alt='9618-2026-mj-42-q01 official mark scheme page'>
+</div>
+<div class='answer-text'>1(a) 1 mark each 2
+• Declaration of array with space for 9 strings (through declaration/initialisation)
+• Storing the correct data in the order given
+Example program code
+Python
+TheData = [&quot;laptop&quot;, &quot;tablet&quot;, &quot;printer&quot;, &quot;computer&quot;, &quot;processor&quot;, &quot;monitor&quot;, &quot;memory&quot;, &quot;cable&quot;,
+&quot;touchscreen&quot;]
+VB.NET
+Dim TheData(8) As String
+TheData(0) = &quot;laptop&quot;
+TheData(1) = &quot;tablet&quot;
+TheData(2) = &quot;printer&quot;
+TheData(3) = &quot;computer&quot;
+TheData(4) = &quot;processor&quot;
+TheData(5) = &quot;monitor&quot;
+TheData(6) = &quot;memory&quot;
+TheData(7) = &quot;cable&quot;
+TheData(8) = &quot;touchscreen&quot;
+Java
+String[] TheData = new String[9];
+TheData[0] = &quot;laptop&quot;;
+TheData[1] = &quot;tablet&quot;;
+TheData[2] = &quot;printer&quot;;
+TheData[3] = &quot;computer&quot;;
+TheData[4] = &quot;processor&quot;;
+TheData[5] = &quot;monitor&quot;;
+TheData[6] = &quot;memory&quot;;
+TheData[7] = &quot;cable&quot;;
+TheData[8] = &quot;touchscreen&quot;;
+© Cambridge University Press &amp; Assessment 2026 Page 6 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(b)(i) 1 mark each 5
+• Procedure header (and end where appropriate) taking one (string array) parameter
+• Looping through each string in the array
+• Finding the shortest string
+• Finding the longest string
+• Output the longest and shortest string in appropriate messages
+© Cambridge University Press &amp; Assessment 2026 Page 7 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def FindLongestShortest(TheData):
+LongestLength = -1
+LongestWord = &quot;&quot;
+ShortestLength = 999999999
+ShortestWord = &quot;&quot;
+for x in range(len(TheData)):
+if len(TheData[x]) &gt; LongestLength:
+LongestLength = len((TheData[x]))
+LongestWord = TheData[x]
+if len(TheData[x]) &lt; ShortestLength:
+ShortestLength = len(TheData[x])
+ShortestWord = TheData[x]
+print(&quot;The longest word is&quot;, LongestWord)
+print(&quot;The shortest word is&quot;, ShortestWord)
+VB.NET
+Sub FindLongestShortest(TheData())
+Dim LongestLength As Integer = -1
+Dim LongestWord As String = &quot;&quot;
+Dim ShortestLength As Integer = 999
+Dim ShortestWord As String = &quot;&quot;
+For x = 0 To TheData.Length() - 1
+If Len(TheData(x)) &gt; LongestLength Then
+LongestLength = Len(TheData(x))
+LongestWord = TheData(x)
+End If
+If Len(TheData(x)) &lt; ShortestLength Then
+ShortestLength = Len(TheData(x))
+ShortestWord = TheData(x)
+End If
+Next
+© Cambridge University Press &amp; Assessment 2026 Page 8 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Console.WriteLine(&quot;The longest word is &quot; &amp; LongestWord)
+Console.WriteLine(&quot;The shortest word is &quot; &amp; ShortestWord)
+End Sub
+Java
+public static void FindLongestShortest(String[] TheData){
+Integer LongestLength = -1;
+String LongestWord = &quot;&quot;;
+Integer ShortestLength = 9999999;
+String ShortestWord = &quot;&quot;;
+for(Integer x = 0; x &lt; TheData.length; x++){
+if(TheData[x].length() &gt; LongestLength){
+LongestLength = TheData[x].length();
+LongestWord = TheData[x];
+}
+if((TheData[x]).length() &lt; ShortestLength){
+ShortestLength = TheData[x].length();
+ShortestWord = TheData[x];
+}
+}
+System.out.println(&quot;The longest word is &quot; + LongestWord);
+System.out.println(&quot;The shortest word is &quot; + ShortestWord);
+}
+© Cambridge University Press &amp; Assessment 2026 Page 9 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(b)(ii) 1 mark each 1
+• calling FindLongestShortest with array as parameter
+Example program code
+Python
+FindLongestShortest(TheData)
+VB.NET
+FindLongestShortest(TheData)
+Java
+FindLongestShortest(TheData);
+
+1(b)(iii) 1 mark for screenshot of output 1
+Example output
+
+1(c)(i) 1 mark each 5
+• Function header (and end where appropriate) taking (string array) parameter
+• Looping through each element in the array…
+• …using insertion sort method e.g. taking element out and moving down
+• Using appropriate string comparison function/methods
+• Returning a correctly sorted array
+© Cambridge University Press &amp; Assessment 2026 Page 10 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def InsertionSort(TheData):
+ArrayLength = len(TheData)
+if ArrayLength &lt;= 1:
+return TheData
+for x in range(1, ArrayLength):
+Temp = TheData[x]
+y = x-1
+while y &gt;= 0 and Temp &lt; TheData[y]:
+TheData[y+1] = TheData[y]
+y -= 1
+TheData[y+1] = Temp
+return TheData
+VB.NET
+Function InsertionSort(TheData())
+Dim ArrayLength As Integer = TheData.Length()
+Dim Temp As String
+Dim y As Integer
+If ArrayLength &lt;= 1 Then
+Return TheData
+End If
+For x = 1 To ArrayLength - 1
+Temp = TheData(x)
+y = x - 1
+While y &gt;= 0
+If Temp &lt; TheData(y) Then
+TheData(y + 1) = TheData(y)
+y = y - 1
+Else
+Exit While
+End If
+End While
+TheData(y + 1) = Temp
+© Cambridge University Press &amp; Assessment 2026 Page 11 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Next
+Return TheData
+End Function
+Java
+public static String[] InsertionSort(String[] TheData){
+Integer ArrayLength = TheData.length;
+String Temp = &quot;&quot;;
+Integer y;
+if(ArrayLength &lt;=1){
+return TheData;
+}
+for(Integer x = 1; x &lt; ArrayLength; x++){
+Temp = TheData[x];
+y = x - 1;
+while(y &gt;= 0 &amp;&amp; Temp.compareTo(TheData[y]) &lt; 0){
+TheData[y+1] = TheData[y];
+y--;
+}
+TheData[y+1] = Temp;
+}
+return TheData;
+}
+© Cambridge University Press &amp; Assessment 2026 Page 12 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(c)(ii) 1 mark each 3
+• Outputting &quot;Before sorting&quot; and the array contents before sorting
+• Calling InsertionSort() with array and storing/using returned array
+• Outputting &quot;After sorting&quot; and the array contents after sorting
+Example program code
+Python
+print(&quot;Before Sorting&quot;)
+print(TheData)
+print(&quot;After sorting&quot;)
+TheData = InsertionSort(TheData)
+print(TheData)
+VB.NET
+Console.WriteLine(&quot;Before sorting&quot;)
+For x = 0 To 8
+Console.WriteLine(TheData(x))
+Next
+Console.WriteLine(&quot;After sorting&quot;)
+TheData = InsertionSort(TheData)
+For x = 0 To 8
+Console.WriteLine(TheData(x))
+Next
+Java
+System.out.println(&quot;Before sorting&quot;);
+for(Integer x = 0; x &lt; 9; x++){
+System.out.println(TheData[x]);
+}
+System.out.println(&quot;After sorting&quot;);
+TheData = InsertionSort(TheData);
+for(Integer x = 0; x &lt; 9; x++){
+System.out.println(TheData[x]);
+}
+© Cambridge University Press &amp; Assessment 2026 Page 13 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(c)(iii) 1 mark for output showing unsorted and then sorted array 1 FT data in array
+and output
+messages
+© Cambridge University Press &amp; Assessment 2026 Page 14 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 6, 7, 8, 9, 10, 11, 12, 13, 14 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-42.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-42-q02'>
+<div class='question-head'><h2>9618-2026-mj-42-q02</h2><div class='meta'>May/June 2026 · Paper 42 · Question 2 · 30 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p15.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p16.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p17.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p18.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p19.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p20.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p21.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p22.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p23.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p24.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p25.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p26.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p27.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p28.png' alt='9618-2026-mj-42-q02 official mark scheme page'>
+</div>
+<div class='answer-text'>2(a)(i) 1 mark each 4
+• Four private attributes with correct data types
+• Class Avatar header (and end where appropriate)
+• Constructor header (and end where appropriate) within class taking 4 parameters (Python 5)
+• Assigning parameters to attributes within constructor
+© Cambridge University Press &amp; Assessment 2026 Page 15 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+class Avatar():
+def __init__(self, pName, pGlasses, pHair, pAge):
+self.__TheName = pName #name as string
+self.__Glasses = pGlasses #glasses as boolean
+self.__Hair = pHair #hairColour as string
+self.__Age = pAge #age as integer
+VB.NET
+Class Avatar
+Private TheName As String
+Private Glasses As Boolean
+Private Hair As String
+Private Age As Integer
+Public Sub New(pName, pGlasses, pHair, pAge)
+TheName = pName
+Glasses = pGlasses
+Hair = pHair
+Age = pAge
+End Sub
+End Class
+Java
+class Avatar{
+private String TheName;
+private boolean Glasses;
+private String Hair;
+private Integer Age;
+public Avatar(String pName, boolean pGlasses, String pHair, Integer pAge){
+TheName = pName;
+Glasses = pGlasses;
+Hair = pHair;
+Age = pAge;
+}}
+© Cambridge University Press &amp; Assessment 2026 Page 16 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(a)(ii) 1 mark each 3
+• 1 get method header (and end where appropriate) with no parameter…
+• … returning correct attribute
+• 2nd get method
+Example program code
+Python
+def GetName(self):
+return self.__TheName
+def GetAge(self):
+return self.__Age
+VB.NET
+Public Function GetName()
+Return TheName
+End Function
+Public Function GetAge()
+Return Age
+End Function
+Java
+public String GetName(){
+return TheName;
+}
+public Integer GetAge(){
+return Age;
+}
+© Cambridge University Press &amp; Assessment 2026 Page 17 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(a)(iii) 1 mark each 2 Accept
+• Method header (and end where appropriate) taking two parameters (Boolean and string) and Meetcritera
+returning a Boolean in all cases
+• Comparing parameters to correct attributes returning TRUE and FALSE correctly
+Example program code
+Python
+def MeetCriteria(self, Glasses, Hair):
+if self.__Glasses == Glasses and Hair == self.__Hair:
+return True
+else:
+return False
+VB.NET
+Public Function MeetCriteria(pGlasses, pHair)
+If Glasses = pGlasses And Hair = pHair Then
+Return True
+Else
+Return False
+End If
+End Function
+Java
+public boolean MeetCriteria(boolean pGlasses, String pHair){
+if(Glasses == pGlasses &amp;&amp; Hair.equals(pHair)){
+return true;
+}else{
+return false;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 18 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(b)(i) 1 mark each 7
+• Procedure header (and end where appropriate) and appropriate exception handling with output
+• Opening text file (to read) and closing file
+• Looping until EOF/30 times…
+• … reading in each line
+• Splitting each line by space
+• Instantiating object with correct values
+• Storing each object in appropriate global array
+© Cambridge University Press &amp; Assessment 2026 Page 19 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def LoadAvatars():
+global AvailableAvatars
+try:
+TheFile = open(&quot;AvatarFile.txt&quot;)
+for Line in TheFile:
+DataSplit = (Line.strip()).split(&quot; &quot;)
+if DataSplit[1] == &quot;True&quot;:
+DataSplit[1] = True
+else:
+DataSplit[1] = False
+AvailableAvatars.append(Avatar(DataSplit[0], bool(DataSplit[1]), DataSplit[2],
+int(DataSplit[3])))
+TheFile.close()
+except:
+print(&quot;File not found&quot;)
+return AvailableAvatars
+VB.NET
+Public Sub LoadAvatars()
+Dim TempData() As String
+NumberAvatars = 0
+Try
+Dim FileReader As New System.IO.StreamReader(&quot;AvatarFile.txt&quot;)
+While Not FileReader.EndOfStream
+TempData = (FileReader.ReadLine()).Split(&quot; &quot;)
+AvailableAvatars(NumberAvatars) = New Avatar(TempData(0), Convert.ToBoolean(TempData(1)),
+TempData(2), Convert.ToInt32(TempData(3)))
+NumberAvatars = NumberAvatars + 1
+End While
+FileReader.Close()
+Catch ex As Exception
+Console.WriteLine(&quot;Cannot open or read from file&quot;)
+End Try
+End Sub
+© Cambridge University Press &amp; Assessment 2026 Page 20 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(b)(ii) 1 mark for calling LoadAvatars() 1
+Example program code
+Python
+LoadAvatars()
+VB.NET
+LoadAvatars()
+Java
+LoadAvatars();
+© Cambridge University Press &amp; Assessment 2026 Page 21 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(c)(i) 1 mark each 6 Accept
+• Procedure header (and end where appropriate) and prompting for 2 inputs and reading 2 inputs … Meetcritera
+• … and validating appropriately
+• Looping through each avatar in the array …
+• … calling MeetCriteria() for each avatar and storing/using the return value
+• … with correct values for glasses and hair
+• … if return value is true, avatar is stored in a global array // reverse and delete
+© Cambridge University Press &amp; Assessment 2026 Page 22 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def EnterChoices():
+global AvailableAvatars
+global OptionAvatars
+global NumberAvatars
+global OptionNumberAvatars
+Chosen = False
+Valid = False
+while Valid == False:
+GlassesChoice = input(&quot;Do you want them to wear glasses? &quot;)
+if GlassesChoice.lower() == &quot;yes&quot;:
+Valid = True
+TheGlasses = True
+elif GlassesChoice.lower() == &quot;no&quot;:
+Valid = True
+TheGlasses = False
+else:
+print(&quot;Invalid, enter yes or no&quot;)
+HairChoice = -1
+while HairChoice &lt; 1 or HairChoice &gt; 6:
+HairChoice = int(input(&quot;What colour hair? 1 for black, 2 for blonde, 3 for brown, 4 for pink, 5 for
+red, 6 for green &quot;))
+if HairChoice == 1: TheHair = &quot;black&quot;
+elif HairChoice == 2: TheHair = &quot;blonde&quot;
+elif HairChoice == 3: TheHair = &quot;brown&quot;
+elif HairChoice == 4: TheHair = &quot;pink&quot;
+elif HairChoice == 5: TheHair = &quot;red&quot;
+elif HairChoice == 6: TheHair = &quot;green&quot;
+for x in range(len(AvailableAvatars)):
+if AvailableAvatars[x].MeetCriteria(TheGlasses, TheHair):
+OptionAvatars.append(AvailableAvatars[x])
+OptionNumberAvatars = OptionNumberAvatars + 1
+© Cambridge University Press &amp; Assessment 2026 Page 23 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+VB.NET
+Public Sub EnterChoices()
+Dim Chosen As Boolean = False
+Dim Valid As Boolean = False
+Dim GlassesChoice As String = &quot;&quot;
+Dim TheGlasses As String = &quot;&quot;
+Dim HairChoice As Integer
+Dim TheHair As String = &quot;&quot;
+While Valid = False
+Console.WriteLine(&quot;Do you want them to wear glasses&quot;)
+GlassesChoice = Console.ReadLine()
+If GlassesChoice = &quot;yes&quot; Then
+Valid = True
+TheGlasses = True
+ElseIf GlassesChoice = &quot;no&quot; Then
+Valid = True
+TheGlasses = False
+Else
+Console.WriteLine(&quot;Invalid, enter yes or no&quot;)
+End If
+End While
+HairChoice = -1
+While HairChoice &lt; 1 Or HairChoice &gt; 6
+Console.WriteLine(&quot;What colour hair? 1 for black, 2 for blonde, 3 for brown, 4 for pink, 5 for
+red, 6 for green&quot;)
+HairChoice = Console.ReadLine()
+If HairChoice = 1 Then
+TheHair = &quot;black&quot;
+ElseIf HairChoice = 2 Then
+TheHair = &quot;blonde&quot;
+ElseIf HairChoice = 3 Then
+TheHair = &quot;brown&quot;
+ElseIf HairChoice = 4 Then
+TheHair = &quot;pink&quot;
+© Cambridge University Press &amp; Assessment 2026 Page 24 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+ElseIf HairChoice = 5 Then
+TheHair = &quot;red&quot;
+ElseIf HairChoice = 6 Then
+TheHair = &quot;green&quot;
+End If
+End While
+OptionNumberAvatars = 0
+For x = 0 To 29
+If AvailableAvatars(x).MeetCriteria(TheGlasses, TheHair) Then
+OptionAvatars(OptionNumberAvatars) = AvailableAvatars(x)
+OptionNumberAvatars = OptionNumberAvatars + 1
+End If
+Next
+End Sub
+Java
+public static void EnterChoices(){
+Scanner scanner = new Scanner(System.in);
+System.out.println(&quot;Do you want them to wear glasses?&quot;);
+String GlassesChoice = scanner.nextLine();
+boolean Choice = false;
+boolean Valid = false;
+boolean TheGlasses = false;
+Integer HairChoice = -1;
+String TheHair = &quot;&quot;;
+while(Valid == false){
+if(GlassesChoice.equals(&quot;yes&quot;)){
+Valid = true;
+TheGlasses = true;
+}else if(GlassesChoice.equals(&quot;no&quot;)){
+Valid = true;
+TheGlasses = false;
+© Cambridge University Press &amp; Assessment 2026 Page 25 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+}else{
+System.out.println(&quot;Invalid, enter yes or no&quot;);
+} }
+HairChoice = -1;
+while(HairChoice &lt; 1 || HairChoice &gt; 6){
+System.out.println(&quot;What colour hair? 1 for black, 2 for blonde, 3 for brown, 4 for pink, 5 for
+red, 6 for green&quot;);
+HairChoice = Integer.parseInt(scanner.nextLine());
+if(HairChoice == 1){
+TheHair = &quot;black&quot;;
+}else if(HairChoice == 2){
+TheHair = &quot;blonde&quot;;
+}else if(HairChoice == 3){
+TheHair = &quot;brown&quot;;
+}else if(HairChoice == 4){
+TheHair = &quot;pink&quot;;
+}else if(HairChoice == 5){
+TheHair = &quot;red&quot;;
+}else if(HairChoice == 6){
+TheHair = g&quot;;
+} }
+OptionNumberAvatars = 0;
+for(Integer x = 0; x &lt; 30; x++){
+if(AvailableAvatars[x].MeetCriteria(TheGlasses, TheHair)){
+OptionAvatars[OptionNumberAvatars] = AvailableAvatars[x];
+OptionNumberAvatars++;
+}}}
+© Cambridge University Press &amp; Assessment 2026 Page 26 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(c)(ii) 1 mark each 5
+• Calling EnterChoices()
+• Counting/calculating the number of avatars and outputting
+• Looping through each avatar that meets the criteria …
+• …outputting the name and age in an appropriate message …
+• …using get methods.
+Example program code
+Python
+EnterChoices()
+print(&quot;There are&quot;, len(OptionAvatars), &quot;avatars that meet your criteria&quot;)
+if len(OptionAvatars) &gt; 0:
+for x in range(len(OptionAvatars)):
+print(OptionAvatars[x].GetName(),&quot;who is&quot;, OptionAvatars[x].GetAge(), &quot;years old&quot;)
+VB.NET
+EnterChoices()
+Console.WriteLine(&quot;There are&quot; &amp; OptionNumberAvatars &amp; &quot;avatars that meet your criteria&quot;)
+If OptionNumberAvatars &gt; 0 Then
+For x = 0 To OptionNumberAvatars - 1
+Console.WriteLine(OptionAvatars(x).GetName() &amp; &quot; who is &quot; &amp; OptionAvatars(x).GetAge() &amp; &quot; years
+old&quot;)
+Next
+End If
+Java
+EnterChoices();
+System.out.println(&quot;There are&quot; + OptionNumberAvatars + &quot; avatars that meet your criteria&quot;);
+if(OptionNumberAvatars &gt; 0){
+for(Integer x = 0; x &lt; OptionNumberAvatars; x++){
+System.out.println(OptionAvatars[x].GetName() + &quot; who is &quot; + OptionAvatars[x].GetAge() + &quot; years
+old&quot;);
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 27 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(d)(i) 1 mark for inputs and output 1 FT appropriate
+For blue accept any invalid data message
+
+2(d)(ii) 1 mark for inputs and output of 0 avatars 1 FT appropriate
+message
+© Cambridge University Press &amp; Assessment 2026 Page 28 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-42.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-42-q03'>
+<div class='question-head'><h2>9618-2026-mj-42-q03</h2><div class='meta'>May/June 2026 · Paper 42 · Question 3 · 27 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p29.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p30.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p31.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p32.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p33.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p34.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p35.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p36.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p37.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p38.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p39.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p40.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_42-p41.png' alt='9618-2026-mj-42-q03 official mark scheme page'>
+</div>
+<div class='answer-text'>3(a) 1 mark each 5
+• LinkedList 2D array with 8  2 elements (integer global)
+• StartLinkedList (int) initialised with 2
+• StartEmptyList (int) initialised with 7
+• LinkedList initialised with correct data …
+• … in correct indices
+© Cambridge University Press &amp; Assessment 2026 Page 29 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+LinkedList = []
+LinkedList.append([9512,5])
+LinkedList.append([5541,3])
+LinkedList.append([1999,0])
+LinkedList.append([6651,-1])
+LinkedList.append([-1,6])
+LinkedList.append([5612,1])
+LinkedList.append([-1,-1])
+LinkedList.append([-1,4])
+StartLinkedList = 2
+StartEmptyList = 7
+VB.NET
+Dim LinkedList(7, 1) As Integer
+Dim StartLinkedList As Integer
+Dim StartEmptyList As Integer
+LinkedList(0, 0) = 9512
+LinkedList(0, 1) = 5
+LinkedList(1, 0) = 5541
+LinkedList(1, 1) = 3
+LinkedList(2, 0) = 1999
+LinkedList(2, 1) = 0
+LinkedList(3, 0) = 6651
+LinkedList(3, 1) = -1
+LinkedList(4, 0) = -1
+LinkedList(4, 1) = 6
+LinkedList(5, 0) = 5612
+LinkedList(5, 1) = 1
+LinkedList(6, 0) = -1
+LinkedList(6, 1) = -1
+LinkedList(7, 0) = -1
+LinkedList(7, 1) = 4
+StartLinkedList = 2
+StartEmptyList = 7
+© Cambridge University Press &amp; Assessment 2026 Page 30 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public static Integer[][] LinkedList = new Integer[8][2];
+public static Integer StartLinkedList;
+public static Integer StartEmptyList;
+LinkedList[0][0] = 9512;
+LinkedList[0][1] = 5;
+LinkedList[1][0] = 5541;
+LinkedList[1][1] = 3;
+LinkedList[2][0] = 1999;
+LinkedList[2][1] = 0;
+LinkedList[3][0] = 6651;
+LinkedList[3][1] = -1;
+LinkedList[4][0] = -1;
+LinkedList[4][1] = 6;
+LinkedList[5][0] = 5612;
+LinkedList[5][1] = 1;
+LinkedList[6][0] = -1;
+LinkedList[6][1] = -1;
+LinkedList[7][0] = -1;
+LinkedList[7][1] = 4;
+StartLinkedList = 2;
+StartEmptyList = 7;
+© Cambridge University Press &amp; Assessment 2026 Page 31 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(b)(i) 1 mark each 4
+• Procedure header (and end where appropriate) and starting at StartLinkedList
+• Following pointers ….
+• … outputting data of each node
+• Stopping when empty node found // stopping when null pointer
+Example program code
+Python
+def PrintListItems():
+global LinkedList
+global StartEmptyList
+global StartLinkedList
+TempPosition = StartLinkedList
+while LinkedList[TempPosition][1] != -1:
+print(LinkedList[TempPosition][0])
+TempPosition = LinkedList[TempPosition][1]
+print(LinkedList[TempPosition][0])
+Alternative Python:
+def PrintListItems():
+global StartLinkedList, LinkedList
+node = StartLinkedList
+while node != -1:
+print(LinkedList[node][0])
+node = LinkedList[node][1]
+VB.NET
+Sub PrintListItems()
+Dim TempPosition As Integer = StartLinkedList
+While (LinkedList(TempPosition, 1) &lt;&gt; -1)
+Console.WriteLine(LinkedList(TempPosition, 0))
+TempPosition = LinkedList(TempPosition, 1)
+End While
+Console.WriteLine(LinkedList(TempPosition, 0))
+End Sub
+© Cambridge University Press &amp; Assessment 2026 Page 32 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public static void PrintListItems(){
+Integer TempPosition = StartLinkedList;
+while(LinkedList[TempPosition][1] != -1){
+System.out.println(LinkedList[TempPosition][0]);
+TempPosition = LinkedList[TempPosition][1];
+}
+System.out.println(LinkedList[TempPosition][0]);
+}
+© Cambridge University Press &amp; Assessment 2026 Page 33 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(b)(ii) 1 mark each 3
+• Procedure header and starting at StartEmptyList
+• Following pointers and outputting data
+• Stopping correctly
+Example program code
+Python
+def PrintEmptyList():
+global LinkedList
+global StartEmptyList
+TempPosition = StartEmptyList
+Flag = True
+while Flag == True:
+if LinkedList[TempPosition][1] == -1:
+Flag = False
+print(TempPosition)
+TempPosition = LinkedList[TempPosition][1]
+VB.NET
+Sub PrintEmptyList()
+Dim TempPosition = StartEmptyList
+Dim Flag As Boolean = True
+While Flag = True
+If LinkedList(TempPosition, 1) = -1 Then
+Flag = False
+End If
+Console.WriteLine(TempPosition)
+TempPosition = LinkedList(TempPosition, 1)
+End While
+End Sub
+© Cambridge University Press &amp; Assessment 2026 Page 34 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(b)(iii) 1 mark each 2
+• Outputting Linked list then calling PrintListItems()
+• Outputting Empty list then calling PrintEmptyList()
+Example program code
+Python
+print(&quot;Linked list&quot;)
+PrintListItems()
+print(&quot;Empty list&quot;)
+PrintEmptyList()
+VB.NET
+Console.WriteLine(&quot;Linked list&quot;)
+PrintListItems()
+Console.WriteLine(&quot;Empty list&quot;)
+PrintEmptyList()
+Java
+System.out.println(&quot;Linked list&quot;);
+PrintListItems();
+System.out.println(&quot;Empty list&quot;);
+PrintEmptyList();
+© Cambridge University Press &amp; Assessment 2026 Page 35 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(b)(iv) 1 mark for output of linked list data 2
+1 mark for output of empty list data
+© Cambridge University Press &amp; Assessment 2026 Page 36 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(c)(i) 1 mark each to max 8 8
+• Procedure header taking one (integer) parameter
+• Checking if list is full (e.g. if StartEmptyList != -1) …
+• …and outputting &quot;List is full&quot;
+• Storing node in StartEmptyList index …
+• …with pointer -1 (may be done at separate position in algorithm)
+• Starting at first node (StartLinkedList) …
+• …following pointers until empty node
+• Changing last pointer to StartEmptyList (or temp)
+• Updating StartEmptyList to previous (could be temp) node&#x27;s pointer
+© Cambridge University Press &amp; Assessment 2026 Page 37 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def AddItem(Item):
+global LinkedList
+global StartEmptyList
+global StartLinkedList
+TempPosition = 0
+if StartEmptyList != -1:
+LinkedList[StartEmptyList][0] = Item
+NewEmptyList = LinkedList[StartEmptyList][1]
+LinkedList[StartEmptyList][1] = -1
+TempPosition = StartLinkedList
+while LinkedList[TempPosition][1] != -1:
+TempPosition = LinkedList[TempPosition][1]
+LinkedList[TempPosition][1] = StartEmptyList
+StartEmptyList = NewEmptyList
+else:
+print(&quot;List is full&quot;)
+VB.NET
+Sub AddItem(ByVal Item)
+Dim TempPosition As Integer = 0
+Dim NewEmptylist As Integer = 0
+If StartEmptyList &lt;&gt; -1 Then
+LinkedList(StartEmptyList, 0) = Item
+NewEmptylist = LinkedList(StartEmptyList, 1)
+LinkedList(StartEmptyList, 1) = -1
+TempPosition = StartLinkedList
+While (LinkedList(TempPosition, 1) &lt;&gt; -1)
+TempPosition = LinkedList(TempPosition, 1)
+End While
+LinkedList(TempPosition, 1) = StartEmptyList
+StartEmptyList = NewEmptylist
+Else
+Console.WriteLine(&quot;List is full&quot;)
+End If
+End Sub
+© Cambridge University Press &amp; Assessment 2026 Page 38 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/42 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public static void AddItem(Integer Item){
+Integer TempPosition = 0;
+Integer NewEmptyList = 0;
+if(StartEmptyList != -1){
+LinkedList[StartEmptyList][0] = Item;
+NewEmptyList = LinkedList[StartEmptyList][1];
+LinkedList[StartEmptyList][1] = -1;
+TempPosition = StartLinkedList;
+while(LinkedList[TempPosition][1] != -1){
+TempPosition = LinkedList[TempPosition][1];
+}
+LinkedList[TempPosition][1] = StartEmptyList;
+StartEmptyList = NewEmptyList;
+}else{
+System.out.println(&quot;List is full&quot;);
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 39 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(c)(ii) 1 mark each 2
+• Calling AddItem() with parameter 8451
+• Calling both output procedures with suitable headings
+Example program code
+Python
+AddItem(8451)
+print(&quot;Linked list&quot;)
+PrintListItems()
+print(&quot;Empty list&quot;)
+PrintEmptyList()
+VB.NET
+AddItem(8451)
+Console.WriteLine(&quot;Linked list&quot;)
+PrintListItems()
+Console.WriteLine(&quot;Empty list&quot;)
+PrintEmptyList()
+Java
+AddItem(8451);
+System.out.println(&quot;Linked list&quot;);
+PrintListItems();
+System.out.println(&quot;Empty list&quot;);
+PrintEmptyList();
+© Cambridge University Press &amp; Assessment 2026 Page 40 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(c)(iii) 1 mark for output showing updated linked list contents and empty list 1
+© Cambridge University Press &amp; Assessment 2026 Page 41 of 41
+Trace ID: PC-AB1FFDFB16
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/42 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-42.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-43-q01'>
+<div class='question-head'><h2>9618-2026-mj-43-q01</h2><div class='meta'>May/June 2026 · Paper 43 · Question 1 · 21 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p06.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p07.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p08.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p09.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p10.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p11.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p12.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p13.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p14.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p15.png' alt='9618-2026-mj-43-q01 official mark scheme page'>
+</div>
+<div class='answer-text'>1(a) 1 mark for 1D array (of 15 strings) 1
+Example program code
+Python
+DataArray = [] #15 strings
+VB.NET
+Dim DataArray(14) As String
+Java
+public static String[] DataArray = new String[15];
+© Cambridge University Press &amp; Assessment 2026 Page 6 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(b) 1 mark each 4
+• Procedure header (and end)
+• Taking 15 strings as input
+• … converting to lower case
+• … storing in array
+Example program code
+Python
+def CreateArray():
+for x in range(15):
+DataArray.append(input(&quot;Enter a word &quot;).lower())
+VB.NET
+Sub CreateArray()
+For x = 0 To 14
+Console.WriteLine(&quot;Enter a word &quot;)
+DataArray(x) = Console.ReadLine().ToLower()
+Next
+End Sub
+Java
+public static void CreateArray(){
+Scanner scanner = new Scanner(System.in);
+for(Integer x = 0; x &lt; 15; x++){
+System.out.println(&quot;Enter a word&quot;);
+DataArray[x] = (scanner.nextLine()).toLowerCase();
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 7 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(c) 1 mark each 2
+• Procedure header (and end) and outputting all data
+• … on one line with a space between each element
+Example program code
+Python
+def OutputArray():
+StringOutput = &quot;&quot;
+for x in range(15):
+StringOutput = StringOutput + &quot; &quot; + DataArray[x]
+print(StringOutput)
+VB.NET
+Sub OutputArray()
+Dim StringOutput As String = &quot;&quot;
+For x = 0 To 14
+StringOutput = StringOutput + &quot; &quot; + DataArray(x)
+Next
+Console.WriteLine(StringOutput)
+End Sub
+Java
+public static void OutputArray(){
+String StringOutput = &quot;&quot;;
+for(Integer x = 0; x &lt; 15; x++){
+StringOutput += &quot; &quot; + DataArray[x];
+}
+System.out.println(StringOutput);
+}
+© Cambridge University Press &amp; Assessment 2026 Page 8 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(d)(i) 1 mark for calling both procedures in the given order 1
+Example program code
+Python
+CreateArray()
+OutputArray()
+VB.NET
+CreateArray()
+OutputArray()
+Java
+CreateArray();
+OutputArray();
+
+1(d)(ii) 1 mark for showing the 15 inputs and all data output on the same line 1 Outputs must be
+lowercase
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 9 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(e) 1 mark each 5
+• Procedure header (and end) taking string as input and converting to lower
+• Looping through all elements in the array
+• … comparing to input
+• … counting number of times it occurs
+• Outputting final count
+© Cambridge University Press &amp; Assessment 2026 Page 10 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def FindWords():
+WordFind = input(&quot;Enter the word you want to find &quot;).lower()
+Counter = 0
+for x in range(15):
+if(DataArray[x] == WordFind):
+Counter = Counter + 1
+print(&quot;It was found &quot;, Counter, &quot; times&quot;)
+VB.NET
+Sub FindWords()
+Console.WriteLine(&quot;Enter the word you want to find&quot;)
+Dim WordFind As String = Console.ReadLine().ToLower()
+Dim Counter As Integer = 0
+For x = 0 To 14
+If DataArray(x) = WordFind Then
+Counter = Counter + 1
+End If
+Next
+Console.WriteLine(&quot;It was found &quot; &amp; Counter &amp; &quot; times&quot;)
+End Sub
+Java
+public static void FindWords(){
+Scanner scanner = new Scanner(System.in);
+System.out.println(&quot;Enter the word you want to find&quot;);
+String WordFind = (scanner.nextLine()).toLowerCase();
+Integer Counter = 0;
+for(Integer x = 0; x &lt; 15; x++){
+if(DataArray[x].equals(WordFind)){
+Counter++;
+}
+}
+System.out.println(&quot;It was found &quot; + Counter + &quot; times&quot;);
+}
+© Cambridge University Press &amp; Assessment 2026 Page 11 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(f)(i) 1 mark each 5
+• Procedure header (and end) and iterating through each element (first loop)
+• Inner loop
+• Stopping the loop when in order (any method)
+• Comparing by length …
+• … and swapping correctly
+© Cambridge University Press &amp; Assessment 2026 Page 12 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def SortLength():
+Swap = True
+Count = 0
+while(Count &lt; 14 and Swap):
+Swap = False
+for y in range(14):
+if(len(DataArray[y]) &gt; len(DataArray[y+1])):
+DataArray[y], DataArray[y+1] = DataArray[y+1], DataArray[y]
+Swap = True
+Count = Count + 1
+VB.NET
+Sub SortLength()
+Dim Temp As String
+Dim Swap As Boolean = True
+Dim Count As Integer = 0
+While Count &lt; 15 And Swap = True
+Swap = False
+For y = 0 To 13
+If DataArray(y).Length &gt; DataArray(y + 1).Length Then
+Temp = DataArray(y)
+DataArray(y) = DataArray(y + 1)
+DataArray(y + 1) = Temp
+Swap = True
+End If
+Next
+Count = Count + 1
+End While
+End Sub
+© Cambridge University Press &amp; Assessment 2026 Page 13 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(f)(ii) 1 mark for calling the 3 procedures in order 1
+Example program code
+Python
+FindWords()
+SortLength()
+OutputArray()
+VB.NET
+FindWords()
+SortLength()
+OutputArray()
+Java
+FindWords();
+SortLength();
+OutputArray();
+© Cambridge University Press &amp; Assessment 2026 Page 14 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+1(f)(iii) 1 mark for screenshot showing inputs and outputs 1 Ignore output of
+array content in
+order first.
+Allow ordering if
+correct for the
+data but not
+matching
+screenshot.
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 15 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-43.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-43-q02'>
+<div class='question-head'><h2>9618-2026-mj-43-q02</h2><div class='meta'>May/June 2026 · Paper 43 · Question 2 · 29 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p16.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p17.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p18.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p19.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p20.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p21.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p22.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p23.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p24.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p25.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p26.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p27.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p28.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p29.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p30.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p31.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p32.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p33.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p34.png' alt='9618-2026-mj-43-q02 official mark scheme page'>
+</div>
+<div class='answer-text'>2(a)(i) 1 mark each 4
+• Class header (and end)
+• Five attributes with the correct data types
+• Constructor header (and end) taking five parameters
+• Assigning parameters to each attribute
+Example program code
+Python
+class Character():
+def __init__(self, pCharacterName, pColour, pSuperStrength, pFly, pInvisible):
+self.__CharacterName = pCharacterName
+self.__Colour = pColour
+self.__SuperStrength = pSuperStrength
+self.__Fly = pFly
+self.__Invisible = pInvisible
+VB.NET
+Class Character
+Dim CharacterName As String
+Dim Colour As String
+Dim SuperStrength As String
+Dim Fly As String
+Dim Invisible As String
+Public Sub New(pCharacterName, pColour, pSuperStrength, pFly, pInvisible)
+CharacterName = pCharacterName
+Colour = pColour
+SuperStrength = pSuperStrength
+Fly = pFly
+Invisible = pInvisible
+End Sub
+End Class
+© Cambridge University Press &amp; Assessment 2026 Page 16 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public class Character {
+public String CharacterName;
+public String Colour;
+public String SuperStrength;
+public String Fly;
+public String Invisible;
+public Character(String pCharacterName, String pColour, String pSuperStrength, String pFly, String
+pInvisible){
+CharacterName = pCharacterName;
+Colour = pColour;
+SuperStrength = pSuperStrength;
+Fly = pFly;
+Invisible = pInvisible;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 17 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(a)(ii) 1 mark each 3
+• 1 get method header (and end) with no parameter ...
+• … returning correct attribute
+• Remaining 4 get methods correct
+Example program code
+Python
+def GetCharacterName(self):
+return self.__CharacterName
+def GetColour(self):
+return self.__Colour
+def GetSuperStrength(self):
+return self.__SuperStrength
+def GetFly(self):
+return self.__Fly
+def GetInvisible(self):
+return self.__Invisible
+VB.NET
+Public Function GetCharacterName()
+Return CharacterName
+End Function
+Public Function GetColour()
+Return Colour
+End Function
+Public Function GetSuperStrength()
+Return SuperStrength
+End Function
+Public Function GetFly()
+Return Fly
+End Function
+Public Function GetInvisible()
+Return Invisible
+End Function
+© Cambridge University Press &amp; Assessment 2026 Page 18 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public String GetCharacterName(){
+return CharacterName;
+}
+public String GetColour(){
+return Colour;
+}
+public String GetSuperStrength(){
+return SuperStrength;
+}
+public String GetFly(){
+return Fly;
+}
+public String GetInvisible(){
+return Invisible;
+}
+© Cambridge University Press &amp; Assessment 2026 Page 19 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(b) 1 mark each 7
+• ReadData() header (and end) returning populated array
+• Opening file to read and closing file in appropriate place
+• Exception handling for file handling including appropriate output
+• Looping through each line in file and reading data…
+• … (stripping and) splitting file correctly (as appropriate)
+• Creating new instance of Character with correct values …
+• … storing in array
+© Cambridge University Press &amp; Assessment 2026 Page 20 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def ReadData():
+AllCharacters = []
+try:
+with open(&quot;Characters.txt&quot;) as TheFile:
+for Line in TheFile:
+Line = Line.strip()
+Line = Line.split(&quot;,&quot;)
+AllCharacters.append(Character(Line[0],Line[1],Line[2],Line[3],Line[4]))
+except:
+print(&quot;Cannot open file&quot;)
+return AllCharacters
+VB.NET
+Public Function ReadData()
+Dim AllCharacters(14) As Character
+Dim Line(4) As String
+Dim Count As Integer = 0
+Try
+Dim FileReader As New System.IO.StreamReader(&quot;Characters.txt&quot;)
+While Not FileReader.EndOfStream
+Line = (FileReader.ReadLine()).Split(&quot;,&quot;)
+AllCharacters(Count) = New Character(Line(0), Line(1), Line(2), Line(3), Line(4))
+Count = Count + 1
+End While
+FileReader.Close()
+Catch ex As Exception
+Console.WriteLine(&quot;Cannot open or read from file&quot;)
+End Try
+Return AllCharacters
+End Function
+© Cambridge University Press &amp; Assessment 2026 Page 21 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public static Character[] ReadData(){
+Character[] AllCharacters = new Character[15];
+try{
+Scanner Scanner1 = new Scanner(new File(&quot;Characters.txt&quot;));
+String[] Line = new String[5];
+Integer Count = 0;
+while(Scanner1.hasNextLine()){
+Line = Scanner1.nextLine().split(&quot;,&quot;);
+AllCharacters[Count] = new Character(Line[0],Line[1],Line[2],Line[3], Line[4]);
+Count++;
+}
+Scanner1.close();
+} catch(FileNotFoundException ex){
+System.out.println(&quot;No file found&quot;);
+}
+return AllCharacters;
+}
+© Cambridge University Press &amp; Assessment 2026 Page 22 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(c) 1 mark each 3
+• Procedure header (and end) taking array parameter and outputting character data using get
+methods
+• Looping through all characters and outputting data on same line …
+• … in correct format
+© Cambridge University Press &amp; Assessment 2026 Page 23 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def OutputCharacters(CharacterArray):
+for Item in CharacterArray:
+print(&quot;Name: &quot;, Item.GetCharacterName(), &quot; Colour: &quot;, Item.GetColour(), &quot; Super Strength: &quot;,
+Item.GetSuperStrength(), &quot; Fly: &quot;, Item.GetFly(), &quot; Invisible: &quot;, Item.GetInvisible())
+VB.NET
+Public Sub OutputCharacters(CharacterArray() As Character)
+Dim Count As Integer = 0
+While (Not (CharacterArray(Count) Is Nothing))
+Console.WriteLine(&quot;Name: &quot; &amp; CharacterArray(Count).GetCharacterName() &amp; &quot; Colour: &quot; &amp;
+CharacterArray(Count).GetColour() &amp; &quot; Super strength: &quot; &amp; CharacterArray(Count).GetSuperStrength() &amp; &quot; Fly:
+&quot; &amp; CharacterArray(Count).GetFly() &amp; &quot; Invisible: &quot; &amp; CharacterArray(Count).GetInvisible())
+Count = Count + 1
+End While
+End Sub
+Java
+public static void OutputCharacters(Character[] CharacterArray){
+System.out.println(&quot;Remaining characters: &quot;);
+Integer Count = 0;
+while(CharacterArray[Count] != null){
+System.out.println(&quot;Name: &quot; + CharacterArray[Count].GetCharacterName() + &quot; Colour: &quot; +
+CharacterArray[Count].GetColour() + &quot; Super strength: &quot; + CharacterArray[Count].GetSuperStrength() + &quot; Fly:
+&quot; + CharacterArray[Count].GetFly() + &quot; Invisible: &quot; + CharacterArray[Count].GetInvisible());
+Count++;
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 24 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(d)(i) 1 mark each 2
+• Calling ReadData() and storing returned array
+• Calling OutputCharacters() with returned array
+Example program code
+Python
+CharacterOptions = ReadData()
+OutputCharacters(CharacterOptions)
+VB.NET
+Dim CharacterOptions(19) As Character
+CharacterOptions = ReadData()
+OutputCharacters(CharacterOptions)
+Java
+Character[] CharacterOptions = ReadData();
+OutputCharacters(CharacterOptions);
+
+2(d)(ii) 1 mark for screenshot showing all characters output (in correct format) 1
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 25 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(e)(i) 1 mark each 8
+• Prompt and input for two criteria …
+• … taking input as two separate inputs // each in one input and splitting appropriately
+• Looping through each character and comparing attribute to one choice…
+• … repeating for a second choice … (could be AND in if statement)
+• … storing matching characters in new array // removing characters from the list // other
+appropriate method of limiting/identifying
+• Counting and outputting the number of characters
+• Calling OutputCharacters() with updated array
+• Using get methods correctly throughout
+© Cambridge University Press &amp; Assessment 2026 Page 26 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+print(&quot;You can use 2 choices to limit the characters available&quot;)
+for x in range(2):
+TempArray = []
+print(&quot;Choice &quot;, x+1)
+TheOption = int(input(&quot;Enter 1 to select a colour, 2 for strength, 3 for fly and 4 for invisibility &quot;))
+if(TheOption == 1):
+Choice = input(&quot;Which colour would you like to select a character &quot;)
+for Item in CharacterOptions:
+if Item.GetColour() == Choice:
+TempArray.append(Item)
+CharacterOptions = TempArray
+elif TheOption == 2:
+Choice = input(&quot;Enter 1 to select characters with super strength, anything else for those without
+select super strength &quot;)
+if Choice == &quot;1&quot;:
+Choice = &quot;Yes&quot;
+else:
+Choice = &quot;No&quot;
+for Item in CharacterOptions:
+if Item.GetSuperStrength() == Choice:
+TempArray.append(Item)
+CharacterOptions = TempArray
+elif TheOption == 3:
+Choice = input(&quot;Enter 1 to select characters that fly, anything else for those that cannot fly &quot;)
+if Choice == &quot;1&quot;:
+Choice = &quot;Yes&quot;
+© Cambridge University Press &amp; Assessment 2026 Page 27 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+else:
+Choice = &quot;No&quot;
+for Item in CharacterOptions:
+if Item.GetFly() == Choice:
+TempArray.append(Item)
+CharacterOptions = TempArray
+else:
+Choice = int(input(&quot;Enter 1 to select characters with invisibility, anything else for those without
+invisibility &quot;))
+if Choice == &quot;1&quot;:
+Choice = &quot;Yes&quot;
+else:
+Choice = &quot;No&quot;
+for Item in CharacterOptions:
+if Item.GetInvisible() == Choice:
+TempArray.append(Item)
+CharacterOptions = TempArray
+NumberCharacters = len(CharacterOptions)
+print(&quot;There are&quot;, NumberCharacters, &quot;characters that match your choice&quot;)
+OutputCharacters(CharacterOptions)
+VB.NET
+Console.WriteLine(&quot;You can use 2 choices to limit the characters available&quot;)
+Dim TheOption As String
+Dim Choice As String
+Dim Count As Integer
+Dim TempCount As Integer
+© Cambridge University Press &amp; Assessment 2026 Page 28 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+For x = 1 To 2
+Dim TempArray(20) As Character
+TempCount = 0
+Console.WriteLine(&quot;Choice &quot; &amp; x)
+Console.WriteLine(&quot;Enter 1 to select a colour, 2 for strength, 3 for fly and 4 for invisibility &quot;)
+TheOption = Console.ReadLine()
+If TheOption = &quot;1&quot; Then
+Console.WriteLine(&quot;Which colour would you like to select a character &quot;)
+Choice = Console.ReadLine()
+Count = 0
+While (Not (CharacterOptions(Count) Is Nothing))
+If (CharacterOptions(Count).GetColour() = Choice) Then
+TempArray(TempCount) = CharacterOptions(Count)
+TempCount = TempCount + 1
+End If
+Count = Count + 1
+End While
+CharacterOptions = TempArray
+ElseIf TheOption = &quot;2&quot; Then
+Console.WriteLine(&quot;Enter 1 to select characters with super strength, anything else for those
+without select super strength &quot;)
+Choice = Console.ReadLine()
+Count = 0
+If Choice = &quot;1&quot; Then
+Choice = &quot;Yes&quot;
+Else
+Choice = &quot;No&quot;
+End If
+© Cambridge University Press &amp; Assessment 2026 Page 29 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+While (Not (CharacterOptions(Count) Is Nothing))
+If (CharacterOptions(Count).GetSuperStrength() = Choice) Then
+TempArray(TempCount) = CharacterOptions(Count)
+TempCount = TempCount + 1
+End If
+Count = Count + 1
+End While
+CharacterOptions = TempArray
+ElseIf TheOption = &quot;3&quot; Then
+Console.WriteLine(&quot;Enter 1 to select characters that fly, anything else for those that cannot fly
+&quot;)
+Choice = Console.ReadLine()
+Count = 0
+If Choice = &quot;1&quot; Then
+Choice = &quot;Yes&quot;
+Else
+Choice = &quot;No&quot;
+End If
+While (Not (CharacterOptions(Count) Is Nothing))
+If (CharacterOptions(Count).GetFly() = Choice) Then
+TempArray(TempCount) = CharacterOptions(Count)
+TempCount = TempCount + 1
+End If
+Count = Count + 1
+End While
+CharacterOptions = TempArray
+Else
+Console.WriteLine(&quot;Enter 1 to select characters with invisibility, anything else for those without
+invisibility &quot;)
+Choice = Console.ReadLine()
+Count = 0
+© Cambridge University Press &amp; Assessment 2026 Page 30 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+If Choice = &quot;1&quot; Then
+Choice = &quot;Yes&quot;
+Else
+Choice = &quot;No&quot;
+End If
+While (Not (CharacterOptions(Count) Is Nothing))
+If (CharacterOptions(Count).GetInvisible() = Choice) Then
+TempArray(TempCount) = CharacterOptions(Count)
+TempCount = TempCount + 1
+End If
+Count = Count + 1
+End While
+CharacterOptions = TempArray
+End If
+Next
+Console.WriteLine(&quot;There are &quot; &amp; TempCount &amp; &quot; characters&quot;)
+OutputCharacters(CharacterOptions)
+Java
+System.out.println(&quot;You can use 2 choices to limit the characters available&quot;);
+String TheOption;
+String Choice;
+Integer Count;
+Integer TempCount = 0;
+for(Integer x = 1; x &lt; 3; x++){
+Character[] TempArray = new Character[20];
+TempCount = 0;
+System.out.println(&quot;Choice&quot; + x);
+System.out.println(&quot;Enter 1 to select a colour, 2 for strength, 3 for fly and 4 for
+invisibility &quot;);
+TheOption = Scanner1.nextLine();
+if(TheOption.equals(&quot;1&quot;)){
+System.out.println(&quot;Which colour would you like to select a character &quot;);
+Choice = Scanner1.nextLine();
+Count = 0;
+© Cambridge University Press &amp; Assessment 2026 Page 31 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+while(CharacterOptions[Count] != null){
+if ((CharacterOptions[Count].GetColour()).equals(Choice)){
+TempArray[TempCount] = CharacterOptions[Count];
+TempCount++;
+}
+Count++;
+}
+CharacterOptions = TempArray;
+}else if(TheOption.equals(&quot;2&quot;)){
+System.out.println(&quot;Enter 1 to select characters with super strength, anything else for
+those without select super strength &quot;);
+Choice = Scanner1.nextLine();
+if(Choice.equals(&quot;1&quot;)){
+Choice = &quot;Yes&quot;;
+}else{
+Choice = &quot;No&quot;;
+}
+Count = 0;
+while(CharacterOptions[Count] != null){
+if ((CharacterOptions[Count].GetSuperStrength()).equals(Choice)){
+TempArray[TempCount] = CharacterOptions[Count];
+TempCount++;
+}
+Count++;
+}
+CharacterOptions = TempArray;
+}else if(TheOption.equals(&quot;3&quot;)){
+System.out.println(&quot;Enter 1 to select characters that fly, anything else for those that
+cannot fly &quot;);
+Choice = Scanner1.nextLine();
+if(Choice.equals(&quot;1&quot;)){
+Choice = &quot;Yes&quot;;
+}else{
+Choice = &quot;No&quot;;
+}
+Count = 0;
+© Cambridge University Press &amp; Assessment 2026 Page 32 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+while(CharacterOptions[Count] != null){
+if ((CharacterOptions[Count].GetFly()).equals(Choice)){
+TempArray[TempCount] = CharacterOptions[Count];
+TempCount++;
+}
+Count++;
+}
+CharacterOptions = TempArray;
+}else{
+System.out.println(&quot;Enter 1 to select characters with invisibility, anything else for those
+without invisibility &quot;);
+Choice = Scanner1.nextLine();
+if(Choice.equals(&quot;1&quot;)){
+Choice = &quot;Yes&quot;;
+}else{
+Choice = &quot;No&quot;;
+}
+Count = 0;
+while(CharacterOptions[Count] != null){
+if ((CharacterOptions[Count].GetInvisible()).equals(Choice)){
+TempArray[TempCount] = CharacterOptions[Count];
+TempCount++;
+}
+Count++;
+}
+CharacterOptions = TempArray;
+}
+}
+System.out.println(&quot;Number of characters &quot; + TempCount);
+OutputCharacters(CharacterOptions);
+© Cambridge University Press &amp; Assessment 2026 Page 33 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+2(e)(ii) 1 mark for screenshot showing correct inputs and outputs 1
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 34 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-43.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-43-q03'>
+<div class='question-head'><h2>9618-2026-mj-43-q03</h2><div class='meta'>May/June 2026 · Paper 43 · Question 3 · 25 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p35.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p36.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p37.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p38.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p39.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p40.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p41.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p42.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p43.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p44.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p45.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_43-p46.png' alt='9618-2026-mj-43-q03 official mark scheme page'>
+</div>
+<div class='answer-text'>3(a) 1 mark each 3
+• Global array with space for 100  3 elements …
+• … all initialised to –1
+• TreeRootPointer to –1 and FirstFreeNodePointer initialised to 0
+Example program code
+Python
+for x in range(100):
+BinaryTree.append([-1,-1,-1])
+TreeRootPointer = -1
+FirstFreeNodePointer = 0
+VB.NET
+Dim BinaryTree(100, 3) As Integer
+Dim FirstFreeNodePointer As Integer
+Dim TreeRootPointer As Integer
+Sub Main()
+For x = 0 To 99
+BinaryTree(x, 0) = -1
+BinaryTree(x, 1) = -1
+BinaryTree(x, 2) = -1
+Next
+TreeRootPointer = -1
+FirstFreeNodePointer = 0
+End Sub
+Java
+for(Integer x = 0; x &lt; 100; x++){
+BinaryTree[x][0] = -1;
+BinaryTree[x][1] = -1;
+BinaryTree[x][2] = -1;
+}
+TreeRootPointer = -1;
+FirstFreeNodePointer = 0;
+© Cambridge University Press &amp; Assessment 2026 Page 35 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(b) 1 mark each to max 7 7
+• Procedure header (and end) take integer parameter and incrementing FirstFreeNodePointer
+• Checking if tree is empty, storing in first element and updating root pointer
+• Checking if the tree is full and outputting message
+• (if not full) stores the data in FirstFreeNodePointer with parameter (and pointers –1)
+• Comparing to root pointer …
+• … repeating with left pointer if less than
+• … repeating with right pointer if greater than
+• … repeating until leaf node found …
+• … updating correct parent node pointer to new node
+© Cambridge University Press &amp; Assessment 2026 Page 36 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def AddNode(NodeData):
+global FirstFreeNodePointer
+global TreeRootPointer
+if FirstFreeNodePointer &lt;= 99:
+BinaryTree[FirstFreeNodePointer][0] = -1
+BinaryTree[FirstFreeNodePointer][1] = NodeData
+BinaryTree[FirstFreeNodePointer][2] = -1
+if TreeRootPointer == -1:
+TreeRootPointer = 0
+else:
+Placed = False
+CurrentNode = TreeRootPointer
+while Placed == False:
+if NodeData &lt; BinaryTree[CurrentNode][1]:
+if BinaryTree[CurrentNode][0] == -1:
+BinaryTree[CurrentNode][0] = FirstFreeNodePointer
+Placed = True
+else:
+CurrentNode = BinaryTree[CurrentNode][0]
+else:
+if BinaryTree[CurrentNode][2] == -1:
+BinaryTree[CurrentNode][2] = FirstFreeNodePointer
+Placed = True
+else:
+CurrentNode = BinaryTree[CurrentNode][2]
+FirstFreeNodePointer = FirstFreeNodePointer + 1
+else:
+print(&quot;The tree is full&quot;)
+© Cambridge University Press &amp; Assessment 2026 Page 37 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+VB.NET
+Sub AddNode(NodeData)
+If FirstFreeNodePointer &lt;= 99 Then
+BinaryTree(FirstFreeNodePointer, 0) = -1
+BinaryTree(FirstFreeNodePointer, 1) = NodeData
+BinaryTree(FirstFreeNodePointer, 2) = -1
+If (TreeRootPointer = -1) Then
+TreeRootPointer = 0
+Else
+Dim Placed As Boolean = False
+Dim CurrentNode As Integer = TreeRootPointer
+While (Placed = False)
+If (NodeData &lt; BinaryTree(CurrentNode, 1)) Then
+If (BinaryTree(CurrentNode, 0) = -1) Then
+BinaryTree(CurrentNode, 0) = FirstFreeNodePointer
+Placed = True
+Else
+CurrentNode = BinaryTree(CurrentNode, 0)
+End If
+Else
+If (BinaryTree(CurrentNode, 2) = -1) Then
+BinaryTree(CurrentNode, 2) = FirstFreeNodePointer
+Placed = True
+Else
+CurrentNode = BinaryTree(CurrentNode, 2)
+End If
+End If
+End While
+End If
+FirstFreeNodePointer = FirstFreeNodePointer + 1
+Else
+Console.WriteLine(&quot;The tree is full&quot;)
+End If
+End Sub
+© Cambridge University Press &amp; Assessment 2026 Page 38 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Java
+public static void AddNode(Integer NodeData){
+if(FirstFreeNodePointer &lt;= 99){
+BinaryTree[FirstFreeNodePointer][0] = -1;
+BinaryTree[FirstFreeNodePointer][1] = NodeData;
+BinaryTree[FirstFreeNodePointer][2] = -1;
+if(TreeRootPointer == -1){
+TreeRootPointer = 0;
+}else{
+boolean Placed = false;
+Integer CurrentNode = TreeRootPointer;
+while(Placed == false){
+if(NodeData &lt; BinaryTree[CurrentNode][1]){
+if(BinaryTree[CurrentNode][0] == -1){
+BinaryTree[CurrentNode][0] = FirstFreeNodePointer;
+Placed = true;
+}else{
+CurrentNode = BinaryTree[CurrentNode][0];
+}
+}else{
+if(BinaryTree[CurrentNode][2] == -1){
+BinaryTree[CurrentNode][2] = FirstFreeNodePointer;
+Placed = true;
+}else{
+CurrentNode = BinaryTree[CurrentNode][2];
+}
+}
+}
+}
+FirstFreeNodePointer= FirstFreeNodePointer + 1;
+© Cambridge University Press &amp; Assessment 2026 Page 39 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(c) 1 mark each 2
+• Procedure header (and end) looping 10 times
+• Outputting array data in correct format
+Example program code
+Python
+def OutputArray():
+for x in range(10):
+print(BinaryTree[x][0], &quot; &quot;, BinaryTree[x][1], &quot; &quot;, BinaryTree[x][2])
+VB.NET
+Sub OutputArray()
+For x = 0 To 9
+Console.WriteLine(BinaryTree(x, 0) &amp; &quot; &quot; &amp; BinaryTree(x, 1) &amp; &quot; &quot; &amp; BinaryTree(x, 2))
+Next
+End Sub
+Java
+public static void OutputArray(){
+for(Integer x = 0; x &lt; 10; x++){
+System.out.println(BinaryTree[x][0] + &quot; &quot; + BinaryTree[x][1] + &quot; &quot; + BinaryTree[x][2]);
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 40 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(d)(i) 1 mark each 3
+• Taking 10 numbers as input …
+• … calling AddNode() with each value
+• Calling OutputArray()
+Example program code
+Python
+for x in range(10):
+AddNode(int(input(&quot;Enter a number &quot;)))
+OutputArray()
+VB.NET
+For x = 0 To 9
+Console.WriteLine(&quot;Enter a number&quot;)
+AddNode(Console.ReadLine())
+Next
+OutputArray()
+Java
+for(Integer x = 0; x &lt; 10; x++){
+System.out.println(&quot;Enter a number &quot;);
+AddNode(Integer.parseInt(scanner.nextLine()));
+}
+OutputArray();
+© Cambridge University Press &amp; Assessment 2026 Page 41 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(d)(ii) 1 mark for screenshot show array contents 1
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 42 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(e)(i) 1 mark each 7
+• Recursive procedure InOrder() header and end with parameter
+• Checking if left pointer is null …
+• … if not, recursive call with left pointer
+• Outputting data at parameter
+• Checking if right pointer is null …
+• … if not, recursive call with right pointer
+• Correct order
+© Cambridge University Press &amp; Assessment 2026 Page 43 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+9618/43 Cambridge International AS &amp; A Level – Mark Scheme May/June 2026
+PUBLISHED
+Question Answer Marks Guidance
+Example program code
+Python
+def InOrder(TheRoot):
+if(BinaryTree[TheRoot][0] != -1):
+InOrder(BinaryTree[TheRoot][0])
+print(BinaryTree[TheRoot][1])
+if(BinaryTree[TheRoot][2] != -1):
+InOrder(BinaryTree[TheRoot][2])
+VB.NET
+Sub InOrder(TheRoot)
+If (BinaryTree(TheRoot, 0) &lt;&gt; -1) Then
+InOrder(BinaryTree(TheRoot, 0))
+End If
+Console.WriteLine(BinaryTree(TheRoot, 1))
+If (BinaryTree(TheRoot, 2) &lt;&gt; -1) Then
+InOrder(BinaryTree(TheRoot, 2))
+End If
+End Sub
+Java
+public static void InOrder(Integer TheRoot){
+if(BinaryTree[TheRoot][0] != -1){
+InOrder(BinaryTree[TheRoot][0]);
+}
+System.out.println(BinaryTree[TheRoot][1]);
+if(BinaryTree[TheRoot][2] != -1){
+InOrder(BinaryTree[TheRoot][2]);
+}
+}
+© Cambridge University Press &amp; Assessment 2026 Page 44 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(e)(ii) 1 mark for calling InOrder() with root pointer 1
+Example program code
+Python
+InOrder(TreeRootPointer)
+VB.NET
+InOrder(TreeRootPointer)
+Java
+InOrder(TreeRootPointer);
+© Cambridge University Press &amp; Assessment 2026 Page 45 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+3(e)(iii) 1 mark for screenshot showing data input and output in correct order 1
+e.g.
+© Cambridge University Press &amp; Assessment 2026 Page 46 of 46
+Trace ID: PC-BEC0C4D104
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/4a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/43 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-43.pdf?download=true'>source PDF URL</a></p>
 </article>
 </body></html>

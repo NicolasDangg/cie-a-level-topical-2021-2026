@@ -4109,6 +4109,442 @@
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true",
         "mark_scheme_text": "13 One mark per mark point (Max 7) 7\nMP1 LDM #250 seen\nMP2 Correct use of LDD 563\nMP3 Correct use of ADD with labelled address X\nMP4 Correct use of SUB with address 899\nMP5 At least one correct use of STO\nOpcode Operand\nLDM #250\nSTO X\nLDD 563\nSTO Y\nADD X\nSUB 899\nSTO Total\n© Cambridge University Press & Assessment 2025 Page 15 of 16\n\n13 MP6 Correct setting up of at least one labelled address and its value\nMP7 Correct setting up of remaining two labelled addresses and their\nvalues\nLabel Contents\nX: 250\nY: 125\nTotal: 312\n© Cambridge University Press & Assessment 2025 Page 16 of 16"
       }
+    },
+    {
+      "id": "9618-2026-mj-31-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 5,
+      "marks": 4,
+      "image_paths": [
+        "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2026-mj-31-q05-p01-457dafaf3a.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-15-hardware-and-virtual-machines/print/9618-2026-mj-31-q05-bb60fce39b.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.718
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "5 One mark for each correct benefit (Max 2) 4 MP2 do not allow the mark for ‘virtual\nMP1 Virtual machines can provide an instruction set architecture that is machines can be cheaper’, ‘cost saving’\ndifferent to the actual computer. // Multiple operating system by itself, or similar. The answer must\nenvironments can be used on the same computer. // You can run an match the phrase in the mark scheme.\napplication / legacy software which is not compatible with the host\ncomputer / operating system using a guest operating system that is\ncompatible with the application / software.\nMP2 Costs can be saved by not having to purchase additional hardware to\ntest / use applications.\nMP3 The guest operating system can crash without affecting the host\nmachine. // Guest operating system hosted on a virtual machine can be\nused without impacting anything outside the virtual machine. // When\ntrying a piece of suspicious software, if it causes a problem, it will only\ninfect the virtual machine.\nOne mark for each correct limitation (Max 2)\nMP4 Degraded performance. // A virtual machine is less efficient than real\nmachines because they access hardware indirectly. // The virtual\nmachine has to request access to the hardware from the host, which\nslows usability. // If multiple virtual machines are running on the same\nhost, performance may be negatively affected if the host lacks sufficient\npower to deal with all their requirements.\nMP5 A virtual machine is dependent on the features / standard of the host\nmachine. // It may be affected by the weaknesses of the host machine // MP6 do not allow for just saying ‘virtual\nNot all hardware/software can be emulated. machine can be expensive’. It has to\nMP6 Managing and maintaining a virtual machine can be quite complex have a reason e.g. expensive to\n/specialised. maintain.\n© Cambridge University Press & Assessment 2026 Page 9 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-31-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 6,
+      "marks": 9,
+      "image_paths": [
+        "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2026-mj-31-q06-p01-4b203e85c2.png",
+        "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2026-mj-31-q06-p02-6d60356535.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-15-hardware-and-virtual-machines/print/9618-2026-mj-31-q06-bc2d0860a1.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p10.png",
+          "/9618/answer-assets/9618_s26_ms_31-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6438
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6438,
+                  0.7494
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5624
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5624,
+                  0.7099
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "6(a) • One mark for columns P, Q and R 3\n• One mark for column S\n• One mark for column Z\nWorking space\nA B C P Q R S Z\n0 0 0 1 1 1 0 0\n0 0 1 1 1 0 1 0\n0 1 0 1 0 1 0 0\n0 1 1 1 0 1 1 0\n1 0 0 0 1 1 1 1\n1 0 1 0 1 1 0 0\n1 1 0 0 0 1 1 0\n1 1 1 0 0 1 0 0\n\n6(b) One mark per mark point (Max 1) 1 Makes it easier by itself is not enough.\nSolving logic expressions using a K-map makes it easier because you don’t Do not allow optimal sum-of-products\nneed to use Boolean algebra. // It is guaranteed to give you an optimal solution. instead of optimal solution.\n// Converts complex logic problems into simpler ones.\n© Cambridge University Press & Assessment 2026 Page 10 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(c)(i) One mark for each correct loop (Max 3) 3 Max 2 if incorrect loops seen.\nAB\nCD 00 01 11 10\n00 0 0 1 0\n01 0 1 1 0\n11 1 1 1 1\n10 0 0 1 0\n\n6(c)(ii) One mark per mark point (Max 2) 2 Terms can be in any order.\nMP1 One correct Boolean term with an OR (+) sign\nMP2 All three correct Boolean terms connected by OR signs and no other\nterms present.\nA.B + B.D + C.D\n© Cambridge University Press & Assessment 2026 Page 11 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 5,
+      "marks": 4,
+      "image_paths": [
+        "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2026-mj-32-q05-p01-3529752574.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-15-hardware-and-virtual-machines/print/9618-2026-mj-32-q05-9d2c192f57.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2288
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2288,
+                  0.3973
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4674,
+                  0.8058
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "5 One mark per mark point (Max 4) 4\nMP1 A VM is a standalone environment running on a physical computer Do not allow benefits, drawbacks or\n// A VM is not a physical machine uses, as the question is about the\nMP2 It can emulate the hardware/software of another system meaning of the term virtual machine, so\nMP3 VM software has all the components of a physical computer system requires a description.\nMP4 The host machine provides all the physical resources e.g. RAM/ROM\nMP5 … and is controlled via a host operating system\nMP6 The hypervisor runs between the host and guest operating systems\nMP7 … and creates and runs virtual machines / allocates resources from the\nhost to the guest OS.\nMP8 A guest OS runs within the VM/host OS\nMP9 Multiple guest OS can run on the same VM\n// Multiple VMs can run on the same host OS\nMP10 The guest operating system controls/accesses the virtual\nhardware/software.\n© Cambridge University Press & Assessment 2026 Page 7 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q07",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 7,
+      "marks": 8,
+      "image_paths": [
+        "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2026-mj-32-q07-p01-86fde63fe5.png",
+        "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2026-mj-32-q07-p02-7ed1613e11.png"
+      ],
+      "source_pages": [
+        6,
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-15-hardware-and-virtual-machines/print/9618-2026-mj-32-q07-8c5c442c21.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p09.png",
+          "/9618/answer-assets/9618_s26_ms_32-p10.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4529
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4529,
+                  0.8034
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8034,
+                  0.9911
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5262
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5898,
+                  0.9911
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          9,
+          10
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "7(a)(i) Two marks if no errors present 2 0’s must be present\nOne mark if one error present\nAB\nCD 00 01 11 10\n00 0 1 1 0\n01 1 1 1 1\n11 0 1 1 0\n10 0 1 1 0\n\n7(a)(ii) One mark for each correct loop (Max 2) 2 Max 1 if incorrect loops present.\nAB\nCD 00 01 11 10\n00 0 1 1 0\n01 1 1 1 1\n11 0 1 1 0\n10 0 1 1 0\n\n7(a)(iii) B + C.D // C.D + B 1 Allow products with or without dots\ne.g. C.D or CD.\n© Cambridge University Press & Assessment 2026 Page 9 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n7(b) One mark for correct answer 3 One mark for correct answer and up to\n(Max 2) for correct working from points shown two marks to show correct use of\ndifferent laws in the solution, which\nX = A.B.C.D + A.D could be in the same line.\nDe Morgan’s laws\nThe top line, shaded grey, is given in the\n(X =) A + B + C + D + A . D question.\n// (X =) A + B + C + D + A.D Other solutions are possible.\nDouble negation law If distributive law is seen, that is also\nworth 1 working mark.\n(X =) A + B + C + D + A.D\nMark correct working lines where you\nAbsorption law see them.\nCorrect answer\n(X =) A + B + C + D\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 4,
+      "marks": 5,
+      "image_paths": [
+        "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2026-mj-33-q04-p01-e45ee9d87f.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-15-hardware-and-virtual-machines/print/9618-2026-mj-33-q04-2a965c53b5.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3352
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3352,
+                  0.6527
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "4(a) One mark per mark point (Max 3) 3 Accept\nMP1 Massively parallel computers involve the linking together of many many/multiple/thousands/extremely large\nprocessors / computers number\nMP2 … to form a more powerful ‘single machine’ for ‘many’\nMP3 All the processors work simultaneously on the same problem but not some/several.\nMP4 … with each processor being responsible for its own part of the\nproblem\nMP5 … and communication being via interconnected data\npathways/networks // … and communicate via shared pools of memory.\n\n4(b) One mark for a difference (Max 1) 2 Both SIMD and MISD must appear or be\nMP1 SIMD systems all execute the same instruction and MISD systems clearly inferred in each response for the\nperform different instructions mark.\nMP2 SIMD systems work on many data streams/elements simultaneously\nMISD systems all work on the same data source/element Simply expanding the acronym is NE.\nMP3 MISD systems are more complex than SISD systems // allow the\nreverse\nOne mark for a similarity (Max 1)\nMP4 SIMD and MISD are both parallel systems\nMP5 SIMD and MISD using multiple processors\nMP6 SIMD and MISD both may be pipelined\nMP7 Neither SIMD nor MISD are well suited for sequential applications\nsuch as office productivity software or compilers\n© Cambridge University Press & Assessment 2026 Page 7 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q06",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 6,
+      "marks": 8,
+      "image_paths": [
+        "/9618/9618-topic-15-hardware-and-virtual-machines/assets/9618-2026-mj-33-q06-p01-beb476716e.png"
+      ],
+      "source_pages": [
+        7
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-15-hardware-and-virtual-machines/print/9618-2026-mj-33-q06-a38698404c.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p08.png",
+          "/9618/answer-assets/9618_s26_ms_33-p09.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4247
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4247,
+                  0.5931
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5931,
+                  0.9017
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2716
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2716,
+                  0.3546
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3546,
+                  0.6301
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8,
+          9
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "6(a)(i) One mark for each correct loop (Max 2) 2 If incorrect loops seen, max 1.\nAB\nCD 00 01 11 10\n00 0 1 1 0\n01 0 1 0 0\n11 0 1 0 0\n10 0 1 1 0\n© Cambridge University Press & Assessment 2026 Page 8 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n6(a)(ii) One mark per mark point (Max 2) 2 Terms can be in either order\nMP1 One correct Boolean term Accept answers as AND if no dot e.g.\nMP2 Both correct Boolean terms connected by an OR sign and no other A.B = AB\nterms present\nA.B + B.D\n\n6(a)(iii) B.(A + D) // B.(A.D) 1 Terms can be in any order\nAllow answers with or without dot e.g. AB\nfor A.B\n\n6(b) One mark for correct answer 3 One mark for correct answer and up to\n(Max 2) for correct working from points shown two marks to show correct use of different\nlaws in the solution.\nX = A + B + C + B + C\nDe Morgan’s laws The top line, shaded grey, is given in the\n(X =) A.B.C + B.C question.\nDistributive law\n(X =) B.C.(A + 1)\nAnnulment law\nCorrect answer\n(X =) B.C // B + C\n© Cambridge University Press & Assessment 2026 Page 9 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
     }
   ]
 }

@@ -3,70 +3,70 @@
   "subject": "9618",
   "subject_name": "Computer Science",
   "syllabus_url": "https://www.cambridgeinternational.org/Images/697372-2026-syllabus.pdf",
-  "generated": "2026-10-21",
+  "generated": "2026-12-10",
   "topics": [
     {
       "number": 13,
       "label": "Data representation",
       "slug": "9618-topic-13-data-representation",
-      "question_count": 67,
-      "distinct_count": 48
+      "question_count": 76,
+      "distinct_count": 57
     },
     {
       "number": 14,
       "label": "Communication and internet technologies",
       "slug": "9618-topic-14-communication-and-internet-technologies",
-      "question_count": 35,
-      "distinct_count": 26
+      "question_count": 38,
+      "distinct_count": 29
     },
     {
       "number": 15,
       "label": "Hardware and virtual machines",
       "slug": "9618-topic-15-hardware-and-virtual-machines",
-      "question_count": 52,
-      "distinct_count": 38
+      "question_count": 58,
+      "distinct_count": 44
     },
     {
       "number": 16,
       "label": "System software",
       "slug": "9618-topic-16-system-software",
-      "question_count": 52,
-      "distinct_count": 38
+      "question_count": 55,
+      "distinct_count": 41
     },
     {
       "number": 17,
       "label": "Security",
       "slug": "9618-topic-17-security",
-      "question_count": 20,
-      "distinct_count": 16
+      "question_count": 23,
+      "distinct_count": 19
     },
     {
       "number": 18,
       "label": "Artificial intelligence (AI)",
       "slug": "9618-topic-18-artificial-intelligence",
-      "question_count": 23,
-      "distinct_count": 17
+      "question_count": 26,
+      "distinct_count": 20
     },
     {
       "number": 19,
       "label": "Computational thinking and problem-solving",
       "slug": "9618-topic-19-computational-thinking-and-problem-solving",
-      "question_count": 31,
-      "distinct_count": 23
+      "question_count": 33,
+      "distinct_count": 25
     },
     {
       "number": 20,
       "label": "Further programming",
       "slug": "9618-topic-20-further-programming",
-      "question_count": 40,
-      "distinct_count": 30
+      "question_count": 44,
+      "distinct_count": 34
     },
     {
       "number": null,
       "label": "Practical programming",
       "slug": "9618-practical-programming",
-      "question_count": 87,
-      "distinct_count": 62
+      "question_count": 96,
+      "distinct_count": 71
     }
   ],
   "papers": [
@@ -591,6 +591,60 @@
       "variant": "43",
       "question_count": 3,
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_qp_43.pdf?download=true"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_count": 11,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_count": 11,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_count": 11,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "41",
+      "question_count": 3,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-41.pdf?download=true"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "42",
+      "question_count": 3,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-42.pdf?download=true"
+    },
+    {
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 4,
+      "variant": "43",
+      "question_count": 3,
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-43.pdf?download=true"
     }
   ],
   "missing_papers": [
@@ -599,98 +653,56 @@
       "session": "Oct/Nov",
       "variant": "33",
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-Oct-Nov/9618_w21_qp_33.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
+      "reason": "not available from the download source when checked on 2026-12-10"
     },
     {
       "year": 2021,
       "session": "Oct/Nov",
       "variant": "43",
       "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2021-Oct-Nov/9618_w21_qp_43.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
-    },
-    {
-      "year": 2026,
-      "session": "May/June",
-      "variant": "31",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-May-June/9618_s26_qp_31.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
-    },
-    {
-      "year": 2026,
-      "session": "May/June",
-      "variant": "32",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-May-June/9618_s26_qp_32.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
-    },
-    {
-      "year": 2026,
-      "session": "May/June",
-      "variant": "33",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-May-June/9618_s26_qp_33.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
-    },
-    {
-      "year": 2026,
-      "session": "May/June",
-      "variant": "41",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-May-June/9618_s26_qp_41.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
-    },
-    {
-      "year": 2026,
-      "session": "May/June",
-      "variant": "42",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-May-June/9618_s26_qp_42.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
-    },
-    {
-      "year": 2026,
-      "session": "May/June",
-      "variant": "43",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-May-June/9618_s26_qp_43.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
+      "reason": "not available from the download source when checked on 2026-12-10"
     },
     {
       "year": 2026,
       "session": "Oct/Nov",
       "variant": "31",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-Oct-Nov/9618_w26_qp_31.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-oct-nov/9618-computer-science-november-2026-question-paper-31.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-12-10"
     },
     {
       "year": 2026,
       "session": "Oct/Nov",
       "variant": "32",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-Oct-Nov/9618_w26_qp_32.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-oct-nov/9618-computer-science-november-2026-question-paper-32.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-12-10"
     },
     {
       "year": 2026,
       "session": "Oct/Nov",
       "variant": "33",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-Oct-Nov/9618_w26_qp_33.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-oct-nov/9618-computer-science-november-2026-question-paper-33.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-12-10"
     },
     {
       "year": 2026,
       "session": "Oct/Nov",
       "variant": "41",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-Oct-Nov/9618_w26_qp_41.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-oct-nov/9618-computer-science-november-2026-question-paper-41.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-12-10"
     },
     {
       "year": 2026,
       "session": "Oct/Nov",
       "variant": "42",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-Oct-Nov/9618_w26_qp_42.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-oct-nov/9618-computer-science-november-2026-question-paper-42.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-12-10"
     },
     {
       "year": 2026,
       "session": "Oct/Nov",
       "variant": "43",
-      "source_pdf_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2026-Oct-Nov/9618_w26_qp_43.pdf?download=true",
-      "reason": "not available from the download source when checked on 2026-10-21"
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-oct-nov/9618-computer-science-november-2026-question-paper-43.pdf?download=true",
+      "reason": "not available from the download source when checked on 2026-12-10"
     }
   ]
 }

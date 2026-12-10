@@ -1794,6 +1794,218 @@
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true",
         "mark_scheme_text": "8 One mark per mark point - working (Max 3) 5\nMay be seen on diagram or in working section\nMP1 Initialisation – setting Start to 0\nMP2 … and the rest of the towns to \nMP3 Evidence to show values at nodes being updated\nMP4 Evidence to show ‘visited node(s)’\nMP5 Evidence to show a correct calculation of at least one route\nMP6 Evidence to show more than one route has been calculated for at\nleast one town\nCorrect Answers (Max 2)\nTwo marks for all six correct values\nOne mark for four or five correct values.\nT V W X Y Z\n6 10 13 18 21 28\nQuestion Answer Marks Guidance"
       }
+    },
+    {
+      "id": "9618-2026-mj-31-q09",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 9,
+      "marks": 9,
+      "image_paths": [
+        "/9618/9618-topic-18-artificial-intelligence/assets/9618-2026-mj-31-q09-p01-9d38be2d88.png",
+        "/9618/9618-topic-18-artificial-intelligence/assets/9618-2026-mj-31-q09-p02-6ae1e1510b.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-18-artificial-intelligence/print/9618-2026-mj-31-q09-2313873e59.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3562
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3562,
+                  0.7792
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "9(a) One mark per mark point (Max 4) 4\nMP1 Supervised learning makes use of labelled training data\nMP2 … to predict future events based on past outcomes\nMP3 Unsupervised learning makes use of unlabelled training data / training\ndata without instructions on what to do with it / does not use training\ndata with the correct/expected outcomes\nMP4 … to search for hidden patterns/relationships/structures/similarities/\noutliers within the data\nMP5 … to therefore get closer to the desired outcome as the training\nprogresses.\n\n9(b) One mark per mark point - working (Max 3) 5 MP1 a 0 on the Begin node in the\nMay be seen on diagram or in working section diagram or clearly labelled in working\nMP2 requires an  symbol on EVERY\nMP1 Initialisation – setting Begin to 0 node except Begin in the diagram or\nMP2 … and the rest of the nodes to  clearly labelled in working\nMP3 Evidence to show values at nodes being updated MP3 evidence of correct numbers being\nMP4 Evidence to show ‘visited node(s)’ written on the diagram at the nodes to\nMP5 Evidence to show a correct calculation of at least one route represent ‘distance’ for a particular route\nMP6 Evidence to show more than one route has been calculated for at least MP4 any evidence of nodes being\none node ‘visited’ in a route on the diagram OR\nlisting of nodes by letter in the working\nCorrect Answers (Max 2) MP5 numbers on the diagram or in\nTwo marks for all six correct values working that show a route being\nOne mark for four or five correct values. calculated from the component\ndistances between nodes\nMP6 numbers on the diagram or in\nP Q R S T U\nworking to show distances calculated to\na node via different routes.\n8 13 6 14 17 20\n© Cambridge University Press & Assessment 2026 Page 14 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q09",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 9,
+      "marks": 9,
+      "image_paths": [
+        "/9618/9618-topic-18-artificial-intelligence/assets/9618-2026-mj-32-q09-p01-beb97c2318.png",
+        "/9618/9618-topic-18-artificial-intelligence/assets/9618-2026-mj-32-q09-p02-8d13524fd2.png"
+      ],
+      "source_pages": [
+        8,
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-18-artificial-intelligence/print/9618-2026-mj-32-q09-bc4c586ee5.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p11.png",
+          "/9618/answer-assets/9618_s26_ms_32-p12.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3352
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3981,
+                  0.4609
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4609,
+                  0.672
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6551
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11,
+          12
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "9(a) One mark per correct machine learning type (Max 1) 1 Machine learning is NE because not all\nDeep learning machine learning uses ANNs.\n\n9(b)(i) One mark per mark point (Max 3) 3 Do not award MP3 for searching through\nMP1 The A* algorithm tries to find the shortest path using heuristics / all routes/paths – it is looking at the\nintelligent guesses shortest path to all nodes\nMP2 The A* algorithm doesn’t necessarily pass through all nodes/paths\nMP3 Dijkstra’s algorithm finds the shortest path to all nodes // Dijkstra’s\nalgorithm simply checks each vertex looking for the shortest path\nMP4 Dijkstra’s algorithm always finds the shortest path\nMP5 The A* algorithm may not find the shortest path if the heuristics are\ninaccurate.\n© Cambridge University Press & Assessment 2026 Page 11 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n9(b)(ii) One mark per mark point - working (Max 3) 5 MP1 a 0 on the home node in the\nMay be seen on diagram or in working section diagram or clearly labelled in working\nMP1 Initialisation – setting Home to 0 MP2 requires an  symbol on EVERY\nMP2 … and the rest of the nodes to  node except Home in the diagram or\nMP3 Evidence to show values at nodes being updated clearly labelled in working\nMP4 Evidence to show ‘visited node(s)’\nMP5 Evidence to show a correct calculation of at least one route MP3 evidence of correct numbers being\nMP6 Evidence to show more than one route has been calculated for at least written and amended on the diagram at\none node the nodes to represent ‘distance’ for a\nparticular route, or in the working\nCorrect Answers (Max 2) - allow these marks if totals clearly identified in\nworking MP4 any evidence of nodes being\nTwo marks for all six correct values ‘visited’ in a route on the diagram OR\nOne mark for four or five correct values listing of nodes by letter in the working\nMP5 numbers on the diagram or in\nA B C D E F\nworking that show a route being\ncalculated from the component\n6 13 9 20 17 14\ndistances between nodes\nMP6 numbers on the diagram or in\nworking to show distances calculated to\na node via different routes.\n© Cambridge University Press & Assessment 2026 Page 12 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q09",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 9,
+      "marks": 8,
+      "image_paths": [
+        "/9618/9618-topic-18-artificial-intelligence/assets/9618-2026-mj-33-q09-p01-caab770752.png",
+        "/9618/9618-topic-18-artificial-intelligence/assets/9618-2026-mj-33-q09-p02-279d510c96.png",
+        "/9618/9618-topic-18-artificial-intelligence/assets/9618-2026-mj-33-q09-p03-ebb95dee0c.png"
+      ],
+      "source_pages": [
+        9,
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-18-artificial-intelligence/print/9618-2026-mj-33-q09-4405870d85.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p12.png",
+          "/9618/answer-assets/9618_s26_ms_33-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3989
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8969
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          12,
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "9(a) One mark per mark point (Max 3) 3\nMP1 A supervised learning technique of machine learning\nMP2 It finds a mathematical function // It plots a best-fit line/curve //\ncalculus is used to find the error gradient\nMP3 … that maps how independent variables/cause influence a dependent\nvariable/effect between the data\nMP4 It is used for forecasting trends and predicting outcomes\nMP5 It will be trained to understand the relationship between different\ncauses and effects allow to find relationships between two sets of\ndata\nMP6 The goal is to minimise the difference between the predicted values\nand the actual values.\n© Cambridge University Press & Assessment 2026 Page 12 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n9(b) One mark for each correct calculation as follows (Max 4) 5 Lines 3 and 4 can be in either order.\nMP1 W to N2 and W to N3 (Lines 3 and 4 in table)\nMP2 W  N2 to N5 (Line 5 in table) Lines 6, 7 and 8 can be in any order.\nMP3 W  N2  N5 to N4 (Line 6 in table)\nMP4 W  N2  N5 to N6 (Line 7 in table) Everything else must be in the table\nMP5 W  N2  N5 to E (Line 8 in table) order.\nMP6 W  N2  N5  N6 to E (Line 9 in table)\nOne mark for correct path (Max 1) Shaded parts given in question.\nMP7 W  N2  N5  N6  E\nCurrent path Destination Cost of Heuristic Total\nnode current path (h) (f = g + h)\n(g)\n1 W W 0 18 18\n2 W N1 6 15 21\n3 W N2 4 14 18\n4 W N3 7 13 20\n5 WN2 N5 4+7=11 7 18\n6 WN2N5 N4 4+7+2=13 9 22\n7 WN2N5 N6 4+7+4=15 3 18\n8 WN2N5 E 4+7+11=22 0 22\n9 WN2N5 E 4+7+4+3=18 0 18\nN6\nFinal path WN2N5N6E\n© Cambridge University Press & Assessment 2026 Page 13 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
     }
   ]
 }

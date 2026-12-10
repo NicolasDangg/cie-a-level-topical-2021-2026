@@ -7,7 +7,7 @@ sorted by topic, with the official mark scheme beside each one. Live at
 | Subject | Papers | Questions |
 | --- | --- | --- |
 | 9702 Physics | 78 | 484 |
-| 9618 Computer Science | 58 | 407 |
+| 9618 Computer Science | 64 | 449 |
 | 9990 Psychology (AS; A2 Clinical and Consumer options) | 128 | 1007 |
 | 9231 Further Mathematics (Papers 1–4) | 144 | 1009 |
 | 9700 Biology (Papers 4–5) | 84 | 511 |

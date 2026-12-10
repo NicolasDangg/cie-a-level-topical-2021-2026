@@ -2950,6 +2950,278 @@
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true",
         "mark_scheme_text": "12(a) One mark per mark point (Max 3) 3\nMP1 An exception is an unplanned / unexpected event that occurs\nwhen a program is running\nMP2 … due to an error in programming/logic that wasn’t detected during\nprogram construction/compilation\nMP3 The effect of an exception can be that the program halts\nunexpectedly.\n\n12(b) One mark per mark point (Max 2) 2\nMP1 One mark for an example of an exception (see list in guidance)\nMP2 One mark for the reason for the given exception\nExample answer\nDivision by zero\nThe processor will not be able to evaluate this answer because a number\ndivided by zero is infinity, so the program will crash.\n© Cambridge University Press & Assessment 2025 Page 14 of 16"
       }
+    },
+    {
+      "id": "9618-2026-mj-31-q11",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 11,
+      "marks": 8,
+      "image_paths": [
+        "/9618/9618-topic-20-further-programming/assets/9618-2026-mj-31-q11-p01-6fd36ee289.png",
+        "/9618/9618-topic-20-further-programming/assets/9618-2026-mj-31-q11-p02-7d9a9aa7a5.png"
+      ],
+      "source_pages": [
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-20-further-programming/print/9618-2026-mj-31-q11-1529efabef.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.249
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.249,
+                  0.2901
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2901,
+                  0.5907
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "11(a) One mark for each correctly completed clause (Max 3) 3 Accept facts in any order.\nThe device names have been given in\n(25) customer(betty). clauses 02 and 04. Responses must\n(26) owns(large_tv, betty). match these.\n(27) wants(bluray_player, betty).\n\n11(b) (Owner =) petrov, susan, sammy 1 Can be in any order\n\n11(c) One mark per mark point (Max 4) 4 Allow MP1, MP2 and MP3 in any order.\nMP1 device(D)\nMP2 customer(A)\nMP3 owns(D, A). Accept \\+ for NOT operator as Swish\nMP4 All logic conditions / punctuation correct (accept , for AND) Prolog.\nExample answers\nmay_buy_device(D, A)\nIF device(D) AND customer(A) AND NOT owns(D, A).\nmay_buy_device(D, A)\nIF device(D), customer(A), NOT owns(D, A).\n© Cambridge University Press & Assessment 2026 Page 16 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q10",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 10,
+      "marks": 9,
+      "image_paths": [
+        "/9618/9618-topic-20-further-programming/assets/9618-2026-mj-32-q10-p01-b5f7c85d3a.png",
+        "/9618/9618-topic-20-further-programming/assets/9618-2026-mj-32-q10-p02-7cf3b213fe.png"
+      ],
+      "source_pages": [
+        10,
+        11
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-20-further-programming/print/9618-2026-mj-32-q10-be0ef93b57.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p13.png",
+          "/9618/answer-assets/9618_s26_ms_32-p14.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3352
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.8211
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13,
+          14
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "10(a) One mark per mark point (Max 3) 3\nMP1 The time it takes to execute a linear search will increase linearly as the\nnumber of search items increases linearly\nMP2 Linear search worst case Big O notation is O(n)\nMP3 The time it takes to execute a binary search will increase logarithmically\nas the number of search items increases linearly // The time it takes to\nexecute a binary search will increase linearly as the number of search\nitems increases exponentially\nMP4 Binary search worst case Big O notation is O(log n) / O(log n).\n2\n© Cambridge University Press & Assessment 2026 Page 13 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n10(b) One mark per mark point (Max 6) 6 Temperatures.dat given in question\nMP1 Correct completion of FUNCTION header and all variables needed are declared at\nMP2 Correct OPENFILE statement the top of the algorithm, so these must\nMP3 Correct use of SEEK be used.\nMP4 Correct use of GETRECORD\nMP5 Correct complete selection statement(s) structure IF … THEN …. ELSE The parameter can be anything, but it\nneeds to be the same as the variable\n… ENDIF OR multiple IF … THEN … ENDIF\nused in the SEEK line to award MP3.\nMP6 Correct application of logic between condition and action to produce /\nreturn appropriate messages\nMP5 and MP8 may be given together if\nMP7 Correct use of CLOSEFILE – must be after GETRECORD but do NOT\nthe RETURN statement is included in the\naward this mark if RETURN statements(s) come before this line\nselection statement.\nMP8 Correct RETURN statement(s) - allow use of other variables in this\nstatement as the question does not specifically ask for Response to be\nBe careful to check that RETURN and\nused.\nRETURNS are correct.\nCompleted algorithm\nGrey shaded areas given in question.\nFUNCTION TempCheck(Position : INTEGER) RETURNS STRING\nDECLARE Temperature : REAL\nDECLARE Response : STRING\nOPENFILE \"Temperatures.dat\" FOR RANDOM\nSEEK \"Temperatures.dat\", Position\nGETRECORD \"Temperatures.dat\", Temperature\nIF Temperature > 0 THEN\nResponse  \"Not freezing\"\nELSE\nResponse  \"Freezing\"\nENDIF\nCLOSEFILE \"Temperatures.dat\"\nRETURN Response\nENDFUNCTION\n© Cambridge University Press & Assessment 2026 Page 14 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q11",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 11,
+      "marks": 9,
+      "image_paths": [
+        "/9618/9618-topic-20-further-programming/assets/9618-2026-mj-32-q11-p01-d4dffbf978.png",
+        "/9618/9618-topic-20-further-programming/assets/9618-2026-mj-32-q11-p02-627b154edd.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-20-further-programming/print/9618-2026-mj-32-q11-b336d3b9b9.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p15.png",
+          "/9618/answer-assets/9618_s26_ms_32-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6197
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6898
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "11(a) One mark per mark point (Max 5) 5 MP1 Node is given in the question, so\nMP1 Correct CLASS Node and ENDCLASS statements must be used.\nMP2 Correct attribute declaration section before the constructor MP2 must use Content and Pointer\nMP3 Correct statement to begin and end the constructor as PUBLIC as STRING and INTEGER, respectively.\nPROCEDURE NEW … ENDPROCEDURE MP4 any names can be used except\nMP4 Two parameters identified in the constructor with appropriate names and Content and Pointer.\ndata types. MP5 the candidate’s parameters from\nMP5 Values passed using the constructer are assigned correctly – allow use MP4 must be assigned to the attributes\nof setters. from MP2.\nExample algorithm\nCLASS Node\nPRIVATE Content : STRING\nPRIVATE Pointer : INTEGER\nPUBLIC PROCEDURE NEW(NewContent : STRING,\nNewPointer : INTEGER)\nContent  NewContent\nPointer  NewPointer\nENDPROCEDURE\nENDCLASS\n© Cambridge University Press & Assessment 2026 Page 15 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n11(b) One mark per correct answer (Max 4) 4\nOOP Term Description\nA method used to change values in private\nsetter\nattributes in a class.\nAn occurrence of a class during the execution of a\ninstance(s) // object(s)\nprogram.\nOne class/object contains another\n// Hierarchy of nested classes/objects\n// Process by which one class can contain other\naggregation\nclasses\n// Represents a “has a” relationship between\nclasses.\nDeriving new classes/objects on existing\nclasses/objects\n// Process in which the methods and data from\none class, a superclass or base class, are copied\ninheritance\nto another class, a derived class\n// Represents a hierarchy of derived classes\n// Represents an “is a” relationship between\nclasses.\n© Cambridge University Press & Assessment 2026 Page 16 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q11",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 11,
+      "marks": 8,
+      "image_paths": [
+        "/9618/9618-topic-20-further-programming/assets/9618-2026-mj-33-q11-p01-b0af8eb581.png",
+        "/9618/9618-topic-20-further-programming/assets/9618-2026-mj-33-q11-p02-af61adfcad.png"
+      ],
+      "source_pages": [
+        14,
+        15
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-20-further-programming/print/9618-2026-mj-33-q11-fad4346354.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p17.png",
+          "/9618/answer-assets/9618_s26_ms_33-p18.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7736
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3505
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          17,
+          18
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "11(a) One mark per mark point (Max 5) 5\nMP1 LDM #325 and STO A\nMP2 LDD 232 and STO B\nMP3 SUB #50 and STO 875 (ignore LDD B)\nMP4 LDD A and ADD 580 // LDD 580 and ADD A\nMP5 SUB 875\nMP6 STO Final\nOpcode Operand\nLDM #325\nSTO A\nLDD 232\nSTO B\nSUB #50\nSTO 875\nLDD A\nADD 580\nSUB 875\nSTO Final\n© Cambridge University Press & Assessment 2026 Page 17 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n11(b) one mark for each correct contents value (Max 3) 3 Accept denary values with leading #\nShaded parts given in question.\nLabel Contents\nA: 325\nB: 120\nFinal: 281\n© Cambridge University Press & Assessment 2026 Page 18 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
     }
   ]
 }

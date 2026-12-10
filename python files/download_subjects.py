@@ -9,10 +9,12 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path.home() / "dev/pastpaper-retrieve-aslevel"))
 from pastpaper.scraper import build_download_tasks, download_with_retry
 
+# slug, A-Level paper numbers, variants
 SUBJECTS = {
-    "9231": ("Mathematics-Further-9231", "1234"),
-    "9700": ("Biology-9700", "45"),
-    "9701": ("Chemistry-9701", "45"),
+    "9231": ("Mathematics-Further-9231", "1234", "1234"),
+    "9618": ("Computer Science (for first examination in 2021) (9618)", "34", "123"),
+    "9700": ("Biology-9700", "45", "1234"),
+    "9701": ("Chemistry-9701", "45", "1234"),
 }
 
 
@@ -23,12 +25,16 @@ def main():
     args = parser.parse_args()
     tasks = []
     for subject in args.subject:
-        slug, papers = SUBJECTS[subject]
+        slug, papers, variants = SUBJECTS[subject]
+        sessions = {"m": "March", "s": "May-June", "w": "Oct-Nov"}
+        if subject == "9618":
+            # No March series; folders are lower-case, matching the existing manifest.
+            sessions = {"s": "may-june", "w": "oct-nov"}
         tasks.extend(build_download_tasks(
             subject, slug, "A-Level", "both (qp & ms)",
-            ["m", "s", "w"], ["March", "May-June", "Oct-Nov"],
+            list(sessions), list(sessions.values()),
             [str(y)[2:] for y in args.year],
-            [p + v for p in papers for v in "1234"],
+            [p + v for p in papers for v in variants],
             str(ROOT / subject / "_source-pdfs"),
         ))
 
@@ -37,6 +43,17 @@ def main():
         path = Path(filename)
         # The source uses descriptive filenames only for 2026; older papers retain Cambridge names.
         parts = url.split("/")
+        if path.name.startswith("9618"):
+            # 2021-2025 use the plain URL; 2026 is lower-case with descriptive names.
+            _, session_year, kind, variant = path.stem.split("_")
+            if session_year[1:] == "26":
+                month = {"m": "march", "s": "june", "w": "november"}[session_year[0]]
+                label = {"qp": "question-paper", "ms": "mark-scheme"}[kind]
+                parts[6:9] = [part.lower() for part in parts[6:9]]
+                parts[9] = f"9618-computer-science-{month}-2026-{label}-{variant}.pdf?download=true"
+            else:
+                parts[8] = parts[8].replace("may-june", "May-June").replace("oct-nov", "Oct-Nov")
+            return fetch("/".join(parts), path)
         parts[6] = parts[6].lower()
         parts[7] = parts[7].lower()
         parts[8] = parts[8].lower()
@@ -49,7 +66,10 @@ def main():
             month = {"m": "march", "s": "june", "w": "november"}[session_year[0]]
             label = {"qp": "question-paper", "ms": "mark-scheme"}[kind]
             parts[9] = f"9701-chemistry-{month}-2026-{label}-{variant}.pdf?download=true"
-        url = "/".join(parts)
+        return fetch("/".join(parts), path)
+
+    def fetch(url, path):
+        filename = str(path)
         if path.is_file() and path.read_bytes().startswith(b"%PDF"):
             ok = True
         else:

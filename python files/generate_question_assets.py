@@ -131,6 +131,12 @@ PHYSICS_TOPIC_OVERRIDES = {
     )},
 }
 
+# Paper 3 questions the keyword rules file under the wrong unit.
+CS_TOPIC_OVERRIDES = {
+    "9618-2026-mj-32-q10": 20,  # mostly file-handling pseudocode (6 of 9 marks)
+    "9618-2026-mj-33-q11": 20,  # writing assembly code: 20.1 low-level programming
+}
+
 def topic_defs(subject):
     excluded = SUBJECTS[subject].get("exclude_topics", set())
     defs = [(n, label, f"{subject}-topic-{n:02d}-{slug}") for n, label, slug in TOPICS[subject] if n not in excluded]
@@ -495,6 +501,9 @@ def classify(subject, paper, text, question_id=None):
         def choose(number):
             label, slug = result[number]
             return number, label, f"9618-topic-{number:02d}-{slug}"
+
+        if question_id in CS_TOPIC_OVERRIDES:
+            return choose(CS_TOPIC_OVERRIDES[question_id])
 
         # Resolve distinctive syllabus phrases before the broad keyword list.
         # The same stem can mention several concepts, especially in code and

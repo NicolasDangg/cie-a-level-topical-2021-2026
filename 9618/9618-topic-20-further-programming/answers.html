@@ -25,7 +25,7 @@ header { border-bottom: 1.5pt solid #17202a; padding-bottom: 4mm; margin-bottom:
 </style>
 </head><body>
 <p class='view-switch'><a href='/app/9618/9618-topic-20-further-programming'>Try the new view &#8594;</a></p><script>if(window.self!==window.top)document.documentElement.className+=' framed';(function(){var a=document.querySelector('.view-switch a');if(a&&location.hash)a.href+='?answers='+location.hash.slice(1)})()</script>
-<header><h1>Further programming</h1><div class='meta'>9618 Computer Science · official mark-scheme answers · 40 questions</div></header>
+<header><h1>Further programming</h1><div class='meta'>9618 Computer Science · official mark-scheme answers · 44 questions</div></header>
 <article class='question' id='9618-2021-mj-31-q09'>
 <div class='question-head'><h2>9618-2021-mj-31-q09</h2><div class='meta'>May/June 2021 · Paper 31 · Question 9 · 8 marks</div></div>
 <div class='answer-images'>
@@ -1198,5 +1198,213 @@ The processor will not be able to evaluate this answer because a number
 divided by zero is infinity, so the program will crash.
 © Cambridge University Press &amp; Assessment 2025 Page 14 of 16</div>
 <p class='note'>Official mark scheme pages: 14 · <a href='https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-31-q11'>
+<div class='question-head'><h2>9618-2026-mj-31-q11</h2><div class='meta'>May/June 2026 · Paper 31 · Question 11 · 8 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_31-p16.png' alt='9618-2026-mj-31-q11 official mark scheme page'>
+</div>
+<div class='answer-text'>11(a) One mark for each correctly completed clause (Max 3) 3 Accept facts in any order.
+The device names have been given in
+(25) customer(betty). clauses 02 and 04. Responses must
+(26) owns(large_tv, betty). match these.
+(27) wants(bluray_player, betty).
+
+11(b) (Owner =) petrov, susan, sammy 1 Can be in any order
+
+11(c) One mark per mark point (Max 4) 4 Allow MP1, MP2 and MP3 in any order.
+MP1 device(D)
+MP2 customer(A)
+MP3 owns(D, A). Accept \+ for NOT operator as Swish
+MP4 All logic conditions / punctuation correct (accept , for AND) Prolog.
+Example answers
+may_buy_device(D, A)
+IF device(D) AND customer(A) AND NOT owns(D, A).
+may_buy_device(D, A)
+IF device(D), customer(A), NOT owns(D, A).
+© Cambridge University Press &amp; Assessment 2026 Page 16 of 16
+Trace ID: PC-6711E7F15B
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 16 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-32-q10'>
+<div class='question-head'><h2>9618-2026-mj-32-q10</h2><div class='meta'>May/June 2026 · Paper 32 · Question 10 · 9 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_32-p13.png' alt='9618-2026-mj-32-q10 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_32-p14.png' alt='9618-2026-mj-32-q10 official mark scheme page'>
+</div>
+<div class='answer-text'>10(a) One mark per mark point (Max 3) 3
+MP1 The time it takes to execute a linear search will increase linearly as the
+number of search items increases linearly
+MP2 Linear search worst case Big O notation is O(n)
+MP3 The time it takes to execute a binary search will increase logarithmically
+as the number of search items increases linearly // The time it takes to
+execute a binary search will increase linearly as the number of search
+items increases exponentially
+MP4 Binary search worst case Big O notation is O(log n) / O(log n).
+2
+© Cambridge University Press &amp; Assessment 2026 Page 13 of 16
+Trace ID: PC-6E24BB9ED5
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+10(b) One mark per mark point (Max 6) 6 Temperatures.dat given in question
+MP1 Correct completion of FUNCTION header and all variables needed are declared at
+MP2 Correct OPENFILE statement the top of the algorithm, so these must
+MP3 Correct use of SEEK be used.
+MP4 Correct use of GETRECORD
+MP5 Correct complete selection statement(s) structure IF … THEN …. ELSE The parameter can be anything, but it
+needs to be the same as the variable
+… ENDIF OR multiple IF … THEN … ENDIF
+used in the SEEK line to award MP3.
+MP6 Correct application of logic between condition and action to produce /
+return appropriate messages
+MP5 and MP8 may be given together if
+MP7 Correct use of CLOSEFILE – must be after GETRECORD but do NOT
+the RETURN statement is included in the
+award this mark if RETURN statements(s) come before this line
+selection statement.
+MP8 Correct RETURN statement(s) - allow use of other variables in this
+statement as the question does not specifically ask for Response to be
+Be careful to check that RETURN and
+used.
+RETURNS are correct.
+Completed algorithm
+Grey shaded areas given in question.
+FUNCTION TempCheck(Position : INTEGER) RETURNS STRING
+DECLARE Temperature : REAL
+DECLARE Response : STRING
+OPENFILE &quot;Temperatures.dat&quot; FOR RANDOM
+SEEK &quot;Temperatures.dat&quot;, Position
+GETRECORD &quot;Temperatures.dat&quot;, Temperature
+IF Temperature &gt; 0 THEN
+Response  &quot;Not freezing&quot;
+ELSE
+Response  &quot;Freezing&quot;
+ENDIF
+CLOSEFILE &quot;Temperatures.dat&quot;
+RETURN Response
+ENDFUNCTION
+© Cambridge University Press &amp; Assessment 2026 Page 14 of 16
+Trace ID: PC-6E24BB9ED5
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 13, 14 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-32-q11'>
+<div class='question-head'><h2>9618-2026-mj-32-q11</h2><div class='meta'>May/June 2026 · Paper 32 · Question 11 · 9 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_32-p15.png' alt='9618-2026-mj-32-q11 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_32-p16.png' alt='9618-2026-mj-32-q11 official mark scheme page'>
+</div>
+<div class='answer-text'>11(a) One mark per mark point (Max 5) 5 MP1 Node is given in the question, so
+MP1 Correct CLASS Node and ENDCLASS statements must be used.
+MP2 Correct attribute declaration section before the constructor MP2 must use Content and Pointer
+MP3 Correct statement to begin and end the constructor as PUBLIC as STRING and INTEGER, respectively.
+PROCEDURE NEW … ENDPROCEDURE MP4 any names can be used except
+MP4 Two parameters identified in the constructor with appropriate names and Content and Pointer.
+data types. MP5 the candidate’s parameters from
+MP5 Values passed using the constructer are assigned correctly – allow use MP4 must be assigned to the attributes
+of setters. from MP2.
+Example algorithm
+CLASS Node
+PRIVATE Content : STRING
+PRIVATE Pointer : INTEGER
+PUBLIC PROCEDURE NEW(NewContent : STRING,
+NewPointer : INTEGER)
+Content  NewContent
+Pointer  NewPointer
+ENDPROCEDURE
+ENDCLASS
+© Cambridge University Press &amp; Assessment 2026 Page 15 of 16
+Trace ID: PC-6E24BB9ED5
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+11(b) One mark per correct answer (Max 4) 4
+OOP Term Description
+A method used to change values in private
+setter
+attributes in a class.
+An occurrence of a class during the execution of a
+instance(s) // object(s)
+program.
+One class/object contains another
+// Hierarchy of nested classes/objects
+// Process by which one class can contain other
+aggregation
+classes
+// Represents a “has a” relationship between
+classes.
+Deriving new classes/objects on existing
+classes/objects
+// Process in which the methods and data from
+one class, a superclass or base class, are copied
+inheritance
+to another class, a derived class
+// Represents a hierarchy of derived classes
+// Represents an “is a” relationship between
+classes.
+© Cambridge University Press &amp; Assessment 2026 Page 16 of 16
+Trace ID: PC-6E24BB9ED5
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 15, 16 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true'>source PDF URL</a></p>
+</article>
+<article class='question' id='9618-2026-mj-33-q11'>
+<div class='question-head'><h2>9618-2026-mj-33-q11</h2><div class='meta'>May/June 2026 · Paper 33 · Question 11 · 8 marks</div></div>
+<div class='answer-images'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_33-p17.png' alt='9618-2026-mj-33-q11 official mark scheme page'>
+<img class='answer-image' src='../answer-assets/9618_s26_ms_33-p18.png' alt='9618-2026-mj-33-q11 official mark scheme page'>
+</div>
+<div class='answer-text'>11(a) One mark per mark point (Max 5) 5
+MP1 LDM #325 and STO A
+MP2 LDD 232 and STO B
+MP3 SUB #50 and STO 875 (ignore LDD B)
+MP4 LDD A and ADD 580 // LDD 580 and ADD A
+MP5 SUB 875
+MP6 STO Final
+Opcode Operand
+LDM #325
+STO A
+LDD 232
+STO B
+SUB #50
+STO 875
+LDD A
+ADD 580
+SUB 875
+STO Final
+© Cambridge University Press &amp; Assessment 2026 Page 17 of 18
+Trace ID: PC-F9D287E06C
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/
+
+11(b) one mark for each correct contents value (Max 3) 3 Accept denary values with leading #
+Shaded parts given in question.
+Label Contents
+A: 325
+B: 120
+Final: 281
+© Cambridge University Press &amp; Assessment 2026 Page 18 of 18
+Trace ID: PC-F9D287E06C
+Re-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.
+Licensed for hosting on papacambridge.com only.
+P96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026
+Downloaded from PapaCambridge - https://papacambridge.com/</div>
+<p class='note'>Official mark scheme pages: 17, 18 · <a href='https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true'>source PDF URL</a></p>
 </article>
 </body></html>

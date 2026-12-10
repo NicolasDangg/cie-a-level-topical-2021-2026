@@ -2301,6 +2301,188 @@
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true",
         "mark_scheme_text": "4 One mark for a correct protocol and one mark for a correct corresponding 6\ndescription (Max 6)\nThree from:\nHTTP/S [1] a protocol/secure protocol used to transfer hypermedia\ndocuments / web pages / (data) files between networked devices [1]\nFTP [1] a protocol to download, upload and transfer files from one location to\nanother on a network [1]\nPOP3 [1] a protocol used to retrieve/receive emails from a mail server to a\ncomputer [1]\nIMAP [1] allows users to access/read their emails from any device without\nremoving the message from the mail server // synchronises emails on any\ndevice [1]\nSMTP [1] a protocol used to send emails between mail servers // a protocol\nused to send emails from a computer to a mail server [1]\nBitTorrent [1] a communication protocol used for peer-to-peer file sharing [1]\nQuestion Answer Marks Guidance"
       }
+    },
+    {
+      "id": "9618-2026-mj-31-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 4,
+      "marks": 4,
+      "image_paths": [
+        "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2026-mj-31-q04-p01-509a2c34d5.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-14-communication-and-internet-technologies/print/9618-2026-mj-31-q04-1c37495253.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7341
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "4 One mark for each correct line connecting a TCP/IP layer to its description 4\n(Max 4).\nTCP/IP layer description\nensures packets arrive in sequence without\nerrors\nApplication\nprovides remote access to files on a host\nserver to access and manage files stored in a\nremote location\nTransport\ninterconnects nodes or hosts in a network,\nencapsulates IP packets into frames and\nensures correct protocols are followed\nInternet\nidentifies the intended network and host.\nLink\ncontains all the programs that exchange data\nand includes protocols: HTTP, FTP and\nPOP3\n© Cambridge University Press & Assessment 2026 Page 8 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 2,
+      "marks": 4,
+      "image_paths": [
+        "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2026-mj-32-q02-p01-d9f67585f2.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-14-communication-and-internet-technologies/print/9618-2026-mj-32-q02-24638f59c2.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3143,
+                  0.3546
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3546,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4811,
+                  0.7558
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "2 One mark for each correct word in the correct place (Max 4) 4\nfour\npackets\nlink\ninterconnects\nThe TCP/IP protocol suite consists of four layers which can be thought of as a\nstack. It is designed to send packets of data across the internet. It is also used\nas a communications protocol to ensure accurate delivery of data over private\nnetworks. The lowest layer of the stack is the link layer. This is the layer that\ninterconnects nodes in the network.\nQuestion Answer Marks Guidance\n© Cambridge University Press & Assessment 2026 Page 5 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 2,
+      "marks": 4,
+      "image_paths": [
+        "/9618/9618-topic-14-communication-and-internet-technologies/assets/9618-2026-mj-33-q02-p01-76d1ca7e97.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-14-communication-and-internet-technologies/print/9618-2026-mj-33-q02-8dc7e68cff.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3562
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3562,
+                  0.5028
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5028,
+                  0.7566
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "2 One mark for each correct word in the correct place (Max 4) 4\nprotocol\nlayer\nadjacent\nApplication\nThe implementation of a protocol suite can be viewed as a stack. Each\nlayer of the stack has its own specific functionality and can only\ncommunicate with adjacent layers of the stack. User interaction is\nassociated with the highest level of the stack, which is the Application layer.\n© Cambridge University Press & Assessment 2026 Page 5 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
     }
   ]
 }

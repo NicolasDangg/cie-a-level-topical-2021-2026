@@ -5003,6 +5003,676 @@
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true",
         "mark_scheme_text": "2(a) One mark per mark point (Max 3) 3\nMP1 the precision of the number stored in the mantissa will be reduced\nMP2 the number of bits available for the exponent will increase to 6\nMP3 … this will increase the range of numbers that can be stored.\n\n2(b) One mark per mark point (Max 3) 3\nMP1 a process involving a calculation / the multiplication of two large\nnumbers could take place\nMP2 the result might be outside of the range of values possible to store\nin the given system\nMP3 … leading to the most significant bits of the mantissa/exponent\nbeing lost (which is an overflow).\nQuestion Answer Marks Guidance"
       }
+    },
+    {
+      "id": "9618-2026-mj-31-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-31-q01-p01-647e74f286.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-31-q01-d5335de7db.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.2699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2699,
+                  0.4198
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4899,
+                  0.6374
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6374,
+                  0.7849
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "1(a) One mark per correct data type (Max 2) 2 Do not allow record.\nset\nclass / object\n\n1(b)(i) A user-defined data type that is used to reference a memory location 1 Do not allow point/pointer as the\npurpose.\n\n1(b)(ii) One mark per mark point (Max 2) 2\nMP1 TYPE Word\nMP2 = ^STRING\nExample answer:\nTYPE Word = ^STRING\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9618-2026-mj-31-q02",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 2,
+      "marks": 6,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-31-q02-p01-30fd502962.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-31-q02-1d9ea1b412.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p05.png",
+          "/9618/answer-assets/9618_s26_ms_31-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2079
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2079,
+                  0.2699
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2699,
+                  0.4198
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4899,
+                  0.6374
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6374,
+                  0.7849
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.6978
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5,
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "2(a) One mark for an appropriate use of random file organisation (Max 1) 1 Do not allow DBMS.\nBooking systems e.g. airline Do not allow definitions of random file\nOperating system file management systems organisation.\nVideo games\nEncryption utilities\nCompression utilities\n\n2(b) One mark per mark point (Max 2) 2 Do not allow use of data/file instead of\nMP1 Records are stored in no particular order / any available position record\nMP2 A record key is used to determine the location where the record is to be\nstored Do not accept random as the\nMP3 … which is generated using a hash function on the key field description.\nMP4 New records are added in an empty location\n© Cambridge University Press & Assessment 2026 Page 5 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n2(c) One mark per mark point (Max 3) 3 Do not allow use of data/file instead of\nMP1 Direct file access is used record\nMP2 A hashing function is used on the key field to find the location in the file\nwhere the record is stored Allow open or closed hashing /\nMP3 If the required record is found at the hashed location it is retrieved addressing for MP4.\nMP4 If the required record is not found, a collision resolution strategy is\nemployed // Records from that point are searched linearly until the\nrequired record is found // Linear probing\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9618-2026-mj-31-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-31-q03-p01-1533e71393.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-31-q03-1edb554d34.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p06.png",
+          "/9618/answer-assets/9618_s26_ms_31-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3836,
+                  0.6978
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3803
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "3(a) One mark per mark point (Max 3) 3 Allow other methods of working\nMP1 correct method to find the binary number\nMP2 correct use of exponent\nMP3 correct answer in the space provided\nWorking:\n–10.8125 converted to binary positive binary version of 10.8125 = 01010.1101 //\ntwo’s complement version - bits flipped and 1 added = 10101.0011\n// -8+2+0.5+0.25+0.0625 // -16+4+1+0.125+0.0625.\nMovement of binary point by 4 places\nMantissa Exponent\n1 0 1 0 1 0 0 1 1 0 0 0 0 1 0 0\n© Cambridge University Press & Assessment 2026 Page 6 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n3(b) Two marks for working (Max 2) 3 Allow other methods of working\n• correct application of exponent seen\n• correct method to find the final answer\nWorking:\n10100001.11 (moving bp 7 places to right)\nEvaluation of two’s complement −128 +32 + 1 + 0.5 + 0.25\nOne mark for correct answer (Max 1)\nDenary value: −94.25 // −941/\n4\n© Cambridge University Press & Assessment 2026 Page 7 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-32-q01-p01-c961ed0916.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-32-q01-e99489b90b.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3143,
+                  0.3546
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3546,
+                  0.4811
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4811,
+                  0.7558
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "1(a) One mark per mark point (Max 2) 2 Only allow equals sign\nMP1 TYPE Animals = Do not allow quotation marks around\nMP2 (Alpaca, Chicken, Donkey, Duck, Goat, Pony, Sheep) data elements.\nThe order of the elements must be\nExample answer correct.\nTYPE Animals = (Alpaca, Chicken, Donkey, Duck, Goat, Pony, Do not allow extra punctuation, such as\nSheep) underscore, between elements, or when\ngoing onto the next line.\n\n1(b)(i) Enumerated 1\n\n1(b)(ii) One mark per mark point (Max 2) 2 Do not allow chronological order for MP2\nMP1 The list is complete / contains all possible values // Cannot change\nvalues of list after it is defined/declared // The list is of fixed length\nMP2 The list is ordinal / ordered / in alphabetical order\nMP3 Elements are unique / not repeated"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 3,
+      "marks": 5,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-32-q03-p01-e56045c3de.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-32-q03-4747e1c808.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4867
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4867,
+                  0.6551
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.718,
+                  0.9911
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "3(a) Two marks for working (Max 2) 3 Allow other methods of working.\n• correct use of exponent seen\n• correct conversion method from binary to denary\nOne mark for correct answer (Max 1)\nWorking:\n1011010.00110 (moving bp 6 places to right) // multiply by 64 / 26\nEvaluation of two’s complement −64 +16 + 8 + 2 + 0.125 + 0.0625\n// −64 +16 + 8 + 2 + 1/8 + 1/16\n// 32 + 4 + 1 + 0.5 + 0.25 + 0.0625\n// 32 + 4 + 1 + 1/2 + 1/4 + 1/16\n// –1 + 1/4 + 1/8 + 1/32 + 1/512 + 1/1024 x 64\nAnswer:\n−37.8125 // −3713/\n16\n\n3(b) One mark per mark point (Max 2) 2\nMP1 When a calculation is performed on a normalised floating-point number //\nallow a specific example\nMP2 … so that the result obtained is less than the lowest possible value that\ncan be stored in the system an underflow will occur // the exponent is too\nsmall / too negative for the number of bits in the mantissa, so the result\nbecomes zero\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q04",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 4,
+      "marks": 6,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-32-q04-p01-17c91c6f31.png"
+      ],
+      "source_pages": [
+        4
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-32-q04-3518fcf445.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p06.png",
+          "/9618/answer-assets/9618_s26_ms_32-p07.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4867
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4867,
+                  0.6551
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.718,
+                  0.9911
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2288
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2288,
+                  0.3973
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4674,
+                  0.8058
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6,
+          7
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "4(a) One mark for an appropriate use of sequential file organisation (Max 1) 1 Do not allow examples that simply\nBatch processing tasks describe sequential file organisation,\nRecording log files such as ‘records are stored one after the\nGenerating bills/payroll other’.\nBackup\nA valid example where the data is stored in a specified order\n© Cambridge University Press & Assessment 2026 Page 6 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n4(b) One mark per mark point (Max 2) 2\nMP1 Records are stored in a file one after the other / linearly Chronological order is not correct for\nMP2 … in a given order MP2 – that would be serial organisation.\nMP3 … usually based on a key field / unique identifier\n\n4(c) One mark per mark point (Max 3) 3 Candidates whose answer is about\nMP1 Each record in the file is searched, one after the other / linearly // Each searching an index as for index\nrecord in the file is searched from the physical start of the file sequential files do not answer this\nMP2 … using the record key question.\nMP3 … until the record is found.\nMP4 … until the value of the record key being searched has been exceeded //\n… until the end of the file is reached.\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q01",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 1,
+      "marks": 5,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-33-q01-p01-697a3eec73.png"
+      ],
+      "source_pages": [
+        2
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-33-q01-fc0e795ac6.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p05.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3562
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3562,
+                  0.5028
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5028,
+                  0.7566
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          5
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "1(a) One mark per mark point (Max 3) 3\nMP1 The programmer may require a data type for their application that\ndoesn’t exist within the programming language\nMP2 … to represent a particular set/group of data / custom data structure\nMP3 … under a single identifier\nMP4 They may wish to extend those data types that are already there using\ncomposite data types\nMP5 … to make the code easier to understand / read\nMP6 To produce a data type that exactly matches a program’s\nrequirements.\n\n1(b) One mark per mark point (Max 2) 2 Do not allow quotation marks around data\nMP1 TYPE Fibonacci = elements.\nMP2 (0, 1, 2, 3, 5, 8, 13, 21) The order of the elements must be\ncorrect.\nExample answer\nTYPE Fibonacci = (0, 1, 2, 3, 5, 8, 13, 21)"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q03",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 3,
+      "marks": 6,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-33-q03-p01-a5fa2408c4.png"
+      ],
+      "source_pages": [
+        3
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-33-q03-04f3361533.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p06.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2716
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2716,
+                  0.3763
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3763,
+                  0.502
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          6
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "3(a) One mark for an appropriate use of serial file organisation (Max 1) 1\nBatch processing tasks\nCreating a transaction file for a batch\nStoring bills/payroll\nBackup\nAppropriate example where data is added chronologically\n\n3(b) One mark per mark point (Max 2) 2\nMP1 Records are stored in a file one after the other\nMP2 … in chronological order\nMP3 New records are appended/added at the end of the file\n\n3(c) One mark per mark point (Max 3) 3\nMP1 Sequential file access is used\nMP2 Each record in the file is searched / checked, one after the other,\nMP3 … until the end of the file is reached\nMP4 … until the record is found.\n© Cambridge University Press & Assessment 2026 Page 6 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q05",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 5,
+      "marks": 7,
+      "image_paths": [
+        "/9618/9618-topic-13-data-representation/assets/9618-2026-mj-33-q05-p01-98fbd8d279.png"
+      ],
+      "source_pages": [
+        5
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-13-data-representation/print/9618-2026-mj-33-q05-39c2b82b81.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p08.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.4247
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4247,
+                  0.5931
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5931,
+                  0.9017
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          8
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "5(a) One mark per mark point for working (Max 2) 4 Allow alternative methods of working.\n• number converted to binary e.g., positive binary version of 18.5625 =\n010010.100100\n• two’s complement version\nbits flipped and 1 added = 101101.011100\nOne mark per mark point (Max 2)\n• correct mantissa\n• correct exponent\nMantissa Exponent\n1 0 1 1 0 1 0 1 1 1 0 0 0 1 0 1\n\n5(b) One mark per mark point (Max 3) 3\nMP1 If the two numbers were added together, the value would be 214.75\nMP2 This value exceeds the highest/largest number that can be stored in\nthis system with an exponent of 7, (which is 127.9375)\nMP3 An exponent of 8 would be required to increase the range of possible\nnumbers beyond 128\nMP4 Overflow would occur"
+      }
     }
   ]
 }

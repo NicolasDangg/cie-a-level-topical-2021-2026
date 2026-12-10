@@ -126,7 +126,7 @@ def main():
 
     cs_records = json.loads((ROOT / "9618" / "manifest.json").read_text())["records"]
     cs_by_id = {record["id"]: record for record in cs_records}
-    assert len(cs_records) == 407
+    assert len(cs_records) == 449
     for qid, topic_number in EXPECTED_9618_MOVES.items():
         assert qid in cs_by_id, qid
         assert cs_by_id[qid]["topic_number"] == topic_number, (

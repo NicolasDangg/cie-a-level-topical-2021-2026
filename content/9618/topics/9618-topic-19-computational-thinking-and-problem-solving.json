@@ -2551,6 +2551,158 @@
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true",
         "mark_scheme_text": "11 One mark per mark point (Max 3) 3\nMP1 Recursion is beneficial for problems that can be broken down into\nsmaller, repetitive problems\nMP2 … especially for problems that have many possible branches / are\ntoo complex for an iterative approach\nMP3 An example e.g. solving mathematical series, sorting a pile of\ndocuments, etc.\n© Cambridge University Press & Assessment 2025 Page 13 of 16"
       }
+    },
+    {
+      "id": "9618-2026-mj-31-q10",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 10,
+      "marks": 9,
+      "image_paths": [
+        "/9618/9618-topic-19-computational-thinking-and-problem-solving/assets/9618-2026-mj-31-q10-p01-a4c420f420.png",
+        "/9618/9618-topic-19-computational-thinking-and-problem-solving/assets/9618-2026-mj-31-q10-p02-50c43d6bab.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-19-computational-thinking-and-problem-solving/print/9618-2026-mj-31-q10-28c5f576e0.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p15.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.6785
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.6785,
+                  0.8259
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.8259,
+                  0.8888
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          15
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "10(a) One mark per mark point (Max 5) 5\nMP1 Correct outer loop iterating through entire array starting at second\nelement\nMP2 Temporary variables both initialised to current value of arrays MP2 must be Temp1 and Temp2\nMP3 Insertion variable initialised MP3 must be Insert\nMP4 Correct inner loop criteria\nMP5 Elements of both arrays inserted as appropriate Do not accept bubble sort answers\nMP6 Insertion variable decremented\nMP7 Temporary values replaced in correct place in arrays\nSample algorithm\nFOR Count  1 to 499\nTemp1  MemberID[Count]\nTemp2  Names[Count]\nInsert  Count – 1\nWHILE Insert >= 0 AND MemberID[Insert] > Temp1\nMemberID[Insert + 1]  MemberID[Insert]\nNames[Insert + 1]  Names[Insert]\nInsert  Insert – 1\nENDWHILE\nMemberID[Insert + 1]  Temp1\nNames[Insert + 1]  Temp2\nNEXT Count\n\n10(b) One mark per mark point (Max 3) 3\nMP1 Array size // Number of elements in the array Allow the opposite for MP2\nMP2 … time efficiency will improve if the number of elements to be sorted (worse/more).\nare fewer\nMP3 Initial order Allow the opposite for MP4\nMP4 … if the array is partially sorted the insertion sort works better (reversed/slower).\n\n10(c) O(n2) // O(N2) 1 Must be completely correct (including\nbrackets).\n© Cambridge University Press & Assessment 2026 Page 15 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q10",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 10,
+      "marks": 9,
+      "image_paths": [
+        "/9618/9618-topic-19-computational-thinking-and-problem-solving/assets/9618-2026-mj-33-q10-p01-b03389a810.png",
+        "/9618/9618-topic-19-computational-thinking-and-problem-solving/assets/9618-2026-mj-33-q10-p02-0efeabc5e9.png"
+      ],
+      "source_pages": [
+        12,
+        13
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-19-computational-thinking-and-problem-solving/print/9618-2026-mj-33-q10-f3d9d55e63.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p14.png",
+          "/9618/answer-assets/9618_s26_ms_33-p15.png",
+          "/9618/answer-assets/9618_s26_ms_33-p16.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3924
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.7953
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.2498
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          14,
+          15,
+          16
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "10(a)(i) One mark for every two correct rows (Max 2) 2 Don’t accept mid as description for the\ncentre index, but middle is OK\nIdentifier Data type Description\nLeft INTEGER Lowest index in the search area\nRight INTEGER Highest index in the search area\nMid INTEGER Centre/middle index in the search area\nTarget STRING The item to be found\n© Cambridge University Press & Assessment 2026 Page 14 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n10(a)(ii) One mark per mark point (Max 5) 5 All required identifiers (variables. Indexes\nMP1 Function header correctly completed and array) are given in the question, so\nMP2 Left and right indexes correctly initialised must be used.\nMP3 Appropriate loop and escape condition.\nMP4 Setting of the search index (Mid) Grey shaded areas given in question.\nMP5 Conditional statement to find item\nMP6 Conditional statement and changing of left and right indexes if item Watch out for incorrect RETURN /\nnot found RETURNS in candidate responses.\nMP7 Return of location if item/target found and -1 if not\nAccept == for =\nExample completed algorithm\nFUNCTION PartSearch(Target : STRING) RETURNS INTEGER\nLeft  1\nRight  1000000\nWHILE Left <= Right\nMid  (Left + Right) DIV 2) OR\nMid  DIV(Left + Right, 2)\nIF PartName[Mid] = Target THEN\nRETURN Mid\nELSE\nIF PartName[Mid] < Target THEN\nLeft  Mid + 1\nELSE\nRight  Mid – 1\nENDIF\nENDIF\nENDWHILE\nRETURN -1\nENDFUNCTION\n© Cambridge University Press & Assessment 2026 Page 15 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n10(b) One mark per mark point (Max 2) 2 The Big O notation must be completely\nMP1 The time it takes to execute a binary search increases logarithmically correct (including brackets).\nas the number of search items increases // The time increases linearly\nas the number of search items increases exponentially\nMP2 Binary search worst case Big O is O(log n)/ O(log n)\n2\n© Cambridge University Press & Assessment 2026 Page 16 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
     }
   ]
 }

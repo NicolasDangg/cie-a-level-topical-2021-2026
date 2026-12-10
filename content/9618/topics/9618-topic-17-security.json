@@ -1432,6 +1432,213 @@
         "mark_scheme_url": "https://pastpapers.co/api/file/caie/A-Level/Computer%20Science%20%28for%20first%20examination%20in%202021%29%20%289618%29/2025-Oct-Nov/9618_w25_ms_33.pdf?download=true",
         "mark_scheme_text": "9 One mark per mark point (Max 4) 4\nMP1 the company generates a public and private key pair locally using a\nweb browser and an RSA key generator tool, which may be part of\nthe CA’s web page\nMP2 the company requests a digital certificate from a Certificate\nAuthority (CA)\nMP3 the CA responds with its public key and digital certificate,\nMP4 … signed with its private key\nMP5 the company gathers authentication information e.g. its public key\nMP6 … and sends it to the CA signed with the company’s private key and\nencrypted with the CA’s public key\nMP7 the CA verifies the received information and generates/issues the\ndigital certificate.\n© Cambridge University Press & Assessment 2025 Page 12 of 16"
       }
+    },
+    {
+      "id": "9618-2026-mj-31-q08",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "31",
+      "question_number": 8,
+      "marks": 6,
+      "image_paths": [
+        "/9618/9618-topic-17-security/assets/9618-2026-mj-31-q08-p01-937b41a6d2.png"
+      ],
+      "source_pages": [
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-31.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-17-security/print/9618-2026-mj-31-q08-24547468aa.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_31-p13.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.1861
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.1861,
+                  0.2909
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.2909,
+                  0.6301
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          13
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-31.pdf?download=true",
+        "mark_scheme_text": "8(a)(i) Text encrypted from plain text using an encryption algorithm // The result of 1\nputting plain text through an encryption algorithm.\n\n8(a)(ii) A cryptographic/encryption key that can be obtained/used by anyone to send 1\nencrypted messages. // A key that is part of a matched pair // An encryption key\nknown to all users // A decryption key obtained/used by anyone to decrypt\nsender’s digital signature\n\n8(b) One mark per mark point (Max 4) 4 The correct sequence of steps that is\nMP1 The organisation generates a matched pair of encryption keys important.\nMP2 The organisation makes its public key available to the individual\nMP3 The individual uses the public key to encrypt their message\nMP4 … and sends this message to the organisation\nMP5 The organisation decrypts the message using their private key\nAlternative answer\nOne mark per mark point (Max 4)\nMP6 The individual generates a matched pair of encryption keys\nMP7 The individual sends their public key to the organisation\nMP8 The individual uses their private key to encrypt their message\nMP9 … and sends this message to the organisation\nMP10 The organisation decrypts the message using the individual’s public key\n© Cambridge University Press & Assessment 2026 Page 13 of 16\nTrace ID: PC-6711E7F15B\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a1 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/31 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
+    },
+    {
+      "id": "9618-2026-mj-32-q08",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "32",
+      "question_number": 8,
+      "marks": 7,
+      "image_paths": [
+        "/9618/9618-topic-17-security/assets/9618-2026-mj-32-q08-p01-390045db81.png"
+      ],
+      "source_pages": [
+        8
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-32.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-17-security/print/9618-2026-mj-32-q08-eb18aa23f5.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_32-p10.png",
+          "/9618/answer-assets/9618_s26_ms_32-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.5262
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.5898,
+                  0.9911
+                ],
+                "wide": false
+              }
+            ]
+          },
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9247
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3352
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3981,
+                  0.4609
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.4609,
+                  0.672
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          10,
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-32.pdf?download=true",
+        "mark_scheme_text": "8(a) One mark per mark point (Max 3) 3 Candidates are asked to describe the\nMP1 Symmetric key encryption uses only one key but asymmetric encryption difference, so both key types need to be\nuses two keys // Asymmetric public and private keys are a included for each mark, where\nmathematically linked pair, whereas symmetric uses the same key. applicable.\nMP2 Asymmetric key encryption uses one key to encrypt and the other key to\ndecrypt, whereas symmetric key encryption uses the same key for both.\nMP3 Symmetric key encryption suffers from the key distribution problem,\nwhich the matched pair of keys for asymmetric has resolved.\nMP4 Asymmetric keys must be much larger/longer to achieve the same level\nof security as symmetric key encryption.\nMP5 Asymmetric key encryption allows verification of the sender, which\nsymmetric key encryption does not.\n© Cambridge University Press & Assessment 2026 Page 10 of 16\nTrace ID: PC-6E24BB9ED5\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a2 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/32 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/\n\n8(b) One mark per mark point (Max 4) 4 The correct sequence of steps that is\nMP1 The organisation generates a matched pair of encryption keys important.\nMP2 The organisation makes its public key available to the group of people /\nvia its website\nMP3 The organisation encrypts its message using its private key\nMP4 … and sends it to the group of people\nMP5 Anyone receiving the message can decrypt it using the organisation’s\npublic key\nMP6 Therefore, verifying the sender // Providing non-repudiation.\nQuestion Answer Marks Guidance"
+      }
+    },
+    {
+      "id": "9618-2026-mj-33-q08",
+      "year": 2026,
+      "session": "May/June",
+      "session_code": "mj",
+      "paper": 3,
+      "variant": "33",
+      "question_number": 8,
+      "marks": 6,
+      "image_paths": [
+        "/9618/9618-topic-17-security/assets/9618-2026-mj-33-q08-p01-9e325140c0.png"
+      ],
+      "source_pages": [
+        9
+      ],
+      "source_pdf_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-question-paper-33.pdf?download=true",
+      "pdf_path": "/9618/9618-topic-17-security/print/9618-2026-mj-33-q08-bdd99e2bf7.pdf",
+      "duplicate_of": null,
+      "answer": {
+        "status": "available",
+        "reason": null,
+        "image_paths": [
+          "/9618/answer-assets/9618_s26_ms_33-p11.png"
+        ],
+        "tape": [
+          {
+            "x": [
+              0.0741,
+              0.1448,
+              0.9259
+            ],
+            "bands": [
+              {
+                "y": [
+                  0.1241,
+                  0.3143
+                ],
+                "wide": false
+              },
+              {
+                "y": [
+                  0.3143,
+                  0.7591
+                ],
+                "wide": false
+              }
+            ]
+          }
+        ],
+        "source_pages": [
+          11
+        ],
+        "mark_scheme_url": "https://pastpapers.co/api/file/caie/a-level/computer%20science%20(for%20first%20examination%20in%202021)%20(9618)/2026-may-june/9618-computer-science-june-2026-mark-scheme-33.pdf?download=true",
+        "mark_scheme_text": "8(a) One mark per mark point for the purpose (Max 2) 2\nMP1 To provide a more secure method of cryptography/encryption than\ncurrent methods // To provide a virtually unbreakable method of\nencryption // To detect eavesdropping.\nMP2 … using the laws of quantum physics rather than mathematical\nformulae to generate keys.\nMP3 To provide encryption that can be guaranteed for a longer period of\ntime than current methods.\n\n8(b) One mark per benefit (Max 2) 4\nMP1 Better security for internet communication\nMP2 Can detect eavesdropping, enabling the receiver to request another\nkey\nMP3 Virtually unhackable due to rapidly changing quantum states\nMP4 Keys are non-duplicable // No-cloning theorem\nOne mark per drawback (Max 2)\nMP5 Currently can only be used over relatively short distances\nMP6 Very expensive to implement initially due to costs of installation /\nhardware / implementation // Requires a dedicated line and specialist\nhardware\nMP7 The technology to fully implement quantum cryptography is not\ncurrently/readily available\nMP8 Photon polarization might be impacted in the travelling medium // It is\npossible for the polarisation of the light to be altered while travelling\ndown fibre optic cables\nMP9 Due to the inherent security system generated by quantum\ncryptography, terrorists and other criminals can use the technology to\nhide their activities from government law enforcement\n© Cambridge University Press & Assessment 2026 Page 11 of 18\nTrace ID: PC-F9D287E06C\nRe-uploading, mirroring or re-hosting this file on any other website or domain is unauthorised and traceable.\nLicensed for hosting on papacambridge.com only.\nP96a18p/3a3 CMaarkm Scbhermide gJuene 2·0 2p6 a| Spoaurccea: mpapbarciadmgbreid.gceo.comm 9618/33 Mark Scheme June 2026\nDownloaded from PapaCambridge - https://papacambridge.com/"
+      }
     }
   ]
 }
